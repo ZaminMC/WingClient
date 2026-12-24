@@ -1,6 +1,8 @@
 package mc;
 
-import mc.afh.a;
+import afh;
+
+import afh.a;
 import com.google.common.collect.ImmutableList;
 import java.util.List;
 import java.util.Random;
@@ -972,10 +974,10 @@ public class afh {
       a(186, "dark_oak_fence_gate", new agu(AioEnumNames.rf()).c(2.0F).b(5.0F).a(f).c("darkOakFenceGate"));
       a(187, "acacia_fence_gate", new agu(AioEnumNames.re()).c(2.0F).b(5.0F).a(f).c("acaciaFenceGate"));
       a(188, "spruce_fence", new agt(arm.d, AioEnumNames.cbM()).c(2.0F).b(5.0F).a(f).c("spruceFence"));
-      a(189, "birch_fence", new agt(arm.d, AioEnumNames.cc().c()).c(2.0F).b(5.0F).a(f).c("birchFence"));
-      a(190, "jungle_fence", new agt(arm.d, AioEnumNames.cd().c()).c(2.0F).b(5.0F).a(f).c("jungleFence"));
-      a(191, "dark_oak_fence", new agt(arm.d, AioEnumNames.cf().c()).c(2.0F).b(5.0F).a(f).c("darkOakFence"));
-      a(192, "acacia_fence", new agt(arm.d, AioEnumNames.ce().c()).c(2.0F).b(5.0F).a(f).c("acaciaFence"));
+      a(189, "birch_fence", new agt(arm.d, AioEnumNames.ccM()).c(2.0F).b(5.0F).a(f).c("birchFence"));
+      a(190, "jungle_fence", new agt(arm.d, AioEnumNames.cdM()).c(2.0F).b(5.0F).a(f).c("jungleFence"));
+      a(191, "dark_oak_fence", new agt(arm.d, AioEnumNames.cfM()).c(2.0F).b(5.0F).a(f).c("darkOakFence"));
+      a(192, "acacia_fence", new agt(arm.d, AioEnumNames.ceM()).c(2.0F).b(5.0F).a(f).c("acaciaFence"));
       a(193, "spruce_door", new agh(arm.d).c(3.0F).a(f).c("doorSpruce").K());
       a(194, "birch_door", new agh(arm.d).c(3.0F).a(f).c("doorBirch").K());
       a(195, "jungle_door", new agh(arm.d).c(3.0F).a(f).c("doorJungle").K());

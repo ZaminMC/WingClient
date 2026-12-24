@@ -1,6 +1,8 @@
 package mc;
+
+import et;
 import com.google.gson.JsonParseException;
-import mc.et.a;
+import et.a;
 import java.util.List;
 import net.badlion.clientcommon.util.bQ;
 import net.minecraft.server.MinecraftServer;

@@ -1,4 +1,6 @@
 package mc;
+
+import va;
 import com.google.common.collect.Maps;
 import com.google.common.util.concurrent.Futures;
 import com.google.gson.JsonParser;
@@ -55,7 +57,7 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 import org.lwjgl.input.Keyboard;
 import org.lwjgl.input.Mouse;
-import mc.va.a;
+import va.a;
 
 public class bcy implements fj {
    private static final Logger b = LogManager.getLogger();

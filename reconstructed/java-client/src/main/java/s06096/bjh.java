@@ -1,6 +1,8 @@
 package mc;
 
-import mc.bgr.b;
+import bgr;
+
+import bgr.b;
 import java.util.List;
 import net.badlion.a.G;
 import net.badlion.a.aEq;
@@ -326,13 +328,11 @@ public class bjh implements bnj {
          try {
             this.a(var1, var2, var3);
          } catch (Throwable var7) {
-            b var5 = McNames.profStart(var7, "Rendering item");
-            c var6 = var5.a("Item being rendered");
-            var6.a("Item Type", new bjh$1(this, var1));
-            var6.a("Item Aux", new bjh$2(this, var1));
-            var6.a("Item NBT", new bjh$3(this, var1));
-            var6.a("Item Foil", new bjh$4(this, var1));
-            throw McNames.profCrash(var5);
+            McNames.section(McNames.profStart(var7, "Rendering item"), "Item being rendered").a("Item Type", new bjh$1(this, var1));
+            McNames.section(McNames.profStart(var7, "Rendering item"), "Item being rendered").a("Item Aux", new bjh$2(this, var1));
+            McNames.section(McNames.profStart(var7, "Rendering item"), "Item being rendered").a("Item NBT", new bjh$3(this, var1));
+            McNames.section(McNames.profStart(var7, "Rendering item"), "Item being rendered").a("Item Foil", new bjh$4(this, var1));
+            throw McNames.profCrash(McNames.profStart(var7, "Rendering item"));
          }
 
          this.a -= 50.0F;

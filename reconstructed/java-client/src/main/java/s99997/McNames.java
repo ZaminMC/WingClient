@@ -15,4 +15,9 @@ final class McNames {
    static e profCrash(b var0) {
       return new e(var0);
    }
+
+
+   static c section(b var0, String var1) {
+      return var0.a(var1);
+   }
 }

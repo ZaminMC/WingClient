@@ -1,5 +1,7 @@
 package mc;
-import mc.ip.c;
+
+import ip;
+import ip.c;
 import net.badlion.a.afn;
 import net.badlion.a.ais;
 import net.badlion.a.db;
@@ -62,7 +64,7 @@ public class bew extends bet {
    public void t_() {
       if (this.o.isBlockLoaded(ns.c(this.s), 0, ns.c(this.u))) {
          super.t_();
-         fq var1 = new fq(this.s, this.f.b, this.t, this.u, this.y, this.z, this.C);
+         net.badlion.a.fq var1 = new net.badlion.a.fq(this.s, this.f, this.t, this.u, this.y, this.z, this.C);
          Wrapper.getInstance().getActiveModProfile().passEvent(var1);
          if (this.au()) {
             this.a.a(new c(this.y, this.z, this.C));

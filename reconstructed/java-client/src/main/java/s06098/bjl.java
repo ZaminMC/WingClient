@@ -389,7 +389,7 @@ public abstract class bjl<T extends pr> extends biv<T> {
 
          bfl.b(var5 * this.b((pr)var1), 0.0F, 0.0F, 1.0F);
       } else {
-         String var7 = a.a(var1.e_());
+         String var7 = ANames.sa(var1.e_());
          if (var7 != null && (var7.equals("Dinnerbone") || var7.equals("Grumm")) && (!(var1 instanceof wn) || ((wn)var1).a(wo.a))) {
             bfl.b(0.0F, var1.K + 0.1F, 0.0F);
             bfl.b(180.0F, 0.0F, 0.0F, 1.0F);

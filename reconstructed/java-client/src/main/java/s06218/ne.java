@@ -64,7 +64,7 @@ public class ne<T> extends AbstractSet<T> {
    private void a(T var1, Class<?> var2) {
       List var3 = this.b.get(var2);
       if (var3 == null) {
-         this.b.put(var2, Lists.newArrayList(new Object[]{var1}));
+         this.b.put(var2, (List)Lists.newArrayList(new Object[]{var1}));
       } else {
          var3.add(var1);
       }

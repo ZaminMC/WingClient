@@ -64,10 +64,10 @@ public class auo {
       if (var1.length() > 40) {
          throw new IllegalArgumentException("The player name '" + var1 + "' is too long!");
       } else {
-         aum var3 = (aum)this.c.get(var1);
+         Map<auk, aum> var3 = (Map<auk, aum>)this.c.get(var1);
          if (var3 == null) {
             var3 = Maps.newHashMap();
-            this.c.put(var1, (Map<auk, aum>)var3);
+            this.c.put(var1, var3);
          }
 
          aum var4 = (aum)var3.get(var2);

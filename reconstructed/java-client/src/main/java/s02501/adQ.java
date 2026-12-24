@@ -44,7 +44,7 @@ public class adQ implements Comparable<adQ> {
 
    @Override
    public boolean equals(Object var1) {
-      return this == var1 || var1 != null && this.getClass() == var1.getClass() && this.d((adQ)var1) == 0;
+      return this == var1 || var1 != null && this.getClass() == var1.getClass() && this.compareTo((adQ)var1) == 0;
    }
 
    @Override

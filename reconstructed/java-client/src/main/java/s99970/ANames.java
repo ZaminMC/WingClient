@@ -41,4 +41,9 @@ final class ANames {
    static a oEnum() {
       return a.o;
    }
+
+
+   static String sa(String var0) {
+      return a.a(var0);
+   }
 }

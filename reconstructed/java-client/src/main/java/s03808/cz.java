@@ -1,5 +1,8 @@
 package net.badlion.a;
 import mc.*;
+import ads;
+import amy;
+import cj;
 import mc.adm;
 
 
@@ -11,8 +14,7 @@ public class cz {
    public final ExecutorService hV = Executors.newSingleThreadExecutor(new ThreadFactoryBuilder().setNameFormat("BLC-Lighting-Thread-%d").build());
 
    public boolean a(ads var1, cj var2, adm var3) {
-      mc.cj var4 = cX.J(var2);
-      this.hV.submit(new cA(this, var3, var1, var4));
+      this.hV.submit((Runnable)new cA(this, var3, var1, var2));
       return var3.a(var2, 17, false);
    }
 

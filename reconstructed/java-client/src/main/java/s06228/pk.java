@@ -1,5 +1,7 @@
 package mc;
-import mc.cj.a;
+
+import cj;
+import cj.a;
 import java.util.List;
 import java.util.Random;
 import java.util.UUID;
@@ -1246,7 +1248,7 @@ public abstract class pk implements m {
          b var3 = McNames.profStart(var5, "Loading entity NBT");
          c var4 = var3.a("Entity being loaded");
          this.a(var4);
-         throw McNames.profCrash(varb3);
+         throw McNames.profCrash(var3);
       }
    }
 

@@ -1,5 +1,7 @@
 package mc;
-import mc.adp.a;
+
+import adp;
+import adp.a;
 import com.google.common.base.Objects;
 import com.mojang.authlib.GameProfile;
 import net.badlion.a.R;
@@ -27,7 +29,7 @@ public class bdc {
    public final MutableInt renderStringId = new MutableInt(-1);
    public final MutableInt renderStringIdPing = new MutableInt(-1);
    private final an displayNameCache = new an();
-   private final ao<mc.eu> cache = cK.eP();
+   private final ao cache = cK.eP();
    private String rawName;
 
    public bdc(GameProfile var1) {

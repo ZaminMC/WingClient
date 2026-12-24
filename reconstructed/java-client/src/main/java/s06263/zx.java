@@ -527,12 +527,12 @@ public final class zx {
          du var22 = this.e.c("CanPlaceOn", 8);
          if (var22.c() > 0) {
             var3.add("");
-            var3.add(a.h + di.a("item.canPlace"));
+            var3.add(ANames.hEnum() + di.a("item.canPlace"));
 
             for (int var26 = 0; var26 < var22.c(); var26++) {
                afh var29 = afh.b(var22.f(var26));
                if (var29 != null) {
-                  var3.add(a.i + var29.f());
+                  var3.add(ANames.iEnum() + var29.f());
                } else {
                   var3.add(ANames.iEnum() + "missingno");
                }
@@ -545,9 +545,9 @@ public final class zx {
             var3.add("Durability: " + (this.j() - this.h()) + " / " + this.j());
          }
 
-         var3.add(a.i + ZwHelper.eC(this.d).toString());
+         var3.add(ANames.iEnum() + ZwHelper.eC(this.d).toString());
          if (this.n()) {
-            var3.add(a.i + "NBT: " + this.o().c().size() + " tag(s)");
+            var3.add(ANames.iEnum() + "NBT: " + this.o().c().size() + " tag(s)");
          }
       }
 

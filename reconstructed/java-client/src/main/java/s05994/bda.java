@@ -1,5 +1,7 @@
 package mc;
-import mc.adp.a;
+
+import adp;
+import adp.a;
 import net.badlion.a.VI;
 import net.badlion.a.Yj;
 import net.badlion.a.aN;

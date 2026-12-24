@@ -110,7 +110,7 @@ public abstract class axu extends avp implements awx {
             if (var5 == 0) {
                var4.set(var5, var1.u().e + (String)var4.get(var5));
             } else {
-               var4.set(var5, a.h + (String)var4.get(var5));
+               var4.set(var5, ANames.hEnum() + (String)var4.get(var5));
             }
          }
 
@@ -262,7 +262,7 @@ public abstract class axu extends avp implements awx {
             if (var5 != null) {
                this.a(var5, var2, var3);
             } else {
-               this.a(a.m + "Invalid Item!", var2, var3);
+               this.a(ANames.mEnum() + "Invalid Item!", var2, var3);
             }
          } else if (var4.a() == ew.a.d) {
             if (this.j.t.y) {
@@ -280,10 +280,10 @@ public abstract class axu extends avp implements awx {
                      var15.add(var7.j("id"));
                      this.a(var15, var2, var3);
                   } else {
-                     this.a(a.m + "Invalid Entity!", var2, var3);
+                     this.a(ANames.mEnum() + "Invalid Entity!", var2, var3);
                   }
                } catch (ec var10) {
-                  this.a(a.m + "Invalid Entity!", var2, var3);
+                  this.a(ANames.mEnum() + "Invalid Entity!", var2, var3);
                }
             }
          } else if (var4.a() == ew.a.a) {
@@ -304,7 +304,7 @@ public abstract class axu extends avp implements awx {
 
                this.a(var9, var2, var3);
             } else {
-               this.a(a.m + "Invalid statistic/achievement!", var2, var3);
+               this.a(ANames.mEnum() + "Invalid statistic/achievement!", var2, var3);
             }
          }
 
