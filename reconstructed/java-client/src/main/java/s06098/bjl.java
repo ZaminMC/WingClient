@@ -387,7 +387,7 @@ public abstract class bjl<T extends pr> extends biv<T> {
             var5 = 1.0F;
          }
 
-         bfl.b(var5 * this.b((T)var1), 0.0F, 0.0F, 1.0F);
+         bfl.b(var5 * this.b((pr)var1), 0.0F, 0.0F, 1.0F);
       } else {
          String var7 = a.a(var1.e_());
          if (var7 != null && (var7.equals("Dinnerbone") || var7.equals("Grumm")) && (!(var1 instanceof wn) || ((wn)var1).a(wo.a))) {
@@ -419,7 +419,7 @@ public abstract class bjl<T extends pr> extends biv<T> {
       }
    }
 
-   protected float b(T var1) {
+   protected float b(pr var1) {
       return 90.0F;
    }
 

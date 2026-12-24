@@ -1,3 +1,6 @@
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06110/bln.java:298: error: method a(pr) is already defined in class bln
+    public /* synthetic */ boolean a(pr pr2) {
+                                   ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02322/aX.java:15: error: cannot find symbol
    public aX(mc.adm var1, double var2, double var4, double var6, double var8, double var10, double var12, aCN var14) {
                ^
@@ -156,23 +159,6 @@ import sun.misc.Unsafe;
                               ^
   first type:  axu
   second type: Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05913/awh.java:147: error: incompatible types: Object cannot be converted to String
-            for (String var27 : var24) {
-                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05913/awh.java:155: error: incompatible types: Object cannot be converted to String
-            for (String var55 : var25) {
-                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05913/awh.java:179: error: incompatible types: Object cannot be converted to String
-            for (String var28 : var24) {
-                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05913/awh.java:253: error: cannot find symbol
-                  var36 = a.u + var36;
-                           ^
-  symbol:   variable u
-  location: variable a of type Ordering<bdc>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05913/awh.java:313: error: incompatible types: Object cannot be converted to String
-            for (String var62 : var25) {
-                                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05913/awh.java:555: error: cannot find symbol
          String var17 = a.o + "" + var7;
                          ^
@@ -247,72 +233,6 @@ import sun.misc.Unsafe;
   required: bgl
   found:    bgl,<null>
   reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06053/bgl.java:148: error: no suitable method found for a(int)
-      bgq var1 = this.a(BgrNamesB.cb());
-                     ^
-    method bgl.a(Reader) is not applicable
-      (argument mismatch; int cannot be converted to Reader)
-    method bgl.a(String) is not applicable
-      (argument mismatch; int cannot be converted to String)
-    method bgl.a(Map<jy,bgl>) is not applicable
-      (argument mismatch; int cannot be converted to Map<jy,bgl>)
-    method bgl.a(b) is not applicable
-      (argument mismatch; int cannot be converted to b)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06053/bgl.java:149: error: no suitable method found for a(int)
-      bgq var2 = this.a(BgrNamesB.cc());
-                     ^
-    method bgl.a(Reader) is not applicable
-      (argument mismatch; int cannot be converted to Reader)
-    method bgl.a(String) is not applicable
-      (argument mismatch; int cannot be converted to String)
-    method bgl.a(Map<jy,bgl>) is not applicable
-      (argument mismatch; int cannot be converted to Map<jy,bgl>)
-    method bgl.a(b) is not applicable
-      (argument mismatch; int cannot be converted to b)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06053/bgl.java:150: error: no suitable method found for a(int)
-      bgq var3 = this.a(BgrNamesB.cd());
-                     ^
-    method bgl.a(Reader) is not applicable
-      (argument mismatch; int cannot be converted to Reader)
-    method bgl.a(String) is not applicable
-      (argument mismatch; int cannot be converted to String)
-    method bgl.a(Map<jy,bgl>) is not applicable
-      (argument mismatch; int cannot be converted to Map<jy,bgl>)
-    method bgl.a(b) is not applicable
-      (argument mismatch; int cannot be converted to b)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06053/bgl.java:151: error: no suitable method found for a(int)
-      bgq var4 = this.a(BgrNamesB.ce());
-                     ^
-    method bgl.a(Reader) is not applicable
-      (argument mismatch; int cannot be converted to Reader)
-    method bgl.a(String) is not applicable
-      (argument mismatch; int cannot be converted to String)
-    method bgl.a(Map<jy,bgl>) is not applicable
-      (argument mismatch; int cannot be converted to Map<jy,bgl>)
-    method bgl.a(b) is not applicable
-      (argument mismatch; int cannot be converted to b)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06053/bgl.java:152: error: no suitable method found for a(int)
-      bgq var5 = this.a(BgrNamesB.cf());
-                     ^
-    method bgl.a(Reader) is not applicable
-      (argument mismatch; int cannot be converted to Reader)
-    method bgl.a(String) is not applicable
-      (argument mismatch; int cannot be converted to String)
-    method bgl.a(Map<jy,bgl>) is not applicable
-      (argument mismatch; int cannot be converted to Map<jy,bgl>)
-    method bgl.a(b) is not applicable
-      (argument mismatch; int cannot be converted to b)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06053/bgl.java:153: error: no suitable method found for a(int)
-      bgq var6 = this.a(BgrNamesB.cg());
-                     ^
-    method bgl.a(Reader) is not applicable
-      (argument mismatch; int cannot be converted to Reader)
-    method bgl.a(String) is not applicable
-      (argument mismatch; int cannot be converted to String)
-    method bgl.a(Map<jy,bgl>) is not applicable
-      (argument mismatch; int cannot be converted to Map<jy,bgl>)
-    method bgl.a(b) is not applicable
-      (argument mismatch; int cannot be converted to b)
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06053/bgl.java:190: error: b is not abstract and does not override abstract method deserialize(JsonElement,Type,JsonDeserializationContext) in JsonDeserializer
    public static class b implements JsonDeserializer<bgl> {
                  ^
@@ -359,11 +279,6 @@ public class blz extends bly {
                                       ^
   symbol:   method a(cj)
   location: variable c of type List<akw>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05830/adm.java:2699: error: for-each not applicable to expression type
-      for (cq var4 : CqNamesC.ca()) {
-                                ^
-  required: array or java.lang.Iterable
-  found:    int
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05852/akw.java:156: error: no suitable method found for a(c,cj,afh,int)
          c.a(var1, this.c, this.w(), this.u());
           ^
@@ -390,15 +305,6 @@ public class blz extends bly {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06170/cq.java:231: error: a is not abstract and does not override abstract method apply(cq) in Predicate
    public static enum a implements Predicate<cq>, nw {
                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06170/cq.java:232: error: incompatible types: int cannot be converted to c
-      a("x", CqNamesC.ca()),
-                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06170/cq.java:233: error: incompatible types: int cannot be converted to c
-      b("y", CqNamesC.cb()),
-                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06170/cq.java:234: error: incompatible types: int cannot be converted to c
-      c("z", CqNamesC.ca());
-                        ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06170/cq.java:254: error: bad operand types for binary operator '=='
          return this.f == CqNamesC.cb();
                        ^
@@ -412,37 +318,22 @@ public class blz extends bly {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06170/cq.java:307: error: c is not abstract and does not override abstract method apply(cq) in Predicate
    public static enum c implements Predicate<cq>, Iterable<cq> {
                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05868/auo.java:40: error: cannot find symbol
-            var4.add(var3);
-                ^
-  symbol:   method add(auk)
-  location: variable var4 of type Object
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05868/auo.java:69: error: incompatible types: no instance(s) of type variable(s) K,V exist so that HashMap<K,V> conforms to aum
+            var3 = Maps.newHashMap();
+                                  ^
+  where K,V are type-variables:
+    K extends Object declared in method <K,V>newHashMap()
+    V extends Object declared in method <K,V>newHashMap()
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05868/auo.java:73: error: cannot find symbol
          aum var4 = (aum)var3.get(var2);
                              ^
   symbol:   method get(auk)
-  location: variable var3 of type Object
+  location: variable var3 of type aum
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05868/auo.java:76: error: cannot find symbol
             var3.put(var2, var4);
                 ^
   symbol:   method put(auk,aum)
-  location: variable var3 of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05868/auo.java:300: error: non-static variable a cannot be referenced from a static context
-               a var1 = a.a(var0 - 3);
-                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05868/auo.java:300: error: cannot find symbol
-               a var1 = a.a(var0 - 3);
-                         ^
-  symbol:   method a(int)
-  location: variable a of type Map<String,auk>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05868/auo.java:301: error: non-static variable a cannot be referenced from a static context
-               if (var1 != null && var1 != a.v) {
-                                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05868/auo.java:301: error: cannot find symbol
-               if (var1 != null && var1 != a.v) {
-                                            ^
-  symbol:   variable v
-  location: variable a of type Map<String,auk>
+  location: variable var3 of type aum
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05868/auo.java:320: error: non-static variable a cannot be referenced from a static context
             a var2 = a.b(var1);
                      ^
@@ -541,21 +432,6 @@ public class blz extends bly {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05862/amy.java:199: error: incompatible types: mc.amy cannot be converted to net.badlion.a.amy
          this.i.lightingExecutor.a(var1, this);
                                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05862/amy.java:215: error: for-each not applicable to expression type
-                  for (cq var9 : CqNamesC.ca()) {
-                                            ^
-  required: array or java.lang.Iterable
-  found:    int
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05862/amy.java:221: error: for-each not applicable to expression type
-                  for (cq var11 : CqNamesC.ca()) {
-                                             ^
-  required: array or java.lang.Iterable
-  found:    int
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05862/amy.java:326: error: for-each not applicable to expression type
-            for (cq var12 : CqNamesC.ca()) {
-                                       ^
-  required: array or java.lang.Iterable
-  found:    int
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05862/amy.java:778: error: incompatible types: pk cannot be converted to CAP#1
             if (var9.aR().b(var2) && (var4 == null || var4.apply(var9))) {
                                                                  ^
@@ -568,11 +444,6 @@ public class blz extends bly {
                         ^
   where T is a type-variable:
     T extends pk declared in method <T>a(Class<? extends T>,aug,List<T>,Predicate<? super T>)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05862/amy.java:1087: error: for-each not applicable to expression type
-               for (cq var6 : CqNamesC.ca()) {
-                                         ^
-  required: array or java.lang.Iterable
-  found:    int
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05862/amy.java:1088: error: bad operand types for binary operator '=='
                   int var4 = var6.c() == CqNamesB.ca() ? 16 : 1;
                                       ^
@@ -622,43 +493,6 @@ final class ads implements adK<adF, adk> {
       this.pn = var1;
           ^
   symbol: variable pn
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02991/amd.java:90: error: incompatible types: inference variable T has incompatible bounds
-         List<List<amb>> var3 = var1.stream().filter(var1x -> var1x.aMl().equals(var2)).collect(Collectors.toList());
-                                                                                               ^
-    equality constraints: List<amb>
-    lower bounds: amb
-  where T is a type-variable:
-    T extends Object declared in method <T>toList()
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02991/amd.java:92: error: cannot find symbol
-            if (var1xx.aMf() != null && !var1xx.aMf().aMU().isEmpty() && var2x.aMf() != null && !var2x.aMf().aMU().isEmpty()) {
-                      ^
-  symbol:   method aMf()
-  location: variable var1xx of type List<amb>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02991/amd.java:92: error: cannot find symbol
-            if (var1xx.aMf() != null && !var1xx.aMf().aMU().isEmpty() && var2x.aMf() != null && !var2x.aMf().aMU().isEmpty()) {
-                                               ^
-  symbol:   method aMf()
-  location: variable var1xx of type List<amb>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02991/amd.java:93: error: cannot find symbol
-               int[] var2xx = var1xx.aMf().aMU().get(0);
-                                    ^
-  symbol:   method aMf()
-  location: variable var1xx of type List<amb>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02991/amd.java:127: error: cannot find symbol
-               var3.addAll(var4);
-                   ^
-  symbol:   method addAll(List)
-  location: variable var3 of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02991/amd.java:129: error: cannot find symbol
-         } else if ((var3 == null || var3.isEmpty()) && this.aMH()) {
-                                         ^
-  symbol:   method isEmpty()
-  location: variable var3 of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02991/amd.java:133: error: cannot find symbol
-         return var3 == null ? Stream.empty() : var3.stream();
-                                                    ^
-  symbol:   method stream()
-  location: variable var3 of type Object
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02991/amd.java:253: error: incompatible types: List<Pair<aml,int[]>> cannot be converted to List<Pair>
                List<Pair> var3x = var2x.aMf().aMV();
                                                  ^
@@ -696,6 +530,14 @@ public class adQ implements Comparable<adQ> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04551/r.java:70: error: incompatible types: mc.adm cannot be converted to net.badlion.a.adm
          ave.A().j.a(new u(this.cL.o, var2, var4, var6, var8, var10, var12));
                                   ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06082/biv.java:47: error: method b in class biv<T> cannot be applied to given types;
+      if (this.b((T)var1)) {
+              ^
+  required: pk,double,double,double,float,float
+  found:    T
+  reason: actual and formal argument lists differ in length
+  where T is a type-variable:
+    T extends pk declared in class biv
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06098/bjl.java:552: error: a(T#1) in bjl cannot override a(T#2) in biv
    protected boolean a(T var1) {
                      ^
@@ -715,66 +557,25 @@ public class adQ implements Comparable<adQ> {
                         ^
   symbol:   method a(String)
   location: variable a of type Logger
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06098/bjl.java:422: error: b(T#1) in bjl cannot override b(T#2) in biv
-   protected float b(T var1) {
-                   ^
-  return type float is not compatible with boolean
-  where T#1,T#2 are type-variables:
-    T#1 extends pr declared in class bjl
-    T#2 extends pk declared in class biv
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06110/bln.java:77: error: methods b(T#1) from bjl<bet> and b(T#2) from biv<bet> are inherited with the same signature
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06110/bln.java:77: error: bln is not abstract and does not override abstract method a(bet) in biv
 public class bln
        ^
-  where T#1,T#2 are type-variables:
-    T#1 extends pr declared in class bjl
-    T#2 extends pk declared in class biv
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06110/bln.java:131: error: no suitable method found for a(pr,double,double,double,float,float)
-            super.a((pr)bet2, d, d7, d3, f, f2);
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06110/bln.java:202: error: name clash: a(pr) in bln and a(bet) in bjl have the same erasure, yet neither overrides the other
+    protected jy a(pr bet2) {
                  ^
-    method biv.a(bet,String,double,double,double,int) is not applicable
-      (argument mismatch; pr cannot be converted to bet)
-    method bjl.<V,U>a(U) is not applicable
-      (cannot infer type-variable(s) V,U
-        (actual and formal argument lists differ in length))
-    method bjl.a(bet,double,double,double,float,float) is not applicable
-      (argument mismatch; pr cannot be converted to bet)
-  where V,U are type-variables:
-    V extends pr declared in method <V,U>a(U)
-    U extends blb<V> declared in method <V,U>a(U)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06110/bln.java:195: error: no suitable method found for a(pr)
-        return super.a((pr)bet2);
-                    ^
-    method biv.a(jy) is not applicable
-      (argument mismatch; pr cannot be converted to jy)
-    method bjl.<V,U>a(U) is not applicable
-      (inference variable U has incompatible bounds
-        upper bounds: blb<V>
-        lower bounds: pr)
-    method bjl.a(bet) is not applicable
-      (argument mismatch; pr cannot be converted to bet)
-    method bjl.a(boolean) is not applicable
-      (argument mismatch; pr cannot be converted to boolean)
-  where V,U are type-variables:
-    V extends pr declared in method <V,U>a(U)
-    U extends blb<V> declared in method <V,U>a(U)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06110/bln.java:202: error: name clash: class bln has two methods with the same erasure, yet neither overrides the other
-    protected jy a(bet bet2) {
-                 ^
-  first method:  a(bet) in bjl
-  second method: a(pr) in bln
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06110/bln.java:224: error: no suitable method found for a(pk,String,double,double,double,int)
-            this.a((pk)bet2, aum2.c() + " " + auk2.d(), d, d2, d3, 64);
-                ^
-    method biv.a(bet,String,double,double,double,int) is not applicable
-      (argument mismatch; pk cannot be converted to bet)
-    method bjl.<V,U>a(U) is not applicable
-      (cannot infer type-variable(s) V,U
-        (actual and formal argument lists differ in length))
-    method bln.a(bet,double,double,double,float,float) is not applicable
-      (argument mismatch; pk cannot be converted to bet)
-  where V,U are type-variables:
-    V extends pr declared in method <V,U>a(U)
-    U extends blb<V> declared in method <V,U>a(U)
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06110/bln.java:203: error: no suitable method found for i(no arguments)
+        return bet2.i();
+                   ^
+    method pk.i(pk) is not applicable
+      (actual and formal argument lists differ in length)
+    method pk.i(double,double,double) is not applicable
+      (actual and formal argument lists differ in length)
+    method pk.i(int) is not applicable
+      (actual and formal argument lists differ in length)
+    method pr.i(float) is not applicable
+      (actual and formal argument lists differ in length)
+    method pr.i(boolean) is not applicable
+      (actual and formal argument lists differ in length)
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06110/bln.java:228: error: no suitable method found for a(pk,double,double,double,String,float,double)
         super.a((pk)bet2, d, d2, d3, string, f, d4);
              ^
@@ -788,11 +589,12 @@ public class bln
   where V,U are type-variables:
     V extends pr declared in method <V,U>a(U)
     U extends blb<V> declared in method <V,U>a(U)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06110/bln.java:231: error: name clash: class bln has two methods with the same erasure, yet neither overrides the other
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06110/bln.java:231: error: b(bet) in bln cannot override b(T) in bjl
     public void b(bet bet2) {
                 ^
-  first method:  b(bet) in biv
-  second method: b(pk) in bln
+  return type void is not compatible with float
+  where T is a type-variable:
+    T extends pr declared in class bjl
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06110/bln.java:252: error: c(bet) in bln cannot override c(T) in bjl
     public void c(bet bet2) {
                 ^
@@ -858,12 +660,6 @@ public class bln
   where V,U are type-variables:
     V extends pr declared in method <V,U>a(U)
     U extends blb<V> declared in method <V,U>a(U)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06110/bln.java:298: error: name clash: a(pr) in bln and a(bet) in bjl have the same erasure, yet neither overrides the other
-    public /* synthetic */ boolean a(pr pr2) {
-                                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06110/bln.java:306: error: name clash: b(pk) in bln and b(bet) in biv have the same erasure, yet neither overrides the other
-    public /* synthetic */ boolean b(pk pk2) {
-                                   ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06110/bln.java:310: error: name clash: a(pk,bia,double,double,double) in bln and a(bet,bia,double,double,double) in biv have the same erasure, yet neither overrides the other
     public /* synthetic */ boolean a(pk pk2, bia bia2, double d, double d2, double d3) {
                                    ^
@@ -961,24 +757,16 @@ public class bme extends bly {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06021/bew.java:65: error: float cannot be dereferenced
          fq var1 = new fq(this.s, this.f.b, this.t, this.u, this.y, this.z, this.C);
                                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06016/bec.java:176: error: incompatible types: mc.c cannot be converted to mc.bej.c
-         c var4 = var3.a("Particle being ticked");
-                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06016/bec.java:178: error: incompatible types: String cannot be converted to int
-         var4.a("Particle", new bec$1(this, var1));
-                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06016/bec.java:179: error: incompatible types: String cannot be converted to int
-         var4.a("Particle Type", new bec$2(this, var5));
-                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06016/bec.java:234: error: incompatible types: mc.c cannot be converted to mc.bej.c
-                           c var17 = var16.a("Particle being rendered");
-                                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06016/bec.java:235: error: incompatible types: String cannot be converted to int
-                           var17.a("Particle", new bec$3(this, var14));
-                                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06016/bec.java:236: error: incompatible types: String cannot be converted to int
-                           var17.a("Particle Type", new bec$4(this, var8));
-                                   ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06016/bec.java:176: error: cannot find symbol
+         mc.c var4 = var3.a("Particle being ticked");
+           ^
+  symbol:   class c
+  location: class mc
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06016/bec.java:234: error: cannot find symbol
+                           mc.c var17 = var16.a("Particle being rendered");
+                             ^
+  symbol:   class c
+  location: class mc
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06016/bec.java:251: error: incompatible types: Object cannot be converted to beb
                   for (beb var21 : var12) {
                                    ^
@@ -1041,6 +829,6 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-181 errors
+144 errors
 5 warnings
-printing javac parameters to: /home/z/work/extract/WingClient/javac.20261224_042908.args
+printing javac parameters to: /home/z/work/extract/WingClient/javac.20261224_043819.args

@@ -32,4 +32,9 @@ final class ANames {
    static a mEnum() {
       return a.m;
    }
+
+
+   static a aByInt(int var0) {
+      return a.a(var0);
+   }
 }

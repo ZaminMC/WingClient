@@ -229,9 +229,9 @@ public enum cq implements nw {
    }
 
    public static enum a implements Predicate<cq>, nw {
-      a("x", CqNamesC.ca()),
-      b("y", CqNamesC.cb()),
-      c("z", CqNamesC.ca());
+      a("x", CqNamesC.ra()),
+      b("y", CqNamesC.rb()),
+      c("z", CqNamesC.ra());
 
       private static final Map<String, cq.a> d = Maps.newHashMap();
       private final String e;

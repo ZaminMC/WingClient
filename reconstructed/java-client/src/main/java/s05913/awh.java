@@ -139,8 +139,8 @@ public class awh extends avp {
          int var21 = var1 / 2 - (var51 * var49 + (var49 - 1) * 5) / 2;
          int var22 = 10;
          int var23 = var51 * var49 + (var49 - 1) * 5;
-         List var24 = null;
-         List var25 = null;
+         List<String> var24 = null;
+         List<String> var25 = null;
          if (this.i != null) {
             var24 = this.f.k.c(this.i.d(), var1 - 50);
 
@@ -250,7 +250,7 @@ public class awh extends avp {
 
                var36 = var8.fr(var36);
                if (var34.b() == adp.a.e) {
-                  var36 = a.u + var36;
+                  var36 = ANames.uEnum() + var36;
                   if (var8.arJ()) {
                      aF.glPushMatrix();
                      aF.glTranslated(var30, var31 - 1.0F, 0.0);

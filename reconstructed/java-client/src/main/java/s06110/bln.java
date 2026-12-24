@@ -128,7 +128,7 @@ extends bjl<bet> {
             }
             int n = aF.cFW.cBs;
             LH.f((UUID)bet2.aK());
-            super.a((pr)bet2, d, d7, d3, f, f2);
+            super.a(bet2, d, d7, d3, f, f2);
             this.preventStackPositionCrash(n);
             if (!aF.cFR) {
                 bfl.k();
@@ -192,7 +192,7 @@ extends bjl<bet> {
             Wr wr = db.minecraft.US();
             return wr == null || !wr.afJ().isInventoryType();
         }
-        return super.a((pr)bet2);
+        return super.a(bet2);
     }
 
     public boolean canRenderName(bet bet2) {
@@ -221,11 +221,11 @@ extends bjl<bet> {
         if (d4 < 100.0 && (auk2 = (auo2 = bet2.cp()).a(2)) != null) {
             aum aum2 = auo2.c(bet2.e_(), auk2);
             db.kG.cfr_renamed_0(true);
-            this.a((pk)bet2, aum2.c() + " " + auk2.d(), d, d2, d3, 64);
+            this.a(bet2, aum2.c() + " " + auk2.d(), d, d2, d3, 64);
             db.kG.cfr_renamed_0(false);
             d2 += (double)((float)this.c().a * 1.15f * f);
         }
-        super.a((pk)bet2, d, d2, d3, string, f, d4);
+        super.a(bet2, d, d2, d3, string, f, d4);
     }
 
     public void b(bet bet2) {
@@ -271,7 +271,7 @@ extends bjl<bet> {
 
     protected void a(bet bet2, double d, double d2, double d3) {
         if (bet2.ai() && bet2.bJ()) {
-            super.a((pr)bet2, d + (double)bet2.by, d2 + (double)bet2.bZ, d3 + (double)bet2.bz);
+            super.a(bet2, d + (double)bet2.by, d2 + (double)bet2.bZ, d3 + (double)bet2.bz);
         } else {
             super.a((pr)bet2, d, d2, d3);
         }

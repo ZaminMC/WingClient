@@ -31,7 +31,7 @@ public class auo {
             throw new IllegalArgumentException("An objective with the name '" + var1 + "' already exists!");
          } else {
             var3 = new auk(this, var1, var2);
-            Object var4 = this.b.get(var2);
+            List<auk> var4 = (List<auk>)this.b.get(var2);
             if (var4 == null) {
                var4 = Lists.newArrayList();
                this.b.put(var2, (List<auk>)var4);
@@ -64,7 +64,7 @@ public class auo {
       if (var1.length() > 40) {
          throw new IllegalArgumentException("The player name '" + var1 + "' is too long!");
       } else {
-         Object var3 = this.c.get(var1);
+         aum var3 = (aum)this.c.get(var1);
          if (var3 == null) {
             var3 = Maps.newHashMap();
             this.c.put(var1, (Map<auk, aum>)var3);
@@ -297,8 +297,8 @@ public class auo {
             return "belowName";
          default:
             if (var0 >= 3 && var0 <= 18) {
-               a var1 = a.a(var0 - 3);
-               if (var1 != null && var1 != a.v) {
+               a var1 = ANames.aByInt(var0 - 3);
+               if (var1 != null && var1 != ANames.vEnum()) {
                   return "sidebar.team." + var1.e();
                }
             }

@@ -212,13 +212,13 @@ public class amy {
                   int var6 = this.b * 16 + var3;
                   int var7 = Integer.MAX_VALUE;
 
-                  for (cq var9 : CqNamesC.ca()) {
+                  for (cq var9 : CqNamesC.ra()) {
                      var7 = Math.min(var7, this.i.b(var5 + var9.g(), var6 + var9.i()));
                   }
 
                   this.c(var5, var6, var7);
 
-                  for (cq var11 : CqNamesC.ca()) {
+                  for (cq var11 : CqNamesC.ra()) {
                      this.c(var5 + var11.g(), var6 + var11.i(), var4);
                   }
 
@@ -323,7 +323,7 @@ public class amy {
          }
 
          if (!this.i.t.o()) {
-            for (cq var12 : CqNamesC.ca()) {
+            for (cq var12 : CqNamesC.ra()) {
                this.a(var6 + var12.g(), var7 + var12.i(), var18, var19);
             }
 
@@ -1084,7 +1084,7 @@ public class amy {
             }
 
             if (this.o) {
-               for (cq var6 : CqNamesC.ca()) {
+               for (cq var6 : CqNamesC.ra()) {
                   int var4 = var6.c() == CqNamesB.ca() ? 16 : 1;
                   this.i.f(var1.a(var6, var4)).a(var6.d());
                }

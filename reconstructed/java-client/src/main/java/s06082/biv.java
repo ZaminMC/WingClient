@@ -49,7 +49,7 @@ public abstract class biv<T extends pk> {
       }
    }
 
-   protected boolean b(T var1) {
+   protected boolean bQ(T var1) {
       return var1.aO() && var1.l_();
    }
 
