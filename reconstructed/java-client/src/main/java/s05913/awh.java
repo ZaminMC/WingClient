@@ -552,7 +552,7 @@ public class awh extends avp {
             }
          }
       } else {
-         String var17 = a.o + "" + var7;
+         String var17 = ANames.oEnum() + "" + var7;
          if (Wrapper.getInstance().getActiveModProfile().getPlayerList().arJ()) {
             aF.glPushMatrix();
             aF.glTranslatef(var5 - db.customFontManager.a(MT.OPEN_SANS_SEMIBOLD, 32.0F, var17) * 0.25F, var2 - 0.5F, 0.0F);

@@ -971,7 +971,7 @@ public class afh {
       a(185, "jungle_fence_gate", new agu(AioEnumNames.rd()).c(2.0F).b(5.0F).a(f).c("jungleFenceGate"));
       a(186, "dark_oak_fence_gate", new agu(AioEnumNames.rf()).c(2.0F).b(5.0F).a(f).c("darkOakFenceGate"));
       a(187, "acacia_fence_gate", new agu(AioEnumNames.re()).c(2.0F).b(5.0F).a(f).c("acaciaFenceGate"));
-      a(188, "spruce_fence", new agt(arm.d, AioEnumNames.cb().c()).c(2.0F).b(5.0F).a(f).c("spruceFence"));
+      a(188, "spruce_fence", new agt(arm.d, AioEnumNames.cbM()).c(2.0F).b(5.0F).a(f).c("spruceFence"));
       a(189, "birch_fence", new agt(arm.d, AioEnumNames.cc().c()).c(2.0F).b(5.0F).a(f).c("birchFence"));
       a(190, "jungle_fence", new agt(arm.d, AioEnumNames.cd().c()).c(2.0F).b(5.0F).a(f).c("jungleFence"));
       a(191, "dark_oak_fence", new agt(arm.d, AioEnumNames.cf().c()).c(2.0F).b(5.0F).a(f).c("darkOakFence"));

@@ -27,7 +27,7 @@ public class bdc {
    public final MutableInt renderStringId = new MutableInt(-1);
    public final MutableInt renderStringIdPing = new MutableInt(-1);
    private final an displayNameCache = new an();
-   private final ao<eu> cache = cK.eP();
+   private final ao<mc.eu> cache = cK.eP();
    private String rawName;
 
    public bdc(GameProfile var1) {

@@ -22,7 +22,7 @@ public class adQ implements Comparable<adQ> {
       return this.version;
    }
 
-   public int d(@NotNull adQ var1) {
+   public int compareTo(@NotNull adQ var1) {
       String[] var2 = this.get().split("\\.");
       String[] var3 = var1.get().split("\\.");
       int var4 = Math.max(var2.length, var3.length);

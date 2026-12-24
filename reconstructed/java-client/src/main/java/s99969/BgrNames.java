@@ -13,4 +13,11 @@ final class BgrNames {
    static b c() {
       return b.c;
    }
+
+   static b rd() {
+      return b.d;
+   }
+   static b rb() {
+      return b.b;
+   }
 }

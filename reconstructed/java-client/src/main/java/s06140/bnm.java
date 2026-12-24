@@ -280,7 +280,7 @@ public class bnm {
       }
 
       public String e() {
-         return this.d == null ? a.m + "Invalid pack.mcmeta (or missing 'pack' section)" : this.d.a().d();
+         return this.d == null ? ANames.mEnum() + "Invalid pack.mcmeta (or missing 'pack' section)" : this.d.a().d();
       }
 
       public int f() {

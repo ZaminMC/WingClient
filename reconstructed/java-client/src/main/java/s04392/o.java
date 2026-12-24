@@ -379,7 +379,7 @@ public class o {
             }
 
             bfl.a(0.625F, 0.625F, 0.625F);
-            this.mc.ah().a(var1, var3, bgr.b.d);
+            this.mc.ah().a(var1, var3, BgrNames.rd());
             bfl.F();
          }
       }
@@ -425,7 +425,7 @@ public class o {
             bfl.a(-0.375F, -0.375F, 0.375F);
          }
 
-         this.mc.ah().a(var1, var2, bgr.b.b);
+         this.mc.ah().a(var1, var2, BgrNames.rb());
          bfl.F();
       }
    }

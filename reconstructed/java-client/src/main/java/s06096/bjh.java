@@ -349,7 +349,7 @@ public class bjh implements bnj {
          if (var2.b != 1 || var5 != null || aPH.cVK) {
             String var6 = var5 == null ? String.valueOf(var2.b) : var5;
             if (var5 == null && var2.b < 1) {
-               var6 = a.m + String.valueOf(var2.b);
+               var6 = ANames.mEnum() + String.valueOf(var2.b);
             }
 
             bfl.f();

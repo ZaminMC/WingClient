@@ -60,7 +60,7 @@ public class ady implements Comparable<ady> {
       return this;
    }
 
-   public int b(ady var1) {
+   public int compareTo(ady var1) {
       return Integer.compare(this.atR(), var1.atR());
    }
 }

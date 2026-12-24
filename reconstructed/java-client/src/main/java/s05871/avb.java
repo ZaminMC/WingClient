@@ -129,7 +129,7 @@ public class avb implements Comparable<avb> {
       this.g = var1;
    }
 
-   public int a(avb var1) {
+   public int compareTo(avb var1) {
       int var2 = bnq.a(this.f, new Object[0]).compareTo(bnq.a(var1.f, new Object[0]));
       if (var2 == 0) {
          var2 = bnq.a(this.d, new Object[0]).compareTo(bnq.a(var1.d, new Object[0]));

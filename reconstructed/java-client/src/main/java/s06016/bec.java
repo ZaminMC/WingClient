@@ -173,10 +173,9 @@ public class bec {
          var1.t_();
       } catch (Throwable var6) {
          b var3 = McNames.profStart(var6, "Ticking Particle");
-         mc.c var4 = var3.a("Particle being ticked");
          int var5 = var1.a();
-         var4.a("Particle", new bec$1(this, var1));
-         var4.a("Particle Type", new bec$2(this, var5));
+         var3.a("Particle being ticked").a("Particle", new bec$1(this, var1));
+         var3.a("Particle being ticked").a("Particle Type", new bec$2(this, var5));
          throw McNames.profCrash(var3);
       }
    }
@@ -231,9 +230,8 @@ public class bec {
                            var14.a(var11, var1, var2, var3, var7, var4, var5, var6);
                         } catch (Throwable var19) {
                            b var16 = McNames.profStart(var19, "Rendering Particle");
-                           mc.c var17 = var16.a("Particle being rendered");
-                           var17.a("Particle", new bec$3(this, var14));
-                           var17.a("Particle Type", new bec$4(this, var8));
+                           var16.a("Particle being rendered").a("Particle", new bec$3(this, var14));
+                           var16.a("Particle being rendered").a("Particle Type", new bec$4(this, var8));
                            throw McNames.profCrash(var16);
                         }
                      }

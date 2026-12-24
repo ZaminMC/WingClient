@@ -6,6 +6,10 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class bme extends bly {
+   public net.optifine.shaders.MultiTexID getMultiTexID() {
+      return null;
+   }
+
    private static final Logger g = LogManager.getLogger();
    protected final jy f;
 

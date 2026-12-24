@@ -1664,13 +1664,12 @@ public class bfr implements ado, bnj {
          this.b(var1, var2, var3, var5, var7, var9, var11, var13, var15);
       } catch (Throwable var19) {
          b var17 = McNames.profStart(var19, "Exception while adding particle");
-         mc.c var18 = var17.a("Particle being added");
-         var18.a("ID", var1);
+         var17.a("Particle being added").a("ID", var1);
          if (var15 != null) {
-            var18.a("Parameters", var15);
+            var17.a("Particle being added").a("Parameters", var15);
          }
 
-         var18.a("Position", new bfr$1(this, var3, var5, var7));
+         var17.a("Particle being added").a("Position", new bfr$1(this, var3, var5, var7));
          throw new e(var17);
       }
    }

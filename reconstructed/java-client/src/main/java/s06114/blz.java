@@ -2,6 +2,10 @@ package mc;
 import java.awt.image.BufferedImage;
 
 public class blz extends bly {
+   public net.optifine.shaders.MultiTexID getMultiTexID() {
+      return null;
+   }
+
    private final int[] f;
    public final int g;
    public final int h;

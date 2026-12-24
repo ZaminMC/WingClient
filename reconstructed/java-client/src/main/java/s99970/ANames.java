@@ -37,4 +37,8 @@ final class ANames {
    static a aByInt(int var0) {
       return a.a(var0);
    }
+
+   static a oEnum() {
+      return a.o;
+   }
 }
