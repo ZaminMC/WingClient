@@ -57,12 +57,12 @@ public class bgo {
 
    private float[] a(Vector3f var1, Vector3f var2) {
       float[] var3 = new float[cq.n.length];
-      var3[bfj.a.f] = var1.x / 16.0F;
-      var3[bfj.a.e] = var1.y / 16.0F;
-      var3[bfj.a.d] = var1.z / 16.0F;
-      var3[bfj.a.c] = var2.x / 16.0F;
-      var3[bfj.a.b] = var2.y / 16.0F;
-      var3[bfj.a.a] = var2.z / 16.0F;
+      var3[BfjNames.cf()] = var1.x / 16.0F;
+      var3[BfjNames.ce()] = var1.y / 16.0F;
+      var3[BfjNames.cd()] = var1.z / 16.0F;
+      var3[BfjNames.cc()] = var2.x / 16.0F;
+      var3[BfjNames.cb()] = var2.y / 16.0F;
+      var3[BfjNames.ca()] = var2.z / 16.0F;
       return var3;
    }
 
@@ -184,40 +184,40 @@ public class bgo {
       int[] var3 = new int[var1.length];
       System.arraycopy(var1, 0, var3, 0, var1.length);
       float[] var4 = new float[cq.n.length];
-      var4[bfj.a.f] = 999.0F;
-      var4[bfj.a.e] = 999.0F;
-      var4[bfj.a.d] = 999.0F;
-      var4[bfj.a.c] = -999.0F;
-      var4[bfj.a.b] = -999.0F;
-      var4[bfj.a.a] = -999.0F;
+      var4[BfjNames.cf()] = 999.0F;
+      var4[BfjNames.ce()] = 999.0F;
+      var4[BfjNames.cd()] = 999.0F;
+      var4[BfjNames.cc()] = -999.0F;
+      var4[BfjNames.cb()] = -999.0F;
+      var4[BfjNames.ca()] = -999.0F;
 
       for (int var5 = 0; var5 < 4; var5++) {
          int var6 = 7 * var5;
          float var7 = Float.intBitsToFloat(var3[var6]);
          float var8 = Float.intBitsToFloat(var3[var6 + 1]);
          float var9 = Float.intBitsToFloat(var3[var6 + 2]);
-         if (var7 < var4[bfj.a.f]) {
-            var4[bfj.a.f] = var7;
+         if (var7 < var4[BfjNames.cf()]) {
+            var4[BfjNames.cf()] = var7;
          }
 
-         if (var8 < var4[bfj.a.e]) {
-            var4[bfj.a.e] = var8;
+         if (var8 < var4[BfjNames.ce()]) {
+            var4[BfjNames.ce()] = var8;
          }
 
-         if (var9 < var4[bfj.a.d]) {
-            var4[bfj.a.d] = var9;
+         if (var9 < var4[BfjNames.cd()]) {
+            var4[BfjNames.cd()] = var9;
          }
 
-         if (var7 > var4[bfj.a.c]) {
-            var4[bfj.a.c] = var7;
+         if (var7 > var4[BfjNames.cc()]) {
+            var4[BfjNames.cc()] = var7;
          }
 
-         if (var8 > var4[bfj.a.b]) {
-            var4[bfj.a.b] = var8;
+         if (var8 > var4[BfjNames.cb()]) {
+            var4[BfjNames.cb()] = var8;
          }
 
-         if (var9 > var4[bfj.a.a]) {
-            var4[bfj.a.a] = var9;
+         if (var9 > var4[BfjNames.ca()]) {
+            var4[BfjNames.ca()] = var9;
          }
       }
 

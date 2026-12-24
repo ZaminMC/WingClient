@@ -9,4 +9,9 @@ final class AuuNames {
    static boolean isB(a var0) {
       return var0 == a.b;
    }
+
+
+   static int cb() {
+      return a.b.a();
+   }
 }

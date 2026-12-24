@@ -145,12 +145,12 @@ public class bgl {
    }
 
    public bgr g() {
-      bgq var1 = this.a(bgr.b.b);
-      bgq var2 = this.a(bgr.b.c);
-      bgq var3 = this.a(bgr.b.d);
-      bgq var4 = this.a(bgr.b.e);
-      bgq var5 = this.a(bgr.b.f);
-      bgq var6 = this.a(bgr.b.g);
+      bgq var1 = this.a(BgrNamesB.cb());
+      bgq var2 = this.a(BgrNamesB.cc());
+      bgq var3 = this.a(BgrNamesB.cd());
+      bgq var4 = this.a(BgrNamesB.ce());
+      bgq var5 = this.a(BgrNamesB.cf());
+      bgq var6 = this.a(BgrNamesB.cg());
       return new bgr(var1, var2, var3, var4, var5, var6);
    }
 

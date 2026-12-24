@@ -32,10 +32,10 @@ public class ur extends pk {
       new us(new zx(zy.aL), 1).a()
    );
    private static final List<us> f = Arrays.asList(
-      new us(new zx(zy.aU, 1, zp.a.a.a()), 60),
-      new us(new zx(zy.aU, 1, zp.a.b.a()), 25),
-      new us(new zx(zy.aU, 1, zp.a.c.a()), 2),
-      new us(new zx(zy.aU, 1, zp.a.d.a()), 13)
+      new us(new zx(zy.aU, 1, ZpNames.ca()), 60),
+      new us(new zx(zy.aU, 1, ZpNames.cb()), 25),
+      new us(new zx(zy.aU, 1, ZpNames.cc()), 2),
+      new us(new zx(zy.aU, 1, ZpNames.cd()), 13)
    );
    private int g;
    private int h;

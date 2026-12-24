@@ -166,7 +166,7 @@ public class avv extends avp {
       if (this.d()) {
          return var9;
       } else {
-         if (this.a.s != null && this.a.s.a == auh.a.b && this.a.s.a() != null) {
+         if (this.a.s != null && this.a.s.a == AuhNames.cb() && this.a.s.a() != null) {
             cj var10 = this.a.s.a();
             alz var11 = this.a.f.p(var10);
             if (this.a.f.G() != adr.g) {

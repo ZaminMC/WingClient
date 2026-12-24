@@ -1206,7 +1206,7 @@ public class ave implements od, os {
                ao,
                bht.a,
                bht.a != 1 ? "s" : "",
-               this.t.g == avh.a.i.f() ? "inf" : this.t.g,
+               this.t.g == AvhNames.ciM() ? "inf" : this.t.g,
                this.t.t ? " vsync" : "",
                this.t.i ? "" : " fast",
                this.t.h == 0 ? "" : (this.t.h == 1 ? " fast-clouds" : " fancy-clouds"),
@@ -1272,7 +1272,7 @@ public class ave implements od, os {
    }
 
    public boolean k() {
-      return this.j() < avh.a.i.f();
+      return this.j() < AvhNames.ciM();
    }
 
    public void l() {
@@ -1457,7 +1457,7 @@ public class ave implements od, os {
       }
 
       if (this.ag <= 0 && !this.h.bS()) {
-         if (!this.forceRemoveReset && var1 && this.s != null && this.s.a == auh.a.b) {
+         if (!this.forceRemoveReset && var1 && this.s != null && this.s.a == AuhNames.cb()) {
             cj var2 = this.s.a();
             if (this.f.p(var2).c().t() != arm.a && this.c.c(var2, this.s.b)) {
                this.j.a(var2, this.s.b);
@@ -1477,7 +1477,7 @@ public class ave implements od, os {
          Yl var2 = db.getInstance().getActiveModProfile();
          var2.passEvent(var1);
          if (!var1.isCancelled()) {
-            boolean var3 = this.ag > 0 && this.s != null && this.s.a != auh.a.b && var2.getAnimations().bcX().isTrue();
+            boolean var3 = this.ag > 0 && this.s != null && this.s.a != AuhNames.cb() && var2.getAnimations().bcX().isTrue();
             if (this.ag > 0 && !var3) {
                net.badlion.a.R.fakeSwingItem(this.h);
             } else {
@@ -1691,7 +1691,7 @@ public class ave implements od, os {
          try {
             this.m.p();
          } catch (Throwable var9) {
-            b var2 = b.a(var9, "Updating screen events");
+            b var2 = McNames.profStart(var9, "Updating screen events");
             c var3 = var2.a("Affected screen");
             var3.a("Screen name", new ave$12(this));
             throw new e(var2);
@@ -1701,7 +1701,7 @@ public class ave implements od, os {
             try {
                this.m.e();
             } catch (Throwable var8) {
-               b var12 = b.a(var8, "Ticking screen");
+               b var12 = McNames.profStart(var8, "Ticking screen");
                c var17 = var12.a("Affected screen");
                var17.a("Screen name", new ave$13(this));
                throw new e(var12);
@@ -1846,7 +1846,7 @@ public class ave implements od, os {
                      }
 
                      if (var15 == 33 && Keyboard.isKeyDown(61)) {
-                        this.t.a(avh.a.f, axu.r() ? -1 : 1);
+                        this.t.a(AvhNames.cf(), axu.r() ? -1 : 1);
                      }
 
                      if (var15 == 30 && Keyboard.isKeyDown(61)) {
@@ -1926,7 +1926,7 @@ public class ave implements od, os {
             this.forceRemoveReset = true;
          }
 
-         if (this.s == null || !this.s.a.equals(auh.a.b)) {
+         if (this.s == null || !this.s.a.equals(AuhNames.cb())) {
             var22 = false;
          }
 
@@ -1934,7 +1934,7 @@ public class ave implements od, os {
             this.simSwinging = false;
          }
 
-         if (var22 && this.h.bS() && this.s != null && this.s.a.equals(auh.a.b) && !this.h.bQ().m().equals(aba.a) && net.badlion.a.G.hasLegacyBlockAnimation()) {
+         if (var22 && this.h.bS() && this.s != null && this.s.a.equals(AuhNames.cb()) && !this.h.bQ().m().equals(aba.a) && net.badlion.a.G.hasLegacyBlockAnimation()) {
             this.simSwinging = true;
          }
 
@@ -2159,7 +2159,7 @@ public class ave implements od, os {
                this.f.c();
                dt.x("mc-world-tick");
             } catch (Throwable var4) {
-               b var2 = b.a(var4, "Exception in world tick");
+               b var2 = McNames.profStart(var4, "Exception in world tick");
                if (this.f == null) {
                   c var3 = var2.a("Affected level");
                   var3.a("Problem", "Level is null!");
@@ -2215,7 +2215,7 @@ public class ave implements od, os {
          this.aj.D();
          this.aw = true;
       } catch (Throwable var10) {
-         b var7 = b.a(var10, "Starting integrated server");
+         b var7 = McNames.profStart(var10, "Starting integrated server");
          c var8 = var7.a("Starting integrated server");
          var8.a("Level ID", var1);
          var8.a("Level Name", var2);
@@ -2401,7 +2401,7 @@ public class ave implements od, os {
          boolean var4 = false;
          akw var5 = null;
          Object var6;
-         if (this.s.a == auh.a.b) {
+         if (this.s.a == AuhNames.cb()) {
             cj var7 = this.s.a();
             afh var8 = this.f.p(var7).c();
             if (var8.t() == arm.a) {
@@ -2421,7 +2421,7 @@ public class ave implements od, os {
             var3 = var9.j(this.f, var7);
             var4 = ((zw)var6).k();
          } else {
-            if (this.s.a != auh.a.c || this.s.d == null || !var2) {
+            if (this.s.a != AuhNames.cc() || this.s.d == null || !var2) {
                return;
             }
 

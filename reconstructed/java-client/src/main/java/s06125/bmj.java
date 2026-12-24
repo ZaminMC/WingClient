@@ -55,7 +55,7 @@ public class bmj implements bmm, bnj {
          this.b.put(var1, (bmk)var2);
          var3 = false;
       } catch (Throwable var9) {
-         b var5 = b.a(var9, "Registering texture");
+         b var5 = McNames.profStart(var9, "Registering texture");
          c var6 = var5.a("Resource location being registered");
          var6.a("Resource location", var1);
          var6.a("Texture object class", new bmj$1(this, (bmk)var2));

@@ -480,7 +480,7 @@ public class awh extends avp {
 
    private void a(auk var1, int var2, String var3, int var4, int var5, bdc var6) {
       int var7 = var1.a().c(var3, var1).c();
-      if (var1.e() == auu.a.b) {
+      if (var1.e() == AuuNames.cb()) {
          this.f.P().a(d);
          if (this.j == var6.p()) {
             if (var7 < var6.l()) {

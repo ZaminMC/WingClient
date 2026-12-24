@@ -7,12 +7,12 @@ import java.util.Map;
 import java.util.Random;
 
 public enum cq implements nw {
-   a(0, 1, -1, "down", cq.b.b, cq.a.b, new df(0, -1, 0)),
-   b(1, 0, -1, "up", cq.b.a, cq.a.b, new df(0, 1, 0)),
-   c(2, 3, 2, "north", cq.b.b, cq.a.c, new df(0, 0, -1)),
-   d(3, 2, 0, "south", cq.b.a, cq.a.c, new df(0, 0, 1)),
-   e(4, 5, 1, "west", cq.b.b, cq.a.a, new df(-1, 0, 0)),
-   f(5, 4, 3, "east", cq.b.a, cq.a.a, new df(1, 0, 0));
+   a(0, 1, -1, "down", CqNamesB.cb(), CqNames.cb(), new df(0, -1, 0)),
+   b(1, 0, -1, "up", CqNamesB.ca(), CqNames.cb(), new df(0, 1, 0)),
+   c(2, 3, 2, "north", CqNamesB.cb(), CqNames.cc(), new df(0, 0, -1)),
+   d(3, 2, 0, "south", CqNamesB.ca(), CqNames.cc(), new df(0, 0, 1)),
+   e(4, 5, 1, "west", CqNamesB.cb(), CqNames.ca(), new df(-1, 0, 0)),
+   f(5, 4, 3, "east", CqNamesB.ca(), CqNames.ca(), new df(1, 0, 0));
 
    private final int g;
    private final int h;
@@ -140,15 +140,15 @@ public enum cq implements nw {
    }
 
    public int g() {
-      return this.k == cq.a.a ? this.l.a() : 0;
+      return this.k == CqNames.ca() ? this.l.a() : 0;
    }
 
    public int h() {
-      return this.k == cq.a.b ? this.l.a() : 0;
+      return this.k == CqNames.cb() ? this.l.a() : 0;
    }
 
    public int i() {
-      return this.k == cq.a.c ? this.l.a() : 0;
+      return this.k == CqNames.cc() ? this.l.a() : 0;
    }
 
    public String j() {
@@ -229,9 +229,9 @@ public enum cq implements nw {
    }
 
    public static enum a implements Predicate<cq>, nw {
-      a("x", cq.c.a),
-      b("y", cq.c.b),
-      c("z", cq.c.a);
+      a("x", CqNamesC.ca()),
+      b("y", CqNamesC.cb()),
+      c("z", CqNamesC.ca());
 
       private static final Map<String, cq.a> d = Maps.newHashMap();
       private final String e;
@@ -251,11 +251,11 @@ public enum cq implements nw {
       }
 
       public boolean b() {
-         return this.f == cq.c.b;
+         return this.f == CqNamesC.cb();
       }
 
       public boolean c() {
-         return this.f == cq.c.a;
+         return this.f == CqNamesC.ca();
       }
 
       @Override

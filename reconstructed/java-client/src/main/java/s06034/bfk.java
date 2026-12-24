@@ -375,7 +375,7 @@ public class bfk implements bnj {
 
          if (this.n != null && var8 && var7.f(var12) > 3.0) {
             this.n = null;
-            this.h.s = new auh(auh.a.a, var12, (cq)null, new cj(var12));
+            this.h.s = new auh(AuhNames.ca(), var12, (cq)null, new cj(var12));
          }
 
          if (this.n != null && (var15 < var5 || this.h.s == null)) {
@@ -998,7 +998,7 @@ public class bfk implements bnj {
                   db.minecraft.UO().dF(var30);
                }
             } catch (Throwable var20) {
-               b var31 = b.a(var20, "Rendering screen");
+               b var31 = McNames.profStart(var20, "Rendering screen");
                c var13 = var31.a("Screen render details");
                var13.a("Screen name", new bfk$2(this));
                var13.a("Mouse location", new bfk$3(this, var26, var27));
@@ -1026,7 +1026,7 @@ public class bfk implements bnj {
          boolean var2 = var1 instanceof wn && !this.h.t.aA;
          if (var2 && !((wn)var1).bA.e) {
             zx var3 = ((wn)var1).bZ();
-            if (this.h.s != null && this.h.s.a == auh.a.b) {
+            if (this.h.s != null && this.h.s.a == AuhNames.cb()) {
                cj var4 = this.h.s.a();
                afh var5 = this.h.f.p(var4).c();
                if (this.h.c.l() == adp.a.e) {

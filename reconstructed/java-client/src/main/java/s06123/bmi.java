@@ -247,7 +247,7 @@ public class bmi {
             try {
                var2.add(bml.a(var1, this.f, var4));
             } catch (Throwable var8) {
-               b var6 = b.a(var8, "Generating mipmaps for frame");
+               b var6 = McNames.profStart(var8, "Generating mipmaps for frame");
                c var7 = var6.a("Frame being iterated");
                var7.a("Frame index", var3);
                var7.a("Frame sizes", new bmi$1(this, var4));

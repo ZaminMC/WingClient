@@ -238,7 +238,7 @@ public class dn extends eb {
    }
 
    private b a(String var1, int var2, ClassCastException var3) {
-      b var4 = b.a(var3, "Reading NBT data");
+      b var4 = McNames.profStart(var3, "Reading NBT data");
       c var5 = var4.a("Corrupt NBT tag", 1);
       var5.a("Tag type found", new dn$1(this, var1));
       var5.a("Tag type expected", new dn$2(this, var2));
@@ -292,7 +292,7 @@ public class dn extends eb {
          var5.a(var2, var3, var4);
          return var5;
       } catch (IOException var9) {
-         b var7 = b.a(var9, "Loading NBT data");
+         b var7 = McNames.profStart(var9, "Loading NBT data");
          c var8 = var7.a("NBT Tag");
          var8.a("Tag name", var1);
          var8.a("Tag type", var0);

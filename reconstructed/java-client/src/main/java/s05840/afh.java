@@ -889,7 +889,7 @@ public class afh {
       a(106, "vine", new akk().c(0.2F).a(h).c("vine"));
       a(107, "fence_gate", new agu(AioEnumNames.ca()).c(2.0F).b(5.0F).a(f).c("fenceGate"));
       a(108, "brick_stairs", new aju(var5.Q()).c("stairsBrick"));
-      a(109, "stone_brick_stairs", new aju(var8.Q().a(ajz.a, ajz.a.a)).c("stairsStoneBrickSmooth"));
+      a(109, "stone_brick_stairs", new aju(var8.Q().a(ajz.a, AjzNames.ca())).c("stairsStoneBrickSmooth"));
       a(110, "mycelium", new aib().c(0.6F).a(h).c("mycel"));
       a(111, "waterlily", new akn().c(0.0F).a(h).c("waterlily"));
       afh var10 = new aic().c(2.0F).b(10.0F).a(i).c("netherBrick").a(yz.b);
@@ -909,7 +909,7 @@ public class afh {
       a(125, "double_wooden_slab", new aha().c(2.0F).b(5.0F).a(f).c("woodSlab"));
       a(126, "wooden_slab", new ahk().c(2.0F).b(5.0F).a(f).c("woodSlab"));
       a(127, "cocoa", new afu().c(0.2F).b(5.0F).a(f).c("cocoa"));
-      a(128, "sandstone_stairs", new aju(var2.Q().a(aji.a, aji.a.c)).c("stairsSandStone"));
+      a(128, "sandstone_stairs", new aju(var2.Q().a(aji.a, AjiNames.cc())).c("stairsSandStone"));
       a(129, "emerald_ore", new aim().c(3.0F).b(5.0F).a(i).c("oreEmerald"));
       a(130, "ender_chest", new agp().c(22.5F).b(1000.0F).a(i).c("enderChest").a(0.5F));
       a(131, "tripwire_hook", new akj().c("tripWireSource"));
@@ -938,7 +938,7 @@ public class afh {
       a(154, "hopper", new ahn().c(3.0F).b(8.0F).a(j).c("hopper"));
       afh var11 = new aiw().a(i).c(0.8F).c("quartzBlock");
       a(155, "quartz_block", var11);
-      a(156, "quartz_stairs", new aju(var11.Q().a(aiw.a, aiw.a.a)).c("stairsQuartz"));
+      a(156, "quartz_stairs", new aju(var11.Q().a(aiw.a, AiwNames.ca())).c("stairsQuartz"));
       a(157, "activator_rail", new ais().c(0.7F).a(j).c("activatorRail"));
       a(158, "dropper", new agk().c(3.5F).a(i).c("dropper"));
       a(159, "stained_hardened_clay", new afv(arm.e).c(1.25F).b(7.0F).a(i).c("clayHardenedStained"));
@@ -963,7 +963,7 @@ public class afh {
       a(178, "daylight_detector_inverted", new aga(true));
       afh var12 = new aiz().a(i).c(0.8F).c("redSandStone");
       a(179, "red_sandstone", var12);
-      a(180, "red_sandstone_stairs", new aju(var12.Q().a(aiz.a, aiz.a.c)).c("stairsRedSandStone"));
+      a(180, "red_sandstone_stairs", new aju(var12.Q().a(aiz.a, AizNames.cc())).c("stairsRedSandStone"));
       a(181, "double_stone_slab2", new agy().c(2.0F).b(10.0F).a(i).c("stoneSlab2"));
       a(182, "stone_slab2", new ahg().c(2.0F).b(10.0F).a(i).c("stoneSlab2"));
       a(183, "spruce_fence_gate", new agu(AioEnumNames.cb()).c(2.0F).b(5.0F).a(f).c("spruceFenceGate"));

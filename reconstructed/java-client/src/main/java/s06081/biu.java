@@ -261,7 +261,7 @@ public class biu {
 
                var11.a(var1, var2, var4, var6, var8, var9);
             } catch (Throwable var18) {
-               throw new e(b.a(var18, "Rendering entity in world"));
+               throw new e(McNames.profStart(var18, "Rendering entity in world"));
             }
 
             if (aF.cFR) {
@@ -273,14 +273,14 @@ public class biu {
                   var11.b(var1, var2, var4, var6, var8, var9);
                }
             } catch (Throwable var17) {
-               throw new e(b.a(var17, "Post-rendering entity in world"));
+               throw new e(McNames.profStart(var17, "Post-rendering entity in world"));
             }
 
             if (this.t && !var1.ax() && !var10) {
                try {
                   this.b(var1, var2, var4, var6, var8, var9);
                } catch (Throwable var16) {
-                  throw new e(b.a(var16, "Rendering entity hitbox in world"));
+                  throw new e(McNames.profStart(var16, "Rendering entity hitbox in world"));
                }
             }
          } else if (this.a != null) {
@@ -289,7 +289,7 @@ public class biu {
 
          return true;
       } catch (Throwable var19) {
-         b var13 = b.a(var19, "Rendering entity in world");
+         b var13 = McNames.profStart(var19, "Rendering entity in world");
          c var14 = var13.a("Entity being rendered");
          var1.a(var14);
          c var15 = var13.a("Renderer details");

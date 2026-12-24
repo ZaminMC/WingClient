@@ -16,7 +16,7 @@ public class avm {
       this.a = var1;
       this.b = var2;
       this.c = var3;
-      this.d = avm.a.a(var4);
+      this.d = AvmNames.ca()(var4);
       this.userId = "";
    }
 
@@ -24,7 +24,7 @@ public class avm {
       this.a = var1;
       this.b = var2;
       this.c = var3;
-      this.d = avm.a.a(var4);
+      this.d = AvmNames.ca()(var4);
       this.userId = var5;
    }
 

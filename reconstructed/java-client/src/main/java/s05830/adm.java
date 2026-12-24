@@ -104,7 +104,7 @@ public abstract class adm implements adq {
          try {
             return var2.a(var1, this.t.m());
          } catch (Throwable var6) {
-            b var4 = b.a(var6, "Getting biome");
+            b var4 = McNames.profStart(var6, "Getting biome");
             c var5 = var4.a("Coordinates of biome request");
             var5.a("Location", new adm$1(this, var1));
             throw new e(var4);
@@ -365,7 +365,7 @@ public abstract class adm implements adq {
          try {
             var3.c().a(this, var1, var3, var2);
          } catch (Throwable var7) {
-            b var5 = b.a(var7, "Exception while updating neighbours");
+            b var5 = McNames.profStart(var7, "Exception while updating neighbours");
             c var6 = var5.a("Block being updated");
             var6.a("Source block type", new adm$2(this, var2));
             c.a(var6, var1, var3);
@@ -717,7 +717,7 @@ public abstract class adm implements adq {
                      return var42;
                   }
                } else {
-                  var44 = new auh(auh.a.a, var1, var39, var43);
+                  var44 = new auh(AuhNames.ca(), var1, var39, var43);
                }
             }
          }
@@ -1170,7 +1170,7 @@ public abstract class adm implements adq {
             var2.W++;
             var2.t_();
          } catch (Throwable var9) {
-            b var4 = b.a(var9, "Ticking entity");
+            b var4 = McNames.profStart(var9, "Ticking entity");
             c var5 = var4.a("Entity being ticked");
             if (var2 == null) {
                var5.a("Entity", "~~NULL~~");
@@ -1225,7 +1225,7 @@ public abstract class adm implements adq {
             try {
                this.g(var14);
             } catch (Throwable var8) {
-               b var23 = b.a(var8, "Ticking entity");
+               b var23 = McNames.profStart(var8, "Ticking entity");
                c var26 = var23.a("Entity being ticked");
                var14.a(var26);
                throw new e(var23);
@@ -1261,7 +1261,7 @@ public abstract class adm implements adq {
                try {
                   ((km)var15).c();
                } catch (Throwable var7) {
-                  b var27 = b.a(var7, "Ticking block entity");
+                  b var27 = McNames.profStart(var7, "Ticking block entity");
                   c var6 = var27.a("Block entity being ticked");
                   var15.a(var6);
                   throw new e(var27);
@@ -1674,7 +1674,7 @@ public abstract class adm implements adq {
          }
 
          if (var2 == null) {
-            var2 = this.f(var1).a(var1, amy.a.a);
+            var2 = this.f(var1).a(var1, AmyNames.ca());
          }
 
          if (var2 == null) {
@@ -1746,8 +1746,8 @@ public abstract class adm implements adq {
          ? true
          : (
             var5 instanceof aju
-               ? var4.b(aju.b) == aju.a.a
-               : (var5 instanceof ahh ? var4.b(ahh.a) == ahh.a.a : (var5 instanceof ahn ? true : (var5 instanceof ajp ? (Integer)var4.b(ajp.a) == 7 : false)))
+               ? var4.b(aju.b) == AjuNames.ca()
+               : (var5 instanceof ahh ? var4.b(ahh.a) == AhhNames.ca() : (var5 instanceof ahn ? true : (var5 instanceof ajp ? (Integer)var4.b(ajp.a) == 7 : false)))
          );
    }
 
@@ -1758,8 +1758,8 @@ public abstract class adm implements adq {
          ? true
          : (
             var3 instanceof aju
-               ? var2.b(aju.b) == aju.a.a
-               : (var3 instanceof ahh ? var2.b(ahh.a) == ahh.a.a : (var3 instanceof ahn ? true : (var3 instanceof ajp ? (Integer)var2.b(ajp.a) == 7 : false)))
+               ? var2.b(aju.b) == AjuNames.ca()
+               : (var3 instanceof ahh ? var2.b(ahh.a) == AhhNames.ca() : (var3 instanceof ahn ? true : (var3 instanceof ajp ? (Integer)var2.b(ajp.a) == 7 : false)))
          );
    }
 
@@ -2620,7 +2620,7 @@ public abstract class adm implements adq {
             this.u.get(var5).a(var1, var2, var3, var4);
          }
       } catch (Throwable var8) {
-         b var6 = b.a(var8, "Playing level event");
+         b var6 = McNames.profStart(var8, "Playing level event");
          c var7 = var6.a("Level event being played");
          var7.a("Block coordinates", c.a(var3));
          var7.a("Event source", var1);
@@ -2696,7 +2696,7 @@ public abstract class adm implements adq {
    }
 
    public void e(cj var1, afh var2) {
-      for (cq var4 : cq.c.a) {
+      for (cq var4 : CqNamesC.ca()) {
          cj var5 = var1.a(var4);
          if (this.e(var5)) {
             alz var6 = this.p(var5);

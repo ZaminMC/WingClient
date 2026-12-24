@@ -293,7 +293,7 @@ public class bfn {
             this.a((pr)var5, this.d, b.c);
             bfl.o();
          } else {
-            this.a((pr)var5, this.d, bgr.b.c);
+            this.a((pr)var5, this.d, BgrNamesB.cc());
          }
       } else if (!((bet)var5).ax()) {
          this.a((bet)var5, var4, var6);

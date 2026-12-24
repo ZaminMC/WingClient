@@ -212,13 +212,13 @@ public class amy {
                   int var6 = this.b * 16 + var3;
                   int var7 = Integer.MAX_VALUE;
 
-                  for (cq var9 : cq.c.a) {
+                  for (cq var9 : CqNamesC.ca()) {
                      var7 = Math.min(var7, this.i.b(var5 + var9.g(), var6 + var9.i()));
                   }
 
                   this.c(var5, var6, var7);
 
-                  for (cq var11 : cq.c.a) {
+                  for (cq var11 : CqNamesC.ca()) {
                      this.c(var5 + var11.g(), var6 + var11.i(), var4);
                   }
 
@@ -323,7 +323,7 @@ public class amy {
          }
 
          if (!this.i.t.o()) {
-            for (cq var12 : cq.c.a) {
+            for (cq var12 : CqNamesC.ca()) {
                this.a(var6 + var12.g(), var7 + var12.i(), var18, var19);
             }
 
@@ -354,7 +354,7 @@ public class amy {
             try {
                var4 = var5.b(var1, var2 & 15, var3);
             } catch (Throwable var8) {
-               b var7 = b.a(var8, "Getting block");
+               b var7 = McNames.profStart(var8, "Getting block");
                throw new e(var7);
             }
          }
@@ -409,7 +409,7 @@ public class amy {
 
             return afi.a.Q();
          } catch (Throwable var8) {
-            b var5 = b.a(var8, "Getting block state");
+            b var5 = McNames.profStart(var8, "Getting block state");
             c var6 = var5.a("Block being got");
             var6.a("Location", new amy$3(this, var1, var2, var3));
             throw new e(var5);
@@ -492,7 +492,7 @@ public class amy {
             }
 
             if (var10 instanceof agq) {
-               akw var15 = this.a(var1, amy.a.c);
+               akw var15 = this.a(var1, AmyNames.cc());
                if (var15 != null) {
                   var15.E();
                }
@@ -503,7 +503,7 @@ public class amy {
             }
 
             if (var9 instanceof agq) {
-               akw var16 = this.a(var1, amy.a.c);
+               akw var16 = this.a(var1, AmyNames.cc());
                if (var16 == null) {
                   var16 = ((agq)var9).a(this.i, var9.c(var2));
                   this.i.a(var1, var16);
@@ -642,10 +642,10 @@ public class amy {
    public akw a(cj var1, amy.a var2) {
       akw var3 = this.l.get(var1);
       if (var3 == null) {
-         if (var2 == amy.a.a) {
+         if (var2 == AmyNames.ca()) {
             var3 = this.i(var1);
             this.i.a(var1, var3);
-         } else if (var2 == amy.a.b) {
+         } else if (var2 == AmyNames.cb()) {
             this.w.add(var1);
          }
       } else if (var3.x()) {
@@ -891,7 +891,7 @@ public class amy {
 
       while (!this.w.isEmpty()) {
          cj var2 = this.w.poll();
-         if (this.a(var2, amy.a.c) == null && this.a(var2).z()) {
+         if (this.a(var2, AmyNames.cc()) == null && this.a(var2).z()) {
             akw var3 = this.i(var2);
             this.i.a(var2, var3);
             this.i.b(var2, var2);
@@ -1084,8 +1084,8 @@ public class amy {
             }
 
             if (this.o) {
-               for (cq var6 : cq.c.a) {
-                  int var4 = var6.c() == cq.b.a ? 16 : 1;
+               for (cq var6 : CqNamesC.ca()) {
+                  int var4 = var6.c() == CqNamesB.ca() ? 16 : 1;
                   this.i.f(var1.a(var6, var4)).a(var6.d());
                }
 

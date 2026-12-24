@@ -11,7 +11,7 @@ public class bde {
    public String g = "1.8.9";
    public boolean h;
    public String i;
-   private bde.a j = bde.a.c;
+   private bde.a j = BdeNames.cc();
    private String k;
    private boolean l;
    public boolean bacEnabled = false;
@@ -39,9 +39,9 @@ public class bde {
          var1.a("icon", this.k);
       }
 
-      if (this.j == bde.a.a) {
+      if (this.j == BdeNames.ca()) {
          var1.a("acceptTextures", true);
-      } else if (this.j == bde.a.b) {
+      } else if (this.j == BdeNames.cb()) {
          var1.a("acceptTextures", false);
       }
 
@@ -64,12 +64,12 @@ public class bde {
 
       if (var0.b("acceptTextures", 1)) {
          if (var0.n("acceptTextures")) {
-            var1.a(bde.a.a);
+            var1.a(BdeNames.ca());
          } else {
-            var1.a(bde.a.b);
+            var1.a(BdeNames.cb());
          }
       } else {
-         var1.a(bde.a.c);
+         var1.a(BdeNames.cc());
       }
 
       return var1;
