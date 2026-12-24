@@ -44233,13 +44233,6 @@
   "base": "AvhNames"
  },
  {
-  "internal": "mc/AvmNames",
-  "origin": "synthetic-alias",
-  "declared": "AvmNames",
-  "path": "D:\\Projects\\WingClient\\analysis\\work\\stage3\\s9995\\AvmNames.java",
-  "base": "AvmNames"
- },
- {
   "internal": "mc/BdeNames",
   "origin": "synthetic-alias",
   "declared": "BdeNames",
@@ -44317,10 +44310,24 @@
   "base": "ZwNames"
  },
  {
-  "internal": "mc/ZwNamesE",
+  "internal": "mc/ZwHelper",
   "origin": "synthetic-alias",
-  "declared": "ZwNamesE",
-  "path": "D:\\Projects\\WingClient\\analysis\\work\\stage3\\s9983\\ZwNamesE.java",
-  "base": "ZwNamesE"
+  "declared": "ZwHelper",
+  "path": "D:\\Projects\\WingClient\\analysis\\work\\stage3\\s9960\\ZwHelper.java",
+  "base": "ZwHelper"
+ },
+ {
+  "internal": "adp",
+  "origin": "synthetic-default-pkg-bridge",
+  "declared": "adp",
+  "path": "D:\\Projects\\WingClient\\analysis\\work\\stage3\\s9959\\adp.java",
+  "base": "adp"
+ },
+ {
+  "internal": "oj",
+  "origin": "synthetic-default-pkg-bridge",
+  "declared": "oj",
+  "path": "D:\\Projects\\WingClient\\analysis\\work\\stage3\\s9958\\oj.java",
+  "base": "oj"
  }
 ]

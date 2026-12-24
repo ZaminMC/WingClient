@@ -29,4 +29,23 @@ final class AgiNames {
    static int cf() {
       return b.f.a();
    }
+
+   static b ra() {
+      return b.a;
+   }
+   static b rb() {
+      return b.b;
+   }
+   static b rc() {
+      return b.c;
+   }
+   static b rd() {
+      return b.d;
+   }
+   static b re() {
+      return b.e;
+   }
+   static b rf() {
+      return b.f;
+   }
 }

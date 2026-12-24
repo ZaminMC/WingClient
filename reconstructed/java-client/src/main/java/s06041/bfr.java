@@ -1530,7 +1530,7 @@ public class bfr implements ado, bnj {
    }
 
    public void a(wn var1, auh var2, int var3, float var4) {
-      if (!BlockOverlay.drawSelectionBox(var2, var3) && var3 == 0 && var2.a == AuhNames.cb()) {
+      if (!BlockOverlay.drawSelectionBox(var2, var3) && var3 == 0 && var2.a == AuhNames.rb()) {
          bfl.l();
          bfl.a(770, 771, 1, 0);
          bfl.c(0.0F, 0.0F, 0.0F, 0.4F);

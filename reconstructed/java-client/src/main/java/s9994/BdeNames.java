@@ -21,4 +21,22 @@ final class BdeNames {
    static int cv() {
       return a.v.a();
    }
+
+
+   static a valueOf(String var0) {
+      return a.valueOf(var0);
+   }
+
+   static a ra() {
+      return a.a;
+   }
+   static a rb() {
+      return a.b;
+   }
+   static a rc() {
+      return a.c;
+   }
+   static a rv() {
+      return a.v;
+   }
 }

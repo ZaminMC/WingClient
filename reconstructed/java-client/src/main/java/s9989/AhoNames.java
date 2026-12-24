@@ -9,4 +9,8 @@ final class AhoNames {
    static int ck() {
       return a.k.a();
    }
+
+   static a rk() {
+      return a.k;
+   }
 }

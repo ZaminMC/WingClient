@@ -191,9 +191,9 @@ public class avh {
       this.ay = var1;
       this.bc = new File(var2, "options.txt");
       if (var1.U() && Runtime.getRuntime().maxMemory() >= 1000000000L) {
-         AvhNames.cf().a(32.0F);
+         AvhNames.rf().a(32.0F);
       } else {
-         AvhNames.cf().a(16.0F);
+         AvhNames.rf().a(16.0F);
       }
 
       this.c = var1.U() ? 12 : 8;
@@ -270,48 +270,48 @@ public class avh {
    }
 
    public void a(avh.a var1, float var2) {
-      if (var1 == AvhNames.cb()) {
+      if (var1 == AvhNames.rb()) {
          this.a = var2;
       }
 
-      if (var1 == AvhNames.cc()) {
+      if (var1 == AvhNames.rc()) {
          this.aI = var2;
       }
 
-      if (var1 == AvhNames.cd()) {
+      if (var1 == AvhNames.rd()) {
          this.aJ = var2;
       }
 
-      if (var1 == AvhNames.ci()) {
+      if (var1 == AvhNames.ri()) {
          this.g = (int)var2;
       }
 
-      if (var1 == AvhNames.cs()) {
+      if (var1 == AvhNames.rs()) {
          this.q = var2;
          this.ay.q.d().b();
       }
 
-      if (var1 == avh.a.B) {
+      if (var1 == AvhNames.upB()) {
          this.H = var2;
          this.ay.q.d().b();
       }
 
-      if (var1 == avh.a.C) {
+      if (var1 == AvhNames.upC()) {
          this.G = var2;
          this.ay.q.d().b();
       }
 
-      if (var1 == avh.a.A) {
+      if (var1 == AvhNames.upA()) {
          this.F = var2;
          this.ay.q.d().b();
       }
 
-      if (var1 == AvhNames.cz()) {
+      if (var1 == AvhNames.rz()) {
          this.E = var2;
          this.ay.q.d().b();
       }
 
-      if (var1 == avh.a.D) {
+      if (var1 == AvhNames.upD()) {
          int var3 = this.J;
          this.J = (int)var2;
          if (var3 != var2) {
@@ -322,159 +322,159 @@ public class avh {
          }
       }
 
-      if (var1 == avh.a.P) {
+      if (var1 == AvhNames.upP()) {
          this.v = !this.v;
          this.ay.g.a();
       }
 
-      if (var1 == AvhNames.cf()) {
+      if (var1 == AvhNames.rf()) {
          this.c = (int)var2;
          this.ay.g.m();
       }
 
-      if (var1 == avh.a.F) {
+      if (var1 == AvhNames.upF()) {
          this.K = var2;
       }
 
-      if (var1 == avh.a.G) {
+      if (var1 == AvhNames.upG()) {
          this.L = var2;
          this.ay.Y().p();
       }
 
-      if (var1 == avh.a.H) {
+      if (var1 == AvhNames.upH()) {
          this.M = var2;
          this.ay.Y().p();
       }
 
-      if (var1 == avh.a.I) {
+      if (var1 == AvhNames.upI()) {
          this.N = var2;
       }
 
-      if (var1 == avh.a.J) {
+      if (var1 == AvhNames.upJ()) {
          this.O = var2;
       }
    }
 
    public void a(avh.a var1, int var2) {
-      if (var1 == AvhNames.ca()) {
+      if (var1 == AvhNames.ra()) {
          this.b = !this.b;
       }
 
-      if (var1 == AvhNames.cn()) {
+      if (var1 == AvhNames.rn()) {
          this.aL = this.aL + var2 & 3;
       }
 
-      if (var1 == AvhNames.co()) {
+      if (var1 == AvhNames.ro()) {
          this.aM = (this.aM + var2) % 3;
       }
 
-      if (var1 == AvhNames.cg()) {
+      if (var1 == AvhNames.rg()) {
          this.d = !this.d;
       }
 
-      if (var1 == AvhNames.ck()) {
+      if (var1 == AvhNames.rk()) {
          this.h = (this.h + var2) % 3;
       }
 
-      if (var1 == avh.a.E) {
+      if (var1 == AvhNames.upE()) {
          this.aO = !this.aO;
          this.ay.k.a(this.ay.S().a() || this.aO);
       }
 
-      if (var1 == AvhNames.cj()) {
+      if (var1 == AvhNames.rj()) {
          this.f = !this.f;
       }
 
-      if (var1 == AvhNames.ch()) {
+      if (var1 == AvhNames.rh()) {
          this.e = !this.e;
          this.ay.e();
       }
 
-      if (var1 == AvhNames.cl()) {
+      if (var1 == AvhNames.rl()) {
          this.i = !this.i;
          this.ay.g.a();
       }
 
-      if (var1 == AvhNames.cm()) {
+      if (var1 == AvhNames.rm()) {
          this.j = (this.j + var2) % 3;
          this.ay.g.a();
       }
 
-      if (var1 == AvhNames.cp()) {
+      if (var1 == AvhNames.rp()) {
          this.m = wn.b.a((this.m.a() + var2) % 3);
       }
 
-      if (var1 == avh.a.K) {
+      if (var1 == AvhNames.upK()) {
          this.P = (this.P + var2) % 3;
       }
 
-      if (var1 == avh.a.L) {
+      if (var1 == AvhNames.upL()) {
          this.Q = !this.Q;
       }
 
-      if (var1 == avh.a.M) {
+      if (var1 == AvhNames.upM()) {
          this.S = (this.S + var2) % 3;
       }
 
-      if (var1 == avh.a.N) {
+      if (var1 == AvhNames.upN()) {
          this.T = (this.T + var2) % 3;
       }
 
-      if (var1 == avh.a.O) {
+      if (var1 == AvhNames.upO()) {
          this.U = (this.U + var2) % 2;
       }
 
-      if (var1 == AvhNames.cq()) {
+      if (var1 == AvhNames.rq()) {
          this.n = !this.n;
       }
 
-      if (var1 == AvhNames.cr()) {
+      if (var1 == AvhNames.rr()) {
          this.o = !this.o;
       }
 
-      if (var1 == AvhNames.ct()) {
+      if (var1 == AvhNames.rt()) {
          this.p = !this.p;
       }
 
-      if (var1 == AvhNames.cu()) {
+      if (var1 == AvhNames.ru()) {
          this.r = !this.r;
       }
 
-      if (var1 == AvhNames.cy()) {
+      if (var1 == AvhNames.ry()) {
          this.A = !this.A;
       }
 
-      if (var1 == AvhNames.cv()) {
+      if (var1 == AvhNames.rv()) {
          this.s = !this.s;
          if (this.ay.K() != this.s) {
             this.ay.q();
          }
       }
 
-      if (var1 == AvhNames.cw()) {
+      if (var1 == AvhNames.rw()) {
          this.t = !this.t;
          this.updateVSync();
       }
 
-      if (var1 == AvhNames.cx()) {
+      if (var1 == AvhNames.rx()) {
          this.u = !this.u;
          this.ay.g.a();
       }
 
-      if (var1 == avh.a.P) {
+      if (var1 == AvhNames.upP()) {
          this.v = !this.v;
          this.ay.g.a();
       }
 
-      if (var1 == avh.a.Q) {
+      if (var1 == AvhNames.upQ()) {
          this.w = !this.w;
       }
 
-      if (var1 == avh.a.R) {
+      if (var1 == AvhNames.upR()) {
          this.W = !this.W;
       }
 
-      if (var1 == avh.a.S) {
+      if (var1 == AvhNames.upS()) {
          this.X = !this.X;
       }
 
@@ -482,51 +482,51 @@ public class avh {
    }
 
    public float a(avh.a var1) {
-      return var1 == AvhNames.cc()
+      return var1 == AvhNames.rc()
          ? this.aI
          : (
-            var1 == AvhNames.cd()
+            var1 == AvhNames.rd()
                ? this.aJ
                : (
-                  var1 == AvhNames.ce()
+                  var1 == AvhNames.re()
                      ? this.aK
                      : (
-                        var1 == AvhNames.cb()
+                        var1 == AvhNames.rb()
                            ? this.a
                            : (
-                              var1 == AvhNames.cs()
+                              var1 == AvhNames.rs()
                                  ? this.q
                                  : (
-                                    var1 == avh.a.B
+                                    var1 == AvhNames.upB()
                                        ? this.H
                                        : (
-                                          var1 == avh.a.C
+                                          var1 == AvhNames.upC()
                                              ? this.G
                                              : (
-                                                var1 == AvhNames.cz()
+                                                var1 == AvhNames.rz()
                                                    ? this.E
                                                    : (
-                                                      var1 == avh.a.A
+                                                      var1 == AvhNames.upA()
                                                          ? this.F
                                                          : (
-                                                            var1 == AvhNames.ci()
+                                                            var1 == AvhNames.ri()
                                                                ? this.g
                                                                : (
-                                                                  var1 == avh.a.D
+                                                                  var1 == AvhNames.upD()
                                                                      ? this.J
                                                                      : (
-                                                                        var1 == AvhNames.cf()
+                                                                        var1 == AvhNames.rf()
                                                                            ? this.c
                                                                            : (
-                                                                              var1 == avh.a.F
+                                                                              var1 == AvhNames.upF()
                                                                                  ? this.K
                                                                                  : (
-                                                                                    var1 == avh.a.G
+                                                                                    var1 == AvhNames.upG()
                                                                                        ? this.L
                                                                                        : (
-                                                                                          var1 == avh.a.H
+                                                                                          var1 == AvhNames.upH()
                                                                                              ? this.M
-                                                                                             : (var1 == avh.a.I ? this.N : (var1 == avh.a.J ? this.O : 0.0F))
+                                                                                             : (var1 == AvhNames.upI() ? this.N : (var1 == AvhNames.upJ() ? this.O : 0.0F))
                                                                                        )
                                                                                  )
                                                                            )
@@ -599,61 +599,61 @@ public class avh {
       if (var1.a()) {
          float var6 = this.a(var1);
          float var4 = var1.c(var6);
-         return var1 == AvhNames.cb()
+         return var1 == AvhNames.rb()
             ? (
                var4 == 0.0F
                   ? var2 + bnq.a("options.sensitivity.min", new Object[0])
                   : (var4 == 1.0F ? var2 + bnq.a("options.sensitivity.max", new Object[0]) : var2 + (int)(var4 * 200.0F) + "%")
             )
             : (
-               var1 == AvhNames.cc()
+               var1 == AvhNames.rc()
                   ? (
                      var6 == 70.0F
                         ? var2 + bnq.a("options.fov.min", new Object[0])
                         : (var6 == 110.0F ? var2 + bnq.a("options.fov.max", new Object[0]) : var2 + (int)var6)
                   )
                   : (
-                     var1 == AvhNames.ci()
+                     var1 == AvhNames.ri()
                         ? (var6 == var1.Y ? var2 + bnq.a("options.framerateLimit.max", new Object[0]) : var2 + (int)var6 + " fps")
                         : (
-                           var1 == AvhNames.ck()
+                           var1 == AvhNames.rk()
                               ? (var6 == var1.X ? var2 + bnq.a("options.cloudHeight.min", new Object[0]) : var2 + ((int)var6 + 128))
                               : (
-                                 var1 == AvhNames.cd()
+                                 var1 == AvhNames.rd()
                                     ? (
                                        var4 == 0.0F
                                           ? var2 + bnq.a("options.gamma.min", new Object[0])
                                           : (var4 == 1.0F ? var2 + bnq.a("options.gamma.max", new Object[0]) : var2 + "+" + (int)(var4 * 100.0F) + "%")
                                     )
                                     : (
-                                       var1 == AvhNames.ce()
+                                       var1 == AvhNames.re()
                                           ? var2 + (int)(var4 * 400.0F) + "%"
                                           : (
-                                             var1 == AvhNames.cs()
+                                             var1 == AvhNames.rs()
                                                 ? var2 + (int)(var4 * 90.0F + 10.0F) + "%"
                                                 : (
-                                                   var1 == avh.a.C
+                                                   var1 == AvhNames.upC()
                                                       ? var2 + avt.b(var4) + "px"
                                                       : (
-                                                         var1 == avh.a.B
+                                                         var1 == AvhNames.upB()
                                                             ? var2 + avt.b(var4) + "px"
                                                             : (
-                                                               var1 == avh.a.A
+                                                               var1 == AvhNames.upA()
                                                                   ? var2 + avt.a(var4) + "px"
                                                                   : (
-                                                                     var1 == AvhNames.cf()
+                                                                     var1 == AvhNames.rf()
                                                                         ? var2 + (int)var6 + " chunks"
                                                                         : (
-                                                                           var1 == avh.a.D
+                                                                           var1 == AvhNames.upD()
                                                                               ? (var6 == 0.0F ? var2 + bnq.a("options.off", new Object[0]) : var2 + (int)var6)
                                                                               : (
-                                                                                 var1 == avh.a.J
+                                                                                 var1 == AvhNames.upJ()
                                                                                     ? var2 + bqn.a(var4) + " fps"
                                                                                     : (
-                                                                                       var1 == avh.a.I
+                                                                                       var1 == AvhNames.upI()
                                                                                           ? var2 + bqn.b(var4) + " Kbps"
                                                                                           : (
-                                                                                             var1 == avh.a.F
+                                                                                             var1 == AvhNames.upF()
                                                                                                 ? var2 + String.format("%.3f bpp", bqn.c(var4))
                                                                                                 : (
                                                                                                    var4 == 0.0F
@@ -677,25 +677,25 @@ public class avh {
       } else if (var1.b()) {
          boolean var5 = this.b(var1);
          return var5 ? var2 + bnq.a("options.on", new Object[0]) : var2 + bnq.a("options.off", new Object[0]);
-      } else if (var1 == AvhNames.cn()) {
+      } else if (var1 == AvhNames.rn()) {
          return var2 + a(aS, this.aL);
-      } else if (var1 == AvhNames.cp()) {
+      } else if (var1 == AvhNames.rp()) {
          return var2 + bnq.a(this.m.b(), new Object[0]);
-      } else if (var1 == AvhNames.co()) {
+      } else if (var1 == AvhNames.ro()) {
          return var2 + a(aT, this.aM);
-      } else if (var1 == AvhNames.cm()) {
+      } else if (var1 == AvhNames.rm()) {
          return var2 + a(aU, this.j);
-      } else if (var1 == avh.a.K) {
+      } else if (var1 == AvhNames.upK()) {
          return var2 + a(aV, this.P);
-      } else if (var1 == avh.a.M) {
+      } else if (var1 == AvhNames.upM()) {
          return var2 + a(aW, this.S);
-      } else if (var1 == avh.a.N) {
+      } else if (var1 == AvhNames.upN()) {
          return var2 + a(aX, this.T);
-      } else if (var1 == avh.a.O) {
+      } else if (var1 == AvhNames.upO()) {
          return var2 + a(aY, this.U);
-      } else if (var1 == AvhNames.ck()) {
+      } else if (var1 == AvhNames.rk()) {
          return var2 + a(aZ, this.h);
-      } else if (var1 == AvhNames.cl()) {
+      } else if (var1 == AvhNames.rl()) {
          if (this.i) {
             return var2 + bnq.a("options.graphics.fancy", new Object[0]);
          } else {

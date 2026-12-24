@@ -29,4 +29,23 @@ final class BgrNamesB {
    static int cg() {
       return b.g.a();
    }
+
+   static b rb() {
+      return b.b;
+   }
+   static b rc() {
+      return b.c;
+   }
+   static b rd() {
+      return b.d;
+   }
+   static b re() {
+      return b.e;
+   }
+   static b rf() {
+      return b.f;
+   }
+   static b rg() {
+      return b.g;
+   }
 }

@@ -6,7 +6,7 @@ final class AvmNames {
    private AvmNames() {
    }
 
-   static int ca() {
-      return a.a.a();
+   static a of(String var0) {
+      return a.a(var0);
    }
 }

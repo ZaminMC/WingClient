@@ -1029,26 +1029,26 @@ public abstract class wn extends pr {
    public wn.a a(cj var1) {
       if (!this.o.D) {
          if (this.bJ() || !this.ai()) {
-            return WnNames.ce();
+            return WnNames.re();
          }
 
          if (!this.o.t.d()) {
-            return WnNames.cb();
+            return WnNames.rb();
          }
 
          if (this.o.w()) {
-            return WnNames.cc();
+            return WnNames.rc();
          }
 
          if (Math.abs(this.s - var1.n()) > 3.0 || Math.abs(this.t - var1.o()) > 2.0 || Math.abs(this.u - var1.p()) > 3.0) {
-            return WnNames.cd();
+            return WnNames.rd();
          }
 
          double var2 = 8.0;
          double var4 = 5.0;
          List var6 = this.o.a(vv.class, new aug(var1.n() - var2, var1.o() - var4, var1.p() - var2, var1.n() + var2, var1.o() + var4, var1.p() + var2));
          if (!var6.isEmpty()) {
-            return WnNames.cf();
+            return WnNames.rf();
          }
       }
 
@@ -1094,7 +1094,7 @@ public abstract class wn extends pr {
          this.o.d();
       }
 
-      return WnNames.ca();
+      return WnNames.ra();
    }
 
    private void a(cq var1) {

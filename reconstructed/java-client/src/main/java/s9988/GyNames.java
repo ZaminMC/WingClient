@@ -13,4 +13,11 @@ final class GyNames {
    static int cc() {
       return a.c.a();
    }
+
+   static a rb() {
+      return a.b;
+   }
+   static a rc() {
+      return a.c;
+   }
 }

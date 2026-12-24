@@ -22,4 +22,14 @@ final class AuhNames {
    static int cc() {
       return a.c.a();
    }
+
+   static a ra() {
+      return a.a;
+   }
+   static a rb() {
+      return a.b;
+   }
+   static a rc() {
+      return a.c;
+   }
 }

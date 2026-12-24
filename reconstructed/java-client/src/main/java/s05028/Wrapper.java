@@ -1,5 +1,7 @@
 package net.badlion.client;
 
+import org.lwjgl.LWJGLException;
+
 import mc.agi.b;
 import mc.*;
 
@@ -462,24 +464,28 @@ public class Wrapper implements dh {
    @Override
    public void handleFullScreen() {
       if (!SystemUtils.IS_OS_MAC_OSX) {
-         if (this.getActiveModProfile().getBetterframesConfig().getBorderlessWindow().isTrue()) {
-            if (ave.A().K()) {
-               System.setProperty("org.lwjgl.opengl.Window.undecorated", "true");
-               Display.setDisplayMode(Display.getDesktopDisplayMode());
-               Display.setLocation(0, 0);
-               Display.setFullscreen(false);
-               Display.setResizable(false);
+         try {
+            if (this.getActiveModProfile().getBetterframesConfig().getBorderlessWindow().isTrue()) {
+               if (ave.A().K()) {
+                  System.setProperty("org.lwjgl.opengl.Window.undecorated", "true");
+                  Display.setDisplayMode(Display.getDesktopDisplayMode());
+                  Display.setLocation(0, 0);
+                  Display.setFullscreen(false);
+                  Display.setResizable(false);
+               } else {
+                  System.setProperty("org.lwjgl.opengl.Window.undecorated", "false");
+                  Display.setDisplayMode(new DisplayMode(ave.A().d, ave.A().e));
+                  Display.setResizable(false);
+                  Display.setResizable(true);
+               }
             } else {
+               Display.setFullscreen(ave.A().K());
                System.setProperty("org.lwjgl.opengl.Window.undecorated", "false");
-               Display.setDisplayMode(new DisplayMode(ave.A().d, ave.A().e));
                Display.setResizable(false);
                Display.setResizable(true);
             }
-         } else {
-            Display.setFullscreen(ave.A().K());
-            System.setProperty("org.lwjgl.opengl.Window.undecorated", "false");
-            Display.setResizable(false);
-            Display.setResizable(true);
+         } catch (LWJGLException var5) {
+            var5.printStackTrace();
          }
       }
    }

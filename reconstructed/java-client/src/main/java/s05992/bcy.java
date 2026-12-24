@@ -1043,11 +1043,11 @@ public class bcy implements fj {
       fh.a(var1, this, this.f);
       pk var2 = this.g.a(var1.c);
       pr var3 = var2 instanceof pr ? (pr)var2 : null;
-      if (var1.a == GyNames.cb()) {
+      if (var1.a == GyNames.rb()) {
          long var4 = 1000 * var1.d / 20;
          bqf var6 = new bqf(this.f.h, var3);
          this.f.Y().a(var6, 0L - var4, 0L);
-      } else if (var1.a == GyNames.cc()) {
+      } else if (var1.a == GyNames.rc()) {
          pk var7 = this.g.a(var1.b);
          if (var7 instanceof wn) {
             bqg var5 = new bqg((wn)var7, var3);
@@ -1123,14 +1123,14 @@ public class bcy implements fj {
       fh.a(var1, this, this.f);
 
       for (gz.b var3 : var1.a()) {
-         if (var1.b() == GzNames.ce()) {
+         if (var1.b() == GzNames.re()) {
             this.i.remove(var3.a().getId());
          } else {
             bdc var4 = this.i.get(var3.a().getId());
             if (asw.isOnSkyblock() && var3.d() != null && db.getInstance().getWrapper().getActiveModProfile().getNickHider().y(new aQu(var3.d()))) {
                this.i.remove(var3.a().getId());
             } else {
-               if (var1.b() == GzNames.ca()) {
+               if (var1.b() == GzNames.ra()) {
                   var4 = new bdc(var3);
                   this.i.put(var4.a().getId(), var4);
                }
@@ -1196,7 +1196,7 @@ public class bcy implements fj {
       if (var4 != null) {
          for (VJ var6 : db.jf.adq()) {
             if (var4.b.equals(var6.Vy())) {
-               var4.a(BdeNames.cv()alueOf(var6.ado().name()));
+               var4.a(BdeNames.valueOf(var6.ado().name()));
                break;
             }
          }
@@ -1214,10 +1214,10 @@ public class bcy implements fj {
                } else {
                   this.c.a(new iu(var3, iu.a.c));
                }
-            } else if (var4 != null && var4.b() == BdeNames.ca()) {
+            } else if (var4 != null && var4.b() == BdeNames.ra()) {
                this.c.a(new iu(var3, iu.a.d));
                Futures.addCallback(this.f.R().a(var2, var3), new bcy$2(this, var3));
-            } else if (var4 != null && var4.b() != BdeNames.cc()) {
+            } else if (var4 != null && var4.b() != BdeNames.rc()) {
                this.c.a(new iu(var3, iu.a.b));
             } else {
                this.f.a(new bcy$3(this, var3, var2));

@@ -7,12 +7,12 @@ import java.util.Map;
 import java.util.Random;
 
 public enum cq implements nw {
-   a(0, 1, -1, "down", CqNamesB.cb(), CqNames.cb(), new df(0, -1, 0)),
-   b(1, 0, -1, "up", CqNamesB.ca(), CqNames.cb(), new df(0, 1, 0)),
-   c(2, 3, 2, "north", CqNamesB.cb(), CqNames.cc(), new df(0, 0, -1)),
-   d(3, 2, 0, "south", CqNamesB.ca(), CqNames.cc(), new df(0, 0, 1)),
-   e(4, 5, 1, "west", CqNamesB.cb(), CqNames.ca(), new df(-1, 0, 0)),
-   f(5, 4, 3, "east", CqNamesB.ca(), CqNames.ca(), new df(1, 0, 0));
+   a(0, 1, -1, "down", CqNamesB.rb(), CqNames.rb(), new df(0, -1, 0)),
+   b(1, 0, -1, "up", CqNamesB.ra(), CqNames.rb(), new df(0, 1, 0)),
+   c(2, 3, 2, "north", CqNamesB.rb(), CqNames.rc(), new df(0, 0, -1)),
+   d(3, 2, 0, "south", CqNamesB.ra(), CqNames.rc(), new df(0, 0, 1)),
+   e(4, 5, 1, "west", CqNamesB.rb(), CqNames.ra(), new df(-1, 0, 0)),
+   f(5, 4, 3, "east", CqNamesB.ra(), CqNames.ra(), new df(1, 0, 0));
 
    private final int g;
    private final int h;
@@ -140,15 +140,15 @@ public enum cq implements nw {
    }
 
    public int g() {
-      return this.k == CqNames.ca() ? this.l.a() : 0;
+      return this.k == CqNames.ra() ? this.l.a() : 0;
    }
 
    public int h() {
-      return this.k == CqNames.cb() ? this.l.a() : 0;
+      return this.k == CqNames.rb() ? this.l.a() : 0;
    }
 
    public int i() {
-      return this.k == CqNames.cc() ? this.l.a() : 0;
+      return this.k == CqNames.rc() ? this.l.a() : 0;
    }
 
    public String j() {

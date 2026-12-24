@@ -622,9 +622,9 @@ public abstract class pk implements m {
                this.Q();
             } catch (Throwable var53) {
                b varb = McNames.profStart(var53, "Checking entity block collision");
-               mc.c var72 = var70.a("Entity being checked for collision");
+               c var72 = varb.a("Entity being checked for collision");
                this.a(var72);
-               throw new mc.e(var70);
+               throw McNames.profCrash(varb);
             }
 
             boolean var69 = this.U();
@@ -688,9 +688,9 @@ public abstract class pk implements m {
                      var12.c().a(this.o, var8, var12, this);
                   } catch (Throwable var16) {
                      b varb2 = McNames.profStart(var16, "Colliding entity with block");
-                     mc.c var15 = var14.a("Block being collided with");
+                     c var15 = varb2.a("Block being collided with");
                      CqHelper.pos(var15, var8, var12);
-                     throw McNames.profCrash(var14);
+                     throw McNames.profCrash(varb2);
                   }
                }
             }
@@ -1182,9 +1182,9 @@ public abstract class pk implements m {
          }
       } catch (Throwable var5) {
          b varb3 = McNames.profStart(var5, "Saving entity NBT");
-         mc.c var4 = var3.a("Entity being saved");
+         c var4 = varb3.a("Entity being saved");
          this.a(var4);
-         throw McNames.profCrash(var3);
+         throw McNames.profCrash(varb3);
       }
    }
 
@@ -1246,7 +1246,7 @@ public abstract class pk implements m {
          b var3 = McNames.profStart(var5, "Loading entity NBT");
          c var4 = var3.a("Entity being loaded");
          this.a(var4);
-         throw McNames.profCrash(var3);
+         throw McNames.profCrash(varb3);
       }
    }
 

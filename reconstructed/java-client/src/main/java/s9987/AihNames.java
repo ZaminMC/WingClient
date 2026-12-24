@@ -9,4 +9,8 @@ final class AihNames {
    static int ca() {
       return a.a.a();
    }
+
+   static a ra() {
+      return a.a;
+   }
 }

@@ -327,4 +327,14 @@ public class bmi {
          + this.o
          + '}';
    }
+
+   public float toSingleU(float var1) {
+      float var2 = (float)this.d / (float)this.f;
+      return var2 + var1 / (float)this.f;
+   }
+
+   public float toSingleV(float var1) {
+      float var2 = (float)this.e / (float)this.f;
+      return var2 + var1 / (float)this.f;
+   }
 }

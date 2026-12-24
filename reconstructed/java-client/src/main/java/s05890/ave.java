@@ -1457,7 +1457,7 @@ public class ave implements od, os {
       }
 
       if (this.ag <= 0 && !this.h.bS()) {
-         if (!this.forceRemoveReset && var1 && this.s != null && this.s.a == AuhNames.cb()) {
+         if (!this.forceRemoveReset && var1 && this.s != null && this.s.a == AuhNames.rb()) {
             cj var2 = this.s.a();
             if (this.f.p(var2).c().t() != arm.a && this.c.c(var2, this.s.b)) {
                this.j.a(var2, this.s.b);
@@ -1477,7 +1477,7 @@ public class ave implements od, os {
          Yl var2 = db.getInstance().getActiveModProfile();
          var2.passEvent(var1);
          if (!var1.isCancelled()) {
-            boolean var3 = this.ag > 0 && this.s != null && this.s.a != AuhNames.cb() && var2.getAnimations().bcX().isTrue();
+            boolean var3 = this.ag > 0 && this.s != null && this.s.a != AuhNames.rb() && var2.getAnimations().bcX().isTrue();
             if (this.ag > 0 && !var3) {
                net.badlion.a.R.fakeSwingItem(this.h);
             } else {
@@ -1846,7 +1846,7 @@ public class ave implements od, os {
                      }
 
                      if (var15 == 33 && Keyboard.isKeyDown(61)) {
-                        this.t.a(AvhNames.cf(), axu.r() ? -1 : 1);
+                        this.t.a(AvhNames.rf(), axu.r() ? -1 : 1);
                      }
 
                      if (var15 == 30 && Keyboard.isKeyDown(61)) {
@@ -2401,7 +2401,7 @@ public class ave implements od, os {
          boolean var4 = false;
          akw var5 = null;
          Object var6;
-         if (this.s.a == AuhNames.cb()) {
+         if (this.s.a == AuhNames.rb()) {
             cj var7 = this.s.a();
             afh var8 = this.f.p(var7).c();
             if (var8.t() == arm.a) {
@@ -2421,7 +2421,7 @@ public class ave implements od, os {
             var3 = var9.j(this.f, var7);
             var4 = ((zw)var6).k();
          } else {
-            if (this.s.a != AuhNames.cc() || this.s.d == null || !var2) {
+            if (this.s.a != AuhNames.rc() || this.s.d == null || !var2) {
                return;
             }
 

@@ -25,4 +25,20 @@ final class YjNames {
    static int ce() {
       return a.e.a();
    }
+
+   static a ra() {
+      return a.a;
+   }
+   static a rb() {
+      return a.b;
+   }
+   static a rc() {
+      return a.c;
+   }
+   static a rd() {
+      return a.d;
+   }
+   static a re() {
+      return a.e;
+   }
 }

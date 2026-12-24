@@ -13,4 +13,11 @@ final class GzNames {
    static int ce() {
       return a.e.a();
    }
+
+   static a ra() {
+      return a.a;
+   }
+   static a re() {
+      return a.e;
+   }
 }

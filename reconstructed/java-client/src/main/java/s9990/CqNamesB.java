@@ -13,4 +13,11 @@ final class CqNamesB {
    static int cb() {
       return b.b.a();
    }
+
+   static b ra() {
+      return b.a;
+   }
+   static b rb() {
+      return b.b;
+   }
 }

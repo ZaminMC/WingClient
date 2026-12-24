@@ -33,4 +33,26 @@ final class AjyNames {
    static int cg() {
       return a.g.a();
    }
+
+   static a ra() {
+      return a.a;
+   }
+   static a rb() {
+      return a.b;
+   }
+   static a rc() {
+      return a.c;
+   }
+   static a rd() {
+      return a.d;
+   }
+   static a re() {
+      return a.e;
+   }
+   static a rf() {
+      return a.f;
+   }
+   static a rg() {
+      return a.g;
+   }
 }

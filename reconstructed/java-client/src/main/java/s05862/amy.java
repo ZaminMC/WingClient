@@ -492,7 +492,7 @@ public class amy {
             }
 
             if (var10 instanceof agq) {
-               akw var15 = this.a(var1, AmyNames.cc());
+               akw var15 = this.a(var1, AmyNames.rc());
                if (var15 != null) {
                   var15.E();
                }
@@ -503,7 +503,7 @@ public class amy {
             }
 
             if (var9 instanceof agq) {
-               akw var16 = this.a(var1, AmyNames.cc());
+               akw var16 = this.a(var1, AmyNames.rc());
                if (var16 == null) {
                   var16 = ((agq)var9).a(this.i, var9.c(var2));
                   this.i.a(var1, var16);
@@ -642,10 +642,10 @@ public class amy {
    public akw a(cj var1, amy.a var2) {
       akw var3 = this.l.get(var1);
       if (var3 == null) {
-         if (var2 == AmyNames.ca()) {
+         if (var2 == AmyNames.ra()) {
             var3 = this.i(var1);
             this.i.a(var1, var3);
-         } else if (var2 == AmyNames.cb()) {
+         } else if (var2 == AmyNames.rb()) {
             this.w.add(var1);
          }
       } else if (var3.x()) {
@@ -891,7 +891,7 @@ public class amy {
 
       while (!this.w.isEmpty()) {
          cj var2 = this.w.poll();
-         if (this.a(var2, AmyNames.cc()) == null && this.a(var2).z()) {
+         if (this.a(var2, AmyNames.rc()) == null && this.a(var2).z()) {
             akw var3 = this.i(var2);
             this.i.a(var2, var3);
             this.i.b(var2, var2);

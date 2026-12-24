@@ -545,7 +545,7 @@ public final class zx {
             var3.add("Durability: " + (this.j() - this.h()) + " / " + this.j());
          }
 
-         var3.add(a.i + ((jy)ZwNamesE.cc()(this.d)).toString());
+         var3.add(a.i + ZwHelper.eC(this.d).toString());
          if (this.n()) {
             var3.add(a.i + "NBT: " + this.o().c().size() + " tag(s)");
          }
