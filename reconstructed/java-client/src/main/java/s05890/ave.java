@@ -120,7 +120,7 @@ import org.lwjgl.util.glu.GLU;
 public class ave implements od, os {
    private static final Logger K = LogManager.getLogger();
    private static final jy L = new jy("textures/gui/title/mojang.png");
-   public static final boolean a = g.a() == g.a.d;
+   public static final boolean a = GNames.isD();
    public static byte[] b = new byte[10485760];
    private static final List<DisplayMode> M = Lists.newArrayList(new DisplayMode[]{new DisplayMode(2560, 1600), new DisplayMode(2880, 1800)});
    private final File N;
@@ -299,7 +299,7 @@ public class ave implements od, os {
       try {
          this.am();
       } catch (Throwable var11) {
-         b var2 = b.a(var11, "Initializing game");
+         b var2 = McNames.profStart(var11, "Initializing game");
          var2.a("Initialization");
          this.c(this.b(var2));
          return;
@@ -545,7 +545,7 @@ public class ave implements od, os {
    }
 
    private static void findBestDisplayMode() {
-      ArrayList var0 = new ArrayList();
+      ArrayList<DisplayMode> var0 = new ArrayList<DisplayMode>();
       ave var1 = A();
 
       try {
@@ -655,7 +655,7 @@ public class ave implements od, os {
    }
 
    private void ar() {
-      a var1 = g.a();
+      g.a var1 = GNames.currentA();
       if (var1 != g.a.d) {
          InputStream var2 = null;
          InputStream var3 = null;
@@ -785,7 +785,7 @@ public class ave implements od, os {
       HashSet var1 = Sets.newHashSet();
       Collections.addAll(var1, Display.getAvailableDisplayModes());
       DisplayMode var2 = Display.getDesktopDisplayMode();
-      if (!var1.contains(var2) && g.a() == g.a.d) {
+      if (!var1.contains(var2) && GNames.isD()) {
          for (DisplayMode var4 : M) {
             boolean var5 = true;
 

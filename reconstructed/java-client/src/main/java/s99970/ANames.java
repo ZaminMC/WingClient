@@ -1,0 +1,22 @@
+package mc;
+
+final class ANames {
+   private ANames() {
+   }
+
+   static a uEnum() {
+      return a.u;
+   }
+
+   static a kEnum() {
+      return a.k;
+   }
+
+   static a vEnum() {
+      return a.v;
+   }
+
+   static a iEnum() {
+      return a.i;
+   }
+}

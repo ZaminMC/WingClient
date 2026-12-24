@@ -409,10 +409,10 @@ public final class zx {
       ArrayList var3 = Lists.newArrayList();
       Object var4 = this.q();
       if (this.s()) {
-         var4 = a.u + var4;
+         var4 = "" + ANames.uEnum() + var4;
       }
 
-      var4 = var4 + a.v;
+      var4 = var4 + ANames.vEnum();
       if (var2) {
          String var5 = "";
          if (var4.length() > 0) {
@@ -475,11 +475,11 @@ public final class zx {
          }
       }
 
-      Multimap var18 = this.B();
+      Multimap<String, String> var18 = this.B();
       if (!var18.isEmpty() && (var15 & 2) == 0) {
          var3.add("");
 
-         for (Entry var24 : var18.entries()) {
+         for (Entry<String, String> var24 : var18.entries()) {
             qd var27 = (qd)var24.getValue();
             double var10 = var27.d();
             if (var27.a() == zw.f) {

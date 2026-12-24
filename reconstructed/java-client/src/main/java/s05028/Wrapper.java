@@ -1,4 +1,6 @@
 package net.badlion.client;
+
+import mc.agi.b;
 import mc.*;
 
 
@@ -431,7 +433,7 @@ public class Wrapper implements dh {
          boolean var5 = var3.getDisableDoubleTallFlowers().booleanValue();
          if (var0 instanceof agi && (var5 || var4)) {
             agi.b var6 = ((agi)var0).e(var1, var2);
-            if (var6 != agi.b.d && var6 != agi.b.c) {
+            if (var6 != b.d && var6 != b.c) {
                if (var5) {
                   return true;
                }

@@ -136,7 +136,7 @@ public class avv extends avp {
             var5.add("Shader: " + this.a.o.f().b());
          }
 
-         if (this.a.s != null && this.a.s.a == auh.a.b && this.a.s.a() != null) {
+         if (this.a.s != null && AuhNames.isB(this.a.s.a) && this.a.s.a() != null) {
             cj var9 = this.a.s.a();
             var5.add(String.format("Looking at: %d %d %d", var9.n(), var9.o(), var9.p()));
          }
@@ -181,7 +181,7 @@ public class avv extends avp {
                Entry var13 = (Entry)var12.next();
                Object var14 = ((Comparable)var13.getValue()).toString();
                if (var13.getValue() == Boolean.TRUE) {
-                  var14 = a.k + var14;
+                  var14 = "" + ANames.kEnum() + var14;
                } else if (var13.getValue() == Boolean.FALSE) {
                   var14 = a.m + var14;
                }

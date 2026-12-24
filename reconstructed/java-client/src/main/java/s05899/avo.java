@@ -480,7 +480,7 @@ public class avo extends avp {
       if (this.r > 0 && this.s != null) {
          Object var7 = this.s.q();
          if (this.s.s()) {
-            var7 = a.u + var7;
+            var7 = "" + ANames.uEnum() + var7;
          }
 
          int var4 = (((avr)var1).a() - this.f().a((String)var7)) / 2;
@@ -533,7 +533,7 @@ public class avo extends avp {
          if (this.j.i != null) {
             return true;
          } else {
-            if (this.j.s != null && this.j.s.a == auh.a.b) {
+            if (this.j.s != null && AuhNames.isB(this.j.s.a)) {
                cj var1 = this.j.s.a();
                if (this.j.f.s(var1) instanceof og) {
                   return true;

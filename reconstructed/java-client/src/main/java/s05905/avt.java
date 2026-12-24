@@ -192,7 +192,7 @@ public class avt extends avp {
             this.c(var2);
          }
 
-         List var6 = this.splitForRender(var1);
+         List<eu> var6 = this.splitForRender(var1);
          boolean var7 = this.e();
 
          for (eu var9 : var6) {
@@ -316,7 +316,7 @@ public class avt extends avp {
                   int var28 = var9 / this.f.k.a + this.j;
                   if (var28 >= 0 && var28 < this.i.size()) {
                      ava var30 = this.i.get(var28);
-                     String var13 = a.a(this.drawnChatLineToText.get(var30).c());
+                     String var13 = McNames.chatA(this.drawnChatLineToText.get(var30).c());
                      var4.kw(var13);
                      int var14 = 0;
                      var14 += this.f.k.a(var4.a(var30.a().getDate()));

@@ -251,7 +251,7 @@ public class bjh implements bnj {
       }
 
       abh var5 = db.getInstance().getActiveModProfile().getItemSize();
-      if (var5.isEnabled() && var3 == b.c) {
+      if (var5.isEnabled() && var3 == BgrNames.c()) {
          var5.cJ(ave.A().ah().e);
       }
 
@@ -286,7 +286,7 @@ public class bjh implements bnj {
       bfl.b(770, 771);
       bfl.c(1.0F, 1.0F, 1.0F, 1.0F);
       this.a(var2, var3, var4.c());
-      var4.f().a(bgr.b.e);
+      var4.f().a(BgrNames.e());
       aEq.setTransform(aV.GUI);
       if (!m.ItemRendererRenderItem(var1.getBadlionItemStack())) {
          this.a(var1, var4);
@@ -326,13 +326,13 @@ public class bjh implements bnj {
          try {
             this.a(var1, var2, var3);
          } catch (Throwable var7) {
-            b var5 = b.a(var7, "Rendering item");
+            b var5 = McNames.profStart(var7, "Rendering item");
             c var6 = var5.a("Item being rendered");
             var6.a("Item Type", new bjh$1(this, var1));
             var6.a("Item Aux", new bjh$2(this, var1));
             var6.a("Item NBT", new bjh$3(this, var1));
             var6.a("Item Foil", new bjh$4(this, var1));
-            throw new e(var5);
+            throw McNames.profCrash(var5);
          }
 
          this.a -= 50.0F;

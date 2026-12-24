@@ -26,7 +26,7 @@ import net.badlion.clientcommon.util.bk;
 import net.badlion.clientcommon.util.h;
 
 public class awh extends avp {
-   public static final Ordering<bdc> a = Ordering.from(new awh.a(null));
+   public static final Ordering<bdc> a = Ordering.from(new a());
    private final ave f;
    private final avo g;
    public eu h;
@@ -63,7 +63,7 @@ public class awh extends avp {
    public void a(int var1, auo var2, auk var3) {
       if (!ais.bhB.apN()) {
          bcy var4 = this.f.h.a;
-         List var5 = a.sortedCopy(var4.d());
+         List<bdc> var5 = a.sortedCopy(var4.d());
          int var6 = 0;
          int var7 = 0;
          abF var8 = Wrapper.getInstance().getActiveModProfile().getPlayerList();
@@ -91,7 +91,7 @@ public class awh extends avp {
          for (bdc var16 : var5) {
             int var17 = var8.arJ() ? (int)((int)var9.a(MT.OPEN_SANS_SEMIBOLD, 32.0F, this.a(var16)) * 0.25F) : this.f.k.a(this.a(var16));
             var6 = Math.max(var6, var17);
-            if (var3 != null && var3.e() != auu.a.b) {
+            if (var3 != null && !AuuNames.isB(var3.e())) {
                String var18 = " " + var2.c(var16.a().getName(), var3).c();
                var17 = var8.arJ() ? (int)((int)var9.a(MT.OPEN_SANS_SEMIBOLD, 32.0F, var18) * 0.25F) : this.f.k.a(var18);
                var7 = Math.max(var7, var17);
@@ -119,7 +119,7 @@ public class awh extends avp {
          boolean var50 = this.f.E() || this.f.u().a().f();
          int var19;
          if (var3 != null) {
-            if (var3.e() == auu.a.b) {
+            if (AuuNames.isB(var3.e())) {
                var19 = 90;
             } else {
                var19 = var7;
@@ -385,7 +385,7 @@ public class awh extends avp {
          if (var6 == abF.b.BEFORE_PING && var5.arR()) {
             if (!var5.arP()) {
                if (var13 < 100) {
-                  var11 = 11 - db.badlionFontRenderer.a("999", 8.0F, h.a.TITLE);
+                  var11 = 11 - db.badlionFontRenderer.a("999", 8.0F, TitleNames.title());
                   var11 /= 2;
                }
             } else {
@@ -579,7 +579,7 @@ public class awh extends avp {
    }
 
    static class a implements Comparator<bdc> {
-      private a() {
+      a() {
       }
 
       public int a(bdc var1, bdc var2) {

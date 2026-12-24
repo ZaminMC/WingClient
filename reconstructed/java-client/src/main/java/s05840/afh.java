@@ -1,4 +1,6 @@
 package mc;
+
+import mc.afh.a;
 import com.google.common.collect.ImmutableList;
 import java.util.List;
 import java.util.Random;
@@ -745,8 +747,8 @@ public class afh {
       return this.N;
    }
 
-   public afh.a R() {
-      return afh.a.a;
+   public a R() {
+      return AfhNames.afhA();
    }
 
    @Override
@@ -827,7 +829,7 @@ public class afh {
       a(50, "torch", new akf().c(0.0F).a(0.9375F).a(f).c("torch"));
       a(51, "fire", new agv().c(0.0F).a(1.0F).a(l).c("fire").K());
       a(52, "mob_spawner", new ahy().c(5.0F).a(j).c("mobSpawner").K());
-      a(53, "oak_stairs", new aju(var1.Q().a(aio.a, aio.a.a)).c("stairsWood"));
+      a(53, "oak_stairs", new aju(var1.Q().a(aio.a, AioEnumNames.ca())).c("stairsWood"));
       a(54, "chest", new afs(0).c(2.5F).a(f).c("chest"));
       a(55, "redstone_wire", new ajb().c(0.0F).a(e).c("redstoneDust").K());
       a(56, "diamond_ore", new aim().c(3.0F).b(5.0F).a(i).c("oreDiamond"));
@@ -845,9 +847,9 @@ public class afh {
       a(67, "stone_stairs", new aju(var0.Q()).c("stairsStone"));
       a(68, "wall_sign", new akm().c(1.0F).a(f).c("sign").K());
       a(69, "lever", new ahu().c(0.5F).a(f).c("lever"));
-      a(70, "stone_pressure_plate", new ait(arm.e, ait.a.b).c(0.5F).a(i).c("pressurePlateStone"));
+      a(70, "stone_pressure_plate", new ait(arm.e, AitNames.sensB()).c(0.5F).a(i).c("pressurePlateStone"));
       a(71, "iron_door", new agh(arm.f).c(5.0F).a(j).c("doorIron").K());
-      a(72, "wooden_pressure_plate", new ait(arm.d, ait.a.a).c(0.5F).a(f).c("pressurePlateWood"));
+      a(72, "wooden_pressure_plate", new ait(arm.d, AitNames.sensA()).c(0.5F).a(f).c("pressurePlateWood"));
       a(73, "redstone_ore", new aja(false).c(3.0F).b(5.0F).a(i).c("oreRedstone").a(yz.b));
       a(74, "lit_redstone_ore", new aja(true).a(0.625F).c(3.0F).b(5.0F).a(i).c("oreRedstone"));
       a(75, "unlit_redstone_torch", new ajd(false).c(0.0F).a(f).c("notGate"));
@@ -860,7 +862,7 @@ public class afh {
       a(82, "clay", new aft().c(0.6F).a(g).c("clay"));
       a(83, "reeds", new aje().c(0.0F).a(h).c("reeds").K());
       a(84, "jukebox", new ahq().c(2.0F).b(10.0F).a(i).c("jukebox"));
-      a(85, "fence", new agt(arm.d, aio.a.a.c()).c(2.0F).b(5.0F).a(f).c("fence"));
+      a(85, "fence", new agt(arm.d, AioEnumNames.caM()).c(2.0F).b(5.0F).a(f).c("fence"));
       afh var7 = new aiv().c(1.0F).a(f).c("pumpkin");
       a(86, "pumpkin", var7);
       a(87, "netherrack", new aie().c(0.4F).a(i).c("hellrock"));
@@ -885,7 +887,7 @@ public class afh {
       a(104, "pumpkin_stem", new ajx(var7).c(0.0F).a(f).c("pumpkinStem"));
       a(105, "melon_stem", new ajx(var9).c(0.0F).a(f).c("pumpkinStem"));
       a(106, "vine", new akk().c(0.2F).a(h).c("vine"));
-      a(107, "fence_gate", new agu(aio.a.a).c(2.0F).b(5.0F).a(f).c("fenceGate"));
+      a(107, "fence_gate", new agu(AioEnumNames.ca()).c(2.0F).b(5.0F).a(f).c("fenceGate"));
       a(108, "brick_stairs", new aju(var5.Q()).c("stairsBrick"));
       a(109, "stone_brick_stairs", new aju(var8.Q().a(ajz.a, ajz.a.a)).c("stairsStoneBrickSmooth"));
       a(110, "mycelium", new aib().c(0.6F).a(h).c("mycel"));
@@ -913,9 +915,9 @@ public class afh {
       a(131, "tripwire_hook", new akj().c("tripWireSource"));
       a(132, "tripwire", new aki().c("tripWire"));
       a(133, "emerald_block", new afh(arm.f, arn.I).c(5.0F).b(10.0F).a(j).c("blockEmerald").a(yz.b));
-      a(134, "spruce_stairs", new aju(var1.Q().a(aio.a, aio.a.b)).c("stairsWoodSpruce"));
-      a(135, "birch_stairs", new aju(var1.Q().a(aio.a, aio.a.c)).c("stairsWoodBirch"));
-      a(136, "jungle_stairs", new aju(var1.Q().a(aio.a, aio.a.d)).c("stairsWoodJungle"));
+      a(134, "spruce_stairs", new aju(var1.Q().a(aio.a, AioEnumNames.cb())).c("stairsWoodSpruce"));
+      a(135, "birch_stairs", new aju(var1.Q().a(aio.a, AioEnumNames.cc())).c("stairsWoodBirch"));
+      a(136, "jungle_stairs", new aju(var1.Q().a(aio.a, AioEnumNames.cd())).c("stairsWoodJungle"));
       a(137, "command_block", new afw().x().b(6000000.0F).c("commandBlock"));
       a(138, "beacon", new aff().c("beacon").a(1.0F));
       a(139, "cobblestone_wall", new akl(var0).c("cobbleWall"));
@@ -943,8 +945,8 @@ public class afh {
       a(160, "stained_glass_pane", new ajt().c(0.3F).a(k).c("thinStainedGlass"));
       a(161, "leaves2", new aif().c("leaves"));
       a(162, "log2", new aig().c("log"));
-      a(163, "acacia_stairs", new aju(var1.Q().a(aio.a, aio.a.e)).c("stairsWoodAcacia"));
-      a(164, "dark_oak_stairs", new aju(var1.Q().a(aio.a, aio.a.f)).c("stairsWoodDarkOak"));
+      a(163, "acacia_stairs", new aju(var1.Q().a(aio.a, AioEnumNames.ce())).c("stairsWoodAcacia"));
+      a(164, "dark_oak_stairs", new aju(var1.Q().a(aio.a, AioEnumNames.cf())).c("stairsWoodDarkOak"));
       a(165, "slime", new ajn().c("slime").a(q));
       a(166, "barrier", new afb().c("barrier"));
       a(167, "iron_trapdoor", new akh(arm.f).c(5.0F).a(j).c("ironTrapdoor").K());
@@ -964,16 +966,16 @@ public class afh {
       a(180, "red_sandstone_stairs", new aju(var12.Q().a(aiz.a, aiz.a.c)).c("stairsRedSandStone"));
       a(181, "double_stone_slab2", new agy().c(2.0F).b(10.0F).a(i).c("stoneSlab2"));
       a(182, "stone_slab2", new ahg().c(2.0F).b(10.0F).a(i).c("stoneSlab2"));
-      a(183, "spruce_fence_gate", new agu(aio.a.b).c(2.0F).b(5.0F).a(f).c("spruceFenceGate"));
-      a(184, "birch_fence_gate", new agu(aio.a.c).c(2.0F).b(5.0F).a(f).c("birchFenceGate"));
-      a(185, "jungle_fence_gate", new agu(aio.a.d).c(2.0F).b(5.0F).a(f).c("jungleFenceGate"));
-      a(186, "dark_oak_fence_gate", new agu(aio.a.f).c(2.0F).b(5.0F).a(f).c("darkOakFenceGate"));
-      a(187, "acacia_fence_gate", new agu(aio.a.e).c(2.0F).b(5.0F).a(f).c("acaciaFenceGate"));
-      a(188, "spruce_fence", new agt(arm.d, aio.a.b.c()).c(2.0F).b(5.0F).a(f).c("spruceFence"));
-      a(189, "birch_fence", new agt(arm.d, aio.a.c.c()).c(2.0F).b(5.0F).a(f).c("birchFence"));
-      a(190, "jungle_fence", new agt(arm.d, aio.a.d.c()).c(2.0F).b(5.0F).a(f).c("jungleFence"));
-      a(191, "dark_oak_fence", new agt(arm.d, aio.a.f.c()).c(2.0F).b(5.0F).a(f).c("darkOakFence"));
-      a(192, "acacia_fence", new agt(arm.d, aio.a.e.c()).c(2.0F).b(5.0F).a(f).c("acaciaFence"));
+      a(183, "spruce_fence_gate", new agu(AioEnumNames.cb()).c(2.0F).b(5.0F).a(f).c("spruceFenceGate"));
+      a(184, "birch_fence_gate", new agu(AioEnumNames.cc()).c(2.0F).b(5.0F).a(f).c("birchFenceGate"));
+      a(185, "jungle_fence_gate", new agu(AioEnumNames.cd()).c(2.0F).b(5.0F).a(f).c("jungleFenceGate"));
+      a(186, "dark_oak_fence_gate", new agu(AioEnumNames.cf()).c(2.0F).b(5.0F).a(f).c("darkOakFenceGate"));
+      a(187, "acacia_fence_gate", new agu(AioEnumNames.ce()).c(2.0F).b(5.0F).a(f).c("acaciaFenceGate"));
+      a(188, "spruce_fence", new agt(arm.d, AioEnumNames.cb().c()).c(2.0F).b(5.0F).a(f).c("spruceFence"));
+      a(189, "birch_fence", new agt(arm.d, AioEnumNames.cc().c()).c(2.0F).b(5.0F).a(f).c("birchFence"));
+      a(190, "jungle_fence", new agt(arm.d, AioEnumNames.cd().c()).c(2.0F).b(5.0F).a(f).c("jungleFence"));
+      a(191, "dark_oak_fence", new agt(arm.d, AioEnumNames.cf().c()).c(2.0F).b(5.0F).a(f).c("darkOakFence"));
+      a(192, "acacia_fence", new agt(arm.d, AioEnumNames.ce().c()).c(2.0F).b(5.0F).a(f).c("acaciaFence"));
       a(193, "spruce_door", new agh(arm.d).c(3.0F).a(f).c("doorSpruce").K());
       a(194, "birch_door", new agh(arm.d).c(3.0F).a(f).c("doorBirch").K());
       a(195, "jungle_door", new agh(arm.d).c(3.0F).a(f).c("doorJungle").K());

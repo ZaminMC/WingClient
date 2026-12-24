@@ -62,7 +62,8 @@ if os.path.isdir(STUBS_SRC):
 
 java_files = []
 for dp, dn, fn in os.walk(SRC):
-    for f in fn:
+    dn.sort()
+    for f in sorted(fn):
         if f.endswith('.java'):
             java_files.append(os.path.join(dp, f))
 print('java sources:', len(java_files))

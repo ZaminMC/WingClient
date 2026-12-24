@@ -1,4 +1,6 @@
 package mc;
+
+import io.netty.channel.socket.SocketChannel;
 import com.google.common.collect.Queues;
 import io.netty.bootstrap.Bootstrap;
 import io.netty.channel.Channel;
@@ -90,7 +92,7 @@ public class ek extends SimpleChannelInboundHandler<ff> {
       this.a(var3);
    }
 
-   protected void a(ChannelHandlerContext var1, ff var2) {
+   protected void channelRead0(ChannelHandlerContext var1, ff var2) {
       if (this.k.isOpen()) {
          ep var3 = this.m;
          if (var3 instanceof bcy) {
@@ -225,7 +227,7 @@ public class ek extends SimpleChannelInboundHandler<ff> {
 
    public static ek a(InetAddress var0, int var1, boolean var2) {
       ek var3 = new ek(fg.b);
-      Class<EpollSocketChannel> var4;
+      Class<?> var4;
       no var5;
       if (Epoll.isAvailable() && var2) {
          var4 = EpollSocketChannel.class;
@@ -235,7 +237,7 @@ public class ek extends SimpleChannelInboundHandler<ff> {
          var5 = d;
       }
 
-      ((Bootstrap)((Bootstrap)((Bootstrap)new Bootstrap().group((EventLoopGroup)var5.c())).handler(new ek$5(var3))).channel(var4))
+      ((Bootstrap)((Bootstrap)((Bootstrap)new Bootstrap().group((EventLoopGroup)var5.c())).handler(new ek$5(var3))).channel((Class<? extends SocketChannel>)var4))
          .connect(var0, var1)
          .syncUninterruptibly();
       return var3;
