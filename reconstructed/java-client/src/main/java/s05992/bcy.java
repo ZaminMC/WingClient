@@ -46,8 +46,6 @@ import net.badlion.a.fG;
 import net.badlion.a.fK;
 import net.badlion.a.fR;
 import net.badlion.a.fU;
-import net.badlion.a.fu;
-import net.badlion.a.fy;
 import net.badlion.a.pJ;
 import net.badlion.client.Wrapper;
 import net.badlion.clientcommon.mods.render.W;
@@ -93,7 +91,7 @@ public class bcy implements fj {
       if (this.f.E() && this.f.t.c > 16) {
          this.f.a(new axs(this));
       } else {
-         this.f.a(null);
+         this.f.a((Runnable)null);
 
          while (Keyboard.next()) {
          }
@@ -436,7 +434,7 @@ public class bcy implements fj {
          this.f.a((axu)null);
       }
 
-      db.getInstance().getWrapper().getActiveModProfile().passEvent(new fy(var2.getBadlionEntity()));
+      db.getInstance().getWrapper().getActiveModProfile().passEvent(new net.badlion.a.fy(var2.getBadlionEntity()));
       ais.bhC.a(var2.getBadlionEntity(), var3, var5, var7);
       db.getInstance().getWrapper().getActiveModProfile().getSkyblockAddons().aCQ().aZO();
    }
@@ -520,7 +518,7 @@ public class bcy implements fj {
 
          this.f.j.a(new bdw(this.g, var2, (pk)var3, 0.5F));
          this.g.e(var1.a());
-         db.getInstance().getWrapper().getActiveModProfile().passEvent(new fu(new aOq(var2)));
+         db.getInstance().getWrapper().getActiveModProfile().passEvent(new net.badlion.a.fu(new aOq(var2)));
       }
    }
 

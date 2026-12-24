@@ -44329,5 +44329,26 @@
   "declared": "oj",
   "path": "D:\\Projects\\WingClient\\analysis\\work\\stage3\\s9958\\oj.java",
   "base": "oj"
+ },
+ {
+  "internal": "net/minecraft/realms/DisconnectedRealmsScreen",
+  "origin": "synthetic-realms-screen-bridge",
+  "declared": "DisconnectedRealmsScreen",
+  "path": "D:\\Projects\\WingClient\\analysis\\work\\stage3\\s9956\\net\\minecraft\\realms\\DisconnectedRealmsScreen.java",
+  "base": "DisconnectedRealmsScreen"
+ },
+ {
+  "internal": "net/minecraft/realms/RealmsScreen",
+  "origin": "synthetic-realms-bridge",
+  "declared": "RealmsScreen",
+  "path": "D:\\Projects\\WingClient\\analysis\\work\\stage3\\s9956\\net\\minecraft\\realms\\RealmsScreen.java",
+  "base": "RealmsScreen"
+ },
+ {
+  "internal": "net/minecraft/realms/RealmsBridge",
+  "origin": "synthetic-realms-bridge",
+  "declared": "RealmsBridge",
+  "path": "D:\\Projects\\WingClient\\analysis\\work\\stage3\\s9956\\net\\minecraft\\realms\\RealmsBridge.java",
+  "base": "RealmsBridge"
  }
 ]

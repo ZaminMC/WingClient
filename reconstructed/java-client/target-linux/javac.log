@@ -1,3 +1,8 @@
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02322/aX.java:15: error: cannot find symbol
+   public aX(mc.adm var1, double var2, double var4, double var6, double var8, double var10, double var12, aCN var14) {
+               ^
+  symbol:   class adm
+  location: class mc
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05049/b.java:33: warning: FwDispatcher is internal proprietary API and may be removed in a future release
 import sun.awt.FwDispatcher;
               ^
@@ -13,9 +18,6 @@ import sun.misc.Unsafe;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05674/av.java:9: warning: Unsafe is internal proprietary API and may be removed in a future release
 import sun.misc.Unsafe;
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06184/ek.java:62: error: unreported exception Exception; must be caught or declared to be thrown
-      super.channelActive(var1);
-                         ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05840/afh.java:865: error: cannot find symbol
       a(85, "fence", new agt(arm.d, AioEnumNames.caM()).c(2.0F).b(5.0F).a(f).c("fence"));
                                                 ^
@@ -93,67 +95,12 @@ import sun.misc.Unsafe;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:352: error: float cannot be dereferenced
                var6 = a.m + String.valueOf(var2.b);
                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06263/zx.java:415: error: bad operand types for binary operator '+'
-      var4 = var4 + ANames.vEnum();
-                  ^
-  first type:  Object
-  second type: a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06263/zx.java:418: error: cannot find symbol
-         if (var4.length() > 0) {
-                 ^
-  symbol:   method length()
-  location: variable var4 of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06263/zx.java:463: error: cannot find symbol
-                  var3.add(a.u + di.a("item.dyed"));
-                            ^
-  symbol:   variable u
-  location: variable a of type DecimalFormat
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06263/zx.java:471: error: cannot find symbol
-                     var3.add(a.f + "" + a.u + var19.f(var23));
-                               ^
-  symbol:   variable f
-  location: variable a of type DecimalFormat
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06263/zx.java:471: error: cannot find symbol
-                     var3.add(a.f + "" + a.u + var19.f(var23));
-                                          ^
-  symbol:   variable u
-  location: variable a of type DecimalFormat
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06263/zx.java:478: error: incompatible types: Multimap<String,qd> cannot be converted to Multimap<String,String>
       Multimap<String, String> var18 = this.B();
                                              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06263/zx.java:483: error: incompatible types: String cannot be converted to qd
             qd var27 = (qd)var24.getValue();
                                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06263/zx.java:497: error: cannot find symbol
-               var3.add(a.j + di.a("attribute.modifier.plus." + var27.c(), new Object[]{a.format(var12), di.a("attribute.name." + (String)var24.getKey())}));
-                         ^
-  symbol:   variable j
-  location: variable a of type DecimalFormat
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06263/zx.java:500: error: cannot find symbol
-               var3.add(a.m + di.a("attribute.modifier.take." + var27.c(), new Object[]{a.format(var12), di.a("attribute.name." + (String)var24.getKey())}));
-                         ^
-  symbol:   variable m
-  location: variable a of type DecimalFormat
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06263/zx.java:506: error: cannot find symbol
-         var3.add(a.j + di.a("item.unbreakable"));
-                   ^
-  symbol:   variable j
-  location: variable a of type DecimalFormat
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06263/zx.java:513: error: cannot find symbol
-            var3.add(a.h + di.a("item.canBreak"));
-                      ^
-  symbol:   variable h
-  location: variable a of type DecimalFormat
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06263/zx.java:518: error: cannot find symbol
-                  var3.add(a.i + var28.f());
-                            ^
-  symbol:   variable i
-  location: variable a of type DecimalFormat
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06263/zx.java:520: error: cannot find symbol
-                  var3.add(a.i + "missingno");
-                            ^
-  symbol:   variable i
-  location: variable a of type DecimalFormat
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06263/zx.java:530: error: cannot find symbol
             var3.add(a.h + di.a("item.canPlace"));
                       ^
@@ -161,11 +108,6 @@ import sun.misc.Unsafe;
   location: variable a of type DecimalFormat
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06263/zx.java:535: error: cannot find symbol
                   var3.add(a.i + var29.f());
-                            ^
-  symbol:   variable i
-  location: variable a of type DecimalFormat
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06263/zx.java:537: error: cannot find symbol
-                  var3.add(a.i + "missingno");
                             ^
   symbol:   variable i
   location: variable a of type DecimalFormat
@@ -974,73 +916,6 @@ public class bme extends bly {
                                                      ^
   where T is a type-variable:
     T extends Object declared in class ao
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06264/bgg.java:134: error: cannot find symbol
-      return ave.A().T().getIconByUV(var10, var11);
-                        ^
-  symbol:   method getIconByUV(float,float)
-  location: class bmh
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06264/bgg.java:181: error: cannot find symbol
-      return (var1.getMaxX() + var1.getMinX()) / 2.0F;
-                  ^
-  symbol:   method getMaxX()
-  location: variable var1 of type QuadBounds
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06264/bgg.java:181: error: cannot find symbol
-      return (var1.getMaxX() + var1.getMinX()) / 2.0F;
-                                   ^
-  symbol:   method getMinX()
-  location: variable var1 of type QuadBounds
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06264/bgg.java:186: error: cannot find symbol
-      return (var1.getMaxY() + var1.getMinY()) / 2.0F;
-                  ^
-  symbol:   method getMaxY()
-  location: variable var1 of type QuadBounds
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06264/bgg.java:186: error: cannot find symbol
-      return (var1.getMaxY() + var1.getMinY()) / 2.0F;
-                                   ^
-  symbol:   method getMinY()
-  location: variable var1 of type QuadBounds
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06264/bgg.java:191: error: cannot find symbol
-      return (var1.getMaxZ() + var1.getMinZ()) / 2.0F;
-                  ^
-  symbol:   method getMaxZ()
-  location: variable var1 of type QuadBounds
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06264/bgg.java:191: error: cannot find symbol
-      return (var1.getMaxZ() + var1.getMinZ()) / 2.0F;
-                                   ^
-  symbol:   method getMinZ()
-  location: variable var1 of type QuadBounds
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06264/bgg.java:196: error: cannot find symbol
-      return var1.isFaceQuad(this.c);
-                 ^
-  symbol:   method isFaceQuad(cq)
-  location: variable var1 of type QuadBounds
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06264/bgg.java:201: error: cannot find symbol
-      return var1.isFullQuad(this.c);
-                 ^
-  symbol:   method isFullQuad(cq)
-  location: variable var1 of type QuadBounds
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06264/bgg.java:212: error: cannot find symbol
-         if (this.quadEmissive == null && this.sprite != null && this.sprite.spriteEmissive != null) {
-                                                                            ^
-  symbol:   variable spriteEmissive
-  location: variable sprite of type bmi
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06264/bgg.java:213: error: cannot find symbol
-            this.quadEmissive = new bgn(this, this.sprite.spriteEmissive);
-                                                         ^
-  symbol:   variable spriteEmissive
-  location: variable sprite of type bmi
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06121/bmh.java:19: error: bmh is not abstract and does not override abstract method getMultiTexID() in bmk
-public class bmh extends bly implements bmn {
-       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06121/bmh.java:128: error: boolean cannot be dereferenced
-            b var13 = b.a(var19, "Applying mipmap");
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06121/bmh.java:160: error: boolean cannot be dereferenced
-            b var15 = b.a(var17, "Stitching texture atlas");
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06121/bmh.java:172: error: incompatible types: Object cannot be converted to bmi
-      for (bmi var39 : var36.values()) {
-                                   ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06153/bot.java:134: error: reference to bgm is ambiguous
          var3 = new bgm(var4);
                 ^
@@ -1061,68 +936,11 @@ public class bmh extends bly implements bmn {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05994/bda.java:351: error: incompatible types: mc.nb cannot be converted to net.badlion.a.nb
       return (bew)(db.getInstance().fC().ayv() ? new aQ(this.a, var1, this.b, var2) : new bew(this.a, var1, this.b, var2));
                                                                               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06041/bfr.java:344: error: b has private access in bmt
-      net.badlion.clientcommon.util.v.a(v.b.cDo);
-                                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06041/bfr.java:344: error: cannot find symbol
-      net.badlion.clientcommon.util.v.a(v.b.cDo);
-                                           ^
-  symbol:   variable cDo
-  location: variable b of type bmu
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06041/bfr.java:712: error: constructor a in class bfr.a cannot be applied to given types;
-                  bfr.a var45 = new bfr.a(var20, (cq)null, 0, null);
-                                ^
-  required: bht,cq,int
-  found:    bht,cq,int,<null>
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06041/bfr.java:721: error: constructor a in class bfr.a cannot be applied to given types;
-                     var23.add(new bfr.a(var25, null, 0, null));
-                               ^
-  required: bht,cq,int
-  found:    bht,<null>,int,<null>
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06041/bfr.java:725: error: constructor a in class bfr.a cannot be applied to given types;
-                  bfr.a var48 = new bfr.a(var20, (cq)null, 0, null);
-                                ^
-  required: bht,cq,int
-  found:    bht,cq,int,<null>
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06041/bfr.java:748: error: constructor a in class bfr.a cannot be applied to given types;
-                        var23.add(new bfr.a(var25, null, 0, null));
-                                  ^
-  required: bht,cq,int
-  found:    bht,<null>,int,<null>
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06041/bfr.java:760: error: constructor a in class bfr.a cannot be applied to given types;
-                        var23.add(new bfr.a(var29, (cq)null, 0, null));
-                                  ^
-  required: bht,cq,int
-  found:    bht,cq,int,<null>
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06041/bfr.java:767: error: constructor a in class bfr.a cannot be applied to given types;
-                  var23.add(new bfr.a(var25, null, 0, null));
-                            ^
-  required: bht,cq,int
-  found:    bht,<null>,int,<null>
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06041/bfr.java:786: error: constructor a in class bfr.a cannot be applied to given types;
-                     bfr.a var35 = new bfr.a(var34, var33, var46.d + 1, null);
-                                   ^
-  required: bht,cq,int
-  found:    bht,cq,int,<null>
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06041/bfr.java:1667: error: incompatible types: mc.c cannot be converted to net.badlion.clientcommon.manager.buffer.c
-         c var18 = var17.a("Particle being added");
-                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06041/bfr.java:1668: error: incompatible types: String cannot be converted to ByteBuffer
-         var18.a("ID", var1);
-                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06041/bfr.java:1670: error: incompatible types: String cannot be converted to ByteBuffer
-            var18.a("Parameters", var15);
-                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06041/bfr.java:1673: error: incompatible types: String cannot be converted to ByteBuffer
-         var18.a("Position", new bfr$1(this, var3, var5, var7));
-                 ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06041/bfr.java:1667: error: cannot find symbol
+         mc.c var18 = var17.a("Particle being added");
+           ^
+  symbol:   class c
+  location: class mc
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06038/bfn.java:31: error: cannot find symbol
       if (var3 != b.c || !agf.D(var1)) {
                    ^
@@ -1203,100 +1021,17 @@ public class bmh extends bly implements bmn {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06048/bgd.java:62: error: incompatible types: c cannot be converted to boq
          c.a(var7, var2, var1.c(), var1.c().c(var1));
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:62: error: bcy is not abstract and does not override abstract method a(fy) in fj
-public class bcy implements fj {
-       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:96: error: reference to a is ambiguous
-         this.f.a(null);
-               ^
-  both method <V>a(Callable<V>) in ave and method a(Runnable) in ave match
-  where V is a type-variable:
-    V extends Object declared in method <V>a(Callable<V>)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:493: error: incompatible types: mc.eu cannot be converted to eu
-            this.f.a(new DisconnectedRealmsScreen(((awr)this.e).a(), "disconnect.lost", var1).getProxy());
-                                                                                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:528: error: method a in class fh cannot be applied to given types;
-      fh.a(var1, this, this.f);
-        ^
-  required: ff<T>,T,od
-  found:    fy,bcy,ave
-  reason: cannot infer type-variable(s) T
-    (argument mismatch; fy cannot be converted to ff<T>)
-  where T is a type-variable:
-    T extends ep declared in method <T>a(ff<T>,T,od)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:529: error: cannot find symbol
-      Xl var2 = ais.bhl.b(new aQu(var1.a()), var1.c());
-                                      ^
-  symbol:   method a()
-  location: variable var1 of type fy
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:529: error: cannot find symbol
-      Xl var2 = ais.bhl.b(new aQu(var1.a()), var1.c());
-                                                 ^
-  symbol:   method c()
-  location: variable var1 of type fy
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:530: error: cannot find symbol
-      var2 = akc.c(var2, var1.c());
-                             ^
-  symbol:   method c()
-  location: variable var1 of type fy
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:531: error: cannot find symbol
-      if (var1.c() == 2) {
-              ^
-  symbol:   method c()
-  location: variable var1 of type fy
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:543: error: cannot find symbol
-            if (!aBQ.lu(var1.a().c())) {
-                            ^
-  symbol:   method a()
-  location: variable var1 of type fy
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:545: error: cannot find symbol
-               if (var1.c() == 2) {
-                       ^
-  symbol:   method c()
-  location: variable var1 of type fy
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:715: error: reference to a is ambiguous
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:713: error: reference to a is ambiguous
             this.f.a(null);
                   ^
   both method <V>a(Callable<V>) in ave and method a(Runnable) in ave match
   where V is a type-variable:
     V extends Object declared in method <V>a(Callable<V>)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:772: error: reference to a is ambiguous
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:770: error: reference to a is ambiguous
          var4.a(var5);
              ^
   both method a(og) in bew and method a(ol) in bew match
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:913: error: method a in class fh cannot be applied to given types;
-      fh.a(var1, this, this.f);
-        ^
-  required: ff<T>,T,od
-  found:    fu,bcy,ave
-  reason: cannot infer type-variable(s) T
-    (argument mismatch; fu cannot be converted to ff<T>)
-  where T is a type-variable:
-    T extends ep declared in method <T>a(ff<T>,T,od)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:914: error: cannot find symbol
-      this.f.f.c(var1.a(), var1.d(), var1.b(), var1.c());
-                     ^
-  symbol:   method a()
-  location: variable var1 of type fu
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:914: error: cannot find symbol
-      this.f.f.c(var1.a(), var1.d(), var1.b(), var1.c());
-                               ^
-  symbol:   method d()
-  location: variable var1 of type fu
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:914: error: cannot find symbol
-      this.f.f.c(var1.a(), var1.d(), var1.b(), var1.c());
-                                         ^
-  symbol:   method b()
-  location: variable var1 of type fu
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:914: error: cannot find symbol
-      this.f.f.c(var1.a(), var1.d(), var1.b(), var1.c());
-                                                   ^
-  symbol:   method c()
-  location: variable var1 of type fu
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:1316: error: incompatible types: bdb cannot be converted to adm
-            ave.A().j.a(new aX(ave.A().f, var36, var39, var8, var10, var12, var14, var16));
-                                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:1397: error: int cannot be dereferenced
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:1395: error: int cannot be dereferenced
             var3.a(a.a(var1.h()));
                     ^
 Note: Some input files use or override a deprecated API.
@@ -1306,6 +1041,6 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-236 errors
+181 errors
 5 warnings
-printing javac parameters to: /home/z/work/extract/WingClient/javac.20261224_041011.args
+printing javac parameters to: /home/z/work/extract/WingClient/javac.20261224_042908.args

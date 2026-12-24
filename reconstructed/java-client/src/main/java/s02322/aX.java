@@ -12,7 +12,7 @@ public class aX extends beb {
    private static final jy fp = new jy("blc/textures/particles/blood.png");
    private final aCN modColor;
 
-   public aX(adm var1, double var2, double var4, double var6, double var8, double var10, double var12, aCN var14) {
+   public aX(mc.adm var1, double var2, double var4, double var6, double var8, double var10, double var12, aCN var14) {
       super(var1, var2, var4, var6, var8, var10, var12);
       this.modColor = var14;
       this.i = afi.cn.I;

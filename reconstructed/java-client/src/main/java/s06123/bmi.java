@@ -6,6 +6,7 @@ import java.util.List;
 import net.badlion.clientcommon.hooks.o;
 
 public class bmi {
+   public bmi spriteEmissive = null;
    private final String j;
    protected List<int[][]> a = Lists.newArrayList();
    protected int[][] b;

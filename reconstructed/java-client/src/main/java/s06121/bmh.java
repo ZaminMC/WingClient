@@ -17,6 +17,20 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class bmh extends bly implements bmn {
+   public net.optifine.shaders.MultiTexID getMultiTexID() {
+      return null;
+   }
+
+   public bmi getIconByUV(float var1, float var2) {
+      for (bmi var3 : this.i) {
+         if (var1 >= var3.e() && var1 < var3.g() && var2 >= var3.f() && var2 < var3.h()) {
+            return var3;
+         }
+      }
+
+      return null;
+   }
+
    private static final Logger h = LogManager.getLogger();
    public static final jy f = new jy("missingno");
    public static final jy g = new jy("textures/atlas/blocks.png");
@@ -125,7 +139,7 @@ public class bmh extends bly implements bmn {
          try {
             Y.generateMipmap(var33, var11, this.n);
          } catch (Throwable var19) {
-            b var13 = b.a(var19, "Applying mipmap");
+            b var13 = McNames.profStart(var19, "Applying mipmap");
             c var14 = var13.a("Sprite being mipmapped");
             var14.a("Sprite name", new bmh$1(this, var11));
             var14.a("Sprite size", new bmh$2(this, var11));
@@ -147,7 +161,7 @@ public class bmh extends bly implements bmn {
 
       h.info("Created: {}x{} {}-atlas", new Object[]{var3.a(), var3.b(), this.l});
       bml.a(this.b(), this.n, var3.a(), var3.b());
-      HashMap var36 = Maps.newHashMap(this.j);
+      HashMap<String, bmi> var36 = Maps.newHashMap(this.j);
 
       for (bmi var12 : var3.d()) {
          String var40 = var12.i();
@@ -157,7 +171,7 @@ public class bmh extends bly implements bmn {
          try {
             bml.a(var12.a(0), var12.c(), var12.d(), var12.a(), var12.b(), false, false);
          } catch (Throwable var17) {
-            b var15 = b.a(var17, "Stitching texture atlas");
+            b var15 = McNames.profStart(var17, "Stitching texture atlas");
             c var16 = var15.a("Texture being stitched together");
             var16.a("Atlas path", this.l);
             var16.a("Sprite", var12);

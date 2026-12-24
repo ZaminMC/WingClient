@@ -19,4 +19,17 @@ final class ANames {
    static a iEnum() {
       return a.i;
    }
+
+   static a fEnum() {
+      return a.f;
+   }
+   static a hEnum() {
+      return a.h;
+   }
+   static a jEnum() {
+      return a.j;
+   }
+   static a mEnum() {
+      return a.m;
+   }
 }

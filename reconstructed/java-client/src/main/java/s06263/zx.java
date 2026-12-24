@@ -407,7 +407,7 @@ public final class zx {
 
    public List<String> a(wn var1, boolean var2) {
       ArrayList var3 = Lists.newArrayList();
-      Object var4 = this.q();
+      String var4 = this.q();
       if (this.s()) {
          var4 = "" + ANames.uEnum() + var4;
       }
@@ -460,7 +460,7 @@ public final class zx {
                if (var2) {
                   var3.add("Color: #" + Integer.toHexString(var17.f("color")).toUpperCase());
                } else {
-                  var3.add(a.u + di.a("item.dyed"));
+                  var3.add(ANames.uEnum() + di.a("item.dyed"));
                }
             }
 
@@ -468,7 +468,7 @@ public final class zx {
                du var19 = var17.c("Lore", 8);
                if (var19.c() > 0) {
                   for (int var23 = 0; var23 < var19.c(); var23++) {
-                     var3.add(a.f + "" + a.u + var19.f(var23));
+                     var3.add(ANames.fEnum() + "" + ANames.uEnum() + var19.f(var23));
                   }
                }
             }
@@ -494,30 +494,30 @@ public final class zx {
             }
 
             if (var10 > 0.0) {
-               var3.add(a.j + di.a("attribute.modifier.plus." + var27.c(), new Object[]{a.format(var12), di.a("attribute.name." + (String)var24.getKey())}));
+               var3.add(ANames.jEnum() + di.a("attribute.modifier.plus." + var27.c(), new Object[]{a.format(var12), di.a("attribute.name." + (String)var24.getKey())}));
             } else if (var10 < 0.0) {
                var12 *= -1.0;
-               var3.add(a.m + di.a("attribute.modifier.take." + var27.c(), new Object[]{a.format(var12), di.a("attribute.name." + (String)var24.getKey())}));
+               var3.add(ANames.mEnum() + di.a("attribute.modifier.take." + var27.c(), new Object[]{a.format(var12), di.a("attribute.name." + (String)var24.getKey())}));
             }
          }
       }
 
       if (this.n() && this.o().n("Unbreakable") && (var15 & 4) == 0) {
-         var3.add(a.j + di.a("item.unbreakable"));
+         var3.add(ANames.jEnum() + di.a("item.unbreakable"));
       }
 
       if (this.n() && this.e.b("CanDestroy", 9) && (var15 & 8) == 0) {
          du var21 = this.e.c("CanDestroy", 8);
          if (var21.c() > 0) {
             var3.add("");
-            var3.add(a.h + di.a("item.canBreak"));
+            var3.add(ANames.hEnum() + di.a("item.canBreak"));
 
             for (int var25 = 0; var25 < var21.c(); var25++) {
                afh var28 = afh.b(var21.f(var25));
                if (var28 != null) {
-                  var3.add(a.i + var28.f());
+                  var3.add(ANames.iEnum() + var28.f());
                } else {
-                  var3.add(a.i + "missingno");
+                  var3.add(ANames.iEnum() + "missingno");
                }
             }
          }
@@ -534,7 +534,7 @@ public final class zx {
                if (var29 != null) {
                   var3.add(a.i + var29.f());
                } else {
-                  var3.add(a.i + "missingno");
+                  var3.add(ANames.iEnum() + "missingno");
                }
             }
          }
@@ -628,7 +628,7 @@ public final class zx {
    public Multimap<String, qd> B() {
       Object var1;
       if (this.n() && this.e.b("AttributeModifiers", 9)) {
-         var1 = HashMultimap.create();
+         var1 = HashMultimap.<String, qd>create();
          du var2 = this.e.c("AttributeModifiers", 10);
 
          for (int var3 = 0; var3 < var2.c(); var3++) {

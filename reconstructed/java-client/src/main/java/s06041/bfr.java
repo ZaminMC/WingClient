@@ -341,7 +341,7 @@ public class bfr implements ado, bnj {
    }
 
    public void a(bdb var1) {
-      net.badlion.clientcommon.util.v.a(v.b.cDo);
+      net.badlion.clientcommon.util.v.a(net.badlion.clientcommon.util.v.b.cDo);
       if (this.k != null) {
          this.k.b(this);
       }
@@ -1664,7 +1664,7 @@ public class bfr implements ado, bnj {
          this.b(var1, var2, var3, var5, var7, var9, var11, var13, var15);
       } catch (Throwable var19) {
          b var17 = McNames.profStart(var19, "Exception while adding particle");
-         c var18 = var17.a("Particle being added");
+         mc.c var18 = var17.a("Particle being added");
          var18.a("ID", var1);
          if (var15 != null) {
             var18.a("Parameters", var15);
@@ -1956,6 +1956,10 @@ public class bfr implements ado, bnj {
          this.a = var2;
          this.b = var3;
          this.d = var4;
+      }
+
+      a(bht var2, cq var3, int var4, Object var5) {
+         this(var2, var3, var4);
       }
    }
 }
