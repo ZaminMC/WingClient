@@ -1,8 +1,7 @@
 package mc;
 
-import bgr;
 
-import bgr.b;
+import mc.bgr.b;
 import net.badlion.a.G;
 import net.badlion.a.abh;
 import net.badlion.a.agf;

@@ -1,7 +1,6 @@
 package mc;
 
-import adp;
-import adp.a;
+import mc.adp.a;
 import com.google.common.base.Objects;
 import com.mojang.authlib.GameProfile;
 import net.badlion.a.R;

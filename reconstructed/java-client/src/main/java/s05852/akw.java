@@ -1,7 +1,6 @@
 package mc;
 
-import ahq;
-import ahq.a;
+import mc.ahq.a;
 import com.google.common.collect.Maps;
 import java.util.Map;
 import net.badlion.a.aQq;

@@ -1,8 +1,7 @@
 package mc;
 
-import bgr;
 
-import bgr.b;
+import mc.bgr.b;
 import java.util.List;
 import net.badlion.a.G;
 import net.badlion.a.aEq;

@@ -1,7 +1,6 @@
 package mc;
 
-import cj;
-import cj.a;
+import mc.cj.a;
 import java.util.List;
 import java.util.Random;
 import java.util.UUID;

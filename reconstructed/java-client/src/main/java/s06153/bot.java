@@ -1,7 +1,6 @@
 package mc;
 
-import bow;
-import bow.a;
+import mc.bow.a;
 import com.google.common.base.Joiner;
 import com.google.common.collect.Lists;
 import com.google.common.collect.Maps;

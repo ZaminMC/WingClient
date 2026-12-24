@@ -1,7 +1,6 @@
 package mc;
 
-import auh;
-import auh.a;
+import mc.auh.a;
 import com.google.common.collect.Lists;
 import com.google.common.collect.UnmodifiableIterator;
 import java.util.ArrayList;

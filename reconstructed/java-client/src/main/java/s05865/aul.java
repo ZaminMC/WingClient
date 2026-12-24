@@ -1,7 +1,6 @@
 package mc;
 
-import auq;
-import auq.a;
+import mc.auq.a;
 import com.google.common.collect.Sets;
 import java.util.Collection;
 import java.util.Objects;

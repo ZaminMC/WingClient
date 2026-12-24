@@ -1,8 +1,7 @@
 package mc;
 
-import afh;
 
-import afh.a;
+import mc.afh.a;
 import com.google.common.collect.ImmutableList;
 import java.util.List;
 import java.util.Random;

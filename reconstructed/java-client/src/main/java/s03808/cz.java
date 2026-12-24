@@ -1,9 +1,9 @@
 package net.badlion.a;
 import mc.*;
-import ads;
-import amy;
-import cj;
 import mc.adm;
+import mc.amy;
+import mc.ads;
+import mc.cj;
 
 
 import com.google.common.util.concurrent.ThreadFactoryBuilder;

@@ -1,7 +1,6 @@
 package mc;
 
-import bph;
-import bph.a;
+import mc.bph.a;
 import com.google.common.collect.Lists;
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;

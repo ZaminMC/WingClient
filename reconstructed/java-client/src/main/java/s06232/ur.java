@@ -1,6 +1,5 @@
 package mc;
 
-import zp;
 import java.util.Arrays;
 import java.util.List;
 import net.badlion.a.UN;
@@ -9,7 +8,7 @@ import net.badlion.a.afB;
 import net.badlion.a.ais;
 import net.badlion.a.db;
 import net.badlion.client.Wrapper;
-import zp.a;
+import mc.zp.a;
 
 public class ur extends pk {
    private static final List<us> d = Arrays.asList(

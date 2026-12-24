@@ -1,7 +1,6 @@
 package mc;
 
-import ip;
-import ip.c;
+import mc.ip.c;
 import net.badlion.a.afn;
 import net.badlion.a.ais;
 import net.badlion.a.db;

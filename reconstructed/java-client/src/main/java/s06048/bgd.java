@@ -1,7 +1,6 @@
 package mc;
 
-import bow;
-import bow.a;
+import mc.bow.a;
 import net.badlion.a.R;
 import net.badlion.a.abq;
 
