@@ -514,83 +514,28 @@ public class adQ implements Comparable<adQ> {
   reason: actual and formal argument lists differ in length
   where T is a type-variable:
     T extends pk declared in class biv
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06098/bjl.java:552: error: a(T#1) in bjl cannot override a(T#2) in biv
-   protected boolean a(T var1) {
-                     ^
-  return type boolean is not compatible with jy
-  where T#1,T#2 are type-variables:
-    T#1 extends pr declared in class bjl
-    T#2 extends pk declared in class biv
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06098/bjl.java:39: error: incompatible types: U cannot be converted to blb<T>
-      return this.h.add(var1);
-                        ^
-  where U,V,T are type-variables:
-    U extends blb<V> declared in method <V,U>a(U)
-    V extends pr declared in method <V,U>a(U)
-    T extends pr declared in class bjl
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06098/bjl.java:392: error: cannot find symbol
          String var7 = a.a(var1.e_());
                         ^
   symbol:   method a(String)
   location: variable a of type Logger
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06110/bln.java:202: error: name clash: class bln has two methods with the same erasure, yet neither overrides the other
-    protected jy a(bet bet2) {
-                 ^
-  first method:  a(bet) in bjl
-  second method: a(pr) in bln
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06098/bjl.java:445: error: incompatible types: jy cannot be converted to boolean
+            if (this.a((T)var1)) {
+                      ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06110/bln.java:195: error: abstract method a(T) in biv cannot be accessed directly
+        return super.a(bet2);
+                    ^
+  where T is a type-variable:
+    T extends pk declared in class biv
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06110/bln.java:195: error: incompatible types: jy cannot be converted to boolean
+        return super.a(bet2);
+                      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06110/bln.java:252: error: c(bet) in bln cannot override c(T) in bjl
     public void c(bet bet2) {
                 ^
   return type void is not compatible with boolean
   where T is a type-variable:
     T extends pr declared in class bjl
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06110/bln.java:276: error: no suitable method found for a(pr,double,double,double)
-            super.a((pr)bet2, d, d2, d3);
-                 ^
-    method biv.a(aug,double,double,double) is not applicable
-      (argument mismatch; pr cannot be converted to aug)
-    method bjl.<V,U>a(U) is not applicable
-      (cannot infer type-variable(s) V,U
-        (actual and formal argument lists differ in length))
-    method bjl.a(bet,double,double,double) is not applicable
-      (argument mismatch; pr cannot be converted to bet)
-    method bjl.a(bet,float,float,float) is not applicable
-      (argument mismatch; pr cannot be converted to bet)
-  where V,U are type-variables:
-    V extends pr declared in method <V,U>a(U)
-    U extends blb<V> declared in method <V,U>a(U)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06110/bln.java:286: error: no suitable method found for a(pr,float,float,float)
-            super.a((pr)bet2, f, f2, f3);
-                 ^
-    method biv.a(aug,double,double,double) is not applicable
-      (argument mismatch; pr cannot be converted to aug)
-    method bjl.<V,U>a(U) is not applicable
-      (cannot infer type-variable(s) V,U
-        (actual and formal argument lists differ in length))
-    method bjl.a(bet,double,double,double) is not applicable
-      (argument mismatch; pr cannot be converted to bet)
-    method bjl.a(bet,float,float,float) is not applicable
-      (argument mismatch; pr cannot be converted to bet)
-  where V,U are type-variables:
-    V extends pr declared in method <V,U>a(U)
-    U extends blb<V> declared in method <V,U>a(U)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06110/bln.java:295: error: no suitable method found for a(pk,bia,double,double,double)
-        return super.a((pk)bet2, bia2, d, d2, d3);
-                    ^
-    method biv.a(bet,bia,double,double,double) is not applicable
-      (argument mismatch; pk cannot be converted to bet)
-    method bjl.<V,U>a(U) is not applicable
-      (cannot infer type-variable(s) V,U
-        (actual and formal argument lists differ in length))
-  where V,U are type-variables:
-    V extends pr declared in method <V,U>a(U)
-    U extends blb<V> declared in method <V,U>a(U)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06110/bln.java:298: error: name clash: a(pr) in bln and a(bet) in bjl have the same erasure, yet neither overrides the other
-    public /* synthetic */ boolean a(pr pr2) {
-                                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06110/bln.java:310: error: name clash: a(pk,bia,double,double,double) in bln and a(bet,bia,double,double,double) in biv have the same erasure, yet neither overrides the other
-    public /* synthetic */ boolean a(pk pk2, bia bia2, double d, double d2, double d3) {
-                                   ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06081/biu.java:107: error: no suitable method found for a(Class<CAP#1>)
          var2 = this.a(var1.getSuperclass());
                     ^
@@ -748,6 +693,6 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-128 errors
+123 errors
 5 warnings
-printing javac parameters to: /home/z/work/extract/WingClient/javac.20261224_044513.args
+printing javac parameters to: /home/z/work/extract/WingClient/javac.20261224_045009.args

@@ -273,7 +273,7 @@ extends bjl<bet> {
         if (bet2.ai() && bet2.bJ()) {
             super.a(bet2, d + (double)bet2.by, d2 + (double)bet2.bZ, d3 + (double)bet2.bz);
         } else {
-            super.a((pr)bet2, d, d2, d3);
+            super.a(bet2, d, d2, d3);
         }
     }
 
@@ -283,7 +283,7 @@ extends bjl<bet> {
             bfl.b((float)this.b((pr)bet2), (float)0.0f, (float)0.0f, (float)1.0f);
             bfl.b((float)270.0f, (float)0.0f, (float)1.0f, (float)0.0f);
         } else {
-            super.a((pr)bet2, f, f2, f3);
+            super.a(bet2, f, f2, f3);
         }
     }
 
@@ -292,22 +292,11 @@ extends bjl<bet> {
         if (afR2.ayv() && afR2.wr().w(bet2.aK())) {
             return false;
         }
-        return super.a((pk)bet2, bia2, d, d2, d3);
-    }
-
-    public /* synthetic */ boolean a(pr pr2) {
-        return this.canRenderName((bet)pr2);
+        return super.a(bet2, bia2, d, d2, d3);
     }
 
     public /* synthetic */ bbo b() {
         return this.g();
     }
 
-    public /* synthetic */ boolean b(pk pk2) {
-        return this.canRenderName((bet)pk2);
-    }
-
-    public /* synthetic */ boolean a(pk pk2, bia bia2, double d, double d2, double d3) {
-        return this.shouldRender((bet)pk2, bia2, d, d2, d3);
-    }
 }

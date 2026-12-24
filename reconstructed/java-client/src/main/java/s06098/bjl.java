@@ -36,7 +36,7 @@ public abstract class bjl<T extends pr> extends biv<T> {
    }
 
    protected <V extends pr, U extends blb<V>> boolean a(U var1) {
-      return this.h.add(var1);
+      return this.h.add((blb<T>)var1);
    }
 
    protected <V extends pr, U extends blb<V>> boolean b(U var1) {
@@ -549,7 +549,7 @@ public abstract class bjl<T extends pr> extends biv<T> {
       }
    }
 
-   protected boolean a(T var1) {
+   protected boolean aV(T var1) {
       bew var2 = ave.A().h;
       if (var1 instanceof wn && var1 != var2) {
          auq var3 = var1.bO();
