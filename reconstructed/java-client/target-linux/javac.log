@@ -1,6 +1,3 @@
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06110/bln.java:298: error: method a(pr) is already defined in class bln
-    public /* synthetic */ boolean a(pr pr2) {
-                                   ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02322/aX.java:15: error: cannot find symbol
    public aX(mc.adm var1, double var2, double var4, double var6, double var8, double var10, double var12, aCN var14) {
                ^
@@ -46,12 +43,6 @@ import sun.misc.Unsafe;
                      ^
   symbol:   variable d
   location: variable a of type bhu
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05890/ave.java:792: error: incompatible types: Object cannot be converted to DisplayMode
-            for (DisplayMode var7 : var1) {
-                                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05890/ave.java:800: error: incompatible types: Object cannot be converted to DisplayMode
-               for (DisplayMode var11 : var1) {
-                                        ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05890/ave.java:1066: error: no suitable method found for a(FutureTask<CAP#1>,Logger)
             g.a(this.aM.poll(), K);
              ^
@@ -164,9 +155,6 @@ import sun.misc.Unsafe;
                          ^
   symbol:   variable o
   location: variable a of type Ordering<bdc>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05913/awh.java:581: error: a is not abstract and does not override abstract method compare(bdc,bdc) in Comparator
-   static class a implements Comparator<bdc> {
-          ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1249: error: cannot find symbol
          throw McNames.profCrash(varb3);
                                  ^
@@ -185,9 +173,9 @@ import sun.misc.Unsafe;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06230/pr.java:1296: error: method does not override or implement a method from a supertype
    @Override
    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06237/wn.java:523: error: incompatible types: Object cannot be converted to auk
-      for (auk var5 : var3) {
-                      ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06237/wn.java:514: error: incompatible types: Collection<auk> cannot be converted to List<auk>
+      List<auk> var3 = this.cp().a(auu.f);
+                                  ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06237/wn.java:532: error: cannot find symbol
          int var3 = var2.l().b();
                             ^
@@ -201,17 +189,14 @@ import sun.misc.Unsafe;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06237/wn.java:1671: error: adm.Q() is defined in an inaccessible class or interface
       return MinecraftServer.N().d[0].Q().b("sendCommandFeedback");
                                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06188/eu.java:43: error: a is not abstract and does not override abstract method deserialize(JsonElement,Type,JsonDeserializationContext) in JsonDeserializer
-   public static class a implements JsonDeserializer<eu>, JsonSerializer<eu> {
-                 ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06188/eu.java:150: error: incompatible types: eu cannot be converted to JsonElement
+                  var5.add(this.deserialize(var7, var7.getClass(), var3));
+                                            ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06125/bmj.java:31: error: cannot find symbol
       bml.b(var2.b());
                 ^
   symbol:   method b()
   location: variable var2 of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06054/bgm.java:67: error: a is not abstract and does not override abstract method deserialize(JsonElement,Type,JsonDeserializationContext) in JsonDeserializer
-   public static class a implements JsonDeserializer<bgm> {
-                 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06054/bgm.java:71: error: reference to bgm is ambiguous
          return new bgm(var5);
                 ^
@@ -302,9 +287,6 @@ public class blz extends bly {
                MinecraftServer.N().P().a(var2, var5.b());
                                     ^
   class file for l not found
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06170/cq.java:231: error: a is not abstract and does not override abstract method apply(cq) in Predicate
-   public static enum a implements Predicate<cq>, nw {
-                 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06170/cq.java:254: error: bad operand types for binary operator '=='
          return this.f == CqNamesC.cb();
                        ^
@@ -315,9 +297,6 @@ public class blz extends bly {
                        ^
   first type:  c
   second type: int
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06170/cq.java:307: error: c is not abstract and does not override abstract method apply(cq) in Predicate
-   public static enum c implements Predicate<cq>, Iterable<cq> {
-                 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05868/auo.java:69: error: incompatible types: no instance(s) of type variable(s) K,V exist so that HashMap<K,V> conforms to aum
             var3 = Maps.newHashMap();
                                   ^
@@ -524,9 +503,6 @@ public class ady implements Comparable<ady> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02501/adQ.java:7: error: adQ is not abstract and does not override abstract method compareTo(adQ) in Comparable
 public class adQ implements Comparable<adQ> {
        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02522/adl.java:44: error: incompatible types: Object cannot be converted to String
-         for (String var11 : var4) {
-                             ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04551/r.java:70: error: incompatible types: mc.adm cannot be converted to net.badlion.a.adm
          ave.A().j.a(new u(this.cL.o, var2, var4, var6, var8, var10, var12));
                                   ^
@@ -557,65 +533,17 @@ public class adQ implements Comparable<adQ> {
                         ^
   symbol:   method a(String)
   location: variable a of type Logger
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06110/bln.java:77: error: bln is not abstract and does not override abstract method a(bet) in biv
-public class bln
-       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06110/bln.java:202: error: name clash: a(pr) in bln and a(bet) in bjl have the same erasure, yet neither overrides the other
-    protected jy a(pr bet2) {
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06110/bln.java:202: error: name clash: class bln has two methods with the same erasure, yet neither overrides the other
+    protected jy a(bet bet2) {
                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06110/bln.java:203: error: no suitable method found for i(no arguments)
-        return bet2.i();
-                   ^
-    method pk.i(pk) is not applicable
-      (actual and formal argument lists differ in length)
-    method pk.i(double,double,double) is not applicable
-      (actual and formal argument lists differ in length)
-    method pk.i(int) is not applicable
-      (actual and formal argument lists differ in length)
-    method pr.i(float) is not applicable
-      (actual and formal argument lists differ in length)
-    method pr.i(boolean) is not applicable
-      (actual and formal argument lists differ in length)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06110/bln.java:228: error: no suitable method found for a(pk,double,double,double,String,float,double)
-        super.a((pk)bet2, d, d2, d3, string, f, d4);
-             ^
-    method biv.a(bet,double,double,double,String,float,double) is not applicable
-      (argument mismatch; pk cannot be converted to bet)
-    method bjl.<V,U>a(U) is not applicable
-      (cannot infer type-variable(s) V,U
-        (actual and formal argument lists differ in length))
-    method bjl.a(bet,float,float,float,float,float,float) is not applicable
-      (argument mismatch; pk cannot be converted to bet)
-  where V,U are type-variables:
-    V extends pr declared in method <V,U>a(U)
-    U extends blb<V> declared in method <V,U>a(U)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06110/bln.java:231: error: b(bet) in bln cannot override b(T) in bjl
-    public void b(bet bet2) {
-                ^
-  return type void is not compatible with float
-  where T is a type-variable:
-    T extends pr declared in class bjl
+  first method:  a(bet) in bjl
+  second method: a(pr) in bln
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06110/bln.java:252: error: c(bet) in bln cannot override c(T) in bjl
     public void c(bet bet2) {
                 ^
   return type void is not compatible with boolean
   where T is a type-variable:
     T extends pr declared in class bjl
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06110/bln.java:274: error: no suitable method found for a(pr,double,double,double)
-            super.a((pr)bet2, d + (double)bet2.by, d2 + (double)bet2.bZ, d3 + (double)bet2.bz);
-                 ^
-    method biv.a(aug,double,double,double) is not applicable
-      (argument mismatch; pr cannot be converted to aug)
-    method bjl.<V,U>a(U) is not applicable
-      (cannot infer type-variable(s) V,U
-        (actual and formal argument lists differ in length))
-    method bjl.a(bet,double,double,double) is not applicable
-      (argument mismatch; pr cannot be converted to bet)
-    method bjl.a(bet,float,float,float) is not applicable
-      (argument mismatch; pr cannot be converted to bet)
-  where V,U are type-variables:
-    V extends pr declared in method <V,U>a(U)
-    U extends blb<V> declared in method <V,U>a(U)
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06110/bln.java:276: error: no suitable method found for a(pr,double,double,double)
             super.a((pr)bet2, d, d2, d3);
                  ^
@@ -631,9 +559,6 @@ public class bln
   where V,U are type-variables:
     V extends pr declared in method <V,U>a(U)
     U extends blb<V> declared in method <V,U>a(U)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06110/bln.java:283: error: incompatible types: boolean cannot be converted to float
-            bfl.b((float)this.b((pr)bet2), (float)0.0f, (float)0.0f, (float)1.0f);
-                               ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06110/bln.java:286: error: no suitable method found for a(pr,float,float,float)
             super.a((pr)bet2, f, f2, f3);
                  ^
@@ -660,6 +585,9 @@ public class bln
   where V,U are type-variables:
     V extends pr declared in method <V,U>a(U)
     U extends blb<V> declared in method <V,U>a(U)
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06110/bln.java:298: error: name clash: a(pr) in bln and a(bet) in bjl have the same erasure, yet neither overrides the other
+    public /* synthetic */ boolean a(pr pr2) {
+                                   ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06110/bln.java:310: error: name clash: a(pk,bia,double,double,double) in bln and a(bet,bia,double,double,double) in biv have the same erasure, yet neither overrides the other
     public /* synthetic */ boolean a(pk pk2, bia bia2, double d, double d2, double d3) {
                                    ^
@@ -726,9 +654,6 @@ public class bme extends bly {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06153/bot.java:479: error: incompatible types: mc.dd<bov,boq> cannot be converted to net.badlion.a.dd
          ad.b(this, var8, this.n, var1);
                               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06153/bot.java:493: error: incompatible types: Object cannot be converted to bov
-      for (bov var4 : var2) {
-                      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05994/bda.java:351: error: incompatible types: mc.nb cannot be converted to net.badlion.a.nb
       return (bew)(db.getInstance().fC().ayv() ? new aQ(this.a, var1, this.b, var2) : new bew(this.a, var1, this.b, var2));
                                                                               ^
@@ -767,9 +692,6 @@ public class bme extends bly {
                              ^
   symbol:   class c
   location: class mc
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06016/bec.java:251: error: incompatible types: Object cannot be converted to beb
-                  for (beb var21 : var12) {
-                                   ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05933/axu.java:113: error: cannot find symbol
                var4.set(var5, a.h + (String)var4.get(var5));
                                ^
@@ -795,9 +717,6 @@ public class bme extends bly {
                        ^
   symbol:   variable m
   location: variable a of type Logger
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06140/bnm.java:176: error: incompatible types: Object cannot be converted to File
-      for (File var4 : var1) {
-                       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06140/bnm.java:283: error: cannot find symbol
          return this.d == null ? a.m + "Invalid pack.mcmeta (or missing 'pack' section)" : this.d.a().d();
                                   ^
@@ -829,6 +748,6 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-144 errors
+128 errors
 5 warnings
-printing javac parameters to: /home/z/work/extract/WingClient/javac.20261224_043819.args
+printing javac parameters to: /home/z/work/extract/WingClient/javac.20261224_044513.args

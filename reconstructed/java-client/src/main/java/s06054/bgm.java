@@ -65,7 +65,7 @@ public class bgm {
    }
 
    public static class a implements JsonDeserializer<bgm> {
-      public bgm a(JsonElement var1, Type var2, JsonDeserializationContext var3) {
+      public bgm deserialize(JsonElement var1, Type var2, JsonDeserializationContext var3) {
          JsonObject var4 = var1.getAsJsonObject();
          List var5 = this.a(var3, var4);
          return new bgm(var5);

@@ -782,7 +782,7 @@ public class ave implements od, os {
    }
 
    private void au() {
-      HashSet var1 = Sets.newHashSet();
+      HashSet<DisplayMode> var1 = Sets.<DisplayMode>newHashSet();
       Collections.addAll(var1, Display.getAvailableDisplayModes());
       DisplayMode var2 = Display.getDesktopDisplayMode();
       if (!var1.contains(var2) && GNames.isD()) {

@@ -487,7 +487,7 @@ public class bot {
 
    private Set<jy> g() {
       HashSet var1 = Sets.newHashSet();
-      ArrayList var2 = Lists.newArrayList(this.i.keySet());
+      List<bov> var2 = Lists.newArrayList(this.i.keySet());
       new bot$1(this);
 
       for (bov var4 : var2) {

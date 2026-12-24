@@ -582,7 +582,7 @@ public class awh extends avp {
       a() {
       }
 
-      public int a(bdc var1, bdc var2) {
+      public int compare(bdc var1, bdc var2) {
          aul var3 = var1.i();
          aul var4 = var2.i();
          return ComparisonChain.start()

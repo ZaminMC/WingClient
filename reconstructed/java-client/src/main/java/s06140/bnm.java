@@ -169,7 +169,7 @@ public class bnm {
    }
 
    private void i() {
-      ArrayList var1 = Lists.newArrayList(FileUtils.listFiles(this.f, TrueFileFilter.TRUE, (IOFileFilter)null));
+      List<File> var1 = Lists.newArrayList(FileUtils.listFiles(this.f, TrueFileFilter.TRUE, (IOFileFilter)null));
       Collections.sort(var1, LastModifiedFileComparator.LASTMODIFIED_REVERSE);
       int var2 = 0;
 

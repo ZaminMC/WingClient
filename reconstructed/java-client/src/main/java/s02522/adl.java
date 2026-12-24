@@ -35,7 +35,7 @@ public class adl extends adj {
    public void a(String var1, adF var2) {
       if (var1 != null && this.hoverMessages != null) {
          String[] var3 = var1.split("\n");
-         ArrayList var4 = new ArrayList(var3.length);
+         ArrayList<String> var4 = new ArrayList<String>(var3.length);
 
          for (String var8 : var3) {
             var4.add(var8.trim());

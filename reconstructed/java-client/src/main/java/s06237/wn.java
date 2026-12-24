@@ -511,7 +511,7 @@ public abstract class wn extends pr {
    @Override
    public void b(pk var1, int var2) {
       this.s(var2);
-      Collection var3 = this.cp().a(auu.f);
+      List<auk> var3 = this.cp().a(auu.f);
       if (var1 instanceof wn) {
          this.b(na.B);
          var3.addAll(this.cp().a(auu.e));

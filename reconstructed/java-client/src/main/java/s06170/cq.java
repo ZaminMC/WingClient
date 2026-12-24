@@ -263,7 +263,7 @@ public enum cq implements nw {
          return this.e;
       }
 
-      public boolean a(cq var1) {
+      public boolean apply(cq var1) {
          return var1 != null && var1.k() == this;
       }
 
@@ -324,7 +324,7 @@ public enum cq implements nw {
          return var2[var1.nextInt(var2.length)];
       }
 
-      public boolean a(cq var1) {
+      public boolean apply(cq var1) {
          return var1 != null && var1.k().d() == this;
       }
 

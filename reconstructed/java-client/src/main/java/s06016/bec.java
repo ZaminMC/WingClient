@@ -219,7 +219,7 @@ public class bec {
                bfd var11 = var10.c();
                var11.a(7, bms.d);
                bE.Q(var11);
-               ArrayList var12 = new ArrayList();
+               List<beb> var12 = new ArrayList();
 
                for (int var13 = 0; var13 < this.c[var8][var9].size(); var13++) {
                   beb var14 = this.c[var8][var9].get(var13);

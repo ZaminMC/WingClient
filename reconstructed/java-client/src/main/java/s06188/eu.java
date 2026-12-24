@@ -43,7 +43,7 @@ public interface eu extends Iterable<eu> {
    public static class a implements JsonDeserializer<eu>, JsonSerializer<eu> {
       private static final Gson a;
 
-      public eu a(JsonElement var1, Type var2, JsonDeserializationContext var3) {
+      public eu deserialize(JsonElement var1, Type var2, JsonDeserializationContext var3) {
          if (var1.isJsonPrimitive()) {
             return new fa(var1.getAsString());
          } else if (!var1.isJsonObject()) {
@@ -52,7 +52,7 @@ public interface eu extends Iterable<eu> {
                eu var12 = null;
 
                for (JsonElement var17 : var11) {
-                  eu var18 = this.a(var17, var17.getClass(), var3);
+                  eu var18 = this.deserialize(var17, var17.getClass(), var3);
                   if (var12 == null) {
                      var12 = var18;
                   } else {
@@ -76,7 +76,7 @@ public interface eu extends Iterable<eu> {
                   Object[] var8 = new Object[var7.size()];
 
                   for (int var9 = 0; var9 < var8.length; var9++) {
-                     var8[var9] = this.a(var7.get(var9), var2, var3);
+                     var8[var9] = this.deserialize(var7.get(var9), var2, var3);
                      if (var8[var9] instanceof fa) {
                         fa var10 = (fa)var8[var9];
                         if (var10.b().g() && var10.a().isEmpty()) {
@@ -114,7 +114,7 @@ public interface eu extends Iterable<eu> {
                }
 
                for (int var16 = 0; var16 < var14.size(); var16++) {
-                  ((eu)var5).a(this.a(var14.get(var16), var2, var3));
+                  ((eu)var5).a(this.deserialize(var14.get(var16), var2, var3));
                }
             }
 
@@ -134,7 +134,7 @@ public interface eu extends Iterable<eu> {
          }
       }
 
-      public JsonElement a(eu var1, Type var2, JsonSerializationContext var3) {
+      public JsonElement serialize(eu var1, Type var2, JsonSerializationContext var3) {
          if (var1 instanceof fa && var1.b().g() && var1.a().isEmpty()) {
             return new JsonPrimitive(((fa)var1).g());
          } else {
@@ -147,7 +147,7 @@ public interface eu extends Iterable<eu> {
                JsonArray var5 = new JsonArray();
 
                for (eu var7 : var1.a()) {
-                  var5.add(this.a(var7, var7.getClass(), var3));
+                  var5.add(this.deserialize(var7, var7.getClass(), var3));
                }
 
                var4.add("extra", var5);
@@ -163,7 +163,7 @@ public interface eu extends Iterable<eu> {
 
                   for (Object var10 : var11.j()) {
                      if (var10 instanceof eu) {
-                        var14.add(this.a((eu)var10, var10.getClass(), var3));
+                        var14.add(this.serialize((eu)var10, var10.getClass(), var3));
                      } else {
                         var14.add(new JsonPrimitive(String.valueOf(var10)));
                      }
