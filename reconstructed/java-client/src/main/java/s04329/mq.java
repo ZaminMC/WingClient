@@ -6,6 +6,11 @@ import org.joml.Vector2f;
 import org.joml.Vector2ic;
 
 class mq implements net.badlion.clientcommon.util.ac<Vector2ic> {
+   public void accept(java.lang.Object var1) {
+      this.a((Vector2ic)(var1));
+   }
+
+
 
    private final mp FF;
    private final awk FE;

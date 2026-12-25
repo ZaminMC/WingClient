@@ -5,6 +5,11 @@ import mc.*;
 import org.jetbrains.annotations.Nullable;
 
 class RU implements Ui<String> {
+   public void onChange(java.lang.Object var1) {
+      this.dx((String)(var1));
+   }
+
+
 
    private final RC aIN;
    private final PP aHI;

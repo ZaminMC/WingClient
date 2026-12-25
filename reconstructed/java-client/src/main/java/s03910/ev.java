@@ -8,6 +8,11 @@ import com.google.gson.stream.JsonToken;
 import com.google.gson.stream.JsonWriter;
 
 public class ev extends TypeAdapter<net.badlion.a.ey> {
+   public void write(com.google.gson.stream.JsonWriter var1, java.lang.Object var2) {
+      this.a(var1, (ey)(var2));
+   }
+
+
 
    public ey read(JsonReader var1) {
       return this.u(var1);

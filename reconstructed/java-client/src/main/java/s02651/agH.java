@@ -5,6 +5,11 @@ import mc.*;
 import org.joml.Vector3d;
 
 class agH extends ahK<Vector3d> {
+   public double E(java.lang.Object var1) {
+      return this.d((Vector3d)(var1));
+   }
+
+
 
    private final agF bee;
    agH(agF var1, ahL var2, boolean var3) {

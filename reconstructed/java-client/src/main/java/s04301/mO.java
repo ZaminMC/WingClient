@@ -3,6 +3,11 @@ import mc.*;
 
 
 class mO implements net.badlion.clientcommon.util.cx<Boolean> {
+   public void update(java.lang.Object var1) {
+      this.f((Boolean)(var1));
+   }
+
+
 
    private final mN FZ;
    mO(mN var1) {

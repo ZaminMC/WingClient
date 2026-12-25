@@ -3,6 +3,11 @@ import mc.*;
 
 
 class atL implements net.badlion.clientcommon.util.cx<net.badlion.a.aui> {
+   public void update(java.lang.Object var1) {
+      this.a((aui)(var1));
+   }
+
+
 
    private final atE cfo;
    atL(atE var1) {

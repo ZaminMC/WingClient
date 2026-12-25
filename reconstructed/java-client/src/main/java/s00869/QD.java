@@ -3,6 +3,11 @@ import mc.*;
 
 
 class QD implements Ui<Double> {
+   public void onChange(java.lang.Object var1) {
+      this.b((Double)(var1));
+   }
+
+
 
    private final Qw aHM;
    QD(Qw var1) {

@@ -5,6 +5,11 @@ import mc.*;
 import org.jetbrains.annotations.Nullable;
 
 final class Rg implements Ui<String> {
+   public void onChange(java.lang.Object var1) {
+      this.dx((String)(var1));
+   }
+
+
 
    public void dx(@Nullable String var1) {
       if (!"Current".equals(var1) && !"Unknown".equals(var1)) {

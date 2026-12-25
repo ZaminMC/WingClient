@@ -5,6 +5,11 @@ import mc.*;
 import java.util.Comparator;
 
 class arM implements Comparator<UI> {
+   public int compare(java.lang.Object var1, java.lang.Object var2) {
+      return this.a((UI)(var1), var2);
+   }
+
+
 
    private final arL bUn;
    arM(arL var1) {

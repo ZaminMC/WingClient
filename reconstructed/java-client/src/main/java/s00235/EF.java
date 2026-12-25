@@ -3,6 +3,11 @@ import mc.*;
 
 
 class EF implements net.badlion.clientcommon.util.cx<String> {
+   public void update(java.lang.Object var1) {
+      this.av((String)(var1));
+   }
+
+
    private final EE aeV;
    private final net.badlion.clientcommon.util.cx aeU;
    EF(EE var1, net.badlion.clientcommon.util.cx var2) {

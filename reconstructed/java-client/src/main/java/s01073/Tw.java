@@ -5,6 +5,11 @@ import mc.*;
 import org.jetbrains.annotations.Nullable;
 
 class Tw implements Ui<Ql> {
+   public void onChange(java.lang.Object var1) {
+      this.d((Ql)(var1));
+   }
+
+
 
    private final Tr aKk;
    private final Qd aKm;

@@ -5,6 +5,11 @@ import mc.*;
 import java.util.Map;
 
 class sc implements net.badlion.clientcommon.util.cx<String> {
+   public void update(java.lang.Object var1) {
+      this.av((String)(var1));
+   }
+
+
 
    private final rQ MH;
    sc(rQ var1) {

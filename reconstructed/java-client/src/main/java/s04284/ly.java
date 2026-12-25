@@ -5,6 +5,11 @@ import mc.*;
 import java.util.ArrayList;
 
 class ly implements net.badlion.clientcommon.util.cx<Boolean> {
+   public void update(java.lang.Object var1) {
+      this.f((Boolean)(var1));
+   }
+
+
 
    private final net.badlion.a.lx DO;
    ly(net.badlion.a.lx var1) {

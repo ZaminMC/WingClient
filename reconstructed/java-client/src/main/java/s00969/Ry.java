@@ -3,6 +3,11 @@ import mc.*;
 
 
 class Ry implements Ui<Integer> {
+   public void onChange(java.lang.Object var1) {
+      this.j((Integer)(var1));
+   }
+
+
 
    private final Rq aIn;
    private final azX aHF;

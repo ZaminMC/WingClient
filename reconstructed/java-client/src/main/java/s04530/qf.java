@@ -3,6 +3,11 @@ import mc.*;
 
 
 class qf implements net.badlion.clientcommon.util.cx<String> {
+   public void update(java.lang.Object var1) {
+      this.av((String)(var1));
+   }
+
+
 
    private final pY Lc;
    qf(pY var1) {

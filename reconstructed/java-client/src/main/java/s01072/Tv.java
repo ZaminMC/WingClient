@@ -6,6 +6,11 @@ import java.util.concurrent.atomic.AtomicReference;
 import org.jetbrains.annotations.Nullable;
 
 class Tv implements Ui<String> {
+   public void onChange(java.lang.Object var1) {
+      this.dx((String)(var1));
+   }
+
+
 
    private final Tr aKk;
    private final AtomicReference aKl;

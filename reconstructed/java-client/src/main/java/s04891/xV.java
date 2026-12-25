@@ -3,6 +3,11 @@ import mc.*;
 
 
 class xV implements net.badlion.clientcommon.util.cx<IR> {
+   public void update(java.lang.Object var1) {
+      this.d((IR)(var1));
+   }
+
+
 
    private final xU St;
    private final IS Sg;

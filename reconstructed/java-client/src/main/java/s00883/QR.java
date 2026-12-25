@@ -3,6 +3,11 @@ import mc.*;
 
 
 class QR implements Um<Integer> {
+   public java.lang.String format(java.lang.Object var1) {
+      return this.i((Integer)(var1));
+   }
+
+
 
    private final Qw aHM;
    private final Uh aHG;

@@ -3,6 +3,11 @@ import mc.*;
 
 
 class Br implements net.badlion.clientcommon.util.cx<aCN> {
+   public void update(java.lang.Object var1) {
+      this.f((aCN)(var1));
+   }
+
+
 
    private final Bk ZI;
    Br(Bk var1) {

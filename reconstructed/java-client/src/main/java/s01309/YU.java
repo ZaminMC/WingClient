@@ -3,6 +3,11 @@ import mc.*;
 
 
 class YU implements net.badlion.clientcommon.util.cx<Boolean> {
+   public void update(java.lang.Object var1) {
+      this.f((Boolean)(var1));
+   }
+
+
 
    private final YS aSi;
    private final Zl aSh;

@@ -5,6 +5,11 @@ import mc.*;
 import com.google.common.base.Predicate;
 
 final class nP implements Predicate<aoH> {
+   public boolean apply(java.lang.Object var1) {
+      return this.a((aoH)(var1));
+   }
+
+
 
    public boolean a(aoH var1) {
       return var1.aSe().contains(nK.ARMOR.getCategory());

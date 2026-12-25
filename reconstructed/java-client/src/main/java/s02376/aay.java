@@ -3,6 +3,11 @@ import mc.*;
 
 
 class aay implements net.badlion.clientcommon.util.cx<aHf> {
+   public void update(java.lang.Object var1) {
+      this.c((aHf)(var1));
+   }
+
+
 
    private final aas aTf;
    aay(aas var1) {

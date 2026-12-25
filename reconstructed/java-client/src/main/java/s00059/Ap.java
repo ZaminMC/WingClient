@@ -3,6 +3,11 @@ import mc.*;
 
 
 class Ap implements net.badlion.clientcommon.util.cx<VL> {
+   public void update(java.lang.Object var1) {
+      this.d((VL)(var1));
+   }
+
+
 
    private final Ak Yb;
    Ap(Ak var1) {

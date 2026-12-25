@@ -3,6 +3,11 @@ import mc.*;
 
 
 class sT implements net.badlion.clientcommon.util.cx<Float> {
+   public void update(java.lang.Object var1) {
+      this.a((Float)(var1));
+   }
+
+
 
    private final sA NK;
    sT(sA var1) {

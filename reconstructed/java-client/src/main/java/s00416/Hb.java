@@ -3,6 +3,11 @@ import mc.*;
 
 
 class Hb implements net.badlion.clientcommon.util.cx<Boolean> {
+   public void update(java.lang.Object var1) {
+      this.f((Boolean)(var1));
+   }
+
+
 
    private final GU aiJ;
    Hb(GU var1) {

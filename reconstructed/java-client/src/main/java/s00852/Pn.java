@@ -3,6 +3,11 @@ import mc.*;
 
 
 public class Pn extends Pk<Float[]> {
+   protected void d(int var1, java.lang.Object var2) {
+      this.a(var1, var2);
+   }
+
+
 
 
    private final Pm[] aFC;

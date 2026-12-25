@@ -5,6 +5,11 @@ import mc.*;
 import java.util.Comparator;
 
 class jD implements Comparator<aCU> {
+   public int compare(java.lang.Object var1, java.lang.Object var2) {
+      return this.a((aCU)(var1), var2);
+   }
+
+
 
    private final jn BR;
    jD(jn var1) {

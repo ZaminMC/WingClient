@@ -5,6 +5,11 @@ import mc.*;
 import java.util.Locale;
 
 class oM implements net.badlion.clientcommon.util.cx<String> {
+   public void update(java.lang.Object var1) {
+      this.av((String)(var1));
+   }
+
+
 
    private final oL Jq;
    oM(oL var1) {

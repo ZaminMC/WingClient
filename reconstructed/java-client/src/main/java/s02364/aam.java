@@ -3,6 +3,11 @@ import mc.*;
 
 
 class aam implements net.badlion.clientcommon.util.cx<aHf> {
+   public void update(java.lang.Object var1) {
+      this.c((aHf)(var1));
+   }
+
+
 
    private final aak aSX;
    aam(aak var1) {

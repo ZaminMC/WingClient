@@ -4,6 +4,11 @@ import mc.avb;
 
 
 class aQd implements net.badlion.clientcommon.util.cx<Boolean> {
+   public void update(java.lang.Object var1) {
+      this.f((Boolean)(var1));
+   }
+
+
 
    private final aQc cWW;
    private final WD cWV;

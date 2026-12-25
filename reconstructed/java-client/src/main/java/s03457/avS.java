@@ -3,6 +3,11 @@ import mc.*;
 
 
 class avS implements net.badlion.clientcommon.util.cx<avQ.a> {
+   public void update(java.lang.Object var1) {
+      this.a((a)(var1));
+   }
+
+
 
 
 

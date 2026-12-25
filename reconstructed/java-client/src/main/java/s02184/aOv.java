@@ -6,6 +6,11 @@ import mc.pf;
 import com.google.common.base.Function;
 
 final class aOv implements Function<pf, Xy> {
+   public java.lang.Object apply(java.lang.Object var1) {
+      return this.e((pf)(var1));
+   }
+
+
 
    public Xy e(pf var1) {
       return new aQA(var1);

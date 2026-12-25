@@ -5,6 +5,11 @@ import mc.*;
 import org.jetbrains.annotations.Nullable;
 
 class RW implements Um<Boolean> {
+   public java.lang.String format(java.lang.Object var1) {
+      return this.p((Boolean)(var1));
+   }
+
+
 
    private final RC aIN;
    private final String aIO;

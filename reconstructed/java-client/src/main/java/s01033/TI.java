@@ -5,6 +5,11 @@ import mc.*;
 import org.jetbrains.annotations.Nullable;
 
 final class TI implements Um<Float> {
+   public java.lang.String format(java.lang.Object var1) {
+      return this.b((Float)(var1));
+   }
+
+
 
    public String b(@Nullable Float var1) {
       return PP.aGA.c(PP.aGA.translate("of.options.shaders.SHADOW_RES_MUL"), var1 + "x");

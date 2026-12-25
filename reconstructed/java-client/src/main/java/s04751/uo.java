@@ -3,6 +3,11 @@ import mc.*;
 
 
 class uo implements net.badlion.clientcommon.util.cx<String> {
+   public void update(java.lang.Object var1) {
+      this.av((String)(var1));
+   }
+
+
 
    private final un Pl;
    uo(un var1) {

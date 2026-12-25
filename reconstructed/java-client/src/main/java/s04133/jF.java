@@ -3,6 +3,11 @@ import mc.*;
 
 
 class jF extends Ch {
+   public void accept(java.lang.Object var1) {
+      this.d((aCU)(var1));
+   }
+
+
 
    private final jn BR;
    private final aCU BS;

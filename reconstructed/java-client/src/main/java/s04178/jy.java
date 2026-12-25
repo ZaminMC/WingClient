@@ -3,6 +3,11 @@ import mc.*;
 
 
 class jy implements net.badlion.clientcommon.util.cx<String> {
+   public void update(java.lang.Object var1) {
+      this.av((String)(var1));
+   }
+
+
    public int c;
    public int h;
    public int j;

@@ -5,6 +5,11 @@ import mc.*;
 import com.google.common.base.Function;
 
 class auO implements Function<Boolean, Boolean> {
+   public java.lang.Object apply(java.lang.Object var1) {
+      return this.d((Boolean)(var1));
+   }
+
+
 
    private final auK cig;
    private final auV cif;

@@ -5,6 +5,11 @@ import mc.*;
 import com.google.gson.JsonObject;
 
 final class BO extends Ch {
+   public void accept(java.lang.Object var1) {
+      this.d((aCU)(var1));
+   }
+
+
 
    private final aCU BS;
    BO(aCU var1) {

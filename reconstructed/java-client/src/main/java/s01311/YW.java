@@ -5,6 +5,11 @@ import mc.*;
 import org.apache.commons.lang3.mutable.MutableBoolean;
 
 class YW implements net.badlion.clientcommon.util.cx<MutableBoolean> {
+   public void update(java.lang.Object var1) {
+      this.g((MutableBoolean)(var1));
+   }
+
+
 
    private final YS aSi;
    private final Zo aSk;

@@ -5,6 +5,11 @@ import mc.*;
 import org.lwjgl.opengl.GL20;
 
 public class Pm extends Pk<Float> {
+   protected void d(int var1, java.lang.Object var2) {
+      this.a(var1, (Float)(var2));
+   }
+
+
 
 
    public Pm(String var1) {

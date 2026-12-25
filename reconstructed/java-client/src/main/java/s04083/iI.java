@@ -3,6 +3,11 @@ import mc.*;
 
 
 class iI implements adM<gL.a> {
+   public void accept(java.lang.Object var1) {
+      this.d((a)(var1));
+   }
+
+
 
 
 

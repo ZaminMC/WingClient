@@ -5,6 +5,11 @@ import mc.*;
 import java.nio.FloatBuffer;
 
 public class Ps extends Pk<FloatBuffer> {
+   protected void d(int var1, java.lang.Object var2) {
+      this.e(var1, (FloatBuffer)(var2));
+   }
+
+
 
 
    private final boolean aFG;

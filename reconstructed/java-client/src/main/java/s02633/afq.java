@@ -5,6 +5,11 @@ import mc.*;
 import java.util.Comparator;
 
 class afq implements Comparator<afm> {
+   public int compare(java.lang.Object var1, java.lang.Object var2) {
+      return this.a((afm)(var1), var2);
+   }
+
+
 
    private final afo bbt;
    afq(afo var1) {

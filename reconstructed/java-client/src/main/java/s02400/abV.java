@@ -3,6 +3,11 @@ import mc.*;
 
 
 class abV implements net.badlion.clientcommon.util.cx<abU.a> {
+   public void update(java.lang.Object var1) {
+      this.a((a)(var1));
+   }
+
+
 
 
 

@@ -5,6 +5,11 @@ import mc.*;
 import org.jetbrains.annotations.Nullable;
 
 class SV implements Um<Float> {
+   public java.lang.String format(java.lang.Object var1) {
+      return this.b((Float)(var1));
+   }
+
+
 
    private final ST aJC;
    private final Um aJD;

@@ -3,6 +3,11 @@ import mc.*;
 
 
 class agN extends ahK<agu> {
+   public double E(java.lang.Object var1) {
+      return this.b((agu)(var1));
+   }
+
+
 
    private final agK bei;
    agN(agK var1, ahL var2, boolean var3) {

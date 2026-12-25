@@ -7,6 +7,11 @@ import com.google.common.base.Function;
 import javax.annotation.Nullable;
 
 class aOD implements Function<zx, Vg> {
+   public java.lang.Object apply(java.lang.Object var1) {
+      return this.n((zx)(var1));
+   }
+
+
 
    private final aOC cUo;
    aOD(aOC var1) {

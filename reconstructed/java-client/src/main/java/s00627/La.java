@@ -5,6 +5,11 @@ import mc.*;
 import java.util.Comparator;
 
 class La implements Comparator<aGa> {
+   public int compare(java.lang.Object var1, java.lang.Object var2) {
+      return this.a((aGa)(var1), var2);
+   }
+
+
 
    private final KV aqT;
    La(KV var1) {

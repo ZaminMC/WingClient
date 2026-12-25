@@ -3,6 +3,11 @@ import mc.*;
 
 
 class Dt implements net.badlion.clientcommon.util.cx<Boolean> {
+   public void update(java.lang.Object var1) {
+      this.f((Boolean)(var1));
+   }
+
+
    private final Ds acH;
    Dt(Ds var1) {
       this.acH = var1;

@@ -3,6 +3,11 @@ import mc.*;
 
 
 class wr implements net.badlion.clientcommon.util.cx<Integer> {
+   public void update(java.lang.Object var1) {
+      this.b((Integer)(var1));
+   }
+
+
 
    private final wf QT;
    wr(wf var1) {

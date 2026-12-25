@@ -5,6 +5,11 @@ import mc.*;
 import java.util.Comparator;
 
 class YF implements Comparator<YB> {
+   public int compare(java.lang.Object var1, java.lang.Object var2) {
+      return this.a((YB)(var1), var2);
+   }
+
+
 
    private final YE aRQ;
    YF(YE var1) {

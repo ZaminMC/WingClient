@@ -5,6 +5,11 @@ import mc.*;
 import org.jetbrains.annotations.Nullable;
 
 final class RH implements Ui<Integer> {
+   public void onChange(java.lang.Object var1) {
+      this.j((Integer)(var1));
+   }
+
+
 
    public void j(@Nullable Integer var1) {
       db.getInstance().fK().k("ofConnectedTextures", var1);

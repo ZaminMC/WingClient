@@ -7,6 +7,11 @@ import com.google.gson.JsonPrimitive;
 import java.util.Locale;
 
 public class ada extends acY<Locale> {
+   public com.google.gson.JsonElement serialize(java.lang.Object var1) {
+      return this.b((Locale)(var1));
+   }
+
+
 
    public Locale d(JsonElement var1) {
       return this.f(var1);

@@ -5,6 +5,11 @@ import mc.*;
 import java.io.File;
 
 class uY implements net.badlion.clientcommon.util.cx<String> {
+   public void update(java.lang.Object var1) {
+      this.av((String)(var1));
+   }
+
+
 
    private final uX Qb;
    uY(uX var1) {
