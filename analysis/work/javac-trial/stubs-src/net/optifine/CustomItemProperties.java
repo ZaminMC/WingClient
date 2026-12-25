@@ -15,6 +15,7 @@ public class CustomItemProperties {
    public String hand = null;
    public int blend = 1;
    public int layer = 0;
+   public int weight = 0;
    public int layerSpeed = 0;
    public int rotation = 0;
    public int speed = 0;

@@ -854,21 +854,6 @@ import sun.misc.Unsafe;
                          ^
   required: array or java.lang.Iterable
   found:    Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03352/atT.java:355: error: cannot find symbol
-         if (this.cgk != atT.c.values()[atT.c.values().length - 1]) {
-                              ^
-  symbol:   method values()
-  location: variable c of type String
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03352/atT.java:355: error: cannot find symbol
-         if (this.cgk != atT.c.values()[atT.c.values().length - 1]) {
-                                             ^
-  symbol:   method values()
-  location: variable c of type String
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03352/atT.java:356: error: cannot find symbol
-            this.cgk = atT.c.values()[this.cgk.ordinal() + 1];
-                            ^
-  symbol:   method values()
-  location: variable c of type String
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00225/Dw.java:37: error: cannot find symbol
                   (zu)((Ah)new Ah((String)this.YJ.apply((T)(var4))).bT("dropdown-segment-text")).b(this.nl()).aH(6),
                                                                                                              ^
@@ -5704,29 +5689,35 @@ class bt implements bh {
    @Override
    ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03749/bt.java:23: error: cannot find symbol
-         if ((var4 != aiw.a.d || var6.k() == cq.a.a) && (var4 != aiw.a.c || var6.k() == cq.a.b) && (var4 != aiw.a.e || var6.k() == cq.a.c)) {
+         if ((var4 != aiw.a.d || var6.k() == cqNames.A) && (var4 != aiw.a.c || var6.k() == cqNames.B) && (var4 != aiw.a.e || var6.k() == cqNames.C)) {
                            ^
   symbol:   variable d
   location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03749/bt.java:23: error: incomparable types: a and cq
-         if ((var4 != aiw.a.d || var6.k() == cq.a.a) && (var4 != aiw.a.c || var6.k() == cq.a.b) && (var4 != aiw.a.e || var6.k() == cq.a.c)) {
-                                          ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03749/bt.java:23: error: cannot find symbol
-         if ((var4 != aiw.a.d || var6.k() == cq.a.a) && (var4 != aiw.a.c || var6.k() == cq.a.b) && (var4 != aiw.a.e || var6.k() == cq.a.c)) {
-                                                                      ^
+         if ((var4 != aiw.a.d || var6.k() == cqNames.A) && (var4 != aiw.a.c || var6.k() == cqNames.B) && (var4 != aiw.a.e || var6.k() == cqNames.C)) {
+                                             ^
+  symbol:   variable cqNames
+  location: class bt
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03749/bt.java:23: error: cannot find symbol
+         if ((var4 != aiw.a.d || var6.k() == cqNames.A) && (var4 != aiw.a.c || var6.k() == cqNames.B) && (var4 != aiw.a.e || var6.k() == cqNames.C)) {
+                                                                         ^
   symbol:   variable c
   location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03749/bt.java:23: error: incomparable types: a and cq
-         if ((var4 != aiw.a.d || var6.k() == cq.a.a) && (var4 != aiw.a.c || var6.k() == cq.a.b) && (var4 != aiw.a.e || var6.k() == cq.a.c)) {
-                                                                                     ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03749/bt.java:23: error: cannot find symbol
-         if ((var4 != aiw.a.d || var6.k() == cq.a.a) && (var4 != aiw.a.c || var6.k() == cq.a.b) && (var4 != aiw.a.e || var6.k() == cq.a.c)) {
-                                                                                                                 ^
+         if ((var4 != aiw.a.d || var6.k() == cqNames.A) && (var4 != aiw.a.c || var6.k() == cqNames.B) && (var4 != aiw.a.e || var6.k() == cqNames.C)) {
+                                                                                           ^
+  symbol:   variable cqNames
+  location: class bt
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03749/bt.java:23: error: cannot find symbol
+         if ((var4 != aiw.a.d || var6.k() == cqNames.A) && (var4 != aiw.a.c || var6.k() == cqNames.B) && (var4 != aiw.a.e || var6.k() == cqNames.C)) {
+                                                                                                                       ^
   symbol:   variable e
   location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03749/bt.java:23: error: incomparable types: a and cq
-         if ((var4 != aiw.a.d || var6.k() == cq.a.a) && (var4 != aiw.a.c || var6.k() == cq.a.b) && (var4 != aiw.a.e || var6.k() == cq.a.c)) {
-                                                                                                                                ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03749/bt.java:23: error: cannot find symbol
+         if ((var4 != aiw.a.d || var6.k() == cqNames.A) && (var4 != aiw.a.c || var6.k() == cqNames.B) && (var4 != aiw.a.e || var6.k() == cqNames.C)) {
+                                                                                                                                         ^
+  symbol:   variable cqNames
+  location: class bt
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03750/bu.java:7: error: bu is not abstract and does not override abstract method d(alz) in bf
 class bu implements bf {
 ^
@@ -5884,67 +5875,76 @@ final class cY extends AbstractIterator<cj.a> {
     T#2 extends Enum<T#2>,nw declared in method <T#2>a(String,Class<T#2>,Predicate<T#2>)
     T#3 extends Enum<T#3>,nw declared in method <T#3>a(String,Class<T#3>,T#3...)
     T#4 extends Enum<T#4>,nw declared in method <T#4>a(String,Class<T#4>,Collection<T#4>)
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:224: error: package cqNames does not exist
+      gM[cqNames.A.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.e, aiw.a.d, aiw.a.c};
+                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:224: error: a has private access in amm
-      gM[cq.a.a.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.e, aiw.a.d, aiw.a.c};
-                                              ^
+      gM[cqNames.A.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.e, aiw.a.d, aiw.a.c};
+                                                 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:224: error: b has private access in amm
-      gM[cq.a.a.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.e, aiw.a.d, aiw.a.c};
-                                                       ^
+      gM[cqNames.A.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.e, aiw.a.d, aiw.a.c};
+                                                          ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:224: error: cannot find symbol
-      gM[cq.a.a.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.e, aiw.a.d, aiw.a.c};
-                                                                ^
+      gM[cqNames.A.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.e, aiw.a.d, aiw.a.c};
+                                                                   ^
   symbol:   variable e
   location: variable a of type amm<a>
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:224: error: cannot find symbol
-      gM[cq.a.a.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.e, aiw.a.d, aiw.a.c};
-                                                                         ^
+      gM[cqNames.A.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.e, aiw.a.d, aiw.a.c};
+                                                                            ^
   symbol:   variable d
   location: variable a of type amm<a>
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:224: error: cannot find symbol
-      gM[cq.a.a.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.e, aiw.a.d, aiw.a.c};
-                                                                                  ^
+      gM[cqNames.A.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.e, aiw.a.d, aiw.a.c};
+                                                                                     ^
   symbol:   variable c
   location: variable a of type amm<a>
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:225: error: package cqNames does not exist
+      gM[cqNames.B.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.c, aiw.a.e, aiw.a.d};
+                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:225: error: a has private access in amm
-      gM[cq.a.b.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.c, aiw.a.e, aiw.a.d};
-                                              ^
+      gM[cqNames.B.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.c, aiw.a.e, aiw.a.d};
+                                                 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:225: error: b has private access in amm
-      gM[cq.a.b.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.c, aiw.a.e, aiw.a.d};
-                                                       ^
+      gM[cqNames.B.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.c, aiw.a.e, aiw.a.d};
+                                                          ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:225: error: cannot find symbol
-      gM[cq.a.b.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.c, aiw.a.e, aiw.a.d};
-                                                                ^
+      gM[cqNames.B.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.c, aiw.a.e, aiw.a.d};
+                                                                   ^
   symbol:   variable c
   location: variable a of type amm<a>
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:225: error: cannot find symbol
-      gM[cq.a.b.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.c, aiw.a.e, aiw.a.d};
-                                                                         ^
+      gM[cqNames.B.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.c, aiw.a.e, aiw.a.d};
+                                                                            ^
   symbol:   variable e
   location: variable a of type amm<a>
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:225: error: cannot find symbol
-      gM[cq.a.b.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.c, aiw.a.e, aiw.a.d};
-                                                                                  ^
+      gM[cqNames.B.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.c, aiw.a.e, aiw.a.d};
+                                                                                     ^
   symbol:   variable d
   location: variable a of type amm<a>
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:226: error: package cqNames does not exist
+      gM[cqNames.C.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.d, aiw.a.c, aiw.a.e};
+                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:226: error: a has private access in amm
-      gM[cq.a.c.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.d, aiw.a.c, aiw.a.e};
-                                              ^
+      gM[cqNames.C.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.d, aiw.a.c, aiw.a.e};
+                                                 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:226: error: b has private access in amm
-      gM[cq.a.c.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.d, aiw.a.c, aiw.a.e};
-                                                       ^
+      gM[cqNames.C.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.d, aiw.a.c, aiw.a.e};
+                                                          ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:226: error: cannot find symbol
-      gM[cq.a.c.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.d, aiw.a.c, aiw.a.e};
-                                                                ^
+      gM[cqNames.C.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.d, aiw.a.c, aiw.a.e};
+                                                                   ^
   symbol:   variable d
   location: variable a of type amm<a>
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:226: error: cannot find symbol
-      gM[cq.a.c.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.d, aiw.a.c, aiw.a.e};
-                                                                         ^
+      gM[cqNames.C.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.d, aiw.a.c, aiw.a.e};
+                                                                            ^
   symbol:   variable c
   location: variable a of type amm<a>
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:226: error: cannot find symbol
-      gM[cq.a.c.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.d, aiw.a.c, aiw.a.e};
-                                                                                  ^
+      gM[cqNames.C.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.d, aiw.a.c, aiw.a.e};
+                                                                                     ^
   symbol:   variable e
   location: variable a of type amm<a>
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03788/cf.java:46: error: a(cj) in cf cannot implement a(cj) in amv
@@ -9434,94 +9434,6 @@ class adm$3 implements Callable<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05829/adm$4.java:4: error: adm$4 is not abstract and does not override abstract method call() in Callable
 class adm$4 implements Callable<String> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05846/aip.java:7: error: incompatible types: cq cannot be converted to a
-   public static final amm<cq.a> a = amm.a("axis", cq.a.class, new cq.a[]{cq.a.a, cq.a.c});
-                                                                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05846/aip.java:7: error: incompatible types: cq cannot be converted to a
-   public static final amm<cq.a> a = amm.a("axis", cq.a.class, new cq.a[]{cq.a.a, cq.a.c});
-                                                                                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05846/aip.java:11: error: no suitable method found for a(amm<a>,cq)
-      this.j(this.M.b().a(a, cq.a.a));
-                       ^
-    method alz.<T#1,V>a(amo<T#1>,V) is not applicable
-      (inference variable T#1 has incompatible bounds
-        equality constraints: a
-        lower bounds: V,cq)
-    method alz.<T#2>a(amo<T#2>) is not applicable
-      (cannot infer type-variable(s) T#2
-        (actual and formal argument lists differ in length))
-  where T#1,V,T#2 are type-variables:
-    T#1 extends Comparable<T#1> declared in method <T#1,V>a(amo<T#1>,V)
-    V extends T#1 declared in method <T#1,V>a(amo<T#1>,V)
-    T#2 extends Comparable<T#2> declared in method <T#2>a(amo<T#2>)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05846/aip.java:42: error: incomparable types: a and cq
-      if (var3 == cq.a.a) {
-               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05846/aip.java:46: error: incomparable types: a and cq
-      if (var3 == cq.a.c) {
-               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05846/aip.java:54: error: incomparable types: a and cq
-      return var0 == cq.a.a ? 1 : (var0 == cq.a.c ? 2 : 0);
-                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05846/aip.java:54: error: incomparable types: a and cq
-      return var0 == cq.a.a ? 1 : (var0 == cq.a.c ? 2 : 0);
-                                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05846/aip.java:62: error: incompatible types: cq cannot be converted to a
-      aip.a var3 = new aip.a(var1, var2, cq.a.a);
-                                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05846/aip.java:67: error: incompatible types: cq cannot be converted to a
-         aip.a var4 = new aip.a(var1, var2, cq.a.c);
-                                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05846/aip.java:79: error: incomparable types: a and cq
-      if (var5 == cq.a.a) {
-               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05846/aip.java:80: error: incompatible types: cq cannot be converted to a
-         aip.a var6 = new aip.a(var1, var2, cq.a.a);
-                                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05846/aip.java:84: error: incomparable types: a and cq
-      } else if (var5 == cq.a.c) {
-                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05846/aip.java:85: error: incompatible types: cq cannot be converted to a
-         aip.a var7 = new aip.a(var1, var2, cq.a.c);
-                                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05846/aip.java:101: error: incomparable types: a and cq
-         if (var4 == cq.a.c && var3 != cq.f && var3 != cq.e) {
-                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05846/aip.java:105: error: incomparable types: a and cq
-         if (var4 == cq.a.a && var3 != cq.d && var3 != cq.c) {
-                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05846/aip.java:114: error: incomparable types: a and cq
-      boolean var10 = var6 || var7 || var4 == cq.a.a;
-                                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05846/aip.java:115: error: incomparable types: a and cq
-      boolean var11 = var8 || var9 || var4 == cq.a.c;
-                                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05846/aip.java:165: error: no suitable method found for a(amm<a>,(var1 & 3)[...]q.a.a)
-      return this.Q().a(a, (var1 & 3) == 2 ? cq.a.c : cq.a.a);
-                     ^
-    method alz.<T#1,V>a(amo<T#1>,V) is not applicable
-      (inference variable T#1 has incompatible bounds
-        equality constraints: a
-        lower bounds: V,cq)
-    method alz.<T#2>a(amo<T#2>) is not applicable
-      (cannot infer type-variable(s) T#2
-        (actual and formal argument lists differ in length))
-  where T#1,V,T#2 are type-variables:
-    T#1 extends Comparable<T#1> declared in method <T#1,V>a(amo<T#1>,V)
-    V extends T#1 declared in method <T#1,V>a(amo<T#1>,V)
-    T#2 extends Comparable<T#2> declared in method <T#2>a(amo<T#2>)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05846/aip.java:177: error: incompatible types: cq cannot be converted to a
-      cq.a var3 = cq.a.c;
-                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05846/aip.java:178: error: incompatible types: cq cannot be converted to a
-      aip.a var4 = new aip.a(var1, var2, cq.a.a);
-                                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05846/aip.java:181: error: incompatible types: cq cannot be converted to a
-         var3 = cq.a.a;
-                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05846/aip.java:182: error: incompatible types: cq cannot be converted to a
-         var4 = new aip.a(var1, var2, cq.a.c);
-                                          ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05846/aip.java:192: error: incompatible types: cq[] cannot be converted to Iterable<b>
                   for (cq.b var12:  (Iterable<cq.b>)(cq.b.values())) {
                                                     ^
@@ -9531,9 +9443,6 @@ class adm$4 implements Callable<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05846/aip.java:207: error: incompatible types: cq[] cannot be converted to Iterable<b>
                   for (cq.b var21:  (Iterable<cq.b>)(cq.b.values())) {
                                                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05846/aip.java:230: error: incomparable types: a and cq
-         if (var3 == cq.a.a) {
-                  ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05849/akw$1.java:4: error: akw$1 is not abstract and does not override abstract method call() in Callable
 class akw$1 implements Callable<String> {
 ^
@@ -12301,17 +12210,17 @@ class bpz$2 implements bqb<bpw> {
   symbol:   variable $SwitchMap$net$minecraft$util$EnumFacing$Axis
   location: class cq$1
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06169/cq$1.java:51: error: cannot find symbol
-         $SwitchMap$net$minecraft$util$EnumFacing$Axis[cq.a.a.ordinal()] = 1;
+         $SwitchMap$net$minecraft$util$EnumFacing$Axis[cqNames.A.ordinal()] = 1;
          ^
   symbol:   variable $SwitchMap$net$minecraft$util$EnumFacing$Axis
   location: class cq$1
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06169/cq$1.java:56: error: cannot find symbol
-         $SwitchMap$net$minecraft$util$EnumFacing$Axis[cq.a.b.ordinal()] = 2;
+         $SwitchMap$net$minecraft$util$EnumFacing$Axis[cqNames.B.ordinal()] = 2;
          ^
   symbol:   variable $SwitchMap$net$minecraft$util$EnumFacing$Axis
   location: class cq$1
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06169/cq$1.java:61: error: cannot find symbol
-         $SwitchMap$net$minecraft$util$EnumFacing$Axis[cq.a.c.ordinal()] = 3;
+         $SwitchMap$net$minecraft$util$EnumFacing$Axis[cqNames.C.ordinal()] = 3;
          ^
   symbol:   variable $SwitchMap$net$minecraft$util$EnumFacing$Axis
   location: class cq$1
@@ -12926,26 +12835,6 @@ public class aRv implements Ut {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:1773: error: incompatible types: Object[] cannot be converted to String[]
       return var0.toArray(new String[var0.size()]);
                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06274/CustomItems$1.java:14: error: cannot find symbol
-      } else if (var3.weight != var4.weight) {
-                     ^
-  symbol:   variable weight
-  location: variable var3 of type CustomItemProperties
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06274/CustomItems$1.java:14: error: cannot find symbol
-      } else if (var3.weight != var4.weight) {
-                                    ^
-  symbol:   variable weight
-  location: variable var4 of type CustomItemProperties
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06274/CustomItems$1.java:15: error: cannot find symbol
-         return var4.weight - var3.weight;
-                    ^
-  symbol:   variable weight
-  location: variable var4 of type CustomItemProperties
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06274/CustomItems$1.java:15: error: cannot find symbol
-         return var4.weight - var3.weight;
-                                  ^
-  symbol:   variable weight
-  location: variable var3 of type CustomItemProperties
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:95: error: method collectFiles in class ResUtils cannot be applied to given types;
       String[] var1 = ResUtils.collectFiles(var0, "mcpatcher/cit/", ".properties", (String[])null);
                               ^
@@ -13663,5 +13552,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-2921 errors
+2894 errors
 14 warnings

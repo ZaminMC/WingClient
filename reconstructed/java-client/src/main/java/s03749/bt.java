@@ -20,7 +20,7 @@ class bt implements bh {
       aiw.a var4 = (aiw.a)var2.b(aiw.a);
 
       for (cq var6 : var1) {
-         if ((var4 != aiw.a.d || var6.k() == cq.a.a) && (var4 != aiw.a.c || var6.k() == cq.a.b) && (var4 != aiw.a.e || var6.k() == cq.a.c)) {
+         if ((var4 != aiw.a.d || var6.k() == cqNames.A) && (var4 != aiw.a.c || var6.k() == cqNames.B) && (var4 != aiw.a.e || var6.k() == cqNames.C)) {
             var3.add(var6);
          }
       }

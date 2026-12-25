@@ -48,17 +48,17 @@ class cq$1 {
       $SwitchMap$net$minecraft$util$EnumFacing$Axis = new int[cq.values().length];
 
       try {
-         $SwitchMap$net$minecraft$util$EnumFacing$Axis[cq.a.a.ordinal()] = 1;
+         $SwitchMap$net$minecraft$util$EnumFacing$Axis[cqNames.A.ordinal()] = 1;
       } catch (NoSuchFieldError var3) {
       }
 
       try {
-         $SwitchMap$net$minecraft$util$EnumFacing$Axis[cq.a.b.ordinal()] = 2;
+         $SwitchMap$net$minecraft$util$EnumFacing$Axis[cqNames.B.ordinal()] = 2;
       } catch (NoSuchFieldError var2) {
       }
 
       try {
-         $SwitchMap$net$minecraft$util$EnumFacing$Axis[cq.a.c.ordinal()] = 3;
+         $SwitchMap$net$minecraft$util$EnumFacing$Axis[cqNames.C.ordinal()] = 3;
       } catch (NoSuchFieldError var1) {
       }
    }

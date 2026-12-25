@@ -352,8 +352,8 @@ public abstract class atT {
             this.cgk = (net.badlion.a.atT.c)atTNames.NONE;
          }
 
-         if (this.cgk != atT.c.values()[atT.c.values().length - 1]) {
-            this.cgk = atT.c.values()[this.cgk.ordinal() + 1];
+         if (this.cgk != atTNames.values()[atTNames.values().length - 1]) {
+            this.cgk = atTNames.values()[this.cgk.ordinal() + 1];
          }
 
          if (this.cgk != (net.badlion.a.atT.c)atTNames.NONE && this.cgk != (net.badlion.a.atT.c)atTNames.KILL && this.cgi.aLx().equals(db.minecraft.lT().getPlayerUUID())) {

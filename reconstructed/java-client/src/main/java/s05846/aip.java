@@ -4,11 +4,11 @@ import java.util.Random;
 import net.badlion.client.Wrapper;
 
 public class aip extends ahj {
-   public static final amm<cq.a> a = amm.a("axis", cq.a.class, new cq.a[]{cq.a.a, cq.a.c});
+   public static final amm<cq.a> a = amm.a("axis", cq.a.class, new cq.a[]{cqNames.A, cqNames.C});
 
    public aip() {
       super(arm.E, false);
-      this.j(this.M.b().a(a, cq.a.a));
+      this.j(this.M.b().a(a, cqNames.A));
       this.a(true);
    }
 
@@ -39,11 +39,11 @@ public class aip extends ahj {
       cq.a var3 = (cq.a)var1.p(var2).b(a);
       float var4 = 0.125F;
       float var5 = 0.125F;
-      if (var3 == cq.a.a) {
+      if (var3 == cqNames.A) {
          var4 = 0.5F;
       }
 
-      if (var3 == cq.a.c) {
+      if (var3 == cqNames.C) {
          var5 = 0.5F;
       }
 
@@ -51,7 +51,7 @@ public class aip extends ahj {
    }
 
    public static int a(cq.a var0) {
-      return var0 == cq.a.a ? 1 : (var0 == cq.a.c ? 2 : 0);
+      return var0 == cqNames.A ? 1 : (var0 == cqNames.C ? 2 : 0);
    }
 
    public boolean d() {
@@ -59,12 +59,12 @@ public class aip extends ahj {
    }
 
    public boolean e(adm var1, cj var2) {
-      aip.a var3 = new aip.a(var1, var2, cq.a.a);
+      aip.a var3 = new aip.a(var1, var2, cqNames.A);
       if (var3.d() && var3.e == 0) {
          var3.e();
          return true;
       } else {
-         aip.a var4 = new aip.a(var1, var2, cq.a.c);
+         aip.a var4 = new aip.a(var1, var2, cqNames.C);
          if (var4.d() && var4.e == 0) {
             var4.e();
             return true;
@@ -76,13 +76,13 @@ public class aip extends ahj {
 
    public void a(adm var1, cj var2, alz var3, afh var4) {
       cq.a var5 = (cq.a)var3.b(a);
-      if (var5 == cq.a.a) {
-         aip.a var6 = new aip.a(var1, var2, cq.a.a);
+      if (var5 == cqNames.A) {
+         aip.a var6 = new aip.a(var1, var2, cqNames.A);
          if (!var6.d() || var6.e < var6.h * var6.g) {
             var1.a(var2, afi.a.Q());
          }
-      } else if (var5 == cq.a.c) {
-         aip.a var7 = new aip.a(var1, var2, cq.a.c);
+      } else if (var5 == cqNames.C) {
+         aip.a var7 = new aip.a(var1, var2, cqNames.C);
          if (!var7.d() || var7.e < var7.h * var7.g) {
             var1.a(var2, afi.a.Q());
          }
@@ -98,11 +98,11 @@ public class aip extends ahj {
             return false;
          }
 
-         if (var4 == cq.a.c && var3 != cq.f && var3 != cq.e) {
+         if (var4 == cqNames.C && var3 != cq.f && var3 != cq.e) {
             return false;
          }
 
-         if (var4 == cq.a.a && var3 != cq.d && var3 != cq.c) {
+         if (var4 == cqNames.A && var3 != cq.d && var3 != cq.c) {
             return false;
          }
       }
@@ -111,8 +111,8 @@ public class aip extends ahj {
       boolean var7 = var1.p(var2.f()).c() == this && var1.p(var2.g(2)).c() != this;
       boolean var8 = var1.p(var2.c()).c() == this && var1.p(var2.d(2)).c() != this;
       boolean var9 = var1.p(var2.d()).c() == this && var1.p(var2.e(2)).c() != this;
-      boolean var10 = var6 || var7 || var4 == cq.a.a;
-      boolean var11 = var8 || var9 || var4 == cq.a.c;
+      boolean var10 = var6 || var7 || var4 == cqNames.A;
+      boolean var11 = var8 || var9 || var4 == cqNames.C;
       return var10 && var3 == cq.e ? true : (var10 && var3 == cq.f ? true : (var11 && var3 == cq.c ? true : var11 && var3 == cq.d));
    }
 
@@ -162,7 +162,7 @@ public class aip extends ahj {
    }
 
    public alz a(int var1) {
-      return this.Q().a(a, (var1 & 3) == 2 ? cq.a.c : cq.a.a);
+      return this.Q().a(a, (var1 & 3) == 2 ? cqNames.C : cqNames.A);
    }
 
    public int c(alz var1) {
@@ -174,12 +174,12 @@ public class aip extends ahj {
    }
 
    public amd.b f(adm var1, cj var2) {
-      cq.a var3 = cq.a.c;
-      aip.a var4 = new aip.a(var1, var2, cq.a.a);
+      cq.a var3 = cqNames.C;
+      aip.a var4 = new aip.a(var1, var2, cqNames.A);
       LoadingCache var5 = amd.a(var1, true);
       if (!var4.d()) {
-         var3 = cq.a.a;
-         var4 = new aip.a(var1, var2, cq.a.c);
+         var3 = cqNames.A;
+         var4 = new aip.a(var1, var2, cqNames.C);
       }
 
       if (!var4.d()) {
@@ -227,7 +227,7 @@ public class aip extends ahj {
       public a(adm var1, cj var2, cq.a var3) {
          this.a = var1;
          this.b = var3;
-         if (var3 == cq.a.a) {
+         if (var3 == cqNames.A) {
             this.d = cq.f;
             this.c = cq.e;
          } else {

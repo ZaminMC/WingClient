@@ -221,9 +221,9 @@ public class cc {
       gL[0] = new ahw.a[]{CqANames.ahwC(0), CqANames.ahwC(2), CqANames.ahwC(1), CqANames.ahwC(3)};
       gL[1] = new ahw.a[]{CqANames.ahwC(2), CqANames.ahwC(1), CqANames.ahwC(0), CqANames.ahwC(3)};
       gL[2] = new ahw.a[]{CqANames.ahwC(1), CqANames.ahwC(0), CqANames.ahwC(2), CqANames.ahwC(3)};
-      gM[cq.a.a.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.e, aiw.a.d, aiw.a.c};
-      gM[cq.a.b.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.c, aiw.a.e, aiw.a.d};
-      gM[cq.a.c.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.d, aiw.a.c, aiw.a.e};
+      gM[cqNames.A.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.e, aiw.a.d, aiw.a.c};
+      gM[cqNames.B.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.c, aiw.a.e, aiw.a.d};
+      gM[cqNames.C.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.d, aiw.a.c, aiw.a.e};
    }
 
    public static class a extends Exception {
