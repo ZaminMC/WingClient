@@ -105,6 +105,10 @@ public class XP {
          this.serverName = var3;
       }
 
+      a(boolean v0,  boolean v1,  java.lang.String v2,  net.badlion.a.XQ v3) {
+         this(v0, v1, v2);
+      }
+
       public boolean isEnabled() {
          return this.enabled;
       }
@@ -125,6 +129,10 @@ public class XP {
       private b(String var1, int var2) {
          this.aPO = var1;
          this.aPP = var2;
+      }
+
+      b(java.lang.String v0,  int v1,  net.badlion.a.XQ v2) {
+         this(v0, v1);
       }
 
       public String getIP() {

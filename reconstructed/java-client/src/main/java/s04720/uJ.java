@@ -4,17 +4,12 @@ import mc.*;
 
 import com.google.common.base.Function;
 
-class uJ implements Function<uT.a, String> {
-   public String apply(a var1) {
-      return this.c(var1);
-   }
-   public String apply(a var1) {
-      return this.c(var1);
-   }
-   public String apply(Object var1) {
+class uJ implements Function<uT.a, String> {   public String apply(Object var1) {
       return this.c((a)var1);
    }
-
+   public String apply(a var1) {
+      return this.c(var1);
+   }
    private final uB Pq;
    uJ(uB var1) {
       this.Pq = var1;

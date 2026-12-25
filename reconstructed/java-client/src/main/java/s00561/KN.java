@@ -1790,5 +1790,9 @@ public class KN {
          this.aqF = (var3 & 2L) != 0L;
          this.aqG = (var3 & 1L) != 0L;
       }
+
+      a(java.io.File v0,  com.mlomb.freetypejni.Face v1,  net.badlion.a.KO v2) {
+         this(v0, v1);
+      }
    }
 }

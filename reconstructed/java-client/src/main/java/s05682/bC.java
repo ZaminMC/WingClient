@@ -797,6 +797,10 @@ public class bC {
          this.cIl = var2;
       }
 
+      a(int v0,  boolean v1,  net.badlion.clientcommon.util.bD v2) {
+         this(v0, v1);
+      }
+
       public int getNumComponents() {
          return this.numComponents;
       }

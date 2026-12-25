@@ -91,6 +91,10 @@ public final class ahm implements ahg {
          this.bfr = var2;
       }
 
+      a(int v0,  int v1,  net.badlion.a.ahn v2) {
+         this(v0, v1);
+      }
+
       public <T> ahm.a a(ahL<T> var1, T var2) {
          this.bfs.put(ahm.a(var1), aim.F(var2));
          return this;

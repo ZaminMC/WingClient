@@ -335,6 +335,10 @@ public class MP {
          this.azn = var4.getUnderlineThickness() * var5;
       }
 
+      a( net.badlion.a.MN v0,  float v1,  net.badlion.a.MQ v2) {
+         this(v0, v1);
+      }
+
       public float getAscent() {
          return this.ascent;
       }

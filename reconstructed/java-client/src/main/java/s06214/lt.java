@@ -202,6 +202,10 @@ public class lt {
          this.c = var3;
       }
 
+      a( com.mojang.authlib.GameProfile v0,  java.util.Date v1,  lt$1 v2) {
+         this(v0, v1);
+      }
+
       public GameProfile a() {
          return this.b;
       }

@@ -2,17 +2,16 @@ package net.badlion.a;
 import mc.*;
 
 
-class aaD implements net.badlion.clientcommon.util.cx<aaz.b> {
+class aaD implements net.badlion.clientcommon.util.cx<aaz.b> {   public void update(Object var1) {
+      this.a((b)var1);
+   }
+
 
 
 
    public void update(b var1) {
       this.a(var1);
    }
-   public void update(Object var1) {
-      this.a((b)var1);
-   }
-
    private final aaz aTn;
    aaD(aaz var1) {
       this.aTn = var1;

@@ -412,6 +412,10 @@ public class Na {
          this.color = var4;
       }
 
+      a(java.lang.String v0,  float v1,  float v2,  int v3,  net.badlion.a.Nb v4) {
+         this(v0, v1, v2, v3);
+      }
+
       private void render() {
          db.iW.aes();
          db.iW.s(this.x, this.y, 0.0F);

@@ -321,6 +321,10 @@ public class dt {
          this.size = var1;
       }
 
+      c(int v0,  net.badlion.a.du v1) {
+         this(v0);
+      }
+
       public void add(long var1) {
          this.mO += var1;
          if (this.index >= this.size) {

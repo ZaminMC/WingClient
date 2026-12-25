@@ -387,6 +387,10 @@ public class dj extends bF {
          this.lastTick = System.currentTimeMillis();
       }
 
+      b(java.lang.String v0,  net.badlion.a.Vg v1,  boolean v2,  long v3,  long v4,  net.badlion.clientcommon.mods.render.dk v5) {
+         this(v0, v1, v2, v3, v4);
+      }
+
       public String getName() {
          return this.nameTranslateable && this.name != null ? LC.translate(this.name) : this.name;
       }

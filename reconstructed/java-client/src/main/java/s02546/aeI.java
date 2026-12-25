@@ -229,6 +229,10 @@ public class aeI implements aeG {
          this.timestamp = var4;
       }
 
+      a(int v0,  int v1,  int v2,  long v3,  net.badlion.a.aeJ v4) {
+         this(v0, v1, v2, v3);
+      }
+
       @Override
       public boolean equals(Object var1) {
          if (this == var1) {

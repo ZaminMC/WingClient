@@ -5,7 +5,6 @@ import mc.*;
 class adC implements adM<acx.a> {
 
 
-
    public void accept(a var1) {
       this.b(var1);
    }

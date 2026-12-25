@@ -204,6 +204,10 @@ public class rQ extends yM {
          this.ML = var2;
       }
 
+      a(java.lang.String v0,  net.badlion.a.ahH v1,  net.badlion.a.rR v2) {
+         this(v0, v1);
+      }
+
       private void setName(String var1) {
          this.name = var1;
          if (this.CG != null) {

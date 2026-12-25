@@ -33,6 +33,13 @@ class u implements Comparator<g.c> {
       return this.a((c)var1, (c)var2);
    }
 
+   public int compare(c var1, c var2) {
+      return this.a(var1, var2);
+   }
+   public int compare(Object var1, Object var2) {
+      return this.a((c)var1, (c)var2);
+   }
+
    private final g bZw;
    u(g var1) {
       this.bZw = var1;

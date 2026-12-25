@@ -2,17 +2,16 @@ package net.badlion.a;
 import mc.*;
 
 
-class aba implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.mods.render.crosshair.b> {
+class aba implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.mods.render.crosshair.b> {   public void update(Object var1) {
+      this.d((b)var1);
+   }
+
 
 
 
    public void update(b var1) {
       this.d(var1);
    }
-   public void update(Object var1) {
-      this.d((b)var1);
-   }
-
    private final aaW aUA;
    aba(aaW var1) {
       this.aUA = var1;

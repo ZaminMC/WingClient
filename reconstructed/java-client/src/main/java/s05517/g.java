@@ -477,6 +477,10 @@ public class g extends Ys {
          this.bZC = var2;
       }
 
+      d(java.lang.String v0,  java.lang.String[] v1,  net.badlion.clientcommon.mods.render.h v2) {
+         this(v0, v1);
+      }
+
       private boolean matches(String var1) {
          if (var1 != null && this.command.length() <= var1.length()) {
             String[] var2 = var1.split(" ");

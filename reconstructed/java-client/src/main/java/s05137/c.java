@@ -10,6 +10,13 @@ import java.nio.file.attribute.BasicFileAttributes;
 import java.util.List;
 
 class c implements FileVisitor<Path> {
+   public FileVisitResult preVisitDirectory(Path var1, BasicFileAttributes var2) {
+      return this.a(var1, var2);
+   }
+   public FileVisitResult preVisitDirectory(Object var1, BasicFileAttributes var2) {
+      return this.a((Path)var1, var2);
+   }
+
    public FileVisitResult visitFile(Path var1, BasicFileAttributes var2) {
       return this.b(var1, var2);
    }

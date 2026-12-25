@@ -5,7 +5,6 @@ import mc.*;
 class iI implements adM<gL.a> {
 
 
-
    public void accept(a var1) {
       this.d(var1);
    }

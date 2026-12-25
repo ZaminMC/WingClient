@@ -5,7 +5,6 @@ import mc.*;
 class avl implements net.badlion.clientcommon.util.cx<net.badlion.a.ava.a> {
 
 
-
    public void update(a var1) {
       this.a(var1);
    }

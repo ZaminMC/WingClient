@@ -4,17 +4,12 @@ import mc.*;
 
 import com.google.common.base.Function;
 
-class vi implements Function<uT.a, String> {
-   public String apply(a var1) {
-      return this.c(var1);
-   }
-   public String apply(a var1) {
-      return this.c(var1);
-   }
-   public String apply(Object var1) {
+class vi implements Function<uT.a, String> {   public String apply(Object var1) {
       return this.c((a)var1);
    }
-
+   public String apply(a var1) {
+      return this.c(var1);
+   }
    private final uT PZ;
    vi(uT var1) {
       this.PZ = var1;

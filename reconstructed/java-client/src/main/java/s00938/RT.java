@@ -7,7 +7,6 @@ import org.jetbrains.annotations.Nullable;
 class RT implements Ui<RC.a> {
 
 
-
    public void onChange(a var1) {
       this.a(var1);
    }

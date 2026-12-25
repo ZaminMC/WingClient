@@ -108,6 +108,10 @@ public class ayi extends awd {
          this.e = new avs(0, 0, 0, 50, 20, bnq.a("controls.reset", new Object[0]));
       }
 
+      b( avb v0,  ayi$1 v1) {
+         this(v0);
+      }
+
       public void a(int var1, int var2, int var3, int var4, int var5, int var6, int var7, boolean var8) {
          boolean var9 = ayi.this.u.f == this.b;
          ayi.this.v.k.a(this.c, var2 + 90 - ayi.this.x, var3 + var5 / 2 - ayi.this.v.k.a / 2, 16777215);

@@ -4,17 +4,12 @@ import mc.*;
 
 import com.google.common.base.Function;
 
-class aaE implements Function<aaz.b, String> {
-   public String apply(b var1) {
-      return this.b(var1);
-   }
-   public String apply(b var1) {
-      return this.b(var1);
-   }
-   public String apply(Object var1) {
+class aaE implements Function<aaz.b, String> {   public String apply(Object var1) {
       return this.b((b)var1);
    }
-
+   public String apply(b var1) {
+      return this.b(var1);
+   }
    private final aaz aTn;
    aaE(aaz var1) {
       this.aTn = var1;

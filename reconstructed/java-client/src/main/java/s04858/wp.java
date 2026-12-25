@@ -5,7 +5,6 @@ import mc.*;
 class wp implements net.badlion.clientcommon.util.cx<wf.a> {
 
 
-
    public void update(a var1) {
       this.a(var1);
    }

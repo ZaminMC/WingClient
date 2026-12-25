@@ -544,6 +544,10 @@ public class atg extends Ys {
          this.min = var1;
          this.max = var2;
       }
+
+      b(int v0,  int v1,  net.badlion.a.ath v2) {
+         this(v0, v1);
+      }
    }
 
    private static final class c {
@@ -561,6 +565,10 @@ public class atg extends Ys {
          this.bYK = new XH(this.x, this.y, this.z);
       }
 
+      c(int v0,  int v1,  int v2,  int v3,  net.badlion.a.ath v4) {
+         this(v0, v1, v2, v3);
+      }
+
       public XH bch() {
          return this.bYK;
       }
@@ -575,6 +583,10 @@ public class atg extends Ys {
          this.bYL = var1;
          this.bYM = var2;
          this.bYN = var3;
+      }
+
+      d(int v0,  int v1,  int v2,  net.badlion.a.ath v3) {
+         this(v0, v1, v2);
       }
    }
 

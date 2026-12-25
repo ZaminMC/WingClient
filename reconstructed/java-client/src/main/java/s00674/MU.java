@@ -690,6 +690,10 @@ public class MU {
          this.color = var5;
       }
 
+      a(java.lang.String v0,  float v1,  float v2,  float v3,  int v4,  net.badlion.a.MV v5) {
+         this(v0, v1, v2, v3, v4);
+      }
+
       private void render() {
          net.badlion.clientcommon.util.aF.glPushMatrix();
          net.badlion.clientcommon.util.aF.glTranslatef(this.x, this.y, 0.0F);

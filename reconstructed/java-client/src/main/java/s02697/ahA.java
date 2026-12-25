@@ -293,6 +293,10 @@ public abstract class ahA extends aht {
          this.bfK = var3;
       }
 
+      b(double v0,  net.badlion.a.ahA$a[] v1,  net.badlion.a.ahB v2) {
+         this(v0, v1);
+      }
+
       public double d(double var1, int var3) {
          return this.bfK[var3].E(var1 / 1000.0) + this.yOffset;
       }

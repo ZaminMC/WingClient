@@ -161,6 +161,10 @@ public class vP extends yM {
          this.Nd = true;
       }
 
+      a( java.io.File v0,  java.lang.String v1,  boolean v2,  net.badlion.a.vQ v3) {
+         this(v0, v1, v2);
+      }
+
       public String getDisplayName() {
          return this.displayName;
       }

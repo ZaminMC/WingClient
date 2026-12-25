@@ -7,7 +7,6 @@ import org.jetbrains.annotations.Nullable;
 final class Tt implements Ui<Tr.a> {
 
 
-
    public void onChange(a var1) {
       this.a(var1);
    }

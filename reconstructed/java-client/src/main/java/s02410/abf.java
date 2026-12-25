@@ -156,6 +156,10 @@ public class abf extends Ys {
          this.value = var2;
       }
 
+      a(java.lang.String v0,  java.lang.String v1,  net.badlion.a.abg v2) {
+         this(v0, v1);
+      }
+
       @Override
       public String apv() {
          return super.getName();

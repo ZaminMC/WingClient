@@ -56,6 +56,10 @@ public class cc {
          this.height = var4;
       }
 
+      a(int v0,  int v1,  int v2,  int v3,  net.badlion.clientcommon.util.cd v4) {
+         this(v0, v1, v2, v3);
+      }
+
       public cc.a W(int var1, int var2, int var3, int var4) {
          int var5 = this.x;
          int var6 = this.y;

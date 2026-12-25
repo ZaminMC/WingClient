@@ -59,6 +59,10 @@ public class Lp {
          this.alF = var1;
          this.arA = var2;
       }
+
+      a(net.badlion.a.Xv$a v0,  net.badlion.a.Lp$b v1,  net.badlion.a.Lq v2) {
+         this(v0, v1);
+      }
    }
 
    public interface b {

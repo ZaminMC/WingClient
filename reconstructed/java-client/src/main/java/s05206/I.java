@@ -9,7 +9,6 @@ import net.badlion.clientcommon.util.cx;
 class I implements cx<net.badlion.clientcommon.util.t.a> {
 
 
-
    public void update(a var1) {
       this.a(var1);
    }

@@ -91,6 +91,10 @@ public class aBA extends Thread {
       private a(List<UUID> var1) {
          this.uuids = var1;
       }
+
+      a(java.util.List v0,  net.badlion.a.aBB v1) {
+         this(v0);
+      }
    }
 
    @aBN

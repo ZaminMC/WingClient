@@ -2,17 +2,16 @@ package net.badlion.clientcommon.mods.render;
 import mc.*;
 
 
-class cA implements net.badlion.clientcommon.util.cx<cz.b> {
+class cA implements net.badlion.clientcommon.util.cx<cz.b> {   public void update(Object var1) {
+      this.a((b)var1);
+   }
+
 
 
 
    public void update(b var1) {
       this.a(var1);
    }
-   public void update(Object var1) {
-      this.a((b)var1);
-   }
-
    private final cz cee;
    cA(cz var1) {
       this.cee = var1;

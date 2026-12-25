@@ -5,7 +5,6 @@ import mc.*;
 class bl implements net.badlion.clientcommon.util.cx<bh.a> {
 
 
-
    public void update(a var1) {
       this.a(var1);
    }

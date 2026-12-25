@@ -33,6 +33,13 @@ class dv implements Comparator<dt.b> {
       return this.a((b)var1, (b)var2);
    }
 
+   public int compare(b var1, b var2) {
+      return this.a(var1, var2);
+   }
+   public int compare(Object var1, Object var2) {
+      return this.a((b)var1, (b)var2);
+   }
+
    private final dt.b mN;
    dv(dt.b var1) {
       this.mN = var1;

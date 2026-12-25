@@ -5,7 +5,6 @@ import mc.*;
 class atD implements net.badlion.clientcommon.util.cx<atn.a> {
 
 
-
    public void update(a var1) {
       this.a(var1);
    }

@@ -54,6 +54,10 @@ public class avq {
          }
       }
 
+      a( atg v0,  avq$1 v1) {
+         this(v0);
+      }
+
       private void a() {
          for (int var1 = 0; var1 < 16384; var1++) {
             int var2 = this.b.f[var1] & 255;

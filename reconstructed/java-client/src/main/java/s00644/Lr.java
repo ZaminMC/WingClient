@@ -56,5 +56,9 @@ public class Lr {
          this.arC = var1;
          this.arD = new ArrayList<>(1);
       }
+
+      a(java.util.concurrent.locks.ReentrantLock v0,  net.badlion.a.Ls v1) {
+         this(v0);
+      }
    }
 }

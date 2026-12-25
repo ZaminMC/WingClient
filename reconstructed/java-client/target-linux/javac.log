@@ -1,9 +1,13 @@
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01035/TK.java:11: error: method format(a) is already defined in class TK
-   public String format(a var1) {
-                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01037/TM.java:11: error: method format(a) is already defined in class TM
-   public String format(a var1) {
-                 ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00642/Lp.java:63: error: cannot find symbol
+      a(net.badlion.a.Xv$a v0,  net.badlion.a.Lp$b v1,  net.badlion.a.Lq v2) {
+                     ^
+  symbol:   class Xv$a
+  location: package net.badlion.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00642/Lp.java:63: error: cannot find symbol
+      a(net.badlion.a.Xv$a v0,  net.badlion.a.Lp$b v1,  net.badlion.a.Lq v2) {
+                                             ^
+  symbol:   class Lp$b
+  location: package net.badlion.a
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02000/aLW.java:13: error: method parse(String,a) is already defined in class aLW
    public a parse(String var1, a var2) {
             ^
@@ -22,6 +26,12 @@
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02000/aLW.java:30: error: method parse(String,net.badlion.a.aMb.a) is already defined in class aLW
    public a parse(String var1, aMb.a var2) {
             ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02000/aLW.java:34: error: method parse(String,a) is already defined in class aLW
+   public a parse(String var1, a var2) {
+            ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02000/aLW.java:37: error: method parse(String,net.badlion.a.aMb.a) is already defined in class aLW
+   public a parse(String var1, aMb.a var2) {
+            ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03465/ava.java:16: error: cannot find symbol
    static LinkedList a(ava var0) {
           ^
@@ -37,27 +47,29 @@
           ^
   symbol:   class LinkedList
   location: class ava
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02197/aPH.java:20: error: method a(Vg,int,int) is already defined in class aPH
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02197/aPH.java:23: error: method a(Vg,int,int) is already defined in class aPH
    public void a(Vg var1, int var2, int var3) {
                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02197/aPH.java:27: error: method a(Vg,int,int) is already defined in class aPH
    public void a(Vg var1, int var2, int var3) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02197/aPH.java:31: error: method a(Vg,int,int) is already defined in class aPH
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02197/aPH.java:31: error: method a(Vg,int,String) is already defined in class aPH
+   public void a(Vg var1, int var2, String var3) {
+               ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02197/aPH.java:34: error: method a(Vg,int,int) is already defined in class aPH
    public void a(Vg var1, int var2, int var3) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02197/aPH.java:46: error: method a(Vg,int,int) is already defined in class aPH
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02197/aPH.java:38: error: method a(Vg,int,int) is already defined in class aPH
+   public void a(Vg var1, int var2, int var3) {
+               ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02197/aPH.java:53: error: method a(Vg,int,int) is already defined in class aPH
    public void a(@NotNull Vg var1, int var2, int var3) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02330/aaE.java:11: error: method apply(b) is already defined in class aaE
-   public String apply(b var1) {
-                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02387/abI.java:11: error: method apply(b) is already defined in class abI
-   public String apply(b var1) {
-                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02389/abK.java:11: error: method apply(a) is already defined in class abK
-   public String apply(a var1) {
-                 ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02697/ahA.java:296: error: cannot find symbol
+      b(double v0,  net.badlion.a.ahA$a[] v1,  net.badlion.a.ahB v2) {
+                                 ^
+  symbol:   class ahA$a
+  location: package net.badlion.a
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03392/auG.java:14: error: cannot find symbol
    static LinkedList b(auG var0) {
           ^
@@ -94,9 +106,12 @@
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03857/dv.java:32: error: method compare(Object,Object) is already defined in class dv
    public int compare(Object var1, Object var2) {
               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04493/pv.java:11: error: method apply(b) is already defined in class pv
-   public String apply(b var1) {
-                 ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03857/dv.java:36: error: method compare(b,b) is already defined in class dv
+   public int compare(b var1, b var2) {
+              ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03857/dv.java:39: error: method compare(Object,Object) is already defined in class dv
+   public int compare(Object var1, Object var2) {
+              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04636/sf.java:15: error: method compare(a,a) is already defined in class sf
    public int compare(a var1, a var2) {
               ^
@@ -115,18 +130,12 @@
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04636/sf.java:32: error: method compare(Object,Object) is already defined in class sf
    public int compare(Object var1, Object var2) {
               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04691/th.java:11: error: method apply(a) is already defined in class th
-   public String apply(a var1) {
-                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04720/uJ.java:11: error: method apply(a) is already defined in class uJ
-   public String apply(a var1) {
-                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04798/vi.java:11: error: method apply(a) is already defined in class vi
-   public String apply(a var1) {
-                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04859/wq.java:11: error: method apply(a) is already defined in class wq
-   public String apply(a var1) {
-                 ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04636/sf.java:36: error: method compare(a,a) is already defined in class sf
+   public int compare(a var1, a var2) {
+              ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04636/sf.java:39: error: method compare(Object,Object) is already defined in class sf
+   public int compare(Object var1, Object var2) {
+              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05049/b.java:33: warning: FwDispatcher is internal proprietary API and may be removed in a future release
 import sun.awt.FwDispatcher;
               ^
@@ -136,23 +145,11 @@ import sun.awt.FwDispatcher;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05120/Launch.java:37: warning: Unsafe is internal proprietary API and may be removed in a future release
 import sun.misc.Unsafe;
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05470/cd.java:11: error: method apply(b) is already defined in class cd
-   public String apply(b var1) {
-                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05472/cf.java:11: error: method apply(a) is already defined in class cf
-   public String apply(a var1) {
-                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05474/ch.java:11: error: method apply(a) is already defined in class ch
-   public String apply(a var1) {
-                 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05537/f.java:8: error: cannot find symbol
    public void update(DotType var1) {
                       ^
   symbol:   class DotType
   location: class f
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05543/s.java:11: error: method apply(a) is already defined in class s
-   public String apply(a var1) {
-                 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05545/u.java:15: error: method compare(c,c) is already defined in class u
    public int compare(c var1, c var2) {
               ^
@@ -169,6 +166,12 @@ import sun.misc.Unsafe;
    public int compare(c var1, c var2) {
               ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05545/u.java:32: error: method compare(Object,Object) is already defined in class u
+   public int compare(Object var1, Object var2) {
+              ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05545/u.java:36: error: method compare(c,c) is already defined in class u
+   public int compare(c var1, c var2) {
+              ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05545/u.java:39: error: method compare(Object,Object) is already defined in class u
    public int compare(Object var1, Object var2) {
               ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05607/Internals.java:9: warning: Unsafe is internal proprietary API and may be removed in a future release
@@ -437,12 +440,6 @@ import sun.misc.Unsafe;
                                                           ^
   symbol:   variable c
   location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05902/avq.java:25: error: constructor a in class avq.a cannot be applied to given types;
-         var2 = new avq.a(var1, null);
-                ^
-  required: atg
-  found:    atg,<null>
-  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05909/avw.java:76: error: int cannot be dereferenced
       String var3 = f.a(var1);
                      ^
@@ -499,23 +496,16 @@ import sun.misc.Unsafe;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02608/afR.java:26: error: non-static variable this cannot be referenced from a static context
       return this.ayq();
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00642/Lp.java:40: error: constructor a in class net.badlion.a.Lp.a cannot be applied to given types;
-      this.arz.add(new Lp.a(var1, var2, null));
-                   ^
-  required: net.badlion.a.Xv.a,b
-  found:    net.badlion.a.Xv.a,b,<null>
-  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00561/KN.java:236: error: for-each not applicable to expression type
          for (File var27 : var1) {
                            ^
   required: array or java.lang.Iterable
   found:    Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00561/KN.java:246: error: constructor a in class a cannot be applied to given types;
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00561/KN.java:246: error: cannot find symbol
                var33.add(new KN.a(var27, var29, null));
-                         ^
-  required: File,Face
-  found:    File,Face,<null>
-  reason: actual and formal argument lists differ in length
+                    ^
+  symbol:   method add(a)
+  location: variable var33 of type Object
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00561/KN.java:262: error: incompatible types: Object cannot be converted to a
                for (KN.a var12 : var30) {
                                  ^
@@ -1004,12 +994,6 @@ import sun.misc.Unsafe;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01496/aBw.java:66: error: incompatible types: Object cannot be converted to UUID
                   for (UUID var8 : var2) {
                                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01448/aBA.java:52: error: constructor a in class a cannot be applied to given types;
-               String var3 = db.iR.toJson(new aBA.a(var2, null));
-                                          ^
-  required: List<UUID>
-  found:    ArrayList,<null>
-  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01498/aBy.java:35: error: constructor a in class a cannot be applied to given types;
                aBy.a var5 = new aBy.a(null);
                             ^
@@ -1052,51 +1036,15 @@ import sun.misc.Unsafe;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03220/aqu.java:37: error: incompatible types: Map<String,aqk> cannot be converted to Map<Object,aqk>
       Map<Object, aqk> var2 = this.bOw.get(var1);
                                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00669/MP.java:199: error: constructor a in class MP.a cannot be applied to given types;
-         var3 = new MP.a(this.j(false, false), var1, null);
-                ^
-  required: MN,float
-  found:    MN,float,<null>
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00669/MP.java:375: error: b is not abstract and does not override abstract method compareTo(b) in Comparable
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00669/MP.java:379: error: b is not abstract and does not override abstract method compareTo(b) in Comparable
    private static class b implements Comparable<MP.b> {
                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00733/Na.java:269: error: constructor a in class a cannot be applied to given types;
-                        this.azR.add(new Na.a(var114, var4 + var21 * var26, var5, var37, null));
-                                     ^
-  required: String,float,float,int
-  found:    String,float,float,int,<null>
-  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00733/Na.java:333: error: incompatible types: Object cannot be converted to MW
             for (MW var65 : var19) {
                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00674/MU.java:495: error: constructor a in class a cannot be applied to given types;
-                                 new MU.a(
-                                 ^
-  required: String,float,float,float,int
-  found:    String,float,float,float,int,<null>
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00674/MU.java:508: error: constructor a in class a cannot be applied to given types;
-                              new MU.a(
-                              ^
-  required: String,float,float,float,int
-  found:    String,float,float,float,int,<null>
-  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00674/MU.java:578: error: incompatible types: Object cannot be converted to MW
                for (MW var193 : var35) {
                                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05740/cc.java:11: error: constructor a in class a cannot be applied to given types;
-   public static final cc.a cJe = new cc.a(-5000, -5000, 0, 0, null);
-                                  ^
-  required: int,int,int,int
-  found:    int,int,int,int,<null>
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05740/cc.java:17: error: constructor a in class a cannot be applied to given types;
-         var4 = new cc.a(var0, var1, var2, var3, null);
-                ^
-  required: int,int,int,int
-  found:    int,int,int,int,<null>
-  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00823/PK.java:8: error: name clash: class PK has two methods with the same erasure, yet neither overrides the other
    public int compare(PJ var1, PJ var2) {
               ^
@@ -2109,18 +2057,6 @@ import sun.misc.Unsafe;
                        ^
   symbol:   method update(float)
   location: class cx
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01252/XP.java:49: error: constructor b in class b cannot be applied to given types;
-         return new XP.b(var5, var6, null);
-                ^
-  required: String,int
-  found:    String,int,<null>
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01252/XP.java:54: error: constructor a in class a cannot be applied to given types;
-      return new XP.a(false, false, null, null);
-             ^
-  required: boolean,boolean,String
-  found:    boolean,boolean,<null>,<null>
-  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00396/HH.java:9: error: name clash: class HH has two methods with the same erasure, yet neither overrides the other
    public void update(String var1) {
                ^
@@ -2129,30 +2065,6 @@ import sun.misc.Unsafe;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00396/HH.java:12: error: name clash: update(Object) in HH and update(String) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04779/vP.java:81: error: constructor a in class vP.a cannot be applied to given types;
-         vP.a var4 = new vP.a(this.MO.getParentFile(), "..", true, null);
-                     ^
-  required: File,String,boolean
-  found:    File,String,boolean,<null>
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04779/vP.java:96: error: constructor a in class vP.a cannot be applied to given types;
-               vP.a var10 = new vP.a(var8, var1, var8.isDirectory(), null);
-                            ^
-  required: File,String,boolean
-  found:    File,String,boolean,<null>
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04779/vP.java:110: error: constructor a in class vP.a cannot be applied to given types;
-            var3.add(new vP.a(var21, var11, var21.isDirectory(), null));
-                     ^
-  required: File,String,boolean
-  found:    File,String,boolean,<null>
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04779/vP.java:115: error: constructor a in class vP.a cannot be applied to given types;
-         vP.a var14 = new vP.a(null, "-- " + LC.b("No schematic") + " --", false, null);
-                      ^
-  required: File,String,boolean
-  found:    <null>,String,boolean,<null>
-  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04779/vP.java:125: error: incompatible types: Object cannot be converted to vP.a
          for (vP.a var20 : var3) {
                            ^
@@ -2185,13 +2097,13 @@ import sun.misc.Unsafe;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00412/HX.java:5: error: HX is not abstract and does not override abstract method update(f) in cx
 class HX implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.type.cosmetics.response.f> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00412/HX.java:10: error: incompatible types: net.badlion.a.f cannot be converted to net.badlion.clientcommon.type.cosmetics.response.f
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00412/HX.java:9: error: incompatible types: net.badlion.a.f cannot be converted to net.badlion.clientcommon.type.cosmetics.response.f
       this.b(var1);
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00412/HX.java:12: error: name clash: update(Object) in HX and update(f) in cx have the same erasure, yet neither overrides the other
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00412/HX.java:11: error: name clash: update(Object) in HX and update(f) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00412/HX.java:13: error: incompatible types: net.badlion.a.f cannot be converted to net.badlion.clientcommon.type.cosmetics.response.f
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00412/HX.java:12: error: incompatible types: net.badlion.a.f cannot be converted to net.badlion.clientcommon.type.cosmetics.response.f
       this.b((f)var1);
              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00414/HZ.java:13: error: akb has private access in HY
@@ -2398,10 +2310,10 @@ public final class J implements boq {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00513/JS.java:11: error: name clash: apply(Object) in JS and apply(Nd) in Function have the same erasure, yet neither overrides the other
    public Nd apply(Object var1) {
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00556/KI.java:7: error: KI is not abstract and does not override abstract method bs(float) in KB
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00556/KI.java:7: error: KI is not abstract and does not override abstract method c(Supplier<Float>) in KB
 public class KI extends Kx<KI> implements KB {
        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00556/KI.java:9: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00556/KI.java:14: error: cannot find symbol
       return this.o(var1);
                     ^
   symbol:   variable var1
@@ -2519,12 +2431,6 @@ public class KI extends Kx<KI> implements KB {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00640/Ln.java:11: error: name clash: apply(Object) in Ln and apply(Nd) in Function have the same erasure, yet neither overrides the other
    public Nd apply(Object var1) {
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00644/Lr.java:19: error: constructor a in class a cannot be applied to given types;
-            var1 = new Lr.a(new ReentrantLock(true), null);
-                   ^
-  required: ReentrantLock
-  found:    ReentrantLock,<null>
-  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00653/M.java:28: error: incompatible types: net.badlion.a.axu cannot be converted to mc.axu
       this.mc.a(new ayf(this.cU(), this.mc.h.x()));
                                ^
@@ -3490,13 +3396,13 @@ public class Px extends Pk<FloatBuffer> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00938/RT.java:7: error: RT is not abstract and does not override abstract method onChange(a) in Ui
 class RT implements Ui<RC.a> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00938/RT.java:12: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.RC.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00938/RT.java:11: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.RC.a
       this.a(var1);
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00938/RT.java:14: error: name clash: onChange(Object) in RT and onChange(a) in Ui have the same erasure, yet neither overrides the other
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00938/RT.java:13: error: name clash: onChange(Object) in RT and onChange(a) in Ui have the same erasure, yet neither overrides the other
    public void onChange(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00938/RT.java:15: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.RC.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00938/RT.java:14: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.RC.a
       this.a((a)var1);
              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01393/a.java:60: error: incompatible types: Class<d> cannot be converted to Class<? extends b>
@@ -3529,13 +3435,13 @@ class RT implements Ui<RC.a> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00943/RY.java:7: error: RY is not abstract and does not override abstract method onChange(a) in Ui
 final class RY implements Ui<RC.a> {
       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00943/RY.java:12: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.RC.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00943/RY.java:11: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.RC.a
       this.a(var1);
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00943/RY.java:14: error: name clash: onChange(Object) in RY and onChange(a) in Ui have the same erasure, yet neither overrides the other
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00943/RY.java:13: error: name clash: onChange(Object) in RY and onChange(a) in Ui have the same erasure, yet neither overrides the other
    public void onChange(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00943/RY.java:15: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.RC.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00943/RY.java:14: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.RC.a
       this.a((a)var1);
              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00944/RZ.java:8: error: name clash: class RZ has two methods with the same erasure, yet neither overrides the other
@@ -4174,45 +4080,39 @@ final class RY implements Ui<RC.a> {
    public String format(Object var1) {
                  ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01035/TK.java:7: error: TK is not abstract and does not override abstract method format(a) in Um
-final class TK implements Um<Tr.a> {
+final class TK implements Um<Tr.a> {   public String format(a var1) {
       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01035/TK.java:9: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.Tr.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01035/TK.java:8: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.Tr.a
       return this.b(var1);
                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01035/TK.java:12: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.Tr.a
-      return this.b(var1);
-                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01035/TK.java:14: error: name clash: format(Object) in TK and format(a) in Um have the same erasure, yet neither overrides the other
-   public String format(Object var1) {
-                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01035/TK.java:15: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.Tr.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01035/TK.java:9: error: name clash: format(Object) in TK and format(a) in Um have the same erasure, yet neither overrides the other
+   }   public String format(Object var1) {
+                     ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01035/TK.java:10: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.Tr.a
       return this.b((a)var1);
                     ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01036/TL.java:7: error: TL is not abstract and does not override abstract method onChange(a) in Ui
 final class TL implements Ui<Tr.a> {
       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01036/TL.java:12: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.Tr.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01036/TL.java:11: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.Tr.a
       this.a(var1);
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01036/TL.java:14: error: name clash: onChange(Object) in TL and onChange(a) in Ui have the same erasure, yet neither overrides the other
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01036/TL.java:13: error: name clash: onChange(Object) in TL and onChange(a) in Ui have the same erasure, yet neither overrides the other
    public void onChange(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01036/TL.java:15: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.Tr.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01036/TL.java:14: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.Tr.a
       this.a((a)var1);
              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01037/TM.java:7: error: TM is not abstract and does not override abstract method format(a) in Um
-final class TM implements Um<Tr.a> {
+final class TM implements Um<Tr.a> {   public String format(a var1) {
       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01037/TM.java:9: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.Tr.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01037/TM.java:8: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.Tr.a
       return this.b(var1);
                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01037/TM.java:12: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.Tr.a
-      return this.b(var1);
-                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01037/TM.java:14: error: name clash: format(Object) in TM and format(a) in Um have the same erasure, yet neither overrides the other
-   public String format(Object var1) {
-                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01037/TM.java:15: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.Tr.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01037/TM.java:9: error: name clash: format(Object) in TM and format(a) in Um have the same erasure, yet neither overrides the other
+   }   public String format(Object var1) {
+                     ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01037/TM.java:10: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.Tr.a
       return this.b((a)var1);
                     ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01048/TX.java:8: error: name clash: class TX has two methods with the same erasure, yet neither overrides the other
@@ -4333,13 +4233,13 @@ final class TM implements Um<Tr.a> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01070/Tt.java:7: error: Tt is not abstract and does not override abstract method onChange(a) in Ui
 final class Tt implements Ui<Tr.a> {
       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01070/Tt.java:12: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.Tr.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01070/Tt.java:11: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.Tr.a
       this.a(var1);
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01070/Tt.java:14: error: name clash: onChange(Object) in Tt and onChange(a) in Ui have the same erasure, yet neither overrides the other
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01070/Tt.java:13: error: name clash: onChange(Object) in Tt and onChange(a) in Ui have the same erasure, yet neither overrides the other
    public void onChange(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01070/Tt.java:15: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.Tr.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01070/Tt.java:14: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.Tr.a
       this.a((a)var1);
              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01072/Tv.java:9: error: name clash: class Tv has two methods with the same erasure, yet neither overrides the other
@@ -5176,6 +5076,12 @@ final class aLW implements aMo<aLV.a> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02000/aLW.java:31: error: incompatible types: net.badlion.a.aLV.a cannot be converted to net.badlion.a.a
       return this.i(var1, var2);
                    ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02000/aLW.java:35: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.aMb.a
+      return this.i(var1, var2);
+                          ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02000/aLW.java:38: error: incompatible types: net.badlion.a.aLV.a cannot be converted to net.badlion.a.a
+      return this.i(var1, var2);
+                   ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02026/aLw.java:7: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.aMb.a
       return this.e(var1, var2);
                           ^
@@ -5383,14 +5289,17 @@ public class aM extends SimpleChannelInboundHandler<ff> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02197/aPH.java:15: error: aPH is not abstract and does not override abstract method a(Vg,int,String) in Wd
 public class aPH implements Wd {
        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02197/aPH.java:24: error: a(Vg,int,String) in aPH cannot implement a(Vg,int,String) in Wd
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02197/aPH.java:16: error: a(Vg,int,String) in aPH cannot implement a(Vg,int,String) in Wd
    public void a(Vg var1, int var2, String var3) {
                ^
   return type void is not compatible with WJ
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02197/aPH.java:36: error: incompatible types: bdb cannot be converted to adm
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02197/aPH.java:17: error: incompatible types: String cannot be converted to int
+      this.a(var1, var2, (int)var3);
+                              ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02197/aPH.java:43: error: incompatible types: bdb cannot be converted to adm
    private static final wn cVL = new aPI(new bdb(null, new adp(0L, adp.a.b, false, false, adr.b), 0, null, null), new GameProfile(new UUID(0L, 0L), ""));
                                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02197/aPH.java:80: error: float cannot be dereferenced
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02197/aPH.java:87: error: float cannot be dereferenced
       var7.f().a(bgr.b.e);
                       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02229/aPn.java:53: error: incompatible types: Object cannot be converted to bdc
@@ -5855,41 +5764,38 @@ public class aQu extends Xl {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02327/aaB.java:7: error: aaB is not abstract and does not override abstract method update(a) in cx
 class aaB implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.util.t.a> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02327/aaB.java:12: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.clientcommon.util.t.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02327/aaB.java:11: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.clientcommon.util.t.a
       this.a(var1);
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02327/aaB.java:14: error: name clash: update(Object) in aaB and update(a) in cx have the same erasure, yet neither overrides the other
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02327/aaB.java:13: error: name clash: update(Object) in aaB and update(a) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02327/aaB.java:15: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.clientcommon.util.t.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02327/aaB.java:14: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.clientcommon.util.t.a
       this.a((a)var1);
              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02329/aaD.java:5: error: aaD is not abstract and does not override abstract method update(b) in cx
-class aaD implements net.badlion.clientcommon.util.cx<aaz.b> {
+class aaD implements net.badlion.clientcommon.util.cx<aaz.b> {   public void update(Object var1) {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02329/aaD.java:10: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.a.aaz.b
-      this.a(var1);
-             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02329/aaD.java:12: error: name clash: update(Object) in aaD and update(b) in cx have the same erasure, yet neither overrides the other
-   public void update(Object var1) {
-               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02329/aaD.java:13: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.a.aaz.b
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02329/aaD.java:5: error: name clash: update(Object) in aaD and update(b) in cx have the same erasure, yet neither overrides the other
+class aaD implements net.badlion.clientcommon.util.cx<aaz.b> {   public void update(Object var1) {
+                                                                             ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02329/aaD.java:6: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.a.aaz.b
       this.a((b)var1);
              ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02329/aaD.java:13: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.a.aaz.b
+      this.a(var1);
+             ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02330/aaE.java:7: error: aaE is not abstract and does not override abstract method apply(b) in Function
-class aaE implements Function<aaz.b, String> {
+class aaE implements Function<aaz.b, String> {   public String apply(Object var1) {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02330/aaE.java:9: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.a.aaz.b
-      return this.b(var1);
-                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02330/aaE.java:12: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.a.aaz.b
-      return this.b(var1);
-                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02330/aaE.java:14: error: name clash: apply(Object) in aaE and apply(b) in Function have the same erasure, yet neither overrides the other
-   public String apply(Object var1) {
-                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02330/aaE.java:15: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.a.aaz.b
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02330/aaE.java:7: error: name clash: apply(Object) in aaE and apply(b) in Function have the same erasure, yet neither overrides the other
+class aaE implements Function<aaz.b, String> {   public String apply(Object var1) {
+                                                               ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02330/aaE.java:8: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.a.aaz.b
       return this.b((b)var1);
+                    ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02330/aaE.java:11: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.a.aaz.b
+      return this.b(var1);
                     ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02332/aaG.java:6: error: name clash: class aaG has two methods with the same erasure, yet neither overrides the other
    public void update(aHf var1) {
@@ -5982,48 +5888,48 @@ class aaE implements Function<aaz.b, String> {
     method aaW.c(c) is not applicable
       (argument mismatch; net.badlion.a.aaW.b cannot be converted to c)
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02349/aaX.java:5: error: aaX is not abstract and does not override abstract method update(b) in cx
-class aaX implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.mods.render.crosshair.b> {
+class aaX implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.mods.render.crosshair.b> {   public void update(Object var1) {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02349/aaX.java:10: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.clientcommon.mods.render.crosshair.b
-      this.d(var1);
-             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02349/aaX.java:12: error: name clash: update(Object) in aaX and update(b) in cx have the same erasure, yet neither overrides the other
-   public void update(Object var1) {
-               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02349/aaX.java:13: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.clientcommon.mods.render.crosshair.b
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02349/aaX.java:5: error: name clash: update(Object) in aaX and update(b) in cx have the same erasure, yet neither overrides the other
+class aaX implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.mods.render.crosshair.b> {   public void update(Object var1) {
+                                                                                                                        ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02349/aaX.java:6: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.clientcommon.mods.render.crosshair.b
       this.d((b)var1);
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02349/aaX.java:22: error: incompatible types: net.badlion.clientcommon.mods.render.crosshair.b cannot be converted to net.badlion.a.aaW.b
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02349/aaX.java:13: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.clientcommon.mods.render.crosshair.b
+      this.d(var1);
+             ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02349/aaX.java:21: error: incompatible types: net.badlion.clientcommon.mods.render.crosshair.b cannot be converted to net.badlion.a.aaW.b
       aaW.a(this.aUA).setValue(aaW.a(this.aUA, var1));
                                                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02350/aaY.java:5: error: aaY is not abstract and does not override abstract method update(b) in cx
-class aaY implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.mods.render.crosshair.b> {
+class aaY implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.mods.render.crosshair.b> {   public void update(Object var1) {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02350/aaY.java:10: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.clientcommon.mods.render.crosshair.b
-      this.d(var1);
-             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02350/aaY.java:12: error: name clash: update(Object) in aaY and update(b) in cx have the same erasure, yet neither overrides the other
-   public void update(Object var1) {
-               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02350/aaY.java:13: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.clientcommon.mods.render.crosshair.b
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02350/aaY.java:5: error: name clash: update(Object) in aaY and update(b) in cx have the same erasure, yet neither overrides the other
+class aaY implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.mods.render.crosshair.b> {   public void update(Object var1) {
+                                                                                                                        ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02350/aaY.java:6: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.clientcommon.mods.render.crosshair.b
       this.d((b)var1);
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02350/aaY.java:22: error: incompatible types: net.badlion.clientcommon.mods.render.crosshair.b cannot be converted to net.badlion.a.aaW.b
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02350/aaY.java:13: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.clientcommon.mods.render.crosshair.b
+      this.d(var1);
+             ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02350/aaY.java:21: error: incompatible types: net.badlion.clientcommon.mods.render.crosshair.b cannot be converted to net.badlion.a.aaW.b
       aaW.b(this.aUA).setValue(aaW.a(this.aUA, var1));
                                                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02351/aaZ.java:5: error: aaZ is not abstract and does not override abstract method update(b) in cx
-class aaZ implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.mods.render.crosshair.b> {
+class aaZ implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.mods.render.crosshair.b> {   public void update(Object var1) {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02351/aaZ.java:10: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.clientcommon.mods.render.crosshair.b
-      this.d(var1);
-             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02351/aaZ.java:12: error: name clash: update(Object) in aaZ and update(b) in cx have the same erasure, yet neither overrides the other
-   public void update(Object var1) {
-               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02351/aaZ.java:13: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.clientcommon.mods.render.crosshair.b
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02351/aaZ.java:5: error: name clash: update(Object) in aaZ and update(b) in cx have the same erasure, yet neither overrides the other
+class aaZ implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.mods.render.crosshair.b> {   public void update(Object var1) {
+                                                                                                                        ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02351/aaZ.java:6: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.clientcommon.mods.render.crosshair.b
       this.d((b)var1);
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02351/aaZ.java:22: error: incompatible types: net.badlion.clientcommon.mods.render.crosshair.b cannot be converted to net.badlion.a.aaW.b
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02351/aaZ.java:13: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.clientcommon.mods.render.crosshair.b
+      this.d(var1);
+             ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02351/aaZ.java:21: error: incompatible types: net.badlion.clientcommon.mods.render.crosshair.b cannot be converted to net.badlion.a.aaW.b
       aaW.c(this.aUA).setValue(aaW.a(this.aUA, var1));
                                                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02354/aac.java:41: error: incompatible types: Object cannot be converted to aO
@@ -6185,33 +6091,30 @@ class aaZ implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.m
             this.aUV.aUT.refreshSettingsPage();
                     ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02386/abH.java:5: error: abH is not abstract and does not override abstract method update(b) in cx
-class abH implements net.badlion.clientcommon.util.cx<abF.b> {
+class abH implements net.badlion.clientcommon.util.cx<abF.b> {   public void update(Object var1) {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02386/abH.java:10: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.a.abF.b
-      this.a(var1);
-             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02386/abH.java:12: error: name clash: update(Object) in abH and update(b) in cx have the same erasure, yet neither overrides the other
-   public void update(Object var1) {
-               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02386/abH.java:13: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.a.abF.b
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02386/abH.java:5: error: name clash: update(Object) in abH and update(b) in cx have the same erasure, yet neither overrides the other
+class abH implements net.badlion.clientcommon.util.cx<abF.b> {   public void update(Object var1) {
+                                                                             ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02386/abH.java:6: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.a.abF.b
       this.a((b)var1);
              ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02386/abH.java:13: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.a.abF.b
+      this.a(var1);
+             ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02387/abI.java:7: error: abI is not abstract and does not override abstract method apply(b) in Function
-class abI implements Function<abF.b, String> {
+class abI implements Function<abF.b, String> {   public String apply(Object var1) {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02387/abI.java:9: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.a.abF.b
-      return this.b(var1);
-                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02387/abI.java:12: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.a.abF.b
-      return this.b(var1);
-                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02387/abI.java:14: error: name clash: apply(Object) in abI and apply(b) in Function have the same erasure, yet neither overrides the other
-   public String apply(Object var1) {
-                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02387/abI.java:15: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.a.abF.b
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02387/abI.java:7: error: name clash: apply(Object) in abI and apply(b) in Function have the same erasure, yet neither overrides the other
+class abI implements Function<abF.b, String> {   public String apply(Object var1) {
+                                                               ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02387/abI.java:8: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.a.abF.b
       return this.b((b)var1);
                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02387/abI.java:24: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02387/abI.java:11: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.a.abF.b
+      return this.b(var1);
+                    ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02387/abI.java:19: error: cannot find symbol
       return abF.b.access$100(var1);
                   ^
   symbol:   method access$100(b)
@@ -6219,31 +6122,28 @@ class abI implements Function<abF.b, String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02388/abJ.java:5: error: abJ is not abstract and does not override abstract method update(a) in cx
 class abJ implements net.badlion.clientcommon.util.cx<abF.a> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02388/abJ.java:10: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.abF.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02388/abJ.java:9: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.abF.a
       this.a(var1);
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02388/abJ.java:12: error: name clash: update(Object) in abJ and update(a) in cx have the same erasure, yet neither overrides the other
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02388/abJ.java:11: error: name clash: update(Object) in abJ and update(a) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02388/abJ.java:13: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.abF.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02388/abJ.java:12: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.abF.a
       this.a((a)var1);
              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02389/abK.java:7: error: abK is not abstract and does not override abstract method apply(a) in Function
-class abK implements Function<abF.a, String> {
+class abK implements Function<abF.a, String> {   public String apply(Object var1) {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02389/abK.java:9: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.abF.a
-      return this.b(var1);
-                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02389/abK.java:12: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.abF.a
-      return this.b(var1);
-                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02389/abK.java:14: error: name clash: apply(Object) in abK and apply(a) in Function have the same erasure, yet neither overrides the other
-   public String apply(Object var1) {
-                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02389/abK.java:15: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.abF.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02389/abK.java:7: error: name clash: apply(Object) in abK and apply(a) in Function have the same erasure, yet neither overrides the other
+class abK implements Function<abF.a, String> {   public String apply(Object var1) {
+                                                               ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02389/abK.java:8: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.abF.a
       return this.b((a)var1);
                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02389/abK.java:24: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02389/abK.java:11: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.abF.a
+      return this.b(var1);
+                    ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02389/abK.java:19: error: cannot find symbol
       return abF.a.access$300(var1);
                   ^
   symbol:   method access$300(a)
@@ -6273,13 +6173,13 @@ class abK implements Function<abF.a, String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02400/abV.java:5: error: abV is not abstract and does not override abstract method update(a) in cx
 class abV implements net.badlion.clientcommon.util.cx<abU.a> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02400/abV.java:10: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.abU.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02400/abV.java:9: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.abU.a
       this.a(var1);
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02400/abV.java:12: error: name clash: update(Object) in abV and update(a) in cx have the same erasure, yet neither overrides the other
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02400/abV.java:11: error: name clash: update(Object) in abV and update(a) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02400/abV.java:13: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.abU.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02400/abV.java:12: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.abU.a
       this.a((a)var1);
              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02402/abX.java:8: error: name clash: class abX has two methods with the same erasure, yet neither overrides the other
@@ -6307,63 +6207,63 @@ class abV implements net.badlion.clientcommon.util.cx<abU.a> {
    public void update(Object var1) {
                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02405/aba.java:5: error: aba is not abstract and does not override abstract method update(b) in cx
-class aba implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.mods.render.crosshair.b> {
+class aba implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.mods.render.crosshair.b> {   public void update(Object var1) {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02405/aba.java:10: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.clientcommon.mods.render.crosshair.b
-      this.d(var1);
-             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02405/aba.java:12: error: name clash: update(Object) in aba and update(b) in cx have the same erasure, yet neither overrides the other
-   public void update(Object var1) {
-               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02405/aba.java:13: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.clientcommon.mods.render.crosshair.b
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02405/aba.java:5: error: name clash: update(Object) in aba and update(b) in cx have the same erasure, yet neither overrides the other
+class aba implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.mods.render.crosshair.b> {   public void update(Object var1) {
+                                                                                                                        ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02405/aba.java:6: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.clientcommon.mods.render.crosshair.b
       this.d((b)var1);
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02405/aba.java:22: error: incompatible types: net.badlion.clientcommon.mods.render.crosshair.b cannot be converted to net.badlion.a.aaW.b
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02405/aba.java:13: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.clientcommon.mods.render.crosshair.b
+      this.d(var1);
+             ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02405/aba.java:21: error: incompatible types: net.badlion.clientcommon.mods.render.crosshair.b cannot be converted to net.badlion.a.aaW.b
       aaW.d(this.aUA).setValue(aaW.a(this.aUA, var1));
                                                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02406/abb.java:5: error: abb is not abstract and does not override abstract method update(b) in cx
-class abb implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.mods.render.crosshair.b> {
+class abb implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.mods.render.crosshair.b> {   public void update(Object var1) {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02406/abb.java:10: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.clientcommon.mods.render.crosshair.b
-      this.d(var1);
-             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02406/abb.java:12: error: name clash: update(Object) in abb and update(b) in cx have the same erasure, yet neither overrides the other
-   public void update(Object var1) {
-               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02406/abb.java:13: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.clientcommon.mods.render.crosshair.b
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02406/abb.java:5: error: name clash: update(Object) in abb and update(b) in cx have the same erasure, yet neither overrides the other
+class abb implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.mods.render.crosshair.b> {   public void update(Object var1) {
+                                                                                                                        ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02406/abb.java:6: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.clientcommon.mods.render.crosshair.b
       this.d((b)var1);
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02406/abb.java:22: error: incompatible types: net.badlion.clientcommon.mods.render.crosshair.b cannot be converted to net.badlion.a.aaW.b
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02406/abb.java:13: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.clientcommon.mods.render.crosshair.b
+      this.d(var1);
+             ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02406/abb.java:21: error: incompatible types: net.badlion.clientcommon.mods.render.crosshair.b cannot be converted to net.badlion.a.aaW.b
       aaW.e(this.aUA).setValue(aaW.a(this.aUA, var1));
                                                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02407/abc.java:5: error: abc is not abstract and does not override abstract method update(b) in cx
-class abc implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.mods.render.crosshair.b> {
+class abc implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.mods.render.crosshair.b> {   public void update(Object var1) {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02407/abc.java:10: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.clientcommon.mods.render.crosshair.b
-      this.d(var1);
-             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02407/abc.java:12: error: name clash: update(Object) in abc and update(b) in cx have the same erasure, yet neither overrides the other
-   public void update(Object var1) {
-               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02407/abc.java:13: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.clientcommon.mods.render.crosshair.b
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02407/abc.java:5: error: name clash: update(Object) in abc and update(b) in cx have the same erasure, yet neither overrides the other
+class abc implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.mods.render.crosshair.b> {   public void update(Object var1) {
+                                                                                                                        ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02407/abc.java:6: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.clientcommon.mods.render.crosshair.b
       this.d((b)var1);
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02407/abc.java:22: error: incompatible types: net.badlion.clientcommon.mods.render.crosshair.b cannot be converted to net.badlion.a.aaW.b
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02407/abc.java:13: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.clientcommon.mods.render.crosshair.b
+      this.d(var1);
+             ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02407/abc.java:21: error: incompatible types: net.badlion.clientcommon.mods.render.crosshair.b cannot be converted to net.badlion.a.aaW.b
       aaW.f(this.aUA).setValue(aaW.a(this.aUA, var1));
                                                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02408/abd.java:5: error: abd is not abstract and does not override abstract method update(b) in cx
-class abd implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.mods.render.crosshair.b> {
+class abd implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.mods.render.crosshair.b> {   public void update(Object var1) {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02408/abd.java:10: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.clientcommon.mods.render.crosshair.b
-      this.d(var1);
-             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02408/abd.java:12: error: name clash: update(Object) in abd and update(b) in cx have the same erasure, yet neither overrides the other
-   public void update(Object var1) {
-               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02408/abd.java:13: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.clientcommon.mods.render.crosshair.b
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02408/abd.java:5: error: name clash: update(Object) in abd and update(b) in cx have the same erasure, yet neither overrides the other
+class abd implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.mods.render.crosshair.b> {   public void update(Object var1) {
+                                                                                                                        ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02408/abd.java:6: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.clientcommon.mods.render.crosshair.b
       this.d((b)var1);
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02408/abd.java:22: error: incompatible types: net.badlion.clientcommon.mods.render.crosshair.b cannot be converted to net.badlion.a.aaW.b
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02408/abd.java:13: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.clientcommon.mods.render.crosshair.b
+      this.d(var1);
+             ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02408/abd.java:21: error: incompatible types: net.badlion.clientcommon.mods.render.crosshair.b cannot be converted to net.badlion.a.aaW.b
       aaW.g(this.aUA).setValue(aaW.a(this.aUA, var1));
                                                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02410/abf.java:75: error: incompatible types: Object cannot be converted to String
@@ -6372,12 +6272,6 @@ class abd implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.m
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02410/abf.java:76: error: incompatible types: Object cannot be converted to String
                                              var2x.setName(var1xx);
                                                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02410/abf.java:43: error: constructor a in class a cannot be applied to given types;
-                  abf.a var1x = new abf.a("XXXX", "XXXX", null);
-                                ^
-  required: String,String
-  found:    String,String,<null>
-  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02412/abh.java:256: error: incompatible types: invalid method reference
                return var3.map(abh.a::aqu).orElseGet(this::aqu);
                                ^
@@ -6458,13 +6352,13 @@ class abd implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.m
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02436/acE.java:5: error: acE is not abstract and does not override abstract method accept(a) in adM
 class acE implements adM<acx.a> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02436/acE.java:10: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.acx.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02436/acE.java:9: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.acx.a
       this.b(var1);
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02436/acE.java:12: error: name clash: accept(Object) in acE and accept(a) in adM have the same erasure, yet neither overrides the other
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02436/acE.java:11: error: name clash: accept(Object) in acE and accept(a) in adM have the same erasure, yet neither overrides the other
    public void accept(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02436/acE.java:13: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.acx.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02436/acE.java:12: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.acx.a
       this.b((a)var1);
              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02441/acJ.java:15: error: name clash: class acJ has two methods with the same erasure, yet neither overrides the other
@@ -6578,37 +6472,37 @@ public class acZ extends acY<Date> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02487/adC.java:5: error: adC is not abstract and does not override abstract method accept(a) in adM
 class adC implements adM<acx.a> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02487/adC.java:10: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.acx.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02487/adC.java:9: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.acx.a
       this.b(var1);
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02487/adC.java:12: error: name clash: accept(Object) in adC and accept(a) in adM have the same erasure, yet neither overrides the other
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02487/adC.java:11: error: name clash: accept(Object) in adC and accept(a) in adM have the same erasure, yet neither overrides the other
    public void accept(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02487/adC.java:13: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.acx.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02487/adC.java:12: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.acx.a
       this.b((a)var1);
              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02488/adD.java:5: error: adD is not abstract and does not override abstract method accept(a) in adM
 class adD implements adM<acx.a> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02488/adD.java:10: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.acx.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02488/adD.java:9: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.acx.a
       this.b(var1);
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02488/adD.java:12: error: name clash: accept(Object) in adD and accept(a) in adM have the same erasure, yet neither overrides the other
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02488/adD.java:11: error: name clash: accept(Object) in adD and accept(a) in adM have the same erasure, yet neither overrides the other
    public void accept(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02488/adD.java:13: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.acx.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02488/adD.java:12: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.acx.a
       this.b((a)var1);
              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02489/adE.java:5: error: adE is not abstract and does not override abstract method accept(a) in adM
 class adE implements adM<acx.a> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02489/adE.java:10: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.acx.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02489/adE.java:9: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.acx.a
       this.b(var1);
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02489/adE.java:12: error: name clash: accept(Object) in adE and accept(a) in adM have the same erasure, yet neither overrides the other
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02489/adE.java:11: error: name clash: accept(Object) in adE and accept(a) in adM have the same erasure, yet neither overrides the other
    public void accept(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02489/adE.java:13: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.acx.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02489/adE.java:12: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.acx.a
       this.b((a)var1);
              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02540/aeC.java:95: error: incompatible types: Object cannot be converted to adV
@@ -6670,16 +6564,16 @@ class adE implements adM<acx.a> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02513/adc.java:8: error: adc is not abstract and does not override abstract method serialize(acf) in acY
 public class adc extends acY<acf> {   public acf serialize(Object var1) {
        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02513/adc.java:11: error: serialize(acf) in adc cannot override serialize(T) in acY
-   public acf serialize(acf var1) {
-              ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02513/adc.java:10: error: serialize(acf) in adc cannot override serialize(T) in acY
+   }   public acf serialize(acf var1) {
+                  ^
   return type acf is not compatible with JsonElement
   where T is a type-variable:
     T extends Object declared in class acY
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02513/adc.java:8: error: name clash: serialize(Object) in adc and serialize(acf) in acY have the same erasure, yet neither overrides the other
 public class adc extends acY<acf> {   public acf serialize(Object var1) {
                                                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02513/adc.java:12: error: incompatible types: acf cannot be converted to JsonElement
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02513/adc.java:11: error: incompatible types: acf cannot be converted to JsonElement
       return this.d((JsonElement)var1);
                                  ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02514/add.java:9: error: name clash: class add has two methods with the same erasure, yet neither overrides the other
@@ -6788,30 +6682,6 @@ public class adc extends acY<acf> {   public acf serialize(Object var1) {
            ^
   symbol:   method access$000()
   location: class ad
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02546/aeI.java:80: error: constructor a in class a cannot be applied to given types;
-            aeI.a var4 = new aeI.a(var3.getInt("world_id"), var3.getInt("region_x"), var3.getInt("region_z"), var3.getLong("timestamp"), null);
-                         ^
-  required: int,int,int,long
-  found:    int,int,int,long,<null>
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02546/aeI.java:93: error: constructor a in class a cannot be applied to given types;
-         aeI.a var6 = this.bar.get(new aeI.a(var1, var2, var3, 0L, null));
-                                   ^
-  required: int,int,int,long
-  found:    int,int,int,long,<null>
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02546/aeI.java:105: error: constructor a in class a cannot be applied to given types;
-         aeI.a var4 = new aeI.a(var1, var2, var3, System.currentTimeMillis(), null);
-                      ^
-  required: int,int,int,long
-  found:    int,int,int,long,<null>
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02546/aeI.java:124: error: constructor a in class a cannot be applied to given types;
-         aeI.a var4 = new aeI.a(var1, var2, var3, 0L, null);
-                      ^
-  required: int,int,int,long
-  found:    int,int,int,long,<null>
-  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02552/aeO.java:74: error: incompatible types: Object cannot be converted to aeN
       for (aeN var3 : var1) {
                       ^
@@ -7025,13 +6895,13 @@ public class adc extends acY<acf> {   public acf serialize(Object var1) {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02637/afu.java:8: error: afu is not abstract and does not override abstract method update(a) in cx
 class afu implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.util.t.a> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02637/afu.java:13: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.clientcommon.util.t.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02637/afu.java:12: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.clientcommon.util.t.a
       this.a(var1);
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02637/afu.java:15: error: name clash: update(Object) in afu and update(a) in cx have the same erasure, yet neither overrides the other
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02637/afu.java:14: error: name clash: update(Object) in afu and update(a) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02637/afu.java:16: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.clientcommon.util.t.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02637/afu.java:15: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.clientcommon.util.t.a
       this.a((a)var1);
              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02642/afz.java:54: error: incompatible types: Object cannot be converted to UP
@@ -7233,18 +7103,6 @@ class afu implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.u
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02697/ahA.java:74: error: incompatible types: Object cannot be converted to List<ahD>
          var1.put(var2, var4 = new ArrayList());
                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02697/ahA.java:86: error: constructor b in class b cannot be applied to given types;
-         return new ahA.b(0.0, new ahA.a[]{new ahA.a(new double[]{var3[0]})}, null);
-                ^
-  required: double,a[]
-  found:    double,a[],<null>
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02697/ahA.java:148: error: constructor b in class b cannot be applied to given types;
-         return new ahA.b(var21, var10, null);
-                ^
-  required: double,a[]
-  found:    double,a[],<null>
-  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02697/ahA.java:214: error: incompatible types: Object cannot be converted to ahD
          for (ahD var9 : var4) {
                          ^
@@ -7260,12 +7118,6 @@ class afu implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.u
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02725/ahc.java:209: error: incompatible types: Object cannot be converted to String
                         for (String var31 : var11) {
                                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02735/ahm.java:27: error: constructor a in class a cannot be applied to given types;
-      return new ahm.a(var0.aAW().getPaths().indexOf(var0), Iterables.indexOf(var0.aAX(), Predicates.equalTo(var1)), null);
-             ^
-  required: int,int
-  found:    int,int,<null>
-  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02743/ahu.java:8: error: name clash: class ahu has two methods with the same erasure, yet neither overrides the other
    public int compare(ahG var1, ahG var2) {
               ^
@@ -7788,13 +7640,13 @@ class afu implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.u
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03336/atD.java:5: error: atD is not abstract and does not override abstract method update(a) in cx
 class atD implements net.badlion.clientcommon.util.cx<atn.a> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03336/atD.java:10: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.atn.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03336/atD.java:9: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.atn.a
       this.a(var1);
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03336/atD.java:12: error: name clash: update(Object) in atD and update(a) in cx have the same erasure, yet neither overrides the other
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03336/atD.java:11: error: name clash: update(Object) in atD and update(a) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03336/atD.java:13: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.atn.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03336/atD.java:12: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.atn.a
       this.a((a)var1);
              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03338/atF.java:6: error: name clash: class atF has two methods with the same erasure, yet neither overrides the other
@@ -7840,13 +7692,13 @@ class atD implements net.badlion.clientcommon.util.cx<atn.a> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03343/atK.java:5: error: atK is not abstract and does not override abstract method update(a) in cx
 class atK implements net.badlion.clientcommon.util.cx<atE.a> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03343/atK.java:10: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.atE.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03343/atK.java:9: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.atE.a
       this.a(var1);
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03343/atK.java:12: error: name clash: update(Object) in atK and update(a) in cx have the same erasure, yet neither overrides the other
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03343/atK.java:11: error: name clash: update(Object) in atK and update(a) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03343/atK.java:13: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.atE.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03343/atK.java:12: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.atE.a
       this.a((a)var1);
              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03344/atL.java:6: error: name clash: class atL has two methods with the same erasure, yet neither overrides the other
@@ -7934,45 +7786,9 @@ class atK implements net.badlion.clientcommon.util.cx<atE.a> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03363/ate.java:26: error: bYs has private access in atd
             this.bYw.bYs.gP(var2);
                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03365/atg.java:266: error: constructor c in class c cannot be applied to given types;
-               atg.c var5 = new atg.c(Integer.parseInt(var2[1]), Integer.parseInt(var2[2]), 0, Integer.parseInt(var2[3]), null);
-                            ^
-  required: int,int,int,int
-  found:    int,int,int,int,<null>
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03365/atg.java:270: error: constructor d in class d cannot be applied to given types;
-               bYz.add(new atg.d(Integer.parseInt(var2[1]), Integer.parseInt(var2[2]), Integer.parseInt(var2[3]), null));
-                       ^
-  required: int,int,int
-  found:    int,int,int,<null>
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03365/atg.java:273: error: constructor b in class b cannot be applied to given types;
-               bYC = new atg.b(Integer.parseInt(var2[1]), Integer.parseInt(var2[2]), null);
-                     ^
-  required: int,int
-  found:    int,int,<null>
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03365/atg.java:278: error: constructor c in class c cannot be applied to given types;
-                  bYy.put(0, new atg.c(0, Integer.parseInt(var2[2]), Integer.parseInt(var2[3]), Integer.parseInt(var2[4]), null));
-                             ^
-  required: int,int,int,int
-  found:    int,int,int,int,<null>
-  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03365/atg.java:373: error: incompatible types: Object cannot be converted to Vector3ic
             for (Vector3ic var26 : var22) {
                                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03365/atg.java:391: error: constructor c in class c cannot be applied to given types;
-         this.a(new atg.c(0, bYE.x + (int)bYE.bYI, var24, bYE.z, null), this.cylMarker);
-                ^
-  required: int,int,int,int
-  found:    int,int,int,int,<null>
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03365/atg.java:392: error: constructor c in class c cannot be applied to given types;
-         this.a(new atg.c(0, bYE.x, var24, bYE.z + (int)bYE.bYI, null), this.cylMarker);
-                ^
-  required: int,int,int,int
-  found:    int,int,int,int,<null>
-  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03365/atg.java:441: error: bad operand types for binary operator '=='
          this.a((atg.c)var7.getValue(), var7.getKey() == 0 ? this.polyhedronFirstMarker : this.polyhedronSecondaryMarker);
                                                       ^
@@ -8255,13 +8071,13 @@ class atK implements net.badlion.clientcommon.util.cx<atE.a> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03457/avS.java:5: error: avS is not abstract and does not override abstract method update(a) in cx
 class avS implements net.badlion.clientcommon.util.cx<avQ.a> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03457/avS.java:10: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.avQ.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03457/avS.java:9: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.avQ.a
       this.a(var1);
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03457/avS.java:12: error: name clash: update(Object) in avS and update(a) in cx have the same erasure, yet neither overrides the other
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03457/avS.java:11: error: name clash: update(Object) in avS and update(a) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03457/avS.java:13: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.avQ.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03457/avS.java:12: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.avQ.a
       this.a((a)var1);
              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03458/avT.java:6: error: name clash: class avT has two methods with the same erasure, yet neither overrides the other
@@ -8308,27 +8124,27 @@ class avS implements net.badlion.clientcommon.util.cx<avQ.a> {
    public void update(Object var1) {
                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03467/avc.java:5: error: avc is not abstract and does not override abstract method update(b) in cx
-class avc implements net.badlion.clientcommon.util.cx<net.badlion.a.ava.b> {
+class avc implements net.badlion.clientcommon.util.cx<net.badlion.a.ava.b> {   public void update(Object var1) {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03467/avc.java:10: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.a.ava.b
-      this.a(var1);
-             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03467/avc.java:12: error: name clash: update(Object) in avc and update(b) in cx have the same erasure, yet neither overrides the other
-   public void update(Object var1) {
-               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03467/avc.java:13: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.a.ava.b
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03467/avc.java:5: error: name clash: update(Object) in avc and update(b) in cx have the same erasure, yet neither overrides the other
+class avc implements net.badlion.clientcommon.util.cx<net.badlion.a.ava.b> {   public void update(Object var1) {
+                                                                                           ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03467/avc.java:6: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.a.ava.b
       this.a((b)var1);
+             ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03467/avc.java:13: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.a.ava.b
+      this.a(var1);
              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03471/avg.java:5: error: avg is not abstract and does not override abstract method update(a) in cx
 class avg implements net.badlion.clientcommon.util.cx<net.badlion.a.ava.a> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03471/avg.java:10: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.ava.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03471/avg.java:9: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.ava.a
       this.a(var1);
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03471/avg.java:12: error: name clash: update(Object) in avg and update(a) in cx have the same erasure, yet neither overrides the other
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03471/avg.java:11: error: name clash: update(Object) in avg and update(a) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03471/avg.java:13: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.ava.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03471/avg.java:12: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.ava.a
       this.a((a)var1);
              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03475/avk.java:8: error: name clash: class avk has two methods with the same erasure, yet neither overrides the other
@@ -8342,13 +8158,13 @@ class avg implements net.badlion.clientcommon.util.cx<net.badlion.a.ava.a> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03476/avl.java:5: error: avl is not abstract and does not override abstract method update(a) in cx
 class avl implements net.badlion.clientcommon.util.cx<net.badlion.a.ava.a> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03476/avl.java:10: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.ava.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03476/avl.java:9: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.ava.a
       this.a(var1);
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03476/avl.java:12: error: name clash: update(Object) in avl and update(a) in cx have the same erasure, yet neither overrides the other
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03476/avl.java:11: error: name clash: update(Object) in avl and update(a) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03476/avl.java:13: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.ava.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03476/avl.java:12: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.ava.a
       this.a((a)var1);
              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03477/avm.java:8: error: name clash: class avm has two methods with the same erasure, yet neither overrides the other
@@ -9433,12 +9249,6 @@ final class cl extends Recycler<ck> {
            ^
   symbol:   method eR()
   location: class db
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03855/dt.java:232: error: constructor c in class c cannot be applied to given types;
-      private transient dt.c mB = new dt.c(10000, null);
-                                  ^
-  required: int
-  found:    int,<null>
-  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03857/dv.java:7: error: dv is not abstract and does not override abstract method compare(b,b) in Comparator
 class dv implements Comparator<dt.b> {
 ^
@@ -9469,12 +9279,18 @@ class dv implements Comparator<dt.b> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03857/dv.java:33: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.a.dt.b
       return this.a((b)var1, (b)var2);
                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03857/dv.java:42: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03857/dv.java:37: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.a.dt.b
+      return this.a(var1, var2);
+                    ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03857/dv.java:40: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.a.dt.b
+      return this.a((b)var1, (b)var2);
+                    ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03857/dv.java:49: error: cannot find symbol
       return Long.compare(dt.b.g(var2).getAverage(), dt.b.g(var1).getAverage());
                               ^
   symbol:   method g(b)
   location: class b
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03857/dv.java:42: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03857/dv.java:49: error: cannot find symbol
       return Long.compare(dt.b.g(var2).getAverage(), dt.b.g(var1).getAverage());
                                                          ^
   symbol:   method g(b)
@@ -9718,13 +9534,13 @@ class dv implements Comparator<dt.b> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04083/iI.java:5: error: iI is not abstract and does not override abstract method accept(a) in adM
 class iI implements adM<gL.a> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04083/iI.java:10: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.gL.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04083/iI.java:9: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.gL.a
       this.d(var1);
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04083/iI.java:12: error: name clash: accept(Object) in iI and accept(a) in adM have the same erasure, yet neither overrides the other
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04083/iI.java:11: error: name clash: accept(Object) in iI and accept(a) in adM have the same erasure, yet neither overrides the other
    public void accept(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04083/iI.java:13: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.gL.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04083/iI.java:12: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.gL.a
       this.d((a)var1);
              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04103/ic.java:6: error: name clash: class ic has two methods with the same erasure, yet neither overrides the other
@@ -11234,31 +11050,28 @@ class oO implements net.badlion.clientcommon.util.cx<Map<amQ, aIR.t>> {
    public void update(Object var1) {
                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04492/pu.java:5: error: pu is not abstract and does not override abstract method update(b) in cx
-class pu implements net.badlion.clientcommon.util.cx<VJ.b> {
+class pu implements net.badlion.clientcommon.util.cx<VJ.b> {   public void update(Object var1) {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04492/pu.java:10: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.a.VJ.b
-      this.a(var1);
-             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04492/pu.java:12: error: name clash: update(Object) in pu and update(b) in cx have the same erasure, yet neither overrides the other
-   public void update(Object var1) {
-               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04492/pu.java:13: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.a.VJ.b
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04492/pu.java:5: error: name clash: update(Object) in pu and update(b) in cx have the same erasure, yet neither overrides the other
+class pu implements net.badlion.clientcommon.util.cx<VJ.b> {   public void update(Object var1) {
+                                                                           ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04492/pu.java:6: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.a.VJ.b
       this.a((b)var1);
              ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04492/pu.java:13: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.a.VJ.b
+      this.a(var1);
+             ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04493/pv.java:7: error: pv is not abstract and does not override abstract method apply(b) in Function
-class pv implements Function<VJ.b, String> {
+class pv implements Function<VJ.b, String> {   public String apply(Object var1) {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04493/pv.java:9: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.a.VJ.b
-      return this.b(var1);
-                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04493/pv.java:12: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.a.VJ.b
-      return this.b(var1);
-                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04493/pv.java:14: error: name clash: apply(Object) in pv and apply(b) in Function have the same erasure, yet neither overrides the other
-   public String apply(Object var1) {
-                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04493/pv.java:15: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.a.VJ.b
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04493/pv.java:7: error: name clash: apply(Object) in pv and apply(b) in Function have the same erasure, yet neither overrides the other
+class pv implements Function<VJ.b, String> {   public String apply(Object var1) {
+                                                             ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04493/pv.java:8: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.a.VJ.b
       return this.b((b)var1);
+                    ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04493/pv.java:11: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.a.VJ.b
+      return this.b(var1);
                     ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04497/pz.java:6: error: name clash: class pz has two methods with the same erasure, yet neither overrides the other
    public void update(String var1) {
@@ -11439,12 +11252,6 @@ class qd implements net.badlion.clientcommon.util.cx<Pair<String, String>> {
       db.minecraft.k(null);
                   ^
   both method k(File) in Us and method k(WJ) in Us match
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04568/rQ.java:159: error: constructor a in class a cannot be applied to given types;
-               rQ.a var10 = new rQ.a((String)var9.getKey(), (ahH)var9.getValue(), null);
-                            ^
-  required: String,ahH
-  found:    String,ahH,<null>
-  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04568/rQ.java:169: error: incompatible types: Object cannot be converted to a
             for (rQ.a var12 : var7) {
                               ^
@@ -11506,12 +11313,6 @@ class qd implements net.badlion.clientcommon.util.cx<Pair<String, String>> {
                     ^
   symbol:   method a(a)
   location: class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04577/rZ.java:47: error: constructor a in class a cannot be applied to given types;
-         var5.add(new rQ.a(var1, var4, null));
-                  ^
-  required: String,ahH
-  found:    String,agC,<null>
-  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04577/rZ.java:56: error: no suitable method found for a(rQ,String,sb)
          rQ.a(this.MH, LC.b("You can not use an existing layer name!"), new sb(this));
            ^
@@ -11731,12 +11532,18 @@ class sf implements Comparator<rQ.a> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04636/sf.java:33: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.rQ.a
       return this.a((a)var1, (a)var2);
                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04636/sf.java:42: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04636/sf.java:37: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.rQ.a
+      return this.a(var1, var2);
+                    ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04636/sf.java:40: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.rQ.a
+      return this.a((a)var1, (a)var2);
+                    ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04636/sf.java:49: error: cannot find symbol
       return rQ.a.a(var1).compareTo(rQ.a.a(var2));
                  ^
   symbol:   method a(a)
   location: class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04636/sf.java:42: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04636/sf.java:49: error: cannot find symbol
       return rQ.a.a(var1).compareTo(rQ.a.a(var2));
                                         ^
   symbol:   method a(a)
@@ -11852,13 +11659,13 @@ class sf implements Comparator<rQ.a> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04684/ta.java:5: error: ta is not abstract and does not override abstract method update(a) in cx
 class ta implements net.badlion.clientcommon.util.cx<aic.a> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04684/ta.java:10: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.aic.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04684/ta.java:9: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.aic.a
       this.a(var1);
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04684/ta.java:12: error: name clash: update(Object) in ta and update(a) in cx have the same erasure, yet neither overrides the other
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04684/ta.java:11: error: name clash: update(Object) in ta and update(a) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04684/ta.java:13: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.aic.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04684/ta.java:12: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.aic.a
       this.a((a)var1);
              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04685/tb.java:8: error: name clash: class tb has two methods with the same erasure, yet neither overrides the other
@@ -11886,19 +11693,16 @@ class ta implements net.badlion.clientcommon.util.cx<aic.a> {
    public void update(Object var1) {
                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04691/th.java:7: error: th is not abstract and does not override abstract method apply(a) in Function
-class th implements Function<aic.a, String> {
+class th implements Function<aic.a, String> {   public String apply(Object var1) {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04691/th.java:9: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.aic.a
-      return this.b(var1);
-                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04691/th.java:12: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.aic.a
-      return this.b(var1);
-                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04691/th.java:14: error: name clash: apply(Object) in th and apply(a) in Function have the same erasure, yet neither overrides the other
-   public String apply(Object var1) {
-                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04691/th.java:15: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.aic.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04691/th.java:7: error: name clash: apply(Object) in th and apply(a) in Function have the same erasure, yet neither overrides the other
+class th implements Function<aic.a, String> {   public String apply(Object var1) {
+                                                              ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04691/th.java:8: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.aic.a
       return this.b((a)var1);
+                    ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04691/th.java:11: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.aic.a
+      return this.b(var1);
                     ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04692/ti.java:6: error: name clash: class ti has two methods with the same erasure, yet neither overrides the other
    public void update(String var1) {
@@ -11949,29 +11753,26 @@ class th implements Function<aic.a, String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04719/uI.java:5: error: uI is not abstract and does not override abstract method update(a) in cx
 class uI implements net.badlion.clientcommon.util.cx<uT.a> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04719/uI.java:10: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.uT.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04719/uI.java:9: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.uT.a
       this.b(var1);
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04719/uI.java:12: error: name clash: update(Object) in uI and update(a) in cx have the same erasure, yet neither overrides the other
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04719/uI.java:11: error: name clash: update(Object) in uI and update(a) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04719/uI.java:13: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.uT.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04719/uI.java:12: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.uT.a
       this.b((a)var1);
              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04720/uJ.java:7: error: uJ is not abstract and does not override abstract method apply(a) in Function
-class uJ implements Function<uT.a, String> {
+class uJ implements Function<uT.a, String> {   public String apply(Object var1) {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04720/uJ.java:9: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.uT.a
-      return this.c(var1);
-                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04720/uJ.java:12: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.uT.a
-      return this.c(var1);
-                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04720/uJ.java:14: error: name clash: apply(Object) in uJ and apply(a) in Function have the same erasure, yet neither overrides the other
-   public String apply(Object var1) {
-                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04720/uJ.java:15: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.uT.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04720/uJ.java:7: error: name clash: apply(Object) in uJ and apply(a) in Function have the same erasure, yet neither overrides the other
+class uJ implements Function<uT.a, String> {   public String apply(Object var1) {
+                                                             ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04720/uJ.java:8: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.uT.a
       return this.c((a)var1);
+                    ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04720/uJ.java:11: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.uT.a
+      return this.c(var1);
                     ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04724/uN.java:6: error: name clash: class uN has two methods with the same erasure, yet neither overrides the other
    public void update(String var1) {
@@ -12205,29 +12006,26 @@ public class un extends uv<aib> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04796/vg.java:5: error: vg is not abstract and does not override abstract method update(a) in cx
 class vg implements net.badlion.clientcommon.util.cx<uT.a> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04796/vg.java:10: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.uT.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04796/vg.java:9: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.uT.a
       this.b(var1);
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04796/vg.java:12: error: name clash: update(Object) in vg and update(a) in cx have the same erasure, yet neither overrides the other
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04796/vg.java:11: error: name clash: update(Object) in vg and update(a) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04796/vg.java:13: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.uT.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04796/vg.java:12: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.uT.a
       this.b((a)var1);
              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04798/vi.java:7: error: vi is not abstract and does not override abstract method apply(a) in Function
-class vi implements Function<uT.a, String> {
+class vi implements Function<uT.a, String> {   public String apply(Object var1) {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04798/vi.java:9: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.uT.a
-      return this.c(var1);
-                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04798/vi.java:12: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.uT.a
-      return this.c(var1);
-                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04798/vi.java:14: error: name clash: apply(Object) in vi and apply(a) in Function have the same erasure, yet neither overrides the other
-   public String apply(Object var1) {
-                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04798/vi.java:15: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.uT.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04798/vi.java:7: error: name clash: apply(Object) in vi and apply(a) in Function have the same erasure, yet neither overrides the other
+class vi implements Function<uT.a, String> {   public String apply(Object var1) {
+                                                             ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04798/vi.java:8: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.uT.a
       return this.c((a)var1);
+                    ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04798/vi.java:11: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.uT.a
+      return this.c(var1);
                     ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04800/vk.java:6: error: name clash: class vk has two methods with the same erasure, yet neither overrides the other
    public void update(String var1) {
@@ -12442,29 +12240,26 @@ class vi implements Function<uT.a, String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04858/wp.java:5: error: wp is not abstract and does not override abstract method update(a) in cx
 class wp implements net.badlion.clientcommon.util.cx<wf.a> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04858/wp.java:10: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.wf.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04858/wp.java:9: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.wf.a
       this.a(var1);
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04858/wp.java:12: error: name clash: update(Object) in wp and update(a) in cx have the same erasure, yet neither overrides the other
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04858/wp.java:11: error: name clash: update(Object) in wp and update(a) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04858/wp.java:13: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.wf.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04858/wp.java:12: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.wf.a
       this.a((a)var1);
              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04859/wq.java:7: error: wq is not abstract and does not override abstract method apply(a) in Function
-class wq implements Function<wf.a, String> {
+class wq implements Function<wf.a, String> {   public String apply(Object var1) {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04859/wq.java:9: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.wf.a
-      return this.b(var1);
-                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04859/wq.java:12: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.wf.a
-      return this.b(var1);
-                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04859/wq.java:14: error: name clash: apply(Object) in wq and apply(a) in Function have the same erasure, yet neither overrides the other
-   public String apply(Object var1) {
-                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04859/wq.java:15: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.wf.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04859/wq.java:7: error: name clash: apply(Object) in wq and apply(a) in Function have the same erasure, yet neither overrides the other
+class wq implements Function<wf.a, String> {   public String apply(Object var1) {
+                                                             ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04859/wq.java:8: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.wf.a
       return this.b((a)var1);
+                    ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04859/wq.java:11: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.wf.a
+      return this.b(var1);
                     ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04860/wr.java:6: error: name clash: class wr has two methods with the same erasure, yet neither overrides the other
    public void update(Integer var1) {
@@ -12966,39 +12761,44 @@ class e implements FwDispatcher {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05135/a.java:59: error: incompatible types: Object cannot be converted to Path
                for (Path var6 : var2) {
                                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05137/c.java:12: error: c is not abstract and does not override abstract method preVisitDirectory(Path,BasicFileAttributes) in FileVisitor
-class c implements FileVisitor<Path> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05137/c.java:13: error: name clash: class c has two methods with the same erasure, yet neither overrides the other
+   public FileVisitResult preVisitDirectory(Path var1, BasicFileAttributes var2) {
+                          ^
+  first method:  preVisitDirectory(Path,BasicFileAttributes) in FileVisitor
+  second method: preVisitDirectory(Object,BasicFileAttributes) in c
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05137/c.java:16: error: name clash: preVisitDirectory(Object,BasicFileAttributes) in c and preVisitDirectory(Path,BasicFileAttributes) in FileVisitor have the same erasure, yet neither overrides the other
+   public FileVisitResult preVisitDirectory(Object var1, BasicFileAttributes var2) {
+                          ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05137/c.java:20: error: name clash: class c has two methods with the same erasure, yet neither overrides the other
    public FileVisitResult visitFile(Path var1, BasicFileAttributes var2) {
                           ^
   first method:  visitFile(Path,BasicFileAttributes) in FileVisitor
   second method: visitFile(Object,BasicFileAttributes) in c
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05137/c.java:16: error: name clash: visitFile(Object,BasicFileAttributes) in c and visitFile(Path,BasicFileAttributes) in FileVisitor have the same erasure, yet neither overrides the other
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05137/c.java:23: error: name clash: visitFile(Object,BasicFileAttributes) in c and visitFile(Path,BasicFileAttributes) in FileVisitor have the same erasure, yet neither overrides the other
    public FileVisitResult visitFile(Object var1, BasicFileAttributes var2) {
                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05137/c.java:20: error: name clash: class c has two methods with the same erasure, yet neither overrides the other
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05137/c.java:27: error: name clash: class c has two methods with the same erasure, yet neither overrides the other
    public FileVisitResult postVisitDirectory(Path var1, IOException var2) {
                           ^
   first method:  postVisitDirectory(Path,IOException) in FileVisitor
   second method: postVisitDirectory(Object,IOException) in c
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05137/c.java:23: error: name clash: postVisitDirectory(Object,IOException) in c and postVisitDirectory(Path,IOException) in FileVisitor have the same erasure, yet neither overrides the other
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05137/c.java:30: error: name clash: postVisitDirectory(Object,IOException) in c and postVisitDirectory(Path,IOException) in FileVisitor have the same erasure, yet neither overrides the other
    public FileVisitResult postVisitDirectory(Object var1, IOException var2) {
                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05137/c.java:27: error: name clash: class c has two methods with the same erasure, yet neither overrides the other
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05137/c.java:34: error: name clash: class c has two methods with the same erasure, yet neither overrides the other
    public FileVisitResult visitFileFailed(Path var1, IOException var2) {
                           ^
   first method:  visitFileFailed(Path,IOException) in FileVisitor
   second method: visitFileFailed(Object,IOException) in c
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05137/c.java:30: error: name clash: visitFileFailed(Object,IOException) in c and visitFileFailed(Path,IOException) in FileVisitor have the same erasure, yet neither overrides the other
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05137/c.java:37: error: name clash: visitFileFailed(Object,IOException) in c and visitFileFailed(Path,IOException) in FileVisitor have the same erasure, yet neither overrides the other
    public FileVisitResult visitFileFailed(Object var1, IOException var2) {
                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05137/c.java:46: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05137/c.java:53: error: cannot find symbol
       net.badlion.clientcommon.mods.importer.b.access$000().debug("Visiting file {}", var1);
                                               ^
   symbol:   method access$000()
   location: class b
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05137/c.java:47: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05137/c.java:54: error: cannot find symbol
       if (net.badlion.clientcommon.mods.importer.b.a(this.aSP).equals(var1.getFileName().toString())) {
                                                   ^
   symbol:   method a(b)
@@ -13039,25 +12839,25 @@ class c implements FileVisitor<Path> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05201/E.java:9: error: E is not abstract and does not override abstract method update(a) in cx
 class E implements cx<net.badlion.clientcommon.util.t.a> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05201/E.java:14: error: incompatible types: net.badlion.clientcommon.mods.misc.skyblockaddons.mods.a cannot be converted to net.badlion.clientcommon.util.t.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05201/E.java:13: error: incompatible types: net.badlion.clientcommon.mods.misc.skyblockaddons.mods.a cannot be converted to net.badlion.clientcommon.util.t.a
       this.a(var1);
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05201/E.java:16: error: name clash: update(Object) in E and update(a) in cx have the same erasure, yet neither overrides the other
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05201/E.java:15: error: name clash: update(Object) in E and update(a) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05201/E.java:17: error: incompatible types: net.badlion.clientcommon.mods.misc.skyblockaddons.mods.a cannot be converted to net.badlion.clientcommon.util.t.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05201/E.java:16: error: incompatible types: net.badlion.clientcommon.mods.misc.skyblockaddons.mods.a cannot be converted to net.badlion.clientcommon.util.t.a
       this.a((a)var1);
              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05206/I.java:9: error: I is not abstract and does not override abstract method update(a) in cx
 class I implements cx<net.badlion.clientcommon.util.t.a> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05206/I.java:14: error: incompatible types: net.badlion.clientcommon.mods.misc.skyblockaddons.mods.a cannot be converted to net.badlion.clientcommon.util.t.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05206/I.java:13: error: incompatible types: net.badlion.clientcommon.mods.misc.skyblockaddons.mods.a cannot be converted to net.badlion.clientcommon.util.t.a
       this.a(var1);
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05206/I.java:16: error: name clash: update(Object) in I and update(a) in cx have the same erasure, yet neither overrides the other
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05206/I.java:15: error: name clash: update(Object) in I and update(a) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05206/I.java:17: error: incompatible types: net.badlion.clientcommon.mods.misc.skyblockaddons.mods.a cannot be converted to net.badlion.clientcommon.util.t.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05206/I.java:16: error: incompatible types: net.badlion.clientcommon.mods.misc.skyblockaddons.mods.a cannot be converted to net.badlion.clientcommon.util.t.a
       this.a((a)var1);
              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05218/U.java:8: error: name clash: class U has two methods with the same erasure, yet neither overrides the other
@@ -13311,13 +13111,13 @@ class cx implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05354/aT.java:7: error: aT is not abstract and does not override abstract method update(a) in cx
 class aT implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.util.t.a> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05354/aT.java:12: error: incompatible types: net.badlion.clientcommon.mods.render.a cannot be converted to net.badlion.clientcommon.util.t.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05354/aT.java:11: error: incompatible types: net.badlion.clientcommon.mods.render.a cannot be converted to net.badlion.clientcommon.util.t.a
       this.a(var1);
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05354/aT.java:14: error: name clash: update(Object) in aT and update(a) in cx have the same erasure, yet neither overrides the other
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05354/aT.java:13: error: name clash: update(Object) in aT and update(a) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05354/aT.java:15: error: incompatible types: net.badlion.clientcommon.mods.render.a cannot be converted to net.badlion.clientcommon.util.t.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05354/aT.java:14: error: incompatible types: net.badlion.clientcommon.mods.render.a cannot be converted to net.badlion.clientcommon.util.t.a
       this.a((a)var1);
              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05362/ab.java:6: error: name clash: class ab has two methods with the same erasure, yet neither overrides the other
@@ -13360,18 +13160,18 @@ class aT implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.ut
   symbol:   method update(<null>)
   location: class cx
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05365/ae.java:5: error: ae is not abstract and does not override abstract method update(aui) in cx
-class ae implements net.badlion.clientcommon.util.cx<net.badlion.a.aui> {
+class ae implements net.badlion.clientcommon.util.cx<net.badlion.a.aui> {   public void update(Object var1) {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05365/ae.java:10: error: incompatible types: mc.aui cannot be converted to net.badlion.a.aui
-      this.a(var1);
-             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05365/ae.java:12: error: name clash: update(Object) in ae and update(aui) in cx have the same erasure, yet neither overrides the other
-   public void update(Object var1) {
-               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05365/ae.java:13: error: incompatible types: mc.aui cannot be converted to net.badlion.a.aui
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05365/ae.java:5: error: name clash: update(Object) in ae and update(aui) in cx have the same erasure, yet neither overrides the other
+class ae implements net.badlion.clientcommon.util.cx<net.badlion.a.aui> {   public void update(Object var1) {
+                                                                                        ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05365/ae.java:6: error: incompatible types: mc.aui cannot be converted to net.badlion.a.aui
       this.a((aui)var1);
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05365/ae.java:22: error: no suitable method found for a(Z,net.badlion.a.aui)
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05365/ae.java:13: error: incompatible types: mc.aui cannot be converted to net.badlion.a.aui
+      this.a(var1);
+             ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05365/ae.java:21: error: no suitable method found for a(Z,net.badlion.a.aui)
       Z.a(this.cba, var1);
        ^
     method bF.a(gb...) is not applicable
@@ -13410,7 +13210,7 @@ class ae implements net.badlion.clientcommon.util.cx<net.badlion.a.aui> {
       (argument mismatch; net.badlion.a.aui cannot be converted to mc.aui)
     method Z.a(Z,String) is not applicable
       (argument mismatch; net.badlion.a.aui cannot be converted to String)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05365/ae.java:23: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05365/ae.java:22: error: cannot find symbol
       Z.e(this.cba).update(null);
                    ^
   symbol:   method update(<null>)
@@ -13890,13 +13690,13 @@ class ae implements net.badlion.clientcommon.util.cx<net.badlion.a.aui> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05425/bl.java:5: error: bl is not abstract and does not override abstract method update(a) in cx
 class bl implements net.badlion.clientcommon.util.cx<bh.a> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05425/bl.java:10: error: incompatible types: net.badlion.clientcommon.mods.render.a cannot be converted to net.badlion.clientcommon.mods.render.bh.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05425/bl.java:9: error: incompatible types: net.badlion.clientcommon.mods.render.a cannot be converted to net.badlion.clientcommon.mods.render.bh.a
       this.a(var1);
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05425/bl.java:12: error: name clash: update(Object) in bl and update(a) in cx have the same erasure, yet neither overrides the other
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05425/bl.java:11: error: name clash: update(Object) in bl and update(a) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05425/bl.java:13: error: incompatible types: net.badlion.clientcommon.mods.render.a cannot be converted to net.badlion.clientcommon.mods.render.bh.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05425/bl.java:12: error: incompatible types: net.badlion.clientcommon.mods.render.a cannot be converted to net.badlion.clientcommon.mods.render.bh.a
       this.a((a)var1);
              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05426/bm.java:22: error: cannot assign a value to static final variable ccb
@@ -13910,13 +13710,13 @@ class bl implements net.badlion.clientcommon.util.cx<bh.a> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05433/bt.java:5: error: bt is not abstract and does not override abstract method update(a) in cx
 class bt implements net.badlion.clientcommon.util.cx<bs.a> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05433/bt.java:10: error: incompatible types: net.badlion.clientcommon.mods.render.a cannot be converted to net.badlion.clientcommon.mods.render.bs.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05433/bt.java:9: error: incompatible types: net.badlion.clientcommon.mods.render.a cannot be converted to net.badlion.clientcommon.mods.render.bs.a
       this.a(var1);
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05433/bt.java:12: error: name clash: update(Object) in bt and update(a) in cx have the same erasure, yet neither overrides the other
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05433/bt.java:11: error: name clash: update(Object) in bt and update(a) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05433/bt.java:13: error: incompatible types: net.badlion.clientcommon.mods.render.a cannot be converted to net.badlion.clientcommon.mods.render.bs.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05433/bt.java:12: error: incompatible types: net.badlion.clientcommon.mods.render.a cannot be converted to net.badlion.clientcommon.mods.render.bs.a
       this.a((a)var1);
              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05434/bu.java:8: error: name clash: class bu has two methods with the same erasure, yet neither overrides the other
@@ -13960,16 +13760,16 @@ class bt implements net.badlion.clientcommon.util.cx<bs.a> {
    public void update(Object var1) {
                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05441/cA.java:5: error: cA is not abstract and does not override abstract method update(b) in cx
-class cA implements net.badlion.clientcommon.util.cx<cz.b> {
+class cA implements net.badlion.clientcommon.util.cx<cz.b> {   public void update(Object var1) {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05441/cA.java:10: error: incompatible types: net.badlion.clientcommon.mods.render.b cannot be converted to net.badlion.clientcommon.mods.render.cz.b
-      this.a(var1);
-             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05441/cA.java:12: error: name clash: update(Object) in cA and update(b) in cx have the same erasure, yet neither overrides the other
-   public void update(Object var1) {
-               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05441/cA.java:13: error: incompatible types: net.badlion.clientcommon.mods.render.b cannot be converted to net.badlion.clientcommon.mods.render.cz.b
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05441/cA.java:5: error: name clash: update(Object) in cA and update(b) in cx have the same erasure, yet neither overrides the other
+class cA implements net.badlion.clientcommon.util.cx<cz.b> {   public void update(Object var1) {
+                                                                           ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05441/cA.java:6: error: incompatible types: net.badlion.clientcommon.mods.render.b cannot be converted to net.badlion.clientcommon.mods.render.cz.b
       this.a((b)var1);
+             ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05441/cA.java:13: error: incompatible types: net.badlion.clientcommon.mods.render.b cannot be converted to net.badlion.clientcommon.mods.render.cz.b
+      this.a(var1);
              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05442/cB.java:25: error: cannot assign a value to static final variable ceh
       ceh = new int[aBR.values().length];
@@ -14091,85 +13891,76 @@ class cA implements net.badlion.clientcommon.util.cx<cz.b> {
    public void update(Object var1) {
                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05469/cc.java:5: error: cc is not abstract and does not override abstract method update(b) in cx
-class cc implements net.badlion.clientcommon.util.cx<bY.b> {
+class cc implements net.badlion.clientcommon.util.cx<bY.b> {   public void update(Object var1) {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05469/cc.java:10: error: incompatible types: net.badlion.clientcommon.mods.render.b cannot be converted to net.badlion.clientcommon.mods.render.bY.b
-      this.a(var1);
-             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05469/cc.java:12: error: name clash: update(Object) in cc and update(b) in cx have the same erasure, yet neither overrides the other
-   public void update(Object var1) {
-               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05469/cc.java:13: error: incompatible types: net.badlion.clientcommon.mods.render.b cannot be converted to net.badlion.clientcommon.mods.render.bY.b
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05469/cc.java:5: error: name clash: update(Object) in cc and update(b) in cx have the same erasure, yet neither overrides the other
+class cc implements net.badlion.clientcommon.util.cx<bY.b> {   public void update(Object var1) {
+                                                                           ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05469/cc.java:6: error: incompatible types: net.badlion.clientcommon.mods.render.b cannot be converted to net.badlion.clientcommon.mods.render.bY.b
       this.a((b)var1);
              ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05469/cc.java:13: error: incompatible types: net.badlion.clientcommon.mods.render.b cannot be converted to net.badlion.clientcommon.mods.render.bY.b
+      this.a(var1);
+             ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05470/cd.java:7: error: cd is not abstract and does not override abstract method apply(b) in Function
-class cd implements Function<bY.b, String> {
+class cd implements Function<bY.b, String> {   public String apply(Object var1) {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05470/cd.java:9: error: incompatible types: net.badlion.clientcommon.mods.render.b cannot be converted to net.badlion.clientcommon.mods.render.bY.b
-      return this.b(var1);
-                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05470/cd.java:12: error: incompatible types: net.badlion.clientcommon.mods.render.b cannot be converted to net.badlion.clientcommon.mods.render.bY.b
-      return this.b(var1);
-                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05470/cd.java:14: error: name clash: apply(Object) in cd and apply(b) in Function have the same erasure, yet neither overrides the other
-   public String apply(Object var1) {
-                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05470/cd.java:15: error: incompatible types: net.badlion.clientcommon.mods.render.b cannot be converted to net.badlion.clientcommon.mods.render.bY.b
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05470/cd.java:7: error: name clash: apply(Object) in cd and apply(b) in Function have the same erasure, yet neither overrides the other
+class cd implements Function<bY.b, String> {   public String apply(Object var1) {
+                                                             ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05470/cd.java:8: error: incompatible types: net.badlion.clientcommon.mods.render.b cannot be converted to net.badlion.clientcommon.mods.render.bY.b
       return this.b((b)var1);
+                    ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05470/cd.java:11: error: incompatible types: net.badlion.clientcommon.mods.render.b cannot be converted to net.badlion.clientcommon.mods.render.bY.b
+      return this.b(var1);
                     ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05471/ce.java:5: error: ce is not abstract and does not override abstract method update(a) in cx
 class ce implements net.badlion.clientcommon.util.cx<bY.a> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05471/ce.java:10: error: incompatible types: net.badlion.clientcommon.mods.render.a cannot be converted to net.badlion.clientcommon.mods.render.bY.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05471/ce.java:9: error: incompatible types: net.badlion.clientcommon.mods.render.a cannot be converted to net.badlion.clientcommon.mods.render.bY.a
       this.a(var1);
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05471/ce.java:12: error: name clash: update(Object) in ce and update(a) in cx have the same erasure, yet neither overrides the other
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05471/ce.java:11: error: name clash: update(Object) in ce and update(a) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05471/ce.java:13: error: incompatible types: net.badlion.clientcommon.mods.render.a cannot be converted to net.badlion.clientcommon.mods.render.bY.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05471/ce.java:12: error: incompatible types: net.badlion.clientcommon.mods.render.a cannot be converted to net.badlion.clientcommon.mods.render.bY.a
       this.a((a)var1);
              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05472/cf.java:7: error: cf is not abstract and does not override abstract method apply(a) in Function
-class cf implements Function<bY.a, String> {
+class cf implements Function<bY.a, String> {   public String apply(Object var1) {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05472/cf.java:9: error: incompatible types: net.badlion.clientcommon.mods.render.a cannot be converted to net.badlion.clientcommon.mods.render.bY.a
-      return this.b(var1);
-                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05472/cf.java:12: error: incompatible types: net.badlion.clientcommon.mods.render.a cannot be converted to net.badlion.clientcommon.mods.render.bY.a
-      return this.b(var1);
-                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05472/cf.java:14: error: name clash: apply(Object) in cf and apply(a) in Function have the same erasure, yet neither overrides the other
-   public String apply(Object var1) {
-                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05472/cf.java:15: error: incompatible types: net.badlion.clientcommon.mods.render.a cannot be converted to net.badlion.clientcommon.mods.render.bY.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05472/cf.java:7: error: name clash: apply(Object) in cf and apply(a) in Function have the same erasure, yet neither overrides the other
+class cf implements Function<bY.a, String> {   public String apply(Object var1) {
+                                                             ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05472/cf.java:8: error: incompatible types: net.badlion.clientcommon.mods.render.a cannot be converted to net.badlion.clientcommon.mods.render.bY.a
       return this.b((a)var1);
+                    ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05472/cf.java:11: error: incompatible types: net.badlion.clientcommon.mods.render.a cannot be converted to net.badlion.clientcommon.mods.render.bY.a
+      return this.b(var1);
                     ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05473/cg.java:5: error: cg is not abstract and does not override abstract method update(a) in cx
 class cg implements net.badlion.clientcommon.util.cx<bY.a> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05473/cg.java:10: error: incompatible types: net.badlion.clientcommon.mods.render.a cannot be converted to net.badlion.clientcommon.mods.render.bY.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05473/cg.java:9: error: incompatible types: net.badlion.clientcommon.mods.render.a cannot be converted to net.badlion.clientcommon.mods.render.bY.a
       this.a(var1);
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05473/cg.java:12: error: name clash: update(Object) in cg and update(a) in cx have the same erasure, yet neither overrides the other
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05473/cg.java:11: error: name clash: update(Object) in cg and update(a) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05473/cg.java:13: error: incompatible types: net.badlion.clientcommon.mods.render.a cannot be converted to net.badlion.clientcommon.mods.render.bY.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05473/cg.java:12: error: incompatible types: net.badlion.clientcommon.mods.render.a cannot be converted to net.badlion.clientcommon.mods.render.bY.a
       this.a((a)var1);
              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05474/ch.java:7: error: ch is not abstract and does not override abstract method apply(a) in Function
-class ch implements Function<bY.a, String> {
+class ch implements Function<bY.a, String> {   public String apply(Object var1) {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05474/ch.java:9: error: incompatible types: net.badlion.clientcommon.mods.render.a cannot be converted to net.badlion.clientcommon.mods.render.bY.a
-      return this.b(var1);
-                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05474/ch.java:12: error: incompatible types: net.badlion.clientcommon.mods.render.a cannot be converted to net.badlion.clientcommon.mods.render.bY.a
-      return this.b(var1);
-                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05474/ch.java:14: error: name clash: apply(Object) in ch and apply(a) in Function have the same erasure, yet neither overrides the other
-   public String apply(Object var1) {
-                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05474/ch.java:15: error: incompatible types: net.badlion.clientcommon.mods.render.a cannot be converted to net.badlion.clientcommon.mods.render.bY.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05474/ch.java:7: error: name clash: apply(Object) in ch and apply(a) in Function have the same erasure, yet neither overrides the other
+class ch implements Function<bY.a, String> {   public String apply(Object var1) {
+                                                             ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05474/ch.java:8: error: incompatible types: net.badlion.clientcommon.mods.render.a cannot be converted to net.badlion.clientcommon.mods.render.bY.a
       return this.b((a)var1);
+                    ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05474/ch.java:11: error: incompatible types: net.badlion.clientcommon.mods.render.a cannot be converted to net.badlion.clientcommon.mods.render.bY.a
+      return this.b(var1);
                     ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05475/ci.java:268: error: incompatible types: Object cannot be converted to Ww
                   for (Ww var12 : var20) {
@@ -14210,13 +14001,13 @@ class ch implements Function<bY.a, String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05492/cv.java:5: error: cv is not abstract and does not override abstract method update(a) in cx
 class cv implements net.badlion.clientcommon.util.cx<cr.a> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05492/cv.java:10: error: incompatible types: net.badlion.clientcommon.mods.render.a cannot be converted to net.badlion.clientcommon.mods.render.cr.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05492/cv.java:9: error: incompatible types: net.badlion.clientcommon.mods.render.a cannot be converted to net.badlion.clientcommon.mods.render.cr.a
       this.b(var1);
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05492/cv.java:12: error: name clash: update(Object) in cv and update(a) in cx have the same erasure, yet neither overrides the other
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05492/cv.java:11: error: name clash: update(Object) in cv and update(a) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05492/cv.java:13: error: incompatible types: net.badlion.clientcommon.mods.render.a cannot be converted to net.badlion.clientcommon.mods.render.cr.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05492/cv.java:12: error: incompatible types: net.badlion.clientcommon.mods.render.a cannot be converted to net.badlion.clientcommon.mods.render.cr.a
       this.b((a)var1);
              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05493/cw.java:8: error: name clash: class cw has two methods with the same erasure, yet neither overrides the other
@@ -14257,45 +14048,9 @@ class cv implements net.badlion.clientcommon.util.cx<cr.a> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05506/di.java:12: error: name clash: apply(Object) in di and apply(Boolean) in Function have the same erasure, yet neither overrides the other
    public Boolean apply(Object var1) {
                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05507/dj.java:69: error: constructor b in class b cannot be applied to given types;
-      this.cfg.put(1L, new dj.b(LC.cW("Iron Timer"), net.badlion.a.db.minecraft.UW().b(Vl.IRON_INGOT), true, 10L, -1L, null));
-                       ^
-  required: String,Vg,boolean,long,long
-  found:    String,Vg,boolean,long,long,<null>
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05507/dj.java:70: error: constructor b in class b cannot be applied to given types;
-      this.cfg.put(2L, new dj.b(LC.cW("Gold Timer"), net.badlion.a.db.minecraft.UW().b(Vl.GOLD_INGOT), true, 20L, -1L, null));
-                       ^
-  required: String,Vg,boolean,long,long
-  found:    String,Vg,boolean,long,long,<null>
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05507/dj.java:71: error: constructor b in class b cannot be applied to given types;
-      this.cfg.put(3L, new dj.b(LC.cW("Diamond Timer"), net.badlion.a.db.minecraft.UW().b(Vl.DIAMOND), true, 30L, -1L, null));
-                       ^
-  required: String,Vg,boolean,long,long
-  found:    String,Vg,boolean,long,long,<null>
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05507/dj.java:72: error: constructor b in class b cannot be applied to given types;
-      this.cfg.put(4L, new dj.b(LC.cW("Emerald Timer"), net.badlion.a.db.minecraft.UW().b(Vl.EMERALD), true, 40L, -1L, null));
-                       ^
-  required: String,Vg,boolean,long,long
-  found:    String,Vg,boolean,long,long,<null>
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05507/dj.java:73: error: constructor b in class b cannot be applied to given types;
-      this.cfg.put(5L, new dj.b(LC.cW("Obsidian Timer"), net.badlion.a.db.minecraft.UW().b(UX.OBSIDIAN), true, 1300L, -1L, null));
-                       ^
-  required: String,Vg,boolean,long,long
-  found:    String,Vg,boolean,long,long,<null>
-  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05507/dj.java:238: error: incompatible types: Object cannot be converted to long
             for (long var35 : var27) {
                               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05507/dj.java:283: error: constructor b in class b cannot be applied to given types;
-                     this.bIO.put(var4.id, new dj.b(var4.name, net.badlion.a.db.minecraft.UW().h(var4.item), var4.repeating, var4.time, var4.millis, null));
-                                           ^
-  required: String,Vg,boolean,long,long
-  found:    String,Vg,boolean,long,long,<null>
-  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05508/dk.java:8: error: name clash: class dk has two methods with the same erasure, yet neither overrides the other
    public void update(MutableBoolean var1) {
                ^
@@ -14321,12 +14076,6 @@ class _do
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05517/g.java:144: error: incompatible types: Object cannot be converted to c
                for (g.c var13 : var3) {
                                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05517/g.java:253: error: constructor d in class d cannot be applied to given types;
-            var5.add(new g.d(var8, var8.split(" "), null));
-                     ^
-  required: String,String[]
-  found:    String,String[],<null>
-  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05517/g.java:433: error: incompatible types: Object cannot be converted to d
             for (g.d var4 : var1) {
                             ^
@@ -14553,39 +14302,36 @@ class _do
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05542/r.java:5: error: r is not abstract and does not override abstract method update(a) in cx
 class r implements net.badlion.clientcommon.util.cx<g.a> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05542/r.java:10: error: incompatible types: net.badlion.clientcommon.mods.render.a cannot be converted to net.badlion.clientcommon.mods.render.g.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05542/r.java:9: error: incompatible types: net.badlion.clientcommon.mods.render.a cannot be converted to net.badlion.clientcommon.mods.render.g.a
       this.a(var1);
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05542/r.java:12: error: name clash: update(Object) in r and update(a) in cx have the same erasure, yet neither overrides the other
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05542/r.java:11: error: name clash: update(Object) in r and update(a) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05542/r.java:13: error: incompatible types: net.badlion.clientcommon.mods.render.a cannot be converted to net.badlion.clientcommon.mods.render.g.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05542/r.java:12: error: incompatible types: net.badlion.clientcommon.mods.render.a cannot be converted to net.badlion.clientcommon.mods.render.g.a
       this.a((a)var1);
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05542/r.java:24: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05542/r.java:23: error: cannot find symbol
       g.b.a(this.bZz, var1);
          ^
   symbol:   method a(b,a)
   location: class b
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05542/r.java:25: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05542/r.java:24: error: cannot find symbol
       this.bZA.bZw.refreshSettingsPage();
               ^
   symbol:   variable bZw
   location: variable bZA of type o
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05543/s.java:7: error: s is not abstract and does not override abstract method apply(a) in Function
-class s implements Function<g.a, String> {
+class s implements Function<g.a, String> {   public String apply(Object var1) {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05543/s.java:9: error: incompatible types: net.badlion.clientcommon.mods.render.a cannot be converted to net.badlion.clientcommon.mods.render.g.a
-      return this.b(var1);
-                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05543/s.java:12: error: incompatible types: net.badlion.clientcommon.mods.render.a cannot be converted to net.badlion.clientcommon.mods.render.g.a
-      return this.b(var1);
-                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05543/s.java:14: error: name clash: apply(Object) in s and apply(a) in Function have the same erasure, yet neither overrides the other
-   public String apply(Object var1) {
-                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05543/s.java:15: error: incompatible types: net.badlion.clientcommon.mods.render.a cannot be converted to net.badlion.clientcommon.mods.render.g.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05543/s.java:7: error: name clash: apply(Object) in s and apply(a) in Function have the same erasure, yet neither overrides the other
+class s implements Function<g.a, String> {   public String apply(Object var1) {
+                                                           ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05543/s.java:8: error: incompatible types: net.badlion.clientcommon.mods.render.a cannot be converted to net.badlion.clientcommon.mods.render.g.a
       return this.b((a)var1);
+                    ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05543/s.java:11: error: incompatible types: net.badlion.clientcommon.mods.render.a cannot be converted to net.badlion.clientcommon.mods.render.g.a
+      return this.b(var1);
                     ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05544/t.java:6: error: name clash: class t has two methods with the same erasure, yet neither overrides the other
    public void update(String var1) {
@@ -14630,12 +14376,18 @@ class u implements Comparator<g.c> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05545/u.java:33: error: incompatible types: net.badlion.clientcommon.mods.render.c cannot be converted to net.badlion.clientcommon.mods.render.g.c
       return this.a((c)var1, (c)var2);
                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05545/u.java:42: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05545/u.java:37: error: incompatible types: net.badlion.clientcommon.mods.render.c cannot be converted to net.badlion.clientcommon.mods.render.g.c
+      return this.a(var1, var2);
+                    ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05545/u.java:40: error: incompatible types: net.badlion.clientcommon.mods.render.c cannot be converted to net.badlion.clientcommon.mods.render.g.c
+      return this.a((c)var1, (c)var2);
+                    ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05545/u.java:49: error: cannot find symbol
       return g.c.d(var1).compareTo(g.c.d(var2));
                 ^
   symbol:   method d(c)
   location: class c
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05545/u.java:42: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05545/u.java:49: error: cannot find symbol
       return g.c.d(var1).compareTo(g.c.d(var2));
                                       ^
   symbol:   method d(c)
@@ -14809,31 +14561,31 @@ class u implements Comparator<g.c> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05599/B.java:10: error: B is not abstract and does not override abstract method update(a) in cx
 final class B implements cx<t.a> {
       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05599/B.java:15: error: incompatible types: net.badlion.clientcommon.util.a cannot be converted to net.badlion.clientcommon.util.t.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05599/B.java:14: error: incompatible types: net.badlion.clientcommon.util.a cannot be converted to net.badlion.clientcommon.util.t.a
       this.a(var1);
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05599/B.java:17: error: name clash: update(Object) in B and update(a) in cx have the same erasure, yet neither overrides the other
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05599/B.java:16: error: name clash: update(Object) in B and update(a) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05599/B.java:18: error: incompatible types: net.badlion.clientcommon.util.a cannot be converted to net.badlion.clientcommon.util.t.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05599/B.java:17: error: incompatible types: net.badlion.clientcommon.util.a cannot be converted to net.badlion.clientcommon.util.t.a
       this.a((a)var1);
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05599/B.java:24: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05599/B.java:23: error: cannot find symbol
          A.B((Map)db.iR.fromJson(var2, new C(this).getType()));
           ^
   symbol:   method B(Map)
   location: class A
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05599/B.java:26: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05599/B.java:25: error: cannot find symbol
          A.eR().error("An error occurred while trying to load the remote biome colors file! Falling back on local data.");
           ^
   symbol:   method eR()
   location: class A
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05599/B.java:31: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05599/B.java:30: error: cannot find symbol
             A.B((Map)db.iR.fromJson(var4, new D(this).getType()));
              ^
   symbol:   method B(Map)
   location: class A
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05599/B.java:33: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05599/B.java:32: error: cannot find symbol
             A.eR().error("An error occurred while trying to fall back on the local biome colors file!", var6);
              ^
   symbol:   method eR()
@@ -14904,18 +14656,6 @@ class R extends H<Matrix4f> {
              ^
   where V is a type-variable:
     V extends Object declared in method <V>V(Runnable)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05629/aC.java:44: error: constructor b in class b cannot be applied to given types;
-      aC.b var2 = new aC.b(var1, null);
-                  ^
-  required: ag<?>
-  found:    ag,<null>
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05629/aC.java:55: error: constructor b in class b cannot be applied to given types;
-      aC.b var2 = new aC.b(var1, null);
-                  ^
-  required: ag<?>
-  found:    ag,<null>
-  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05670/ar.java:28: error: incompatible types: as cannot be converted to TypeAdapter<T>
          return new as(this, var4);
                 ^
@@ -14930,48 +14670,6 @@ class as extends TypeAdapter<T> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05674/av.java:19: warning: Unsafe is internal proprietary API and may be removed in a future release
          Unsafe var2 = Internals.UNSAFE;
          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05682/bC.java:16: error: constructor a in class a cannot be applied to given types;
-   public static bC.a cHL = new bC.a(1, true, null);
-                            ^
-  required: int,boolean
-  found:    int,boolean,<null>
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05682/bC.java:17: error: constructor a in class a cannot be applied to given types;
-   public static bC.a cHM = new bC.a(1, false, null);
-                            ^
-  required: int,boolean
-  found:    int,boolean,<null>
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05682/bC.java:18: error: constructor a in class a cannot be applied to given types;
-   public static bC.a cHN = new bC.a(2, true, null);
-                            ^
-  required: int,boolean
-  found:    int,boolean,<null>
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05682/bC.java:19: error: constructor a in class a cannot be applied to given types;
-   public static bC.a cHO = new bC.a(3, false, null);
-                            ^
-  required: int,boolean
-  found:    int,boolean,<null>
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05682/bC.java:20: error: constructor a in class a cannot be applied to given types;
-   public static bC.a cHP = new bC.a(4, true, null);
-                            ^
-  required: int,boolean
-  found:    int,boolean,<null>
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05682/bC.java:21: error: constructor a in class a cannot be applied to given types;
-   public static bC.a cHQ = new bC.a(4, true, null);
-                            ^
-  required: int,boolean
-  found:    int,boolean,<null>
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05682/bC.java:22: error: constructor a in class a cannot be applied to given types;
-   public static bC.a cHR = new bC.a(4, true, null);
-                            ^
-  required: int,boolean
-  found:    int,boolean,<null>
-  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05695/bP.java:11: error: cannot find symbol
       this.cIC = var1;
           ^
@@ -15576,18 +15274,6 @@ class ayf$c$1 implements Comparator<mu> {
                                      ^
   symbol:   variable this$0
   location: variable this$1 of type ayf.c
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05941/ayi.java:38: error: constructor b in class ayi.b cannot be applied to given types;
-         var5.add(new ayi.b(var11, null));
-                  ^
-  required: avb
-  found:    avb,<null>
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05941/ayi.java:48: error: constructor b in class ayi.b cannot be applied to given types;
-         var5.add(new ayi.b((D)var17, null));
-                  ^
-  required: avb
-  found:    D,<null>
-  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05941/ayi.java:55: error: incompatible types: Object[] cannot be converted to a[]
       this.w = var5.toArray(new awd.a[0]);
                            ^
@@ -18315,24 +18001,12 @@ class ll$6 implements Callable<String> {
   required: no arguments
   found:    <null>
   reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06214/lt.java:85: error: constructor a in class lt.a cannot be applied to given types;
-      lt.a var5 = new lt.a(var1, var2, null);
-                  ^
-  required: GameProfile,Date
-  found:    GameProfile,Date,<null>
-  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06214/lt.java:126: error: incompatible types: Object[] cannot be converted to String[]
       return var1.toArray(new String[var1.size()]);
                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06214/lt.java:214: error: lt.b is not abstract and does not override abstract method deserialize(JsonElement,Type,JsonDeserializationContext) in JsonDeserializer
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06214/lt.java:218: error: lt.b is not abstract and does not override abstract method deserialize(JsonElement,Type,JsonDeserializationContext) in JsonDeserializer
    class b implements JsonDeserializer<lt.a>, JsonSerializer<lt.a> {
    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06214/lt.java:253: error: constructor a in class lt.a cannot be applied to given types;
-                  return lt.this.new a(new GameProfile(var11, var9), var10, null);
-                                 ^
-  required: GameProfile,Date
-  found:    GameProfile,Date,<null>
-  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06216/lx.java:52: error: incompatible types: lt cannot be converted to mc.lt
       lt var4 = this.h.aF();
                          ^
@@ -19981,5 +19655,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-4429 errors
+4371 errors
 14 warnings

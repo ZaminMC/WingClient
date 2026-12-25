@@ -4,14 +4,9 @@ import mc.*;
 
 import org.jetbrains.annotations.Nullable;
 
-final class TM implements Um<Tr.a> {
-   public String format(a var1) {
+final class TM implements Um<Tr.a> {   public String format(a var1) {
       return this.b(var1);
-   }
-   public String format(a var1) {
-      return this.b(var1);
-   }
-   public String format(Object var1) {
+   }   public String format(Object var1) {
       return this.b((a)var1);
    }
 

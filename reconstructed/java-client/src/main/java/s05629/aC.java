@@ -96,6 +96,10 @@ public final class aC {
          this.cFJ = var1;
       }
 
+      b(net.badlion.clientcommon.util.ag v0,  net.badlion.clientcommon.util.aD v1) {
+         this(v0);
+      }
+
       @Override
       public void a(Object var1, Throwable var2) {
          if (this.cFL.compareAndSet(false, true)) {
