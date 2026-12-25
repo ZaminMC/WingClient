@@ -64,7 +64,7 @@ public class avh {
    public boolean ofEmissiveTextures;
    public boolean ofFastRender;
    public boolean ofFireworkParticles;
-   public boolean ofFogStart;
+   public float ofFogStart;
    public int ofFogType;
    public java.lang.String ofFullscreenMode;
    public boolean ofLazyChunkLoading;

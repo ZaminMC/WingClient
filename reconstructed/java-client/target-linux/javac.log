@@ -13026,50 +13026,11 @@ final class zw$9 implements Function<zx, String> {
   required: Object
   found:    no arguments
   reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06266/Config.java:141: error: method startup in class Shaders cannot be applied to given types;
-      Shaders.startup(ave.A());
-             ^
-  required: no arguments
-  found:    ave
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06266/Config.java:463: error: incompatible types: boolean cannot be converted to float
-      return gameSettings.ofFogStart;
-                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06266/Config.java:507: error: cannot find symbol
-      } else if (isShaders() && !Shaders.shaderPackClouds.isDefault()) {
-                                        ^
-  symbol:   variable shaderPackClouds
-  location: class Shaders
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06266/Config.java:508: error: cannot find symbol
-         return Shaders.shaderPackClouds.isFancy();
-                       ^
-  symbol:   variable shaderPackClouds
-  location: class Shaders
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06266/Config.java:517: error: cannot find symbol
-      } else if (isShaders() && !Shaders.shaderPackClouds.isDefault()) {
-                                        ^
-  symbol:   variable shaderPackClouds
-  location: class Shaders
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06266/Config.java:518: error: cannot find symbol
-         return Shaders.shaderPackClouds.isOff();
-                       ^
-  symbol:   variable shaderPackClouds
-  location: class Shaders
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06266/Config.java:561: error: cannot find symbol
       return minecraft.ag().modelManager;
                            ^
   symbol:   variable modelManager
   location: class bjh
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06266/Config.java:677: error: cannot find symbol
-      return isShaders() && Shaders.aoLevel >= 0.0F ? Shaders.aoLevel : gameSettings.ofAoLevel;
-                                   ^
-  symbol:   variable aoLevel
-  location: class Shaders
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06266/Config.java:677: error: cannot find symbol
-      return isShaders() && Shaders.aoLevel >= 0.0F ? Shaders.aoLevel : gameSettings.ofAoLevel;
-                                                             ^
-  symbol:   variable aoLevel
-  location: class Shaders
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06266/Config.java:828: error: incompatible types: Object[] cannot be converted to bnk[]
       return var2.toArray(new bnk[var2.size()]);
                          ^
@@ -13101,11 +13062,6 @@ final class zw$9 implements Function<zx, String> {
   required: long
   found:    String,long
   reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06266/Config.java:1278: error: cannot find symbol
-      return Shaders.shaderPackLoaded;
-                    ^
-  symbol:   variable shaderPackLoaded
-  location: class Shaders
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06266/Config.java:1294: error: incompatible types: Object[] cannot be converted to String[]
             return var1.toArray(new String[var1.size()]);
                                ^
@@ -13178,11 +13134,6 @@ public class aRv implements Ut {
                   ^
   symbol:   variable avhANames
   location: class aRv
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06267/aRv.java:19: error: cannot find symbol
-      return Shaders.isShadowPass;
-                    ^
-  symbol:   variable isShadowPass
-  location: class Shaders
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06269/aRx.java:14: error: incompatible types: net.badlion.a.jy cannot be converted to mc.jy
       db.jp.l(new aRy(var2, var1, var4, var0, var7, var5, var3, var6));
                                   ^
@@ -13718,11 +13669,6 @@ public class aRv implements Ut {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:677: error: incompatible types: possible lossy conversion from float to int
                            Blender.setupBlend(var11.blend, 1.0F);
                                                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:711: error: cannot find symbol
-      } else if (Config.isShaders() && Shaders.isShadowPass) {
-                                              ^
-  symbol:   variable isShadowPass
-  location: class Shaders
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:736: error: no suitable method found for a(Object)
                            var13.a(var18.textureLocation);
                                 ^
@@ -14372,5 +14318,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-3107 errors
+3096 errors
 14 warnings
