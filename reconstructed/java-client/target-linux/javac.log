@@ -512,69 +512,66 @@ import sun.misc.Unsafe;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01941/aKQ.java:249: error: incompatible types: Object cannot be converted to aKP
             for (aKP var9 : var4) {
                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01949/aKY.java:175: error: incompatible types: String cannot be converted to a
-      for (aMb.a var7 : var3) {
-                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01949/aKY.java:187: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01949/aKY.java:171: error: incompatible types: Object[] cannot be converted to String[]
+      String[] var4 = var3.stream().map(Object::toString).toArray(String[]::new);
+                                                                 ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01949/aKY.java:186: error: cannot find symbol
                      var23.add(var8);
                           ^
   symbol:   method add(aKW)
   location: variable var23 of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01949/aKY.java:192: error: incompatible types: Object cannot be converted to aMf
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01949/aKY.java:191: error: incompatible types: Object cannot be converted to aMf
                      for (aMf var12 : var10) {
                                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01949/aKY.java:198: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01949/aKY.java:197: error: cannot find symbol
                         var13.add(var8);
                              ^
   symbol:   method add(aKW)
   location: variable var13 of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01949/aKY.java:207: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01949/aKY.java:206: error: cannot find symbol
          Integer var2x = var0.cLR.get();
                              ^
   symbol:   variable cLR
   location: variable var0 of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01949/aKY.java:208: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01949/aKY.java:207: error: cannot find symbol
          Integer var3x = var1x.cLR.get();
                               ^
   symbol:   variable cLR
   location: variable var1x of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01949/aKY.java:209: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01949/aKY.java:208: error: cannot find symbol
          return var2x == var3x ? var0.bGr().getFileName().compareTo(var1x.bGr().getFileName()) : var3x - var2x;
                                      ^
   symbol:   method bGr()
   location: variable var0 of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01949/aKY.java:209: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01949/aKY.java:208: error: cannot find symbol
          return var2x == var3x ? var0.bGr().getFileName().compareTo(var1x.bGr().getFileName()) : var3x - var2x;
                                                                          ^
   symbol:   method bGr()
   location: variable var1x of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01949/aKY.java:212: error: incompatible types: Object cannot be converted to WJ
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01949/aKY.java:211: error: incompatible types: Object cannot be converted to WJ
       for (WJ var17 : var1.keySet()) {
                                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01949/aKY.java:215: error: incompatible types: Object[] cannot be converted to aKW[]
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01949/aKY.java:214: error: incompatible types: Object[] cannot be converted to aKW[]
          this.cNj.put(var17, var19.toArray(new aKW[0]));
                                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01949/aKY.java:218: error: incompatible types: Object cannot be converted to String
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01949/aKY.java:217: error: incompatible types: Object cannot be converted to String
       for (String var18 : var2.keySet()) {
                                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01949/aKY.java:221: error: incompatible types: Object[] cannot be converted to aKW[]
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01949/aKY.java:220: error: incompatible types: Object[] cannot be converted to aKW[]
          this.cNk.put(var18, var20.toArray(new aKW[0]));
                                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01949/aKY.java:243: error: incompatible types: Object cannot be converted to aKW
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01949/aKY.java:242: error: incompatible types: Object cannot be converted to aKW
          for (aKW var4 : var1) {
                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01949/aKY.java:253: error: incompatible types: Object cannot be converted to WJ
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01949/aKY.java:252: error: incompatible types: Object cannot be converted to WJ
          for (WJ var13 : var8) {
                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01949/aKY.java:260: error: incompatible types: Object cannot be converted to WJ
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01949/aKY.java:259: error: incompatible types: Object cannot be converted to WJ
             for (WJ var15 : var8) {
                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01524/aCX.java:174: error: incompatible types: Object cannot be converted to Entry
-            for (Map.Entry var6 : var4.entrySet()) {
-                                               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01524/aCX.java:178: error: incompatible types: Object cannot be converted to aNM
-                  for (aNM var8 : (List)var6.getValue()) {
-                                  ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01524/aCX.java:174: error: incompatible types: Object cannot be converted to Entry<Object,Object>
+            for (Map.Entry<Object, Object> var6 : var4.entrySet()) {
+                                                               ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01524/aCX.java:196: error: reference to R is ambiguous
       this.R(null);
           ^
@@ -2326,9 +2323,6 @@ class Dp implements net.badlion.clientcommon.util.cx<Boolean> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00223/Du.java:5: error: Du is not abstract and does not override abstract method get() in co
 class Du implements net.badlion.clientcommon.util.co<aCN> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00235/EF.java:5: error: EF is not abstract and does not override abstract method update(String) in cx
-class EF implements net.badlion.clientcommon.util.cx<String> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00235/EF.java:17: error: non-static method a(gH<?>) cannot be referenced from a static context
             if (var2 < EE.a(this.aeV)) {
                          ^
@@ -2375,6 +2369,14 @@ class EF implements net.badlion.clientcommon.util.cx<String> {
                              ^
   symbol:   method cf(String)
   location: class gM
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00235/EF.java:33: error: name clash: class EF has two methods with the same erasure, yet neither overrides the other
+   public void update(String var1) {
+               ^
+  first method:  update(String) in cx
+  second method: update(Object) in EF
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00235/EF.java:37: error: name clash: update(Object) in EF and update(String) in cx have the same erasure, yet neither overrides the other
+   public void update(Object var1) {
+               ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00236/EG.java:13: error: no suitable method found for a(EE,aCN)
       EE.a(this.aeV, EE.d(this.aeV));
         ^
@@ -5465,51 +5467,6 @@ final class Ue implements Um<Boolean> {
       return this.aLc;
                  ^
   symbol: variable aLc
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01246/XJ.java:22: error: aPA has private access in XI
-         this.aPG = this.aPJ.aPA;
-                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01246/XJ.java:23: error: aPB has private access in XI
-         this.aPH = this.aPJ.aPB;
-                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01246/XJ.java:24: error: aPC has private access in XI
-         this.aPI = this.aPJ.aPC;
-                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01246/XJ.java:25: error: aPA has private access in XI
-         return new XH(this.aPJ.aPA, this.aPJ.aPB, this.aPJ.aPC);
-                               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01246/XJ.java:25: error: aPB has private access in XI
-         return new XH(this.aPJ.aPA, this.aPJ.aPB, this.aPJ.aPC);
-                                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01246/XJ.java:25: error: aPC has private access in XI
-         return new XH(this.aPJ.aPA, this.aPJ.aPB, this.aPJ.aPC);
-                                                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01246/XJ.java:26: error: aPD has private access in XI
-      } else if (this.aPG == this.aPJ.aPD && this.aPH == this.aPJ.aPE && this.aPI == this.aPJ.aPF) {
-                                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01246/XJ.java:26: error: aPE has private access in XI
-      } else if (this.aPG == this.aPJ.aPD && this.aPH == this.aPJ.aPE && this.aPI == this.aPJ.aPF) {
-                                                                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01246/XJ.java:26: error: aPF has private access in XI
-      } else if (this.aPG == this.aPJ.aPD && this.aPH == this.aPJ.aPE && this.aPI == this.aPJ.aPF) {
-                                                                                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01246/XJ.java:29: error: aPD has private access in XI
-         if (this.aPG < this.aPJ.aPD) {
-                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01246/XJ.java:31: error: aPE has private access in XI
-         } else if (this.aPH < this.aPJ.aPE) {
-                                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01246/XJ.java:32: error: aPA has private access in XI
-            this.aPG = this.aPJ.aPA;
-                               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01246/XJ.java:34: error: aPF has private access in XI
-         } else if (this.aPI < this.aPJ.aPF) {
-                                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01246/XJ.java:35: error: aPA has private access in XI
-            this.aPG = this.aPJ.aPA;
-                               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01246/XJ.java:36: error: aPB has private access in XI
-            this.aPH = this.aPJ.aPB;
-                               ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01249/XM.java:18: error: method a in class XK cannot be applied to given types;
       JsonElement var1 = XK.a(this.aPL, this.acT);
                            ^
@@ -6616,63 +6573,6 @@ final class aNq implements aMo<aNp> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02129/aNt.java:5: error: aNt is not abstract and does not override abstract method parse(String,a) in aMo
 final class aNt implements aMo<aNs> {
       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02136/aO.java:282: error: incompatible types: mc.dn cannot be converted to net.badlion.a.dn
-      dn var4 = var1.aV();
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02136/aO.java:284: error: incompatible types: net.badlion.a.dn cannot be converted to mc.dn
-         this.b(new gj(var1.F(), var4));
-                                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02136/aO.java:308: error: incompatible types: mc.zx cannot be converted to net.badlion.a.zx
-            zx var6 = ((pr)var1).p(var5);
-                                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02136/aO.java:310: error: incompatible types: net.badlion.a.zx cannot be converted to mc.zx
-               this.b(new hn(var1.F(), var5, var6));
-                                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02136/aO.java:440: error: incomparable types: mc.zx and net.badlion.a.zx
-            if (var1.bi.h() != this.fe) {
-                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02136/aO.java:441: error: incompatible types: mc.zx cannot be converted to net.badlion.a.zx
-               this.fe = var1.bi.h();
-                                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02136/aO.java:442: error: incompatible types: net.badlion.a.zx cannot be converted to mc.zx
-               this.b(new hn(var1.F(), 0, this.fe));
-                                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02136/aO.java:445: error: incomparable types: mc.zx and net.badlion.a.zx
-            if (var1.bi.b[0] != this.ff) {
-                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02136/aO.java:446: error: incompatible types: mc.zx cannot be converted to net.badlion.a.zx
-               this.ff = var1.bi.b[0];
-                                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02136/aO.java:447: error: incompatible types: net.badlion.a.zx cannot be converted to mc.zx
-               this.b(new hn(var1.F(), 1, this.ff));
-                                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02136/aO.java:450: error: incomparable types: mc.zx and net.badlion.a.zx
-            if (var1.bi.b[1] != this.fg) {
-                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02136/aO.java:451: error: incompatible types: mc.zx cannot be converted to net.badlion.a.zx
-               this.fg = var1.bi.b[1];
-                                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02136/aO.java:452: error: incompatible types: net.badlion.a.zx cannot be converted to mc.zx
-               this.b(new hn(var1.F(), 2, this.fg));
-                                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02136/aO.java:455: error: incomparable types: mc.zx and net.badlion.a.zx
-            if (var1.bi.b[2] != this.fh) {
-                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02136/aO.java:456: error: incompatible types: mc.zx cannot be converted to net.badlion.a.zx
-               this.fh = var1.bi.b[2];
-                                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02136/aO.java:457: error: incompatible types: net.badlion.a.zx cannot be converted to mc.zx
-               this.b(new hn(var1.F(), 3, this.fh));
-                                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02136/aO.java:460: error: incomparable types: mc.zx and net.badlion.a.zx
-            if (var1.bi.b[3] != this.fi) {
-                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02136/aO.java:461: error: incompatible types: mc.zx cannot be converted to net.badlion.a.zx
-               this.fi = var1.bi.b[3];
-                                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02136/aO.java:462: error: incompatible types: net.badlion.a.zx cannot be converted to mc.zx
-               this.b(new hn(var1.F(), 4, this.fi));
-                                              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02140/aOD.java:9: error: aOD is not abstract and does not override abstract method apply(zx) in Function
 class aOD implements Function<zx, Vg> {
 ^
@@ -8570,62 +8470,6 @@ class agM extends ahK<agu> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02657/agN.java:5: error: agN is not abstract and does not override abstract method E(agu) in ahN
 class agN extends ahK<agu> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02667/agX.java:18: error: no suitable method found for a(agW)
-         if (agW.a(this.beK) != null) {
-                ^
-    method agW.a(aio) is not applicable
-      (argument mismatch; agW cannot be converted to aio)
-    method agW.a(aif) is not applicable
-      (argument mismatch; agW cannot be converted to aif)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02667/agX.java:19: error: incompatible types: agW cannot be converted to age
-            agW.b(this.beK).c(agW.a(this.beK));
-                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02667/agX.java:19: error: no suitable method found for a(agW)
-            agW.b(this.beK).c(agW.a(this.beK));
-                                 ^
-    method agW.a(aio) is not applicable
-      (argument mismatch; agW cannot be converted to aio)
-    method agW.a(aif) is not applicable
-      (argument mismatch; agW cannot be converted to aif)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02667/agX.java:22: error: cannot find symbol
-         if (agW.c(this.beK) != null) {
-                ^
-  symbol:   method c(agW)
-  location: class agW
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02667/agX.java:23: error: incompatible types: agW cannot be converted to age
-            agW.b(this.beK).l(agW.c(this.beK));
-                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02667/agX.java:23: error: cannot find symbol
-            agW.b(this.beK).l(agW.c(this.beK));
-                                 ^
-  symbol:   method c(agW)
-  location: class agW
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02667/agX.java:26: error: cannot find symbol
-         if (agW.d(this.beK) != null) {
-                ^
-  symbol:   method d(agW)
-  location: class agW
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02667/agX.java:27: error: incompatible types: agW cannot be converted to age
-            agW.b(this.beK).O(agW.d(this.beK));
-                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02667/agX.java:27: error: cannot find symbol
-            agW.b(this.beK).O(agW.d(this.beK));
-                                 ^
-  symbol:   method d(agW)
-  location: class agW
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02667/agX.java:30: error: cannot find symbol
-         if (agW.e(this.beK) != null) {
-                ^
-  symbol:   method e(agW)
-  location: class agW
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02667/agX.java:31: error: incompatible types: agW cannot be converted to age
-            agW.b(this.beK).b(agW.e(this.beK));
-                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02667/agX.java:31: error: cannot find symbol
-            agW.b(this.beK).b(agW.e(this.beK));
-                                 ^
-  symbol:   method e(agW)
-  location: class agW
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02667/agX.java:36: error: cannot find symbol
             agW.f(this.beK);
                ^
@@ -9905,45 +9749,9 @@ class ate implements net.badlion.clientcommon.util.cx<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03365/atg.java:323: error: incompatible types: Object cannot be converted to Vector3ic
          for (Vector3ic var19 : this.a(var10, false)) {
                                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03365/atg.java:328: error: constructor c in class c cannot be applied to given types;
-         this.a(new atg.c(0, var1.x + bYD.bYO, var1.y, var1.z, null), this.ellipsoidMarker);
-                ^
-  required: int,int,int,int
-  found:    int,int,int,int,<null>
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03365/atg.java:329: error: constructor c in class c cannot be applied to given types;
-         this.a(new atg.c(0, var1.x, var1.y + bYD.bYP, var1.z, null), this.ellipsoidMarker);
-                ^
-  required: int,int,int,int
-  found:    int,int,int,int,<null>
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03365/atg.java:330: error: constructor c in class c cannot be applied to given types;
-         this.a(new atg.c(0, var1.x, var1.y, var1.z + bYD.bYQ, null), this.ellipsoidMarker);
-                ^
-  required: int,int,int,int
-  found:    int,int,int,int,<null>
-  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03365/atg.java:360: error: incompatible types: Object cannot be converted to Vector3ic
             for (Vector3ic var26 : var22) {
                                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03365/atg.java:375: error: constructor c in class c cannot be applied to given types;
-         this.a(new atg.c(0, bYE.x, bYC.min, bYE.z, null), this.cylMarker);
-                ^
-  required: int,int,int,int
-  found:    int,int,int,int,<null>
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03365/atg.java:376: error: constructor c in class c cannot be applied to given types;
-         this.a(new atg.c(0, bYE.x, bYC.max, bYE.z, null), this.cylMarker);
-                ^
-  required: int,int,int,int
-  found:    int,int,int,int,<null>
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03365/atg.java:377: error: constructor c in class c cannot be applied to given types;
-         this.a(new atg.c(0, bYE.x, var24, bYE.z, null), this.cylMarker);
-                ^
-  required: int,int,int,int
-  found:    int,int,int,int,<null>
-  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03365/atg.java:378: error: constructor c in class c cannot be applied to given types;
          this.a(new atg.c(0, bYE.x + (int)bYE.bYI, var24, bYE.z, null), this.cylMarker);
                 ^
@@ -10812,76 +10620,6 @@ class axc implements net.badlion.clientcommon.util.cx<Float> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03574/axd.java:5: error: axd is not abstract and does not override abstract method update(Float) in cx
 class axd implements net.badlion.clientcommon.util.cx<Float> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03593/axw.java:16: error: cannot find symbol
-      net.badlion.a.axv.a(this.cmx, false);
-                       ^
-  symbol:   method a(axv,boolean)
-  location: class axv
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03593/axw.java:24: error: cannot find symbol
-         if (net.badlion.a.axv.a(this.cmx) > var3) {
-                              ^
-  symbol:   method a(axv)
-  location: class axv
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03593/axw.java:28: error: cannot find symbol
-         if (net.badlion.a.axv.b(this.cmx).blr().blB() != var2.cmI) {
-                              ^
-  symbol:   method b(axv)
-  location: class axv
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03593/axw.java:32: error: cannot find symbol
-         net.badlion.a.axv.a(this.cmx, var3);
-                          ^
-  symbol:   method a(axv,long)
-  location: class axv
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03593/axw.java:34: error: cannot find symbol
-            net.badlion.a.axu var8 = net.badlion.a.axv.b(this.cmx).blq();
-                                                      ^
-  symbol:   method b(axv)
-  location: class axv
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03593/axw.java:39: error: cannot find symbol
-            net.badlion.a.axv.b(this.cmx).k(null);
-                             ^
-  symbol:   method b(axv)
-  location: class axv
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03593/axw.java:42: error: cannot find symbol
-            axx var10 = net.badlion.a.axv.b(this.cmx).blp();
-                                         ^
-  symbol:   method b(axv)
-  location: class axv
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03593/axw.java:51: error: cannot find symbol
-         net.badlion.a.axu var5 = net.badlion.a.axv.b(this.cmx).blq();
-                                                   ^
-  symbol:   method b(axv)
-  location: class axv
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03593/axw.java:55: error: cannot find symbol
-         if (!net.badlion.a.axv.b(this.cmx).blt()) {
-                               ^
-  symbol:   method b(axv)
-  location: class axv
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03593/axw.java:58: error: cannot find symbol
-            net.badlion.a.axv.b(this.cmx, System.currentTimeMillis());
-                             ^
-  symbol:   method b(axv,long)
-  location: class axv
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03593/axw.java:62: error: cannot find symbol
-         axx var9 = net.badlion.a.axv.b(this.cmx).blp();
-                                     ^
-  symbol:   method b(axv)
-  location: class axv
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03593/axw.java:66: error: cannot find symbol
-         if (!net.badlion.a.axv.b(this.cmx).bls()) {
-                               ^
-  symbol:   method b(axv)
-  location: class axv
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03593/axw.java:74: error: cannot find symbol
-               net.badlion.a.axv.b(this.cmx).k(null);
-                                ^
-  symbol:   method b(axv)
-  location: class axv
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03593/axw.java:77: error: cannot find symbol
-               net.badlion.a.axv.b(this.cmx).k(var7);
-                                ^
-  symbol:   method b(axv)
-  location: class axv
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03596/axz.java:15: error: method a in class axy cannot be applied to given types;
       var1.cmH = axy.a(this.cmD);
                     ^
@@ -11636,54 +11374,6 @@ final class cY extends AbstractIterator<cj.a> {
     T#2 extends Enum<T#2>,nw declared in method <T#2>a(String,Class<T#2>,Predicate<T#2>)
     T#3 extends Enum<T#3>,nw declared in method <T#3>a(String,Class<T#3>,T#3...)
     T#4 extends Enum<T#4>,nw declared in method <T#4>a(String,Class<T#4>,Collection<T#4>)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:221: error: a has private access in amm
-      gL[cq.a.a.ordinal()] = new ahw.a[]{ahw.a.a, ahw.a.c, ahw.a.b, ahw.a.d};
-                                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:221: error: cannot find symbol
-      gL[cq.a.a.ordinal()] = new ahw.a[]{ahw.a.a, ahw.a.c, ahw.a.b, ahw.a.d};
-                                                       ^
-  symbol:   variable c
-  location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:221: error: b has private access in amm
-      gL[cq.a.a.ordinal()] = new ahw.a[]{ahw.a.a, ahw.a.c, ahw.a.b, ahw.a.d};
-                                                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:221: error: cannot find symbol
-      gL[cq.a.a.ordinal()] = new ahw.a[]{ahw.a.a, ahw.a.c, ahw.a.b, ahw.a.d};
-                                                                         ^
-  symbol:   variable d
-  location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:222: error: cannot find symbol
-      gL[cq.a.b.ordinal()] = new ahw.a[]{ahw.a.c, ahw.a.b, ahw.a.a, ahw.a.d};
-                                              ^
-  symbol:   variable c
-  location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:222: error: b has private access in amm
-      gL[cq.a.b.ordinal()] = new ahw.a[]{ahw.a.c, ahw.a.b, ahw.a.a, ahw.a.d};
-                                                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:222: error: a has private access in amm
-      gL[cq.a.b.ordinal()] = new ahw.a[]{ahw.a.c, ahw.a.b, ahw.a.a, ahw.a.d};
-                                                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:222: error: cannot find symbol
-      gL[cq.a.b.ordinal()] = new ahw.a[]{ahw.a.c, ahw.a.b, ahw.a.a, ahw.a.d};
-                                                                         ^
-  symbol:   variable d
-  location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:223: error: b has private access in amm
-      gL[cq.a.c.ordinal()] = new ahw.a[]{ahw.a.b, ahw.a.a, ahw.a.c, ahw.a.d};
-                                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:223: error: a has private access in amm
-      gL[cq.a.c.ordinal()] = new ahw.a[]{ahw.a.b, ahw.a.a, ahw.a.c, ahw.a.d};
-                                                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:223: error: cannot find symbol
-      gL[cq.a.c.ordinal()] = new ahw.a[]{ahw.a.b, ahw.a.a, ahw.a.c, ahw.a.d};
-                                                                ^
-  symbol:   variable c
-  location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:223: error: cannot find symbol
-      gL[cq.a.c.ordinal()] = new ahw.a[]{ahw.a.b, ahw.a.a, ahw.a.c, ahw.a.d};
-                                                                         ^
-  symbol:   variable d
-  location: variable a of type amm<a>
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:224: error: a has private access in amm
       gM[cq.a.a.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.e, aiw.a.d, aiw.a.c};
                                               ^
@@ -12443,6 +12133,6 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-2639 errors
+2561 errors
 5 warnings
-printing javac parameters to: /home/z/work/extract/WingClient/javac.20261225_040723.args
+printing javac parameters to: /home/z/work/extract/WingClient/javac.20261225_041053.args

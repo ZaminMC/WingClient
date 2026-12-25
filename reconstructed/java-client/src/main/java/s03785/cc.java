@@ -22,7 +22,7 @@ import org.apache.logging.log4j.LogManager;
 public class cc {
    public static final cc gI = new cc();
    private static final cq[][] gJ = new cq[cq.n.length][];
-   private static final ahw.a[][] gL = new ahw.a[cq.a.values().length][];
+   private static final ahw.a[][] gL = new ahw.a[CqANames.size()][];
    private static final aiw.a[][] gM = new aiw.a[cq.a.values().length][];
 
    public boolean b(awP var1, cq var2, boolean var3) {
@@ -218,9 +218,9 @@ public class cc {
       CqANames.row(0, CqANames.of(CqANames.c(0), CqANames.c(2), CqANames.c(1)));
       CqANames.row(1, CqANames.of(CqANames.c(2), CqANames.c(1), CqANames.c(0)));
       CqANames.row(2, CqANames.of(CqANames.c(1), CqANames.c(0), CqANames.c(2)));
-      gL[cq.a.a.ordinal()] = new ahw.a[]{ahw.a.a, ahw.a.c, ahw.a.b, ahw.a.d};
-      gL[cq.a.b.ordinal()] = new ahw.a[]{ahw.a.c, ahw.a.b, ahw.a.a, ahw.a.d};
-      gL[cq.a.c.ordinal()] = new ahw.a[]{ahw.a.b, ahw.a.a, ahw.a.c, ahw.a.d};
+      gL[0] = new ahw.a[]{CqANames.ahwC(0), CqANames.ahwC(2), CqANames.ahwC(1), CqANames.ahwC(3)};
+      gL[1] = new ahw.a[]{CqANames.ahwC(2), CqANames.ahwC(1), CqANames.ahwC(0), CqANames.ahwC(3)};
+      gL[2] = new ahw.a[]{CqANames.ahwC(1), CqANames.ahwC(0), CqANames.ahwC(2), CqANames.ahwC(3)};
       gM[cq.a.a.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.e, aiw.a.d, aiw.a.c};
       gM[cq.a.b.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.c, aiw.a.e, aiw.a.d};
       gM[cq.a.c.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.d, aiw.a.c, aiw.a.e};

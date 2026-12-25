@@ -325,9 +325,9 @@ public class atg extends Ys {
          }
 
          this.a(var1, this.ellipsoidMarker);
-         this.a(new atg.c(0, var1.x + bYD.bYO, var1.y, var1.z, null), this.ellipsoidMarker);
-         this.a(new atg.c(0, var1.x, var1.y + bYD.bYP, var1.z, null), this.ellipsoidMarker);
-         this.a(new atg.c(0, var1.x, var1.y, var1.z + bYD.bYQ, null), this.ellipsoidMarker);
+         this.a(new atg.c(0, var1.x + bYD.bYO, var1.y, var1.z), this.ellipsoidMarker);
+         this.a(new atg.c(0, var1.x, var1.y + bYD.bYP, var1.z), this.ellipsoidMarker);
+         this.a(new atg.c(0, var1.x, var1.y, var1.z + bYD.bYQ), this.ellipsoidMarker);
       }
    }
 
@@ -372,9 +372,9 @@ public class atg extends Ys {
          }
 
          int var24 = (bYC.min + bYC.max) / 2;
-         this.a(new atg.c(0, bYE.x, bYC.min, bYE.z, null), this.cylMarker);
-         this.a(new atg.c(0, bYE.x, bYC.max, bYE.z, null), this.cylMarker);
-         this.a(new atg.c(0, bYE.x, var24, bYE.z, null), this.cylMarker);
+         this.a(new atg.c(0, bYE.x, bYC.min, bYE.z), this.cylMarker);
+         this.a(new atg.c(0, bYE.x, bYC.max, bYE.z), this.cylMarker);
+         this.a(new atg.c(0, bYE.x, var24, bYE.z), this.cylMarker);
          this.a(new atg.c(0, bYE.x + (int)bYE.bYI, var24, bYE.z, null), this.cylMarker);
          this.a(new atg.c(0, bYE.x, var24, bYE.z + (int)bYE.bYI, null), this.cylMarker);
       }

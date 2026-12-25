@@ -167,12 +167,11 @@ public class aKY {
       this.cNk.clear();
       HashMap var1 = new HashMap();
       HashMap var2 = new HashMap();
-      List<String> var3 = new java.util.ArrayList<String>();
-      for (Object o : aMb.a("ctm", true, null)) var3.add(String.valueOf(o));
+      List var3 = aMb.a("ctm", true, null);
       String[] var4 = var3.stream().map(Object::toString).toArray(String[]::new);
       Set var5 = Arrays.stream(aaR.filterFileNames(var4)).collect(Collectors.toSet());
 
-      for (aMb.a var7 : var3) {
+      for (aMb.a var7 : (java.util.List<aMb.a>)var3) {
          if (var5.contains(var7.toString())) {
             aKW var8 = aMb.a(var7, aKW.class);
             if (var8 != null) {

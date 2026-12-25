@@ -171,11 +171,11 @@ public class aCX {
          try (BufferedReader var2 = net.badlion.clientcommon.util.x.j(var1)) {
             Map var4 = ((aNQ)db.iR.fromJson(var2, aNQ.class)).bsD();
 
-            for (Map.Entry var6 : var4.entrySet()) {
+            for (Map.Entry<Object, Object> var6 : var4.entrySet()) {
                if (var6.getKey() == null) {
                   LOGGER.info("Cosmetic Key is null while loading!");
                } else {
-                  for (aNM var8 : (List)var6.getValue()) {
+                  for (aNM var8 : (java.util.List<aNM>)var6.getValue()) {
                      var8.k((aNH)var6.getKey());
                      this.registeredCosmetics.put(new aCW(var8.bru(), var8.buI()), var8);
                   }

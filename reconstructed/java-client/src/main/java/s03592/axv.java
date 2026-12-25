@@ -3,6 +3,30 @@ import mc.*;
 
 
 public class axv {
+
+   static boolean a(axv var0, boolean var1) {
+      var0.cmw = var1;
+      return var1;
+   }
+
+   static long a(axv var0) {
+      return var0.cmt;
+   }
+
+   static axr b(axv var0) {
+      return var0.music;
+   }
+
+   static long a(axv var0, long var1) {
+      var0.cmt = var1;
+      return var1;
+   }
+
+   static long b(axv var0, long var1) {
+      var0.cmu = var1;
+      return var1;
+   }
+
    private net.badlion.a.axr music;
    private long cms;
    private long cmt;

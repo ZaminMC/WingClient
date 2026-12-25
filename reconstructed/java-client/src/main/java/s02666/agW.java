@@ -19,6 +19,27 @@ import org.apache.logging.log4j.Logger;
 import org.jetbrains.annotations.NotNull;
 
 public class agW {
+
+   static aio a(agW var0) {
+      return var0.bdr;
+   }
+
+   static aha b(agW var0) {
+      return var0.beG;
+   }
+
+   static Map c(agW var0) {
+      return var0.bds;
+   }
+
+   static List d(agW var0) {
+      return var0.ajg;
+   }
+
+   static aif e(agW var0) {
+      return var0.bcy;
+   }
+
    private static final Logger LOGGER = LogManager.getLogger(agW.class);
    private static final File ben = new File(db.minecraft.UE(), "replay_recordings/");
    public static final String beo = "metaData.json";
