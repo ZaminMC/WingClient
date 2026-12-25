@@ -217,7 +217,7 @@ public class aZ implements awI {
       }
    }
 
-   private boolean a(awE var1, bdb var2, bew var3, cj var4, alz var5, zx var6) {
+   private boolean a(awE var1, bdb var2, bew var3, cj var4, net.badlion.a.alz var5, zx var6) {
       if (var6.b() instanceof yv) {
          return false;
       } else {

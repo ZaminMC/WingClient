@@ -9,7 +9,7 @@ class cc implements net.badlion.clientcommon.util.cx<bY.b> {   public void updat
 
 
 
-   public void update(b var1) {
+   public void update(net.badlion.clientcommon.mods.render.bY.b var1) {
       this.a(var1);
    }
    private final bY cdv;

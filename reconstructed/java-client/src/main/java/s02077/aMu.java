@@ -3,7 +3,7 @@ import mc.*;
 
 
 final class aMu implements aMo<aMt> {
-   public aMt parse(String var1, a var2) {
+   public aMt parse(String var1, net.badlion.a.aMb.a var2) {
       return this.z(var1, var2);
    }
    public aMt parse(String var1, aMb.a var2) {

@@ -17,7 +17,7 @@ public class ad {
       db.jp.l(new ae(var2, var0, var1, var3, var4));
    }
 
-   public static void a(Map<jy, bgl> var0, bot var1, jy var2, bov var3, Phaser var4) {
+   public static void a(Map<jy, bgl> var0, bot var1, net.badlion.a.jy var2, bov var3, Phaser var4) {
       var4.register();
       db.jp.l(new af(var0, var2, var1, var3, var4));
    }
@@ -31,11 +31,11 @@ public class ad {
       db.jp.l(new ah(var0, var2, var1, var3));
    }
 
-   public static void a(bot var0, Entry<bov, bgm.d> var1, dd var2, CountDownLatch var3) {
+   public static void a(bot var0, Entry<bov, bgm.d> var1, mc.dd var2, CountDownLatch var3) {
       db.jp.l(new ai(var1, var0, var2, var3));
    }
 
-   public static void b(bot var0, Entry<String, jy> var1, dd var2, CountDownLatch var3) {
+   public static void b(bot var0, Entry<String, jy> var1, mc.dd var2, CountDownLatch var3) {
       db.jp.l(new aj(var1, var0, var2, var3));
    }
 
@@ -53,7 +53,7 @@ public class ad {
       }
    }
 
-   public static void a(bot var0, zw var1, Phaser var2) {
+   public static void a(bot var0, mc.zw var1, Phaser var2) {
       var2.register();
       db.jp.l(new am(var0, var1, var2));
    }

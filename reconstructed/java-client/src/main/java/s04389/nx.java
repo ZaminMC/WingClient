@@ -12,6 +12,13 @@ public class nx extends ns {
       return this.c(var1);
    }
 
+   public Fo b(mR var1) {
+      return this.c((mR)var1);
+   }
+   public Fo b(mR var1) {
+      return this.c(var1);
+   }
+
    private final ayS section;
    private final boolean GY;
 

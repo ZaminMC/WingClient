@@ -60,7 +60,7 @@ public class Z extends bF {
       return var0.aTQ;
    }
 
-   static aui a(Z var0, aui var1) {
+   static aui a(Z var0, net.badlion.a.aui var1) {
       var0.modOrientation = var1;
       return var1;
    }

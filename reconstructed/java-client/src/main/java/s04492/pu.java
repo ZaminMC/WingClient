@@ -9,7 +9,7 @@ class pu implements net.badlion.clientcommon.util.cx<VJ.b> {   public void updat
 
 
 
-   public void update(b var1) {
+   public void update(net.badlion.a.VJ.b var1) {
       this.a(var1);
    }
    private final net.badlion.a.pr Ki;

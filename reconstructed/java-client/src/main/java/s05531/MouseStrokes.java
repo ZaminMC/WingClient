@@ -43,12 +43,12 @@ public class MouseStrokes extends aO<net.badlion.clientcommon.mods.render.mouses
       return var0.box;
    }
 
-   static f a(MouseStrokes var0, f var1) {
+   static f a(MouseStrokes var0, net.badlion.a.f var1) {
       var0.ckM = var1;
       return var1;
    }
 
-   static f b(MouseStrokes var0, f var1) {
+   static f b(MouseStrokes var0, net.badlion.a.f var1) {
       var0.box = var1;
       return var1;
    }

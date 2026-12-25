@@ -9,7 +9,7 @@ class cA implements net.badlion.clientcommon.util.cx<cz.b> {   public void updat
 
 
 
-   public void update(b var1) {
+   public void update(net.badlion.clientcommon.mods.render.cz.b var1) {
       this.a(var1);
    }
    private final cz cee;

@@ -3,7 +3,7 @@ import mc.*;
 
 
 final class aLw implements aMo<aLv> {
-   public aLv parse(String var1, a var2) {
+   public aLv parse(String var1, net.badlion.a.aMb.a var2) {
       return this.e(var1, var2);
    }
    public aLv parse(String var1, aMb.a var2) {

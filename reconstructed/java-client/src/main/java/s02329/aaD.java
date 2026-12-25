@@ -9,7 +9,7 @@ class aaD implements net.badlion.clientcommon.util.cx<aaz.b> {   public void upd
 
 
 
-   public void update(b var1) {
+   public void update(net.badlion.a.aaz.b var1) {
       this.a(var1);
    }
    private final aaz aTn;

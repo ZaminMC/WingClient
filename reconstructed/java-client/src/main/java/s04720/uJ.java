@@ -7,7 +7,7 @@ import com.google.common.base.Function;
 class uJ implements Function<uT.a, String> {   public String apply(Object var1) {
       return this.c((a)var1);
    }
-   public String apply(a var1) {
+   public String apply(net.badlion.a.uT.a var1) {
       return this.c(var1);
    }
    private final uB Pq;

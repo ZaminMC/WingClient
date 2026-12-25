@@ -5,9 +5,21 @@ import mc.*;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonPrimitive;
 
-public class adc extends acY<acf> {   public acf serialize(Object var1) {
+public class adc extends acY<acf> {
+   public acf serialize(acf var1) {
       return this.d((JsonElement)var1);
-   }   public acf serialize(acf var1) {
+   }
+   public acf serialize(Object var1) {
+      return this.d((JsonElement)var1);
+   }
+
+   public com.google.gson.JsonElement serialize(java.lang.Object var0) {
+      return this.d(var1);
+   }
+
+   public acf serialize(Object var1) {
+      return this.d((JsonElement)var1);
+   }   public acf serialize(JsonElement var1) {
       return this.d((JsonElement)var1);
    }
    public acf d(JsonElement var1) {

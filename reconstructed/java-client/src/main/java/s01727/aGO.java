@@ -11,6 +11,10 @@ public class aGO extends TypeAdapter<Xv.a> {
       return this.E(var1);
    }
 
+   public a read(JsonReader var1) {
+      return this.E(var1);
+   }
+
    public void a(JsonWriter var1, Xv.a var2) {
       if (var2 != null) {
          var1.value(var2.name());

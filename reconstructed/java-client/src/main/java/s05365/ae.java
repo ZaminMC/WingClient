@@ -9,7 +9,7 @@ class ae implements net.badlion.clientcommon.util.cx<net.badlion.a.aui> {   publ
 
 
 
-   public void update(aui var1) {
+   public void update(net.badlion.a.aui var1) {
       this.a(var1);
    }
    private final Z cba;

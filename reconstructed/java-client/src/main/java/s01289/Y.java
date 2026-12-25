@@ -12,7 +12,7 @@ public class Y {
       db.jp.l(new Z(var1, var2, var0));
    }
 
-   public static void processTexture(jy var0, jy var1, BufferedImage[] var2) {
+   public static void processTexture(mc.jy var0, jy var1, BufferedImage[] var2) {
       aQl var3 = new aQl(var1);
       net.badlion.clientcommon.util.bA.process(var3, var2);
       aaR.processGlassTextureStatic(var3, var2[0]);

@@ -7,7 +7,7 @@ import com.google.common.base.Function;
 class pv implements Function<VJ.b, String> {   public String apply(Object var1) {
       return this.b((b)var1);
    }
-   public String apply(b var1) {
+   public String apply(net.badlion.a.VJ.b var1) {
       return this.b(var1);
    }
    private final net.badlion.a.pr Ki;

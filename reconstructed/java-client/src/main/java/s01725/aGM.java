@@ -14,6 +14,10 @@ public class aGM extends TypeAdapter<net.badlion.clientcommon.util.az> {
       return this.D(var1);
    }
 
+   public az read(JsonReader var1) {
+      return this.D(var1);
+   }
+
    private static final Logger LOGGER = LogManager.getLogger(aGM.class);
 
    public void a(JsonWriter var1, net.badlion.clientcommon.util.az var2) {

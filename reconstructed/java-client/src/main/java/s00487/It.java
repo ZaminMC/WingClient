@@ -6,7 +6,7 @@ import java.util.Locale;
 import org.apache.commons.lang3.mutable.MutableDouble;
 
 public class It extends Ir implements Iv<It, Ir> {
-   public It o(a var1) {
+   public It o(net.badlion.a.At.a var1) {
       return this.n(var1);
    }
    public It o(At.a var1) {

@@ -5,7 +5,7 @@ import mc.*;
 import java.util.Locale;
 
 public class Iz extends Iw implements Iv<Iz, Iw> {
-   public Iz o(a var1) {
+   public Iz o(net.badlion.a.At.a var1) {
       return this.p(var1);
    }
    public Iz o(At.a var1) {

@@ -3,7 +3,7 @@ import mc.*;
 
 
 final class aNq implements aMo<aNp> {
-   public aNp parse(String var1, a var2) {
+   public aNp parse(String var1, net.badlion.a.aMb.a var2) {
       return this.G(var1, var2);
    }
    public aNp parse(String var1, aMb.a var2) {

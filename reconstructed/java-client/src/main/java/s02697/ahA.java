@@ -71,7 +71,7 @@ public abstract class ahA extends aht {
    private void a(Map<ahL<?>, List<ahD>> var1, ahL var2, ahD var3) {
       Object var4 = (List)var1.get(var2);
       if (var4 == null) {
-         var1.put(var2, var4 = new ArrayList());
+         var1.put(var2, (List<ahD>)(var4 = new ArrayList()));
       }
 
       if (!((List)var4).contains(var3)) {

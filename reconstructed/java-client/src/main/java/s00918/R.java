@@ -479,7 +479,7 @@ public class R {
       var0.put(var1.getAlpha() / 255.0F);
    }
 
-   public static void startAutoReconnectTask(axh var0) {
+   public static void startAutoReconnectTask(mc.axh var0) {
       db.jp.l(new S(var0));
    }
 

@@ -5,39 +5,39 @@ import mc.*;
 import java.util.Comparator;
 
 class u implements Comparator<g.c> {
-   public int compare(c var1, c var2) {
+   public int compare(net.badlion.clientcommon.mods.render.g.c var1, net.badlion.clientcommon.mods.render.g.c var2) {
       return this.a(var1, var2);
    }
    public int compare(Object var1, Object var2) {
-      return this.a((c)var1, (c)var2);
+      return this.a((net.badlion.clientcommon.mods.render.g.c)var1, (net.badlion.clientcommon.mods.render.g.c)var2);
    }
 
-   public int compare(c var1, c var2) {
+   public int compare(net.badlion.clientcommon.mods.render.g.c var1, net.badlion.clientcommon.mods.render.g.c var2) {
       return this.a(var1, var2);
    }
    public int compare(Object var1, Object var2) {
-      return this.a((c)var1, (c)var2);
+      return this.a((net.badlion.clientcommon.mods.render.g.c)var1, (net.badlion.clientcommon.mods.render.g.c)var2);
    }
 
-   public int compare(c var1, c var2) {
+   public int compare(net.badlion.clientcommon.mods.render.g.c var1, net.badlion.clientcommon.mods.render.g.c var2) {
       return this.a(var1, var2);
    }
    public int compare(Object var1, Object var2) {
-      return this.a((c)var1, (c)var2);
+      return this.a((net.badlion.clientcommon.mods.render.g.c)var1, (net.badlion.clientcommon.mods.render.g.c)var2);
    }
 
-   public int compare(c var1, c var2) {
+   public int compare(net.badlion.clientcommon.mods.render.g.c var1, net.badlion.clientcommon.mods.render.g.c var2) {
       return this.a(var1, var2);
    }
    public int compare(Object var1, Object var2) {
-      return this.a((c)var1, (c)var2);
+      return this.a((net.badlion.clientcommon.mods.render.g.c)var1, (net.badlion.clientcommon.mods.render.g.c)var2);
    }
 
-   public int compare(c var1, c var2) {
+   public int compare(net.badlion.clientcommon.mods.render.g.c var1, net.badlion.clientcommon.mods.render.g.c var2) {
       return this.a(var1, var2);
    }
    public int compare(Object var1, Object var2) {
-      return this.a((c)var1, (c)var2);
+      return this.a((net.badlion.clientcommon.mods.render.g.c)var1, (net.badlion.clientcommon.mods.render.g.c)var2);
    }
 
    private final g bZw;

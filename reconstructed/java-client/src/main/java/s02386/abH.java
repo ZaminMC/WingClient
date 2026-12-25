@@ -9,7 +9,7 @@ class abH implements net.badlion.clientcommon.util.cx<abF.b> {   public void upd
 
 
 
-   public void update(b var1) {
+   public void update(net.badlion.a.abF.b var1) {
       this.a(var1);
    }
    private final abF aUX;

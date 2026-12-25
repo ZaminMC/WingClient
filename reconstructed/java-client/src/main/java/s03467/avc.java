@@ -9,7 +9,7 @@ class avc implements net.badlion.clientcommon.util.cx<net.badlion.a.ava.b> {   p
 
 
 
-   public void update(b var1) {
+   public void update(net.badlion.a.ava.b var1) {
       this.a(var1);
    }
    private final net.badlion.a.ava civ;

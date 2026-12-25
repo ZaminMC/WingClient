@@ -11,6 +11,10 @@ public class aGQ extends TypeAdapter<gD.a> {
       return this.F(var1);
    }
 
+   public a read(JsonReader var1) {
+      return this.F(var1);
+   }
+
    private static final gD.a[] czN = gD.a.values();
 
    public void a(JsonWriter var1, gD.a var2) {

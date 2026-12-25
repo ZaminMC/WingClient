@@ -7,7 +7,7 @@ import java.util.HashMap;
 import java.util.HashSet;
 
 final class aMg implements aMo<aMf> {
-   public aMf parse(String var1, a var2) {
+   public aMf parse(String var1, net.badlion.a.aMb.a var2) {
       return this.k(var1, var2);
    }
    public aMf parse(String var1, aMb.a var2) {

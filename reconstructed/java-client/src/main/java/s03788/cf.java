@@ -15,7 +15,7 @@ public class cf extends bcz implements amv {
    private final amy gT;
    private final Map<Long, ch> gU = new ConcurrentHashMap<>();
 
-   public cf(ce var1) {
+   public cf(mc.adm var1) {
       super(var1);
       this.gi = var1;
       this.gT = new cg(this, var1, 0, 0);

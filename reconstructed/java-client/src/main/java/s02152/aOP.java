@@ -3,7 +3,7 @@ import mc.*;
 
 
 public class aOP extends aOC implements Vh {
-   public aOP(xy var1) {
+   public aOP(mc.xi var1) {
       super(var1);
    }
 }

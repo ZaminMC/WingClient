@@ -7,7 +7,7 @@ import com.google.common.base.Function;
 class cf implements Function<bY.a, String> {   public String apply(Object var1) {
       return this.b((a)var1);
    }
-   public String apply(a var1) {
+   public String apply(net.badlion.clientcommon.mods.render.bY.a var1) {
       return this.b(var1);
    }
    private final bY cdv;

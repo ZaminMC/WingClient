@@ -3027,8 +3027,8 @@ public class oG extends yM {
       ArrayList var4 = new ArrayList();
 
       for (Entry var6 : this.Iw.thaumaturgyStats.unlockedPowers.entrySet()) {
-         WY var7 = (boolean)(var6.getValue() ? WY.GREEN : WY.RED);
-         Object var8 = (boolean)(var6.getValue() ? WY.GREEN + "✓" : WY.RED + "X");
+         WY var7 = (boolean)((boolean)(var6.getValue() ? WY.GREEN : WY.RED));
+         Object var8 = (boolean)((boolean)(var6.getValue() ? WY.GREEN + "✓" : WY.RED + "X"));
          Object var9 = bd((String)var6.getKey());
          if (!var4.isEmpty()) {
             Pair var10 = (Pair)var4.get(var4.size() - 1);

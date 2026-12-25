@@ -5,11 +5,11 @@ import mc.*;
 class HX implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.type.cosmetics.response.f> {
 
 
-   public void update(f var1) {
+   public void update(net.badlion.clientcommon.type.cosmetics.response.f var1) {
       this.b(var1);
    }
    public void update(Object var1) {
-      this.b((f)var1);
+      this.b((net.badlion.clientcommon.type.cosmetics.response.f)var1);
    }
 
    private final HW aka;

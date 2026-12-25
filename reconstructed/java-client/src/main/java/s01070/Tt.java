@@ -7,11 +7,11 @@ import org.jetbrains.annotations.Nullable;
 final class Tt implements Ui<Tr.a> {
 
 
-   public void onChange(a var1) {
+   public void onChange(net.badlion.a.Tr.a var1) {
       this.a(var1);
    }
    public void onChange(Object var1) {
-      this.a((a)var1);
+      this.a((net.badlion.a.Tr.a)var1);
    }
 
    public void a(@Nullable Tr.a var1) {

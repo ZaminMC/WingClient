@@ -6,7 +6,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 class aLP implements aMo<List<aLS.b>> {
-   public List parse(String var1, a var2) {
+   public List parse(String var1, net.badlion.a.aMb.a var2) {
       return this.h(var1, var2);
    }
    public List parse(String var1, aMb.a var2) {

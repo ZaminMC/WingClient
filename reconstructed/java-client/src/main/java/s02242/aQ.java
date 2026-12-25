@@ -17,7 +17,7 @@ import java.util.UUID;
 import org.joml.Vector3d;
 
 public class aQ extends bew implements ahX {
-   public aQ(ave var1, adm var2, bcy var3, nb var4) {
+   public aQ(ave var1, adm var2, bcy var3, mc.nb var4) {
       super(var1, var2, var3, var4);
       this.bA.c = true;
       this.bA.b = true;
