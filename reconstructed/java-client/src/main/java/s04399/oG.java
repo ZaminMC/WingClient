@@ -318,7 +318,7 @@ public class oG extends yM {
                   }).bT("sba-profile-viewer-profile-input")}));
                   var10.k(this);
                } else {
-                  this.Iq.b(var6x);
+                  for (String var6y : var6x) { this.Iq.b(var6y); }
                   this.Iq.i(this.Iw.name);
                }
 
@@ -330,11 +330,11 @@ public class oG extends yM {
    }
 
    private List<? extends zu<?>> tz() {
-      return (List<zu>)Collections.singletonList(new Ah(LC.b("Loading...")).bT("sba-profile-viewer-loading-text"));
+      return (List<zu<?>>)(List)Collections.singletonList(new Ah(LC.b("Loading...")).bT("sba-profile-viewer-loading-text"));
    }
 
    private List<? extends zu<?>> tA() {
-      return (List<zu>)Collections.singletonList(new Ah(LC.b("No Data found.")).bT("sba-profile-viewer-loading-text"));
+      return (List<zu<?>>)(List)Collections.singletonList(new Ah(LC.b("No Data found.")).bT("sba-profile-viewer-loading-text"));
    }
 
    private List<? extends zu<?>> tB() {
@@ -386,8 +386,8 @@ public class oG extends yM {
          }
       }
 
-      return (List<Ab>)Arrays.asList(
-         (Ab)((Ab)new Ab().bT("sba-profile-viewer-container-25"))
+      return (List<Ab<?>>)Arrays.<Ab<?>>asList(
+         (Ab<?>)((Ab<?>)new Ab().bT("sba-profile-viewer-container-25"))
             .d(
                new zu[]{
                   new zt()
@@ -448,8 +448,8 @@ public class oG extends yM {
                      )
                }
             ),
-         (Ab)((Ab)new Ab().bT("sba-profile-viewer-container-25")).l(pf.b(this.Iw, false)),
-         (Ab)((Ab)new Ab().bT("sba-profile-viewer-container-50")).l(pf.a(this.Iw, false))
+         (Ab<?>)((Ab<?>)new Ab().bT("sba-profile-viewer-container-25")).l(pf.b(this.Iw, false)),
+         (Ab<?>)((Ab<?>)new Ab().bT("sba-profile-viewer-container-50")).l(pf.a(this.Iw, false))
       );
    }
 
@@ -462,7 +462,7 @@ public class oG extends yM {
       Ah var4;
       II var5;
       List var9 = Arrays.asList(
-         (Ab)((Ab)new Ab().bT("sba-profile-viewer-container-33-wrapper-between"))
+         (Ab<?>)((Ab<?>)new Ab().bT("sba-profile-viewer-container-33-wrapper-between"))
             .d(
                new zu[]{
                   ((Ab)new Ab().bT("sba-profile-viewer-container-vert-33"))
@@ -616,7 +616,7 @@ public class oG extends yM {
                      )
                }
             ),
-         (Ab)((Ab)new Ab().bT("sba-profile-viewer-container-33"))
+         (Ab<?>)((Ab<?>)new Ab().bT("sba-profile-viewer-container-33"))
             .d(
                new zu[]{
                   new zt().bT("sba-profile-viewer-title-wrapper").d(new zu[]{new Ah(WY.AQUA + LC.b("Boss Collections")).bT("sba-profile-viewer-title")}),
@@ -734,7 +734,7 @@ public class oG extends yM {
                      )
                }
             ),
-         (Ab)((Ab)new Ab().bT("sba-profile-viewer-container-33"))
+         (Ab<?>)((Ab<?>)new Ab().bT("sba-profile-viewer-container-33"))
             .d(
                new zu[]{
                   new zt().bT("sba-profile-viewer-title-wrapper").d(new zu[]{new Ah(WY.AQUA + LC.b("Class Levels")).bT("sba-profile-viewer-title")}),
@@ -902,7 +902,7 @@ public class oG extends yM {
       II var24;
       II var25;
       List var26 = Arrays.asList(
-         (Ab)((Ab)new Ab().bT("sba-profile-viewer-slayer-container"))
+         (Ab<?>)((Ab<?>)new Ab().bT("sba-profile-viewer-slayer-container"))
             .d(
                new zu[]{
                   ((Ab)new Ab().bT("sba-profile-viewer-slayer-50"))
@@ -1011,7 +1011,7 @@ public class oG extends yM {
                      )
                }
             ),
-         (Ab)((Ab)new Ab().bT("sba-profile-viewer-slayer-container"))
+         (Ab<?>)((Ab<?>)new Ab().bT("sba-profile-viewer-slayer-container"))
             .d(
                new zu[]{
                   ((Ab)new Ab().bT("sba-profile-viewer-slayer-50"))
@@ -1226,7 +1226,7 @@ public class oG extends yM {
                      )
                }
             ),
-         (Ab)((Ab)new Ab().bT("sba-profile-viewer-container-33-wrapper"))
+         (Ab<?>)((Ab<?>)new Ab().bT("sba-profile-viewer-container-33-wrapper"))
             .d(
                new zu[]{
                   new zt()
@@ -1429,7 +1429,7 @@ public class oG extends yM {
    }
 
    private List<? extends zu<?>> tE() {
-      Ab var1 = (Ab)((Ab)new Ab().bT("sba-profile-viewer-container-33-wrapper"))
+      Ab var1 = (Ab<?>)((Ab<?>)new Ab().bT("sba-profile-viewer-container-33-wrapper"))
          .d(
             new zu[]{
                new zt()
@@ -1468,7 +1468,7 @@ public class oG extends yM {
          }
       }
 
-      Ab var11 = (Ab)((Ab)new Ab().bT("sba-profile-viewer-hotm-50"))
+      Ab var11 = (Ab<?>)((Ab<?>)new Ab().bT("sba-profile-viewer-hotm-50"))
          .d(
             new zu[]{
                new zt().bT("sba-profile-viewer-text-wrapper").d(new zu[]{new Ah(WY.LIGHT_PURPLE + LC.b("Crystal Collection")).bT("sba-profile-viewer-text")})
@@ -1510,7 +1510,7 @@ public class oG extends yM {
          }
       }
 
-      Ab var13 = (Ab)((Ab)new Ab().bT("sba-profile-viewer-slayer-50"))
+      Ab var13 = (Ab<?>)((Ab<?>)new Ab().bT("sba-profile-viewer-slayer-50"))
          .d(
             new zu[]{
                new zt().bT("sba-profile-viewer-text-wrapper").d(new zu[]{new Ah(WY.GREEN + LC.b("Powder Collection")).bT("sba-profile-viewer-text")}),
@@ -1594,10 +1594,10 @@ public class oG extends yM {
                   )
             }
          );
-      return (List<Ab>)Arrays.asList(
-         (Ab)((Ab)new Ab().bT("sba-profile-viewer-slayer-container")).d(new zu[]{var1}),
-         (Ab)((Ab)new Ab().bT("sba-profile-viewer-slayer-container")).d(new zu[]{var11}),
-         (Ab)((Ab)new Ab().bT("sba-profile-viewer-slayer-container")).d(new zu[]{var13})
+      return (List<Ab<?>>)Arrays.<Ab<?>>asList(
+         (Ab<?>)((Ab<?>)new Ab().bT("sba-profile-viewer-slayer-container")).d(new zu[]{var1}),
+         (Ab<?>)((Ab<?>)new Ab().bT("sba-profile-viewer-slayer-container")).d(new zu[]{var11}),
+         (Ab<?>)((Ab<?>)new Ab().bT("sba-profile-viewer-slayer-container")).d(new zu[]{var13})
       );
    }
 
@@ -1661,7 +1661,7 @@ public class oG extends yM {
       zu var4;
       zu var5;
       List var6 = Arrays.asList(
-         (Ab)((Ab)new Ab().bT("sba-profile-viewer-overall-stats-column"))
+         (Ab<?>)((Ab<?>)new Ab().bT("sba-profile-viewer-overall-stats-column"))
             .d(
                new zu[]{
                   ((Ab)new Ab().bT("sba-profile-viewer-overall-stats-container"))
@@ -1694,7 +1694,7 @@ public class oG extends yM {
                      )
                }
             ),
-         (Ab)((Ab)new Ab().bT("sba-profile-viewer-overall-stats-column"))
+         (Ab<?>)((Ab<?>)new Ab().bT("sba-profile-viewer-overall-stats-column"))
             .d(
                new zu[]{
                   ((Ab)new Ab().bT("sba-profile-viewer-overall-stats-container"))
@@ -1801,7 +1801,7 @@ public class oG extends yM {
                      )
                }
             ),
-         (Ab)((Ab)new Ab().bT("sba-profile-viewer-overall-stats-column"))
+         (Ab<?>)((Ab<?>)new Ab().bT("sba-profile-viewer-overall-stats-column"))
             .d(
                new zu[]{
                   var1 = ((Ab)new Ab().bT("sba-profile-viewer-overall-stats-container"))
@@ -1858,7 +1858,7 @@ public class oG extends yM {
                      )
                }
             ),
-         (Ab)((Ab)new Ab().bT("sba-profile-viewer-overall-stats-column"))
+         (Ab<?>)((Ab<?>)new Ab().bT("sba-profile-viewer-overall-stats-column"))
             .d(
                new zu[]{
                   var2 = ((Ab)new Ab().bT("sba-profile-viewer-overall-stats-container"))
@@ -1967,7 +1967,7 @@ public class oG extends yM {
       zu var13;
       zu var14;
       List var15 = Arrays.asList(
-         (Ab)((Ab)new Ab().bT("sba-profile-viewer-container-25-wrapper"))
+         (Ab<?>)((Ab<?>)new Ab().bT("sba-profile-viewer-container-25-wrapper"))
             .d(
                new zu[]{
                   new zt()
@@ -1992,7 +1992,7 @@ public class oG extends yM {
                   var14 = new Ab().bT("sba-profile-viewer-inventory-small")
                }
             ),
-         (Ab)((Ab)new Ab().bT("sba-profile-viewer-container-categories"))
+         (Ab<?>)((Ab<?>)new Ab().bT("sba-profile-viewer-container-categories"))
             .d(
                new zu[]{
                   new zt().bT("sba-profile-viewer-title-wrapper").d(new zu[]{new Ah(WY.AQUA + LC.b("Storage")).bT("sba-profile-viewer-title")}),
@@ -2074,7 +2074,7 @@ public class oG extends yM {
                      )
                }
             ),
-         (Ab)((Ab)new Ab().bT("sba-profile-viewer-container-50-row-offset"))
+         (Ab<?>)((Ab<?>)new Ab().bT("sba-profile-viewer-container-50-row-offset"))
             .d(
                new zu[]{
                   new zt().bT("sba-profile-viewer-title-wrapper").d(new zu[]{new Ah(WY.AQUA + LC.b("Player's Inventory")).bT("sba-profile-viewer-title")}),
@@ -2675,7 +2675,7 @@ public class oG extends yM {
    }
 
    private List<? extends zu<?>> tJ() {
-      return (List<zu>)Collections.singletonList(new Ah(LC.b("No Pets found.")).bT("sba-profile-viewer-loading-text"));
+      return (List<zu<?>>)(List)Collections.singletonList(new Ah(LC.b("No Pets found.")).bT("sba-profile-viewer-loading-text"));
    }
 
    private List<? extends zu<?>> tK() {
@@ -2766,7 +2766,7 @@ public class oG extends yM {
          var18.y(var20);
          return var19;
       } else {
-         return (List<zu>)Collections.singletonList(new Ah(LC.b("No Data found.")).bT("sba-profile-viewer-loading-text"));
+         return (List<zu<?>>)(List)Collections.singletonList(new Ah(LC.b("No Data found.")).bT("sba-profile-viewer-loading-text"));
       }
    }
 
@@ -2793,15 +2793,15 @@ public class oG extends yM {
          }
 
          var7 = var7.skip(this.Iv * var2).limit(var2);
-         List<Ab> var8 = var7.map(var2x -> {
+         List<Ab> var8 = (List<Ab>)(List)var7.map(var2x -> {
             Ab var3 = (Ab)new Ab().bT("sba-profile-viewer-inventory-small");
-            if (var2x.getB() != null) {
-               VO var10 = ((aiA.a)var2x.getB()).items.bzC().n("i", 10);
+            if (((Pair)var2x).getB() != null) {
+               VO var10 = ((aiA.a)((Pair)var2x).getB()).items.bzC().n("i", 10);
 
                for (int var12 = 0; var12 < var10.adA(); var12++) {
                   VN var13x = var10.cY(var12);
                   Vg var14x = a(var13x);
-                  if (((aiA.a)var2x.getB()).borrowing) {
+                  if (((aiA.a)((Pair)var2x).getB()).borrowing) {
                      VN var15x = var14x.aaN();
                      var14x = db.minecraft.UW().b(Vl.DYE);
                      var14x.e(var15x);
@@ -2825,10 +2825,10 @@ public class oG extends yM {
             } else {
                Vg var4x = db.minecraft.UW().b(Vl.DYE);
                var4x.cP(8);
-               if (var2x.getA() != null) {
-                  String var5 = Ik.armorToId.get(var2x.getA());
+               if (((Pair)var2x).getA() != null) {
+                  String var5 = Ik.armorToId.get(((Pair)var2x).getA());
                   if (var5 == null) {
-                     var5 = (String)var2x.getA();
+                     var5 = (String)((Pair)var2x).getA();
                   }
 
                   aoH var6x = ais.bhx.aFK().get(var5);
@@ -2843,7 +2843,7 @@ public class oG extends yM {
                      var7x = Ik.parent = HashBiMap.create(Ik.children);
                   }
 
-                  for (String var8x = (String)var7x.inverse().get(var2x.getA()); var8x != null; var8x = (String)var7x.inverse().get(var8x)) {
+                  for (String var8x = (String)((com.google.common.collect.BiMap)var7x).inverse().get(((Pair)var2x).getA()); var8x != null; var8x = (String)((com.google.common.collect.BiMap)var7x).inverse().get(var8x)) {
                      if (var1.items.containsKey(var8x)) {
                         var4x.cP(10);
                         break;
@@ -2926,10 +2926,10 @@ public class oG extends yM {
                         .d(new zu[]{new Ah(WY.GOLD + LC.b("Special: ")).bT("sba-profile-viewer-text"), new Ah(var14).bT("sba-profile-viewer-text-right")})
                   }
                ),
-            ((Ab)((Ab)new Ab().bT("sba-profile-viewer-container-categories"))
+            ((Ab<?>)((Ab<?>)new Ab().bT("sba-profile-viewer-container-categories"))
                   .d(new zu[]{new zt().bT("sba-profile-viewer-title-wrapper").d(new zu[]{new Ah(WY.AQUA + LC.b("Categories")).bT("sba-profile-viewer-title")})}))
                .l(var9),
-            ((Ab)((Ab)new Ab().bT("sba-profile-viewer-container-50-row-offset"))
+            ((Ab<?>)((Ab<?>)new Ab().bT("sba-profile-viewer-container-50-row-offset"))
                   .d(
                      new zu[]{
                         new zt()
@@ -2958,7 +2958,7 @@ public class oG extends yM {
       zu var1;
       Ii var2;
       List var3 = Arrays.asList(
-         (Ab)((Ab)new Ab().bT("sba-profile-viewer-container-33-wrapper"))
+         (Ab<?>)((Ab<?>)new Ab().bT("sba-profile-viewer-container-33-wrapper"))
             .d(
                new zu[]{
                   new zt().bT("sba-profile-viewer-title-wrapper").d(new zu[]{new Ah(WY.GOLD + LC.b("Stats")).bT("sba-profile-viewer-title")}),
@@ -3008,14 +3008,14 @@ public class oG extends yM {
                      )
                }
             ),
-         (Ab)((Ab)new Ab().bT("sba-profile-viewer-container-33-wrapper"))
+         (Ab<?>)((Ab<?>)new Ab().bT("sba-profile-viewer-container-33-wrapper"))
             .d(
                new zu[]{
                   new zt().bT("sba-profile-viewer-title-wrapper").d(new zu[]{new Ah(WY.AQUA + LC.b("Unlocked Powers")).bT("sba-profile-viewer-title")}),
                   var1 = new zt().bT("sba-profile-viewer-thaumaturgy-powers")
                }
             ),
-         (Ab)((Ab)new Ab().bT("sba-profile-viewer-container-33-wrapper"))
+         (Ab<?>)((Ab<?>)new Ab().bT("sba-profile-viewer-container-33-wrapper"))
             .d(
                new zu[]{
                   new zt().bT("sba-profile-viewer-title-wrapper").d(new zu[]{new Ah(WY.AQUA + LC.b("Tuning")).bT("sba-profile-viewer-title")}),
@@ -3033,12 +3033,12 @@ public class oG extends yM {
          if (!var4.isEmpty()) {
             Pair var10 = (Pair)var4.get(var4.size() - 1);
             if (var10.getB() == null) {
-               var10.setB(var7 + var9 + "  " + var8);
+               var10.setB(var7 + (String)var9 + "  " + var8);
                continue;
             }
          }
 
-         var4.add(Pair.of(Pair.of(var7 + var9, var7 + var8), null));
+         var4.add(Pair.of(Pair.of(var7 + (String)var9, var7 + (String)var8), null));
       }
 
       zu var11;
@@ -3183,8 +3183,8 @@ public class oG extends yM {
       Pair var13 = this.ar(1);
       Object var14 = var13 == null ? LC.b("No Data Found") : LC.b("{0} Entries", var13.getA());
       zu var15 = var13 == null ? null : (zu)var13.getB();
-      return (List<Ab>)Arrays.asList(
-         (Ab)((Ab)new Ab().bT("sba-profile-viewer-bestiary-container"))
+      return (List<Ab<?>>)Arrays.<Ab<?>>asList(
+         (Ab<?>)((Ab<?>)new Ab().bT("sba-profile-viewer-bestiary-container"))
             .d(
                new zu[]{
                   ((Ab)new Ab().bT("sba-profile-viewer-bestiary-15"))
@@ -3242,11 +3242,11 @@ public class oG extends yM {
                      )
                }
             ),
-         (Ab)((Ab)new Ab().bT("sba-profile-viewer-bestiary-container"))
+         (Ab<?>)((Ab<?>)new Ab().bT("sba-profile-viewer-bestiary-container"))
             .d(
                new zu[]{
                   this.IO = ((Ab)new Ab().bT("sba-profile-viewer-bestiary-15"))
-                     .d(new zu[]{new zt().bT("sba-profile-viewer-title-wrapper").d(new zu[]{new Ah(WY.AQUA + var14).bT("sba-profile-viewer-title")})}),
+                     .d(new zu[]{new zt().bT("sba-profile-viewer-title-wrapper").d(new zu[]{new Ah(WY.AQUA + (String)var14).bT("sba-profile-viewer-title")})}),
                   this.IP = ((Ab)new Ab().bT("sba-profile-viewer-bestiary-50")).d(new zu[]{var15}),
                   ((Ab)new Ab().bT("sba-profile-viewer-bestiary-15")).d(new zu[]{var4})
                }
@@ -3269,7 +3269,7 @@ public class oG extends yM {
       Object var8 = var6 == null ? LC.b("No Data Found") : LC.b("{0} Entries", var6.getA());
       zu var4 = var6 == null ? null : (zu)var6.getB();
       this.IP.y(var4);
-      this.IO.d(new zt().bT("sba-profile-viewer-title-wrapper").d(new zu[]{new Ah(WY.AQUA + var8).bT("sba-profile-viewer-title")}));
+      this.IO.d(new zt().bT("sba-profile-viewer-title-wrapper").d(new zu[]{new Ah(WY.AQUA + (String)var8).bT("sba-profile-viewer-title")}));
       this.IP.Bl();
       this.IO.Bl();
    }
@@ -3314,7 +3314,7 @@ public class oG extends yM {
             var3.y(var9);
          }
 
-         return new Pair<>(var5, var3);
+         return new Pair<String, zu<?>>(var5, (zu<?>)var3);
       }
    }
 
@@ -3347,8 +3347,8 @@ public class oG extends yM {
       Pair var14 = this.at(1);
       Object var15 = var14 == null ? LC.b("No Data Found") : LC.b("Leveling Tasks {0}", var14.getA());
       zu var16 = var14 == null ? null : (zu)var14.getB();
-      return (List<Ab>)Arrays.asList(
-         (Ab)((Ab)new Ab().bT("sba-profile-viewer-bestiary-container"))
+      return (List<Ab<?>>)Arrays.<Ab<?>>asList(
+         (Ab<?>)((Ab<?>)new Ab().bT("sba-profile-viewer-bestiary-container"))
             .d(
                new zu[]{
                   ((Ab)new Ab().bT("sba-profile-viewer-bestiary-15"))
@@ -3383,11 +3383,11 @@ public class oG extends yM {
                      )
                }
             ),
-         (Ab)((Ab)new Ab().bT("sba-profile-viewer-bestiary-container"))
+         (Ab<?>)((Ab<?>)new Ab().bT("sba-profile-viewer-bestiary-container"))
             .d(
                new zu[]{
                   this.IQ = ((Ab)new Ab().bT("sba-profile-viewer-bestiary-15"))
-                     .d(new zu[]{new zt().bT("sba-profile-viewer-title-wrapper").d(new zu[]{new Ah(WY.AQUA + var15).bT("sba-profile-viewer-title")})}),
+                     .d(new zu[]{new zt().bT("sba-profile-viewer-title-wrapper").d(new zu[]{new Ah(WY.AQUA + (String)var15).bT("sba-profile-viewer-title")})}),
                   this.IR = ((Ab)new Ab().bT("sba-profile-viewer-slayer-50")).y(var16),
                   ((Ab)new Ab().bT("sba-profile-viewer-bestiary-15")).d(new zu[]{var5})
                }
@@ -3410,7 +3410,7 @@ public class oG extends yM {
       Object var8 = var6 == null ? LC.b("No Data Found") : LC.b("Leveling Tasks {0}", var6.getA());
       zu var4 = var6 == null ? null : (zu)var6.getB();
       this.IR.y(var4);
-      this.IQ.d(new zt().bT("sba-profile-viewer-title-wrapper").d(new zu[]{new Ah(WY.AQUA + var8).bT("sba-profile-viewer-title")}));
+      this.IQ.d(new zt().bT("sba-profile-viewer-title-wrapper").d(new zu[]{new Ah(WY.AQUA + (String)var8).bT("sba-profile-viewer-title")}));
       this.IR.Bl();
       this.IQ.Bl();
    }
@@ -3435,11 +3435,11 @@ public class oG extends yM {
             var3.d(
                new zt()
                   .bT("sba-profile-viewer-text-wrapper")
-                  .d(new zu[]{new Ah(WY.GOLD + var11).bT("sba-profile-viewer-text"), new Ah(var14).bT("sba-profile-viewer-text-right")})
+                  .d(new zu[]{new Ah(WY.GOLD + (String)var11).bT("sba-profile-viewer-text"), new Ah(var14).bT("sba-profile-viewer-text-right")})
             );
          }
 
-         return new Pair<>("(" + var1 + "/" + var7 + ")", var3);
+         return new Pair<String, zu<?>>("(" + var1 + "/" + var7 + ")", (zu<?>)var3);
       }
    }
 
@@ -3657,7 +3657,7 @@ public class oG extends yM {
          if (var1.length() > 1 && !var1.equals(this.Ix)) {
             this.Ix = var1;
             if (this.Iq != null) {
-               this.Iq.b(new String[0]);
+               ((Dz)this.Iq).b((Object[])new String[0]);
                this.Iq.i("");
             }
 
@@ -3765,7 +3765,7 @@ public class oG extends yM {
       List<? extends zu<?>> getElements(oG var1);
    }
 
-   private static enum b {
+   static enum b {
       WEAPONS(LC.cW("Weapons"), Vl.DIAMOND_SWORD),
       ARMOR(LC.cW("Armor"), Vl.DIAMOND_CHESTPLATE),
       RARITIES(LC.cW("Rarities"), asp.i(null, UUID.randomUUID().toString(), "86addbd5dedad40999473be4a7f48f6236a79a0dce971b5dbd7372014ae394d")),
