@@ -40,7 +40,7 @@ public class Mh {
                   }
                }
 
-               for (Entry var18 : var6.entrySet()) {
+               for (Entry var18 : (Iterable<Entry>) var6.entrySet()) {
                   Vector3i var19 = (Vector3i)var18.getKey();
                   this.a(var19, var4, (Mo)var18.getValue(), var3, var2);
                   var3.aut.a((Mo)var18.getValue());

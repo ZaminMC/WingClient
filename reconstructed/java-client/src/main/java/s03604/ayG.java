@@ -168,7 +168,7 @@ public class ayG extends qH {
 
       Map var18 = var6.r(var13);
 
-      for (Entry var21 : var18.entrySet()) {
+      for (Entry var21 : (Iterable<Entry>) var18.entrySet()) {
          FN var22 = new FN(var13, null, (String)var21.getKey(), 600.0F);
 
          for (Entry var12 : ((Map)var21.getValue()).entrySet()) {

@@ -47,7 +47,7 @@ public class aLO extends aMd {
 
       String var14 = "texture.";
 
-      for (String var8 : var3.keySet()) {
+      for (String var8 : (Iterable<String>) var3.keySet()) {
          if (var8.startsWith(var14)) {
             String var9 = var8.substring(var14.length());
             var9 = var9.replace('\\', '/');

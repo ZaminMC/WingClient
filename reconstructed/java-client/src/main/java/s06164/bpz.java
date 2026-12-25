@@ -43,7 +43,7 @@ public class bpz implements bnj, km {
                try {
                   Map var6 = this.a(var5);
 
-                  for (Entry var8 : var6.entrySet()) {
+                  for (Entry var8 : (Iterable<Entry>) var6.entrySet()) {
                      this.a(new jy(var3, (String)var8.getKey()), (bph)var8.getValue());
                   }
                } catch (RuntimeException var9) {

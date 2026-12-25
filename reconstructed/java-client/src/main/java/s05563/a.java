@@ -76,11 +76,11 @@ public final class a extends c {
                if (!db.jl.md(var22)) {
                   String var30 = "blc/textures/cosmetics/" + var4 + "/" + var5 + "/" + var4 + "_" + var5;
                   String var33 = var30 + ".avif";
-                  var9.add(db.jl.a(var22, var33, var6, var6, false));
+                  ((List)var9).add(db.jl.a(var22, var33, var6, var6, false));
                   if (var1.bHO()) {
                      String var36 = var30 + "-1";
                      var33 = var36 + ".avif";
-                     var9.add(db.jl.a(var22 + "-1", var33, var6, var6, false));
+                     ((List)var9).add(db.jl.a(var22 + "-1", var33, var6, var6, false));
                   }
                }
 
@@ -91,11 +91,11 @@ public final class a extends c {
                      if (!db.jl.isRegistered(var22)) {
                         String var37 = "blc/textures/cosmetics/" + var4 + "/" + var5 + "/" + var4 + "_" + var5 + "_" + var35.bHI();
                         String var15 = var37 + ".avif";
-                        var9.add(db.jl.a(var22, var15, var6, var6, false));
+                        ((List)var9).add(db.jl.a(var22, var15, var6, var6, false));
                         if (var1.bHO()) {
                            String var16 = var37 + "-1";
                            var15 = var16 + ".avif";
-                           var9.add(db.jl.a(var22 + "-1", var15, var6, var6, false));
+                           ((List)var9).add(db.jl.a(var22 + "-1", var15, var6, var6, false));
                         }
                      }
                   }
@@ -109,15 +109,15 @@ public final class a extends c {
             String var21 = var17.getAsString();
             if (var3 == aNH.WINGS && var5 == 1 && !db.jl.isRegistered(var21)) {
                String var25 = "blc/textures/cosmetics/wing/dragon.avif";
-               var9.add(db.jl.a(var21, var25, false, false, false));
+               ((List)var9).add(db.jl.a(var21, var25, false, false, false));
             }
 
             if (!db.jl.isRegistered(var21)) {
                String var26 = "blc/textures/cosmetics/" + var4 + "/" + var4 + "_" + var5 + ".avif";
-               var9.add(db.jl.a(var21, var26, var6, var6, false));
+               ((List)var9).add(db.jl.a(var21, var26, var6, var6, false));
                if ((var2.brs() || var1.bHO()) && !db.jl.isRegistered(var21 + "-1")) {
                   var26 = "blc/textures/cosmetics/" + var4 + "/" + var4 + "_" + var5 + "-1.avif";
-                  var9.add(db.jl.a(var21 + "-1", var26, var6, var6, false));
+                  ((List)var9).add(db.jl.a(var21 + "-1", var26, var6, var6, false));
                }
 
                if (var7 != null && var7.buq() != null) {
@@ -127,7 +127,7 @@ public final class a extends c {
                         var21 = var17.getAsString();
                         if (!db.jl.isRegistered(var21)) {
                            var26 = "blc/textures/cosmetics/" + var4 + "/" + var4 + "_" + var5 + "_" + var14.bHI() + ".avif";
-                           var9.add(db.jl.a(var21, var26, var6, var6, false));
+                           ((List)var9).add(db.jl.a(var21, var26, var6, var6, false));
                         }
                      }
                   }
@@ -135,7 +135,7 @@ public final class a extends c {
 
                if (var3 == aNH.WINGS && var7 != null && var7.buq() != null && var7.buq().size() > 0) {
                   var26 = "blc/textures/cosmetics/" + var4 + "/" + var4 + "_" + var5 + "_2.avif";
-                  var9.add(db.jl.a(var21 + "-overlay", var26, var6, var6, false));
+                  ((List)var9).add(db.jl.a(var21 + "-overlay", var26, var6, var6, false));
                }
             }
          } else {
@@ -175,7 +175,7 @@ public final class a extends c {
             LOGGER.debug("Trying to load nametag texture {}/{} {}", var3, var5, var13);
             if (var10 != null && !db.jl.isRegistered(var13)) {
                LOGGER.debug("Load nametag texture {}/{} {}", var3, var5, var13);
-               var9.add(db.jl.a(var13, var10, var6, var6, var11));
+               ((List)var9).add(db.jl.a(var13, var10, var6, var6, var11));
             }
          }
 

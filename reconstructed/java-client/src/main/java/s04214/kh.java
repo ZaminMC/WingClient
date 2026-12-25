@@ -273,9 +273,9 @@ public class kh extends qH {
          }
       }
 
-      if (var17 != null && !var17.isEmpty()) {
+      if (var17 != null && !((List)var17).isEmpty()) {
          var12.l(
-            var17.stream()
+            ((List)var17).stream()
                .map(
                   var3x -> new zt()
                      .bT("popup-menu-anchor-spaced")

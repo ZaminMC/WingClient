@@ -134,7 +134,7 @@ public class dt {
                      Map var6 = var5.gu();
                      HashMap var7 = new HashMap(var6.size());
 
-                     for (Entry var9 : var6.entrySet()) {
+                     for (Entry var9 : (Iterable<Entry>) var6.entrySet()) {
                         String var10 = (String)var9.getKey();
                         String var11 = var10.substring(4);
                         var7.put(var11, ((dt.b)var9.getValue()).mK);

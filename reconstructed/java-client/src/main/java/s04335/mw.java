@@ -65,7 +65,7 @@ public class mw extends yM {
       axJ var8 = db.getInstance().getActiveModProfile().getWaypoints();
       Map var9 = var8.a(this.TW, 984.0F, this::rI);
 
-      for (Entry var4 : var9.entrySet()) {
+      for (Entry var4 : (Iterable<Entry>) var9.entrySet()) {
          FN var5 = new FN(var8, null, (String)var4.getKey(), 1000.0F);
 
          for (Entry var7 : ((Map)var4.getValue()).entrySet()) {

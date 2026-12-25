@@ -166,9 +166,9 @@ public class aMF extends aMd {
             for (int var8 = var6; var8 <= var7; var8++) {
                WJ var9 = aMb.ak("minecraft/optifine", this.bGr().bGp() + this.bGr().getFileName() + var8 + ".png");
                if (db.jT.D(var9)) {
-                  var2.add(var9);
+                  ((List)var2).add(var9);
                } else {
-                  var2.add(null);
+                  ((List)var2).add(null);
                }
             }
          }

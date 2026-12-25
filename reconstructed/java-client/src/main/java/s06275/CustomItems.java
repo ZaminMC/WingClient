@@ -419,7 +419,7 @@ public class CustomItems {
          var1.set(var2, var3);
       }
 
-      var3.add(var0);
+      ((List)var3).add(var0);
    }
 
    public static boq getCustomItemModel(zx var0, boq var1, jy var2, boolean var3) {

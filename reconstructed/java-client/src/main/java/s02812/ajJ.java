@@ -16,7 +16,7 @@ class ajJ implements Runnable {
       long var1 = System.currentTimeMillis();
       HashSet var3 = new HashSet();
 
-      for (Entry var5 : ajI.a(this.bpY).entrySet()) {
+      for (Entry var5 : (Iterable<Entry>) ajI.a(this.bpY).entrySet()) {
          long var6 = ((ajH)var5.getValue()).end - var1;
          if (var6 < -120000L) {
             var3.add(var5.getKey());

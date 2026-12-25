@@ -20,7 +20,7 @@ class atG implements net.badlion.clientcommon.util.cx<MutableBoolean> {
    public void g(MutableBoolean var1) {
       this.cfo.bgA();
 
-      for (atO var3 : atE.a(this.cfo)) {
+      for (atO var3 : (Iterable<atO>) atE.a(this.cfo)) {
          var3.resetCache();
       }
    }

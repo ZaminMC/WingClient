@@ -46,7 +46,7 @@ public class Nx {
       aCX var1 = db.getInstance().eY();
       Map var2 = var1.bsD();
 
-      for (Entry var4 : var2.entrySet()) {
+      for (Entry var4 : (Iterable<Entry>) var2.entrySet()) {
          if (((aCW)var4.getKey()).brv().getCategory() == aNG.NAMETAG_ICONS) {
             aNM var5 = (aNM)var4.getValue();
             String var6 = var1.a(var5);

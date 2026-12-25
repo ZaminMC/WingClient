@@ -46,7 +46,7 @@ public class aJ extends TypeAdapter<bgl> {
                var1.beginArray();
 
                while (var1.hasNext()) {
-                  var2.add(aD.f(var1));
+                  ((List)var2).add(aD.f(var1));
                }
 
                var1.endArray();
@@ -59,7 +59,7 @@ public class aJ extends TypeAdapter<bgl> {
                var1.beginObject();
 
                while (var1.hasNext()) {
-                  var4.put(var1.nextName(), var1.nextString());
+                  ((Map)var4).put(var1.nextName(), var1.nextString());
                }
 
                var1.endObject();
@@ -77,7 +77,7 @@ public class aJ extends TypeAdapter<bgl> {
 
       var1.endObject();
       boolean var9 = StringUtils.isEmpty(var3);
-      boolean var10 = var2.isEmpty();
+      boolean var10 = ((List)var2).isEmpty();
       if (var10 && var9) {
          throw new JsonParseException("BlockModel requires either elements or parent, found neither");
       } else if (!var9 && !var10) {

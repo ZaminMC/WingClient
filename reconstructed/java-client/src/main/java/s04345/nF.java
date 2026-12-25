@@ -14,13 +14,13 @@ class nF implements Runnable {
 
    @Override
    public void run() {
-      for (zu var2 : nB.b(this.Hl.Hi).getChildren()) {
+      for (zu var2 : (Iterable<zu>) nB.b(this.Hl.Hi).getChildren()) {
          var2.rE();
       }
 
       nB.b(this.Hl.Hi).getChildren().clear();
 
-      for (aeW var6 : this.Hk) {
+      for (aeW var6 : (Iterable<aeW>) this.Hk) {
          Object var3 = var6.awB() != null ? nB.sS().format(var6.awB()) : "";
          zt var4 = new zt()
             .bT("popup-menu-anchor-no-space")

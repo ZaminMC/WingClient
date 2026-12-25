@@ -72,9 +72,9 @@ public class HttpPipelineSender extends Thread {
 
    private void writeRequest(HttpRequest var1, OutputStream var2) {
       this.write(var2, var1.getMethod() + " " + var1.getFile() + " " + var1.getHttp() + "\r\n");
-      Map var3 = var1.getHeaders();
+      Map var3 = (Map) var1.getHeaders();
 
-      for (String var5 : var3.keySet()) {
+      for (String var5 : (Iterable<String>) var3.keySet()) {
          String var6 = (String)var1.getHeaders().get(var5);
          this.write(var2, var5 + ": " + var6 + "\r\n");
       }

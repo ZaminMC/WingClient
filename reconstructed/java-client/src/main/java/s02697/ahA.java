@@ -74,8 +74,8 @@ public abstract class ahA extends aht {
          var1.put(var2, var4 = new ArrayList());
       }
 
-      if (!var4.contains(var3)) {
-         var4.add(var3);
+      if (!((List)var4).contains(var3)) {
+         ((List)var4).add(var3);
       }
    }
 

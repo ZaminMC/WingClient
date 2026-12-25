@@ -132,7 +132,7 @@ public class Mg implements LU {
                var10.put(net.badlion.clientcommon.util.bi.b(var11), var14);
             }
 
-            var14.add(var13);
+            ((List)var14).add(var13);
             Mf var15 = this.auW.get(var11);
             if (var15 != null) {
                if (var9.add(var15)) {

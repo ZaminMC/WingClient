@@ -21,7 +21,7 @@ class Tl implements SZ.a<aNs> {
          case OPTION:
             aMR var4 = null;
 
-            for (aMR var14 : this.aJT) {
+            for (aMR var14 : (Iterable<aMR>) this.aJT) {
                if (var14.fieldName.equals(var3.name)) {
                   var4 = var14;
                   break;

@@ -24,13 +24,13 @@ final class lU implements Runnable {
          this.Ef.add(var2.qV());
       }
 
-      for (Yq var14 : this.Eg) {
+      for (Yq var14 : (Iterable<Yq>) this.Eg) {
          Map var3 = var14.getSettings(this.Eh, 900.0F);
          this.Ef.add(new El(var14.getDisplayName(), null, var14, false));
          this.Ef.add(new El(var14.getDescription(), null, var14, false));
 
-         for (Map var5 : var3.values()) {
-            for (Entry var7 : var5.entrySet()) {
+         for (Map var5 : (Iterable<Map>) var3.values()) {
+            for (Entry var7 : (Iterable<Entry>) var5.entrySet()) {
                if (var7.getKey() instanceof zV.b) {
                   String[] var15 = ((zV.b)var7.getKey()).BS().split(zV.Xn);
 

@@ -60,8 +60,8 @@ public class asU extends net.badlion.clientcommon.mods.render.bF {
          int var12 = this.ayf();
          this.aUF.c(0.0F, 0.0F, var11, var12, this.graphicModeSettings.jg());
          this.a(this.bYi, var8, var8, LC.b("{0}Death Counts:", WY.BOLD), var5, var6, var4.bbz());
-         if (!var3.isEmpty() && !db.getInstance().fD().isOpen()) {
-            for (Entry var14 : var3.entrySet()) {
+         if (!((List)var3).isEmpty() && !db.getInstance().fD().isOpen()) {
+            for (Entry var14 : ((Map)var3).entrySet()) {
                var9 += var10;
                String var7 = " " + (String)var14.getKey() + ": " + var14.getValue();
                MutableInt var15 = this.bYh.get(var14.getKey());

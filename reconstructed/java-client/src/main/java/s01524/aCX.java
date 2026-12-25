@@ -1202,7 +1202,7 @@ public class aCX {
          var1 = new ArrayList();
       }
 
-      Set var2 = var1.stream().map(aCU::brK).collect(Collectors.toSet());
+      Set var2 = ((List)var1).stream().map(aCU::brK).collect(Collectors.toSet());
 
       for (Entry var4 : this.csI.entrySet()) {
          if (!var2.contains(var4.getKey())) {

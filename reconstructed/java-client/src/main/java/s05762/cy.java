@@ -14,10 +14,10 @@ public class cy {
          cJy.put(var1, (Map<String, Boolean>)(var2 = new HashMap()));
       }
 
-      Boolean var3 = (Boolean)var2.get(var0);
+      Boolean var3 = (Boolean)((Map)var2).get(var0);
       if (var3 == null) {
          var3 = ah(var0, var1);
-         var2.put(var0, var3);
+         ((Map)var2).put(var0, var3);
       }
 
       return var3;

@@ -34,7 +34,7 @@ public class ayb extends axT {
 
       ArrayList var8 = new ArrayList();
 
-      for (ayg var10 : var3.values()) {
+      for (ayg var10 : (Iterable<ayg>) var3.values()) {
          var8.add(var10.bmJ());
       }
 

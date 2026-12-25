@@ -505,7 +505,7 @@ extends Ys {
             YQ yQ3 = yO.fg(LC.cW((String)"Saved Crosshairs"));
             zt zt2 = (zt)((zt)new zt().a(new JV(zw.b.ROW, zw.c.FLEX_START))).h(f - 20.0f, 1.0f, f, Float.MAX_VALUE);
             yQ3.K((zu)zt2);
-            for (Ct.a a3 : map.values()) {
+            for (Ct.a a3 : (Iterable<Ct.a>) map.values()) {
                 zt2.y((zu)((Ay)((Ay)((Ay)new Ay().y((zu)((Ae)new Ae(a3.getKey()).p(64.0f, 64.0f)).m(4.0f, 4.0f))).p(72.0f, 72.0f)).i(8.0f, 2.0f, 8.0f, 8.0f)).f(() -> this.a(a3, (Cs)object)));
             }
         }

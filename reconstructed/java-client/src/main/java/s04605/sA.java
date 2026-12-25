@@ -254,7 +254,7 @@ public class sA extends yM {
                var7++;
             }
 
-            for (Entry var28 : var26.entrySet()) {
+            for (Entry var28 : (Iterable<Entry>) var26.entrySet()) {
                for (ahC var11 : (List)var28.getValue()) {
                   long var12 = (long)(this.NC.Gq() * 1000.0F);
                   long var14 = (long)(this.NC.Gp() * 1000.0F);

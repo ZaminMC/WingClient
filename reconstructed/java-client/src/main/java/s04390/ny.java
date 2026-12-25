@@ -65,7 +65,7 @@ public class ny extends yM {
          JD var5 = db.getInstance().fI().Ae();
          if (this.Hc == null || !this.Hc.Q(var5.getX(), var5.getY())) {
             for (zu var7 : this.Hb.getChildren()) {
-               for (zu var9 : var7.getChildren()) {
+               for (zu var9 : (Iterable<zu>) var7.getChildren()) {
                   if (((zJ)var9).Q(var5.getX(), var5.getY())) {
                      break;
                   }

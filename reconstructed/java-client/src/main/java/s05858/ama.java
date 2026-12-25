@@ -135,13 +135,13 @@ public class ama {
             Map var2 = this.properties;
             HashBasedTable var3 = HashBasedTable.create(var2.size(), 2);
 
-            for (Entry var5 : var2.entrySet()) {
+            for (Entry var5 : (Iterable<Entry>) var2.entrySet()) {
                amo var6 = (amo)var5.getKey();
                Comparable var7 = (Comparable)var5.getValue();
 
-               for (Comparable var9 : var6.c()) {
+               for (Comparable var9 : (Iterable<Comparable>) var6.c()) {
                   if (var9 != var7) {
-                     Comparable var10 = var2.put(var6, var9);
+                     Comparable var10 = (Comparable) var2.put(var6, var9);
                      var3.put(var6, var9, var1.get(var2));
                      var2.put(var6, var10);
                   }

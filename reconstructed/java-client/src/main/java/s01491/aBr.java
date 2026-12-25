@@ -155,7 +155,7 @@ public class aBr {
                var18.forEach((var1x, var2x) -> var33.computeIfAbsent(var1x, var0xx -> new HashSet()).addAll(var2x));
             }
 
-            for (Entry var37 : var33.entrySet()) {
+            for (Entry var37 : (Iterable<Entry>) var33.entrySet()) {
                UA var39 = (UA)var37.getKey();
 
                for (Vector2i var19 : (Set)var37.getValue()) {

@@ -31,8 +31,8 @@ public class ahv extends aht {
          this.bfE.put(var1, (List<ahD>)(var3 = new ArrayList()));
       }
 
-      if (!var3.contains(var2)) {
-         var3.add(var2);
+      if (!((List)var3).contains(var2)) {
+         ((List)var3).add(var2);
       }
    }
 
@@ -56,7 +56,7 @@ public class ahv extends aht {
       HashMap var15 = new HashMap();
 
       for (ahL var17 : this.aBn()) {
-         for (ahN var6 : var17.aAx()) {
+         for (ahN var6 : (Iterable<ahN>) var17.aAx()) {
             ahA.a[] var7 = this.bfD.get(var6);
             if (var7 != null && var7.length >= 1) {
                ahA.a var8 = var7[var7.length - 1];
@@ -78,7 +78,7 @@ public class ahv extends aht {
          ahL var3 = (ahL)var2.getKey();
          List var4 = (List)var2.getValue();
 
-         for (ahN var6 : var3.aAx()) {
+         for (ahN var6 : (Iterable<ahN>) var3.aAx()) {
             if (var6.aBw()) {
                ArrayList var7 = new ArrayList();
                if (Double.isNaN(var6.aBx())) {

@@ -30,7 +30,7 @@ public class aqw extends aqh {
       if (var1 != null) {
          ArrayList<String> var2 = new ArrayList();
 
-         for (String var4 : var1.keySet()) {
+         for (String var4 : (Iterable<String>) var1.keySet()) {
             if (!this.bOC.contains(var4)) {
                var2.add(var4);
             }

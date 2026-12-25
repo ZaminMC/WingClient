@@ -14,7 +14,7 @@ class vX implements Runnable {
 
    @Override
    public void run() {
-      for (vP.a var2 : this.QD) {
+      for (vP.a var2 : (Iterable<vP.a>) this.QD) {
          if (!vP.a.b(var2) && vP.a.c(var2)) {
             vP.a.a(var2, awY.u(vP.a.a(var2)));
             vP.a.a(var2, false);

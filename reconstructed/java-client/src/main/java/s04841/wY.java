@@ -14,7 +14,7 @@ class wY implements Runnable {
 
    @Override
    public void run() {
-      for (HT var2 : this.RJ) {
+      for (HT var2 : (Iterable<HT>) this.RJ) {
          wQ.d(this.RF).y(var2);
          wQ.e(this.RF).add(var2);
       }

@@ -266,7 +266,7 @@ public class asA {
       int var9 = 0;
 
       for (double var10 = 0.0; var10 < var5; var10 += 0.2) {
-         var2 = var2.add(var4, net.badlion.clientcommon.util.bi.bBS());
+         var2 = ((List)var2).add(var4, net.badlion.clientcommon.util.bi.bBS());
          if (var7 != (int)Math.floor(var2.x()) || var8 != (int)Math.floor(var2.y()) || var9 != (int)Math.floor(var2.z())) {
             var7 = (int)Math.floor(var2.x());
             var8 = (int)Math.floor(var2.y());

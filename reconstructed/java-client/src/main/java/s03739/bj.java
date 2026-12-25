@@ -81,7 +81,7 @@ public class bj {
 
    public List<cq> a(List<cq> var1, alz var2) {
       Object var3 = this.fz != null ? this.fz.a(var1, var2) : new ArrayList(var1);
-      Iterator var4 = var3.iterator();
+      Iterator var4 = ((List)var3).iterator();
 
       while (var4.hasNext()) {
          cq var5 = (cq)var4.next();

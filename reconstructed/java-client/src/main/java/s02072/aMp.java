@@ -85,7 +85,7 @@ public class aMp {
          Map var4 = var3.getProperties();
          HashMap var5 = new HashMap();
 
-         for (Entry var7 : var4.entrySet()) {
+         for (Entry var7 : (Iterable<Entry>) var4.entrySet()) {
             String var8 = (String)var7.getKey();
             if (var8.startsWith(var2)) {
                var5.put(var0.parse(var8.substring(var2.length()), var3), var1.parse((String)var7.getValue(), var3));

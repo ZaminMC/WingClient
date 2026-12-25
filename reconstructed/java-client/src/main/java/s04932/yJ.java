@@ -8,10 +8,10 @@ public class yJ extends net.badlion.a.yv {
       short var4 = 157;
       net.badlion.clientcommon.util.cx var5 = var2x -> {
          if (var2x != null) {
-            var2x = var2x.trim();
-            if (var2x.trim().length() < 6) {
+            var2x = ((String)var2x).trim();
+            if (((String)var2x).trim().length() < 6) {
                net.badlion.a.aza.bnA().a(aHH.a.ERROR, LC.b("Room security pin must be at least 6 characters long!"));
-            } else if (var2x.trim().length() > 16) {
+            } else if (((String)var2x).trim().length() > 16) {
                net.badlion.a.aza.bnA().a(aHH.a.ERROR, LC.b("Room security pin must be under 16 characters long!"));
             } else {
                var2.update(var2x);

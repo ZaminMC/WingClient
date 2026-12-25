@@ -5,6 +5,8 @@ import net.badlion.a.aQq;
 import net.badlion.a.aQr;
 
 public class bhc {
+   public int tileEntityRendered;
+
    private Map<Class<? extends akw>, bhd<? extends akw>> m = Maps.newHashMap();
    public static bhc a = new bhc();
    private avn n;

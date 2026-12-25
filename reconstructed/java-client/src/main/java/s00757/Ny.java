@@ -384,8 +384,8 @@ public class Ny {
         list.forEach(NB.c::render);
         list.clear();
         object = this.aBr;
-        object.forEach(NB.b::render);
-        object.clear();
+        ((List)object).forEach(NB.b::render);
+        ((List)object).clear();
         List<Nw> list2 = this.aBs;
         list2.forEach(Nw::render);
         list2.clear();

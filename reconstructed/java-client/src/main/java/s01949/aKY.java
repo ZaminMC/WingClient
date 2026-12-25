@@ -183,7 +183,7 @@ public class aKY {
                         var1.put(var22, var23 = new ArrayList());
                      }
 
-                     var23.add(var8);
+                     ((List)var23).add(var8);
                   }
                } else {
                   List var10 = var8.cMH.get();
@@ -194,7 +194,7 @@ public class aKY {
                            var2.put(var12.cQj, var13 = new ArrayList());
                         }
 
-                        var13.add(var8);
+                        ((List)var13).add(var8);
                      }
                   }
                }
@@ -208,13 +208,13 @@ public class aKY {
          return var2x == var3x ? var0.bGr().getFileName().compareTo(var1x.bGr().getFileName()) : var3x - var2x;
       };
 
-      for (WJ var17 : var1.keySet()) {
+      for (WJ var17 : (Iterable<WJ>) var1.keySet()) {
          List var19 = (List)var1.get(var17);
          var19.sort(var14);
          this.cNj.put(var17, var19.toArray(new aKW[0]));
       }
 
-      for (String var18 : var2.keySet()) {
+      for (String var18 : (Iterable<String>) var2.keySet()) {
          List var20 = (List)var2.get(var18);
          var20.sort(var14);
          this.cNk.put(var18, var20.toArray(new aKW[0]));

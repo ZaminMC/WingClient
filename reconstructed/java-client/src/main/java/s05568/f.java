@@ -141,11 +141,11 @@ public final class f extends c {
                   if (!db.jl.isRegistered(var29)) {
                      String var32 = "blc/textures/cosmetics/" + var4 + "/" + var5 + "/" + var4 + "_" + var5 + "-" + var20;
                      String var34 = var32 + ".png";
-                     var9.add(db.jl.a(var29, var34, var6, var6, false));
+                     ((List)var9).add(db.jl.a(var29, var34, var6, var6, false));
                      if (var1.bHO()) {
                         String var15 = var32 + "-1";
                         var34 = var15 + ".png";
-                        var9.add(db.jl.a(var29 + "-1", var34, var6, var6, false));
+                        ((List)var9).add(db.jl.a(var29 + "-1", var34, var6, var6, false));
                      }
                   }
 
@@ -156,11 +156,11 @@ public final class f extends c {
                         if (!db.jl.isRegistered(var29)) {
                            String var37 = "blc/textures/cosmetics/" + var4 + "/" + var5 + "/" + var4 + "_" + var5 + "_" + var36.bHI() + "-" + var20;
                            String var16 = var37 + ".png";
-                           var9.add(db.jl.a(var29, var16, var6, var6, false));
+                           ((List)var9).add(db.jl.a(var29, var16, var6, var6, false));
                            if (var1.bHO()) {
                               String var17 = var37 + "-1";
                               var16 = var17 + ".png";
-                              var9.add(db.jl.a(var29 + "-1", var16, var6, var6, false));
+                              ((List)var9).add(db.jl.a(var29 + "-1", var16, var6, var6, false));
                            }
                         }
                      }
@@ -175,10 +175,10 @@ public final class f extends c {
             String var21 = var18.getAsString();
             if (!db.jl.isRegistered(var21)) {
                String var25 = "blc/textures/cosmetics/" + var4 + "/" + var4 + "_" + var5 + ".png";
-               var9.add(db.jl.a(var21, var25, var6, var6, false));
+               ((List)var9).add(db.jl.a(var21, var25, var6, var6, false));
                if (var2.brs() && !db.jl.isRegistered(var21 + "-1")) {
                   var25 = "blc/textures/cosmetics/" + var4 + "/" + var4 + "_" + var5 + "-1.png";
-                  var9.add(db.jl.a(var21 + "-1", var25, var6, var6, false));
+                  ((List)var9).add(db.jl.a(var21 + "-1", var25, var6, var6, false));
                }
 
                if (var7 != null && var7.buq() != null) {
@@ -188,7 +188,7 @@ public final class f extends c {
                         var21 = var18.getAsString();
                         if (!db.jl.isRegistered(var21)) {
                            var25 = "blc/textures/cosmetics/" + var4 + "/" + var4 + "_" + var5 + "_" + var14.bHI() + ".png";
-                           var9.add(db.jl.a(var21, var25, var6, var6, false));
+                           ((List)var9).add(db.jl.a(var21, var25, var6, var6, false));
                         }
                      }
                   }
@@ -196,7 +196,7 @@ public final class f extends c {
 
                if (var2.brv() == aNH.WINGS && var7 != null && var7.buq() != null && var7.buq().size() > 0) {
                   var25 = "blc/textures/cosmetics/" + var4 + "/" + var4 + "_" + var5 + "_2.png";
-                  var9.add(db.jl.a(var21 + "-overlay", var25, var6, var6, false));
+                  ((List)var9).add(db.jl.a(var21 + "-overlay", var25, var6, var6, false));
                }
             }
          } else {
@@ -234,12 +234,12 @@ public final class f extends c {
             e var24 = this.b(var1);
             String var13 = var24.getAsString();
             if (var10 != null && !db.jl.isRegistered(var13)) {
-               var9.add(db.jl.a(var13, var10, var6, var6, var11));
+               ((List)var9).add(db.jl.a(var13, var10, var6, var6, var11));
                switch (var2.brv()) {
                   case INSIDER_NAMETAG_ICON:
                   case BLC_NAMETAG_ICON:
                      if (!db.jl.isRegistered(var13)) {
-                        var9.add(db.jl.a(var13, var10, var6, var6, false));
+                        ((List)var9).add(db.jl.a(var13, var10, var6, var6, false));
                      }
                }
             }

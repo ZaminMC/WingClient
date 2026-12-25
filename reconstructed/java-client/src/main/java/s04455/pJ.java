@@ -426,7 +426,7 @@ public class pJ extends yM implements pG {
          this.Kz.put(var1.Vy(), (List<Go<?>>)var3);
       }
 
-      var3.add(var2);
+      ((List)var3).add(var2);
       return var2;
    }
 

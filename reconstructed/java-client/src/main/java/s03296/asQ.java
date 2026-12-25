@@ -738,11 +738,11 @@ public class asQ extends Ys implements Yt {
                   this.survivalDeathCounter.bbO().put(var7, (Map<String, Integer>)(var8 = new HashMap()));
                }
 
-               if (var8.containsKey(var5)) {
-                  var6 = (Integer)var8.get(var5) + 1;
+               if (((Map)var8).containsKey(var5)) {
+                  var6 = (Integer)((Map)var8).get(var5) + 1;
                }
 
-               var8.put(var5, var6);
+               ((Map)var8).put(var5, var6);
                this.survivalDeathCounter.aqX();
             }
          }

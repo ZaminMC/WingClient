@@ -136,7 +136,7 @@ public class jI extends yM {
 
          for (aNG var6 : aNG.values()) {
             if (var6 != aNG.OTHER && var6 != aNG.NAMETAG_ICONS) {
-               List var7 = var1.stream().filter(var1x -> var1x.brv().getCategory().equals(var6)).collect(Collectors.toList());
+               List var7 = (List) var1.stream().filter(var1x -> var1x.brv().getCategory().equals(var6)).collect(Collectors.toList());
                if (!var7.isEmpty()) {
                   var2.add(this.d(var6));
                   var7.stream().map(this::e).forEach(var2::add);

@@ -174,7 +174,7 @@ public class aKP extends aMd {
                if (var8 != null) {
                   boolean var16 = false;
                   if (var9 != null) {
-                     for (Integer var20 : var9.values()) {
+                     for (Integer var20 : (Iterable<Integer>) var9.values()) {
                         if (var8.aa(var20)) {
                            var16 = true;
                            break;

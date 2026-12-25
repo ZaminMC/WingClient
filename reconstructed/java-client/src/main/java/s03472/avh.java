@@ -3,6 +3,12 @@ import mc.*;
 
 
 class avh implements At.a {
+   public int ofAaLevel;
+   public boolean ofAnimatedTextures;
+   public boolean ofFastRender;
+   public boolean ofFogType;
+   public boolean ofSmoothFps;
+
    private final net.badlion.a.ava civ;
    avh(net.badlion.a.ava var1) {
       this.civ = var1;

@@ -2375,7 +2375,7 @@ public class oG extends yM {
                   this.a(var7, var3, var4);
 
                   for (zu var6 : Arrays.asList(var2, var3, var4)) {
-                     for (zu var8x : var6.getChildren()) {
+                     for (zu var8x : (Iterable<zu>) var6.getChildren()) {
                         var8x.k(this);
                      }
                   }
@@ -2571,7 +2571,7 @@ public class oG extends yM {
          for (aIR.u var8 : this.Iw.petsStats.pets) {
             Im var9 = new Im(asp.i(var8.display, UUID.randomUUID().toString(), var8.texture)).bT("sba-profile-viewer-pet-item").m(() -> {
                for (zu var5x : Arrays.asList(var2, var3)) {
-                  for (zu var7 : var5x.getChildren()) {
+                  for (zu var7 : (Iterable<zu>) var5x.getChildren()) {
                      var7.rE();
                   }
                }
@@ -2581,7 +2581,7 @@ public class oG extends yM {
                this.a(var8, var2, var3);
 
                for (zu var9x : Arrays.asList(var2, var3)) {
-                  for (zu var11 : var9x.getChildren()) {
+                  for (zu var11 : (Iterable<zu>) var9x.getChildren()) {
                      var11.k(this);
                   }
                }

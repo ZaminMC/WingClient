@@ -13,7 +13,7 @@ class KP extends Thread {
    @Override
    public void run() {
       synchronized (KN.LA()) {
-         for (Library var3 : KN.LA()) {
+         for (Library var3 : (Iterable<Library>) KN.LA()) {
             var3.delete();
          }
 

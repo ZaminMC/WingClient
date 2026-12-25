@@ -152,7 +152,7 @@ public class lt {
          this.d.clear();
          this.gameProfiles.clear();
 
-         for (lt.a var4 : Lists.reverse(var2)) {
+         for (lt.a var4 : (Iterable<lt.a>) Lists.reverse(var2)) {
             if (var4 != null) {
                this.a(var4.a(), var4.b());
             }

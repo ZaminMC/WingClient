@@ -47,7 +47,7 @@ public class aH extends TypeAdapter<bgm> {
                   var1.beginArray();
 
                   while (var1.hasNext()) {
-                     var4.add(aI.q(var1));
+                     ((List)var4).add(aI.q(var1));
                   }
 
                   var1.endArray();

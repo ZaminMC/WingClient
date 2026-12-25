@@ -157,10 +157,10 @@ public class ConnectedTextures {
                spriteQuadMaps[var2] = (Map)var3;
             }
 
-            bgg var4 = (bgg)var3.get(var1);
+            bgg var4 = (bgg)((Map)var3).get(var1);
             if (var4 == null) {
                var4 = makeSpriteQuad(var1, var0);
-               var3.put(var1, var4);
+               ((Map)var3).put(var1, var4);
             }
 
             return var4;
@@ -185,10 +185,10 @@ public class ConnectedTextures {
             }
 
             cq var5 = var1.d();
-            bgg var6 = (bgg)var4.get(var5);
+            bgg var6 = (bgg)((Map)var4).get(var5);
             if (var6 == null) {
                var6 = BlockModelUtils.makeBakedQuad(var5, var0, var2);
-               var4.put(var5, var6);
+               ((Map)var4).put(var5, var6);
             }
 
             return var6;
@@ -1739,7 +1739,7 @@ public class ConnectedTextures {
          var1.set(var2, var3);
       }
 
-      var3.add(var0);
+      ((List)var3).add(var0);
    }
 
    private static String[] getDefaultCtmPaths() {

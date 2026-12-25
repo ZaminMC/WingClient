@@ -324,8 +324,8 @@ public class jn extends yM {
             var3 = var2.buK();
          }
 
-         if (!var3.isEmpty()) {
-            int[] var4 = new int[var3.size()];
+         if (!((List)var3).isEmpty()) {
+            int[] var4 = new int[((List)var3).size()];
             int var5 = 0;
 
             for (aCU var7 : var3) {

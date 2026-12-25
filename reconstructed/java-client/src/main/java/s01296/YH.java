@@ -28,7 +28,7 @@ class YH implements Callable<Yl> {
       } else {
          YC.vV().info("Failed to load mod profile, trying to load a backup if there is one.");
 
-         for (File var3 : this.aRU) {
+         for (File var3 : (Iterable<File>) this.aRU) {
             if (var3.getName().startsWith(this.acT.getName())) {
                YC.vV().info("Found backup mod profile trying to load that...");
                var1 = YC.a(this.aRP, var3);

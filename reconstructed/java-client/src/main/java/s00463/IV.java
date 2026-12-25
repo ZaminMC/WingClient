@@ -31,7 +31,7 @@ class IV implements Runnable {
       if (!var2) {
          ArrayList var6 = new ArrayList();
 
-         for (Entry var9 : IS.a(this.amf.ame).entrySet()) {
+         for (Entry var9 : (Iterable<Entry>) IS.a(this.amf.ame).entrySet()) {
             if (((IR)var9.getValue()).Hx()) {
                var6.add(var9.getKey());
                if (IS.b(this.amf.ame).equals(var9.getValue())) {

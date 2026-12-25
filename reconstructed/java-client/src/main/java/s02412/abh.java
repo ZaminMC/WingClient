@@ -94,7 +94,7 @@ public class abh extends Ys {
                                  .f("mod-list-options-option-sub-option-input-container-text")
                                  .z(var2xx -> {
                                     try {
-                                       String var3xx = var2xx.toLowerCase(Locale.ROOT).replace(" ", "_");
+                                       String var3xx = ((String)var2xx).toLowerCase(Locale.ROOT).replace(" ", "_");
                                        Vg var4xx = net.badlion.clientcommon.util.aW.H(var3xx, 0);
                                        if (var4xx.isEmpty()) {
                                           var3xx = this.fo(var3xx);

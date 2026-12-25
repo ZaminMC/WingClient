@@ -271,7 +271,7 @@ public class Launch {
          var12.put("java.base", Collections.singletonList("java.lang"));
          var12.put("java.desktop", Arrays.asList("sun.awt", "sun.java2d"));
 
-         for (Entry var14 : var11.entrySet()) {
+         for (Entry var14 : (Iterable<Entry>) var11.entrySet()) {
             String var15 = (String)var14.getKey();
             Optional var16 = (Optional)var7.invoke((Object)var10, (String)var15);
             if (var16.isPresent()) {
@@ -290,7 +290,7 @@ public class Launch {
             }
          }
 
-         for (Entry var24 : var12.entrySet()) {
+         for (Entry var24 : (Iterable<Entry>) var12.entrySet()) {
             String var25 = (String)var24.getKey();
             Optional var26 = (Optional)var7.invoke((Object)var10, (String)var25);
             if (var26.isPresent()) {

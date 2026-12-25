@@ -9,6 +9,12 @@ public enum amm {
    LINE_DASHED(LC.cW("Dashed Lines")),
    ARROW_DASHED(LC.cW("Dashed Arrows")),
    NONE(LC.cW("Disabled"));
+   public int d;
+   public int e;
+   public int f;
+   public int g;
+   public int h;
+   public int c;
 
    private final String displayName;
 

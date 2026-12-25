@@ -16,7 +16,7 @@ class apU extends HashMap<String, Map<apS, Long>> {
             long var5 = var4.mN("expire_at").bEu().orElse(0L);
             if (var5 != 0L) {
                apS.fromApi(var4.mN("key").bEv().orElse(null)).ifPresent(var3 -> {
-                  Long var10000 = var2.put(var3, var5);
+                  Long var10000 = (Long) var2.put(var3, var5);
                });
             }
          }

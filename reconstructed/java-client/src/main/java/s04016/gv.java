@@ -208,7 +208,7 @@ public class gv {
          }
       }
 
-      for (Entry var35 : var11.entrySet()) {
+      for (Entry var35 : (Iterable<Entry>) var11.entrySet()) {
          gD.a var37 = (gD.a)var35.getKey();
          gD.a var39 = (gD.a)((net.badlion.clientcommon.util.cv)var35.getValue()).getMiddle();
          gC var41 = (gC)((net.badlion.clientcommon.util.cv)var35.getValue()).getLeft();

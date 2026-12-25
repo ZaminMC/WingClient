@@ -37,7 +37,7 @@ public class aEJ {
       cxW.put("sun_fire_particle", new aET(NS.class));
       Map var1 = var0.bsD();
 
-      for (Entry var3 : var1.entrySet()) {
+      for (Entry var3 : (Iterable<Entry>) var1.entrySet()) {
          aCW var4 = (aCW)var3.getKey();
          aNM var5 = (aNM)var3.getValue();
          aOh var6 = var5.bHK();

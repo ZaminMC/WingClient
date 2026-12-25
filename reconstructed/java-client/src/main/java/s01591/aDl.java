@@ -53,7 +53,7 @@ public class aDl {
       if (var11 != null) {
          this.extraModels = new HashMap<>();
 
-         for (Entry var13 : var11.entrySet()) {
+         for (Entry var13 : (Iterable<Entry>) var11.entrySet()) {
             aNZ var7 = (aNZ)var13.getValue();
             aDl var8 = new aDl(var7);
             var8.lz(this.cuL != null ? this.cuL : var9);

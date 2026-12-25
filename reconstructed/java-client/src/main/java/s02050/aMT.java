@@ -24,7 +24,7 @@ public class aMT {
          } else {
             Map var2 = var1.cSY;
 
-            for (String var4 : var2.keySet()) {
+            for (String var4 : (Iterable<String>) var2.keySet()) {
                HashMap var5 = new HashMap();
                this.a(var5, var2, var4);
                boolean var6 = true;

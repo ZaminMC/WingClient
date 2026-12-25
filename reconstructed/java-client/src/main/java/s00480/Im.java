@@ -130,7 +130,7 @@ public class Im extends Ab<Im> {
             String var3 = this.akG.get();
             var6 = new ArrayList();
             if (var3 != null) {
-               var6.addAll(Arrays.asList(var3.split("\n")));
+               ((List)var6).addAll(Arrays.asList(var3.split("\n")));
             }
          }
 

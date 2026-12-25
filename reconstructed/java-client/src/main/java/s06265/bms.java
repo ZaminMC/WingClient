@@ -12,7 +12,7 @@ public class bms {
    private static final bmu ITEM_VANILLA = b;
    public static ReflectorClass Attributes = new ReflectorClass("net.minecraftforge.client.model.Attributes");
    public static ReflectorField Attributes_DEFAULT_BAKED_FORMAT = new ReflectorField(Attributes, "DEFAULT_BAKED_FORMAT");
-   private static final bmu FORGE_BAKED = SVertexFormat.duplicate((bmu)getFieldValue(Attributes_DEFAULT_BAKED_FORMAT));
+   private static final bmu FORGE_BAKED = (bmu) SVertexFormat.duplicate((bmu)getFieldValue(Attributes_DEFAULT_BAKED_FORMAT));
    public static final bmu c = new bmu();
    public static final bmu d = new bmu();
    public static final bmu e = new bmu();

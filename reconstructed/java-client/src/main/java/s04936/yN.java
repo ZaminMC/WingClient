@@ -24,10 +24,10 @@ class yN implements Runnable {
          .fI()
          .a(new qk(LC.b("Something is broken!"), LC.b("A developer made a mistake and this menu isn't openable!"), LC.b("Confirm"), null, null), true);
 
-      for (zu var2 : this.Uo) {
+      for (zu var2 : (Iterable<zu>) this.Uo) {
          StringBuilder var3 = new StringBuilder();
 
-         for (String var5 : var2.getClasses()) {
+         for (String var5 : (Iterable<String>) var2.getClasses()) {
             var3.append(var5).append(" ");
          }
 

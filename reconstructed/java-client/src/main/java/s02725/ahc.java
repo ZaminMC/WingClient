@@ -72,7 +72,7 @@ public class ahc {
             var3.endArray();
             var3.name("interpolators").beginArray();
 
-            for (ahy var18 : var14.keySet()) {
+            for (ahy var18 : (Iterable<ahy>) var14.keySet()) {
                var3.beginObject();
                var3.name("type");
                this.bfe.a(var3, var18);
@@ -156,7 +156,7 @@ public class ahc {
                         var2.endObject();
                         ahD var33 = var5.A(var26);
 
-                        for (Entry var36 : var30.entrySet()) {
+                        for (Entry var36 : (Iterable<Entry>) var30.entrySet()) {
                            var33.b((ahL<Object>)var36.getKey(), var36.getValue());
                         }
                      }
@@ -264,7 +264,7 @@ public class ahc {
 
       var2.endObject();
 
-      for (ahH var19 : var3.values()) {
+      for (ahH var19 : (Iterable<ahH>) var3.values()) {
          for (ahE var21 : var19.getPaths()) {
             var21.aBa();
             ((agC)var19).a(var21);

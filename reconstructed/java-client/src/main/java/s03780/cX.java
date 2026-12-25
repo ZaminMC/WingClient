@@ -77,7 +77,7 @@ public class cX {
          var5.put(((akw)var2.get(var13)).v(), var13);
       }
 
-      for (cj var9 : var3.keySet()) {
+      for (cj var9 : (Iterable<cj>) var3.keySet()) {
          Integer var10 = (Integer)var4.remove(var9);
          if (var10 != null) {
             var6.add(var10);

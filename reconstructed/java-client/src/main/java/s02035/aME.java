@@ -156,7 +156,7 @@ public class aME {
          List var19 = (List)var16.remove("paintings");
 
          label125:
-         for (String var24 : var16.keySet()) {
+         for (String var24 : (Iterable<String>) var16.keySet()) {
             List var26 = (List)var16.get(var24);
             if (!var26.isEmpty()) {
                for (WJ var10 : var26) {
@@ -220,14 +220,14 @@ public class aME {
             String var10 = var2.toString().replace(File.separator, "/");
             var10 = var10.substring(var10.indexOf("/minecraft/optifine/") + "/minecraft/optifine/".length());
             WJ var11 = aMb.ak("minecraft/optifine", var10);
-            var9.add(var11);
+            ((List)var9).add(var11);
             if (var8) {
                var9 = (List)var3.get("paintings");
                if (var9 == null) {
                   var3.put("paintings", var9 = new ArrayList());
                }
 
-               var9.add(var11);
+               ((List)var9).add(var11);
             }
          }
       }

@@ -21,7 +21,7 @@ class st implements Function<Boolean, Boolean> {
       if (var1) {
          sr.a(this.Nn).value = false;
 
-         for (Hk var3 : sr.b(this.Nn)) {
+         for (Hk var3 : (Iterable<Hk>) sr.b(this.Nn)) {
             var3.ct(false);
          }
       }

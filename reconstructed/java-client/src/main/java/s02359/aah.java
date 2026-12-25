@@ -750,13 +750,13 @@ public class aah extends Ys {
          var4 = new ArrayList<>(var5.a(var1, null, 0L));
 
          for (Xe var9 : Xe.values()) {
-            var4.addAll(var5.a(var1, var9, 0L));
+            ((List)var4).addAll(var5.a(var1, var9, 0L));
          }
       } else {
          var4 = aah.b.d(var3);
       }
 
-      Iterator var10 = var4.iterator();
+      Iterator var10 = ((List)var4).iterator();
 
       while (var10.hasNext()) {
          VD var11 = (VD)var10.next();

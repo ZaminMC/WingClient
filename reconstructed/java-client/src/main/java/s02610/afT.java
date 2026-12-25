@@ -23,11 +23,11 @@ class afT implements Runnable {
          var1 = new HashMap();
       }
 
-      if (!var1.containsValue(this.val$hash)) {
+      if (!((Map)var1).containsValue(this.val$hash)) {
          this.bcC.bcp.aAD().c(this.val$hash, this.bcD);
       }
 
-      var1.put(this.bcE, this.val$hash);
+      ((Map)var1).put(this.bcE, this.val$hash);
       this.bcC.bcp.aAD().k((Map<Integer, String>)var1);
    }
 }

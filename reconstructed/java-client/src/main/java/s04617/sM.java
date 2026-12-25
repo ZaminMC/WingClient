@@ -10,7 +10,7 @@ class sM implements At.a {
 
    @Override
    public void onClick() {
-      for (He var2 : sA.e(this.NK)) {
+      for (He var2 : (Iterable<He>) sA.e(this.NK)) {
          var2.FA();
       }
 

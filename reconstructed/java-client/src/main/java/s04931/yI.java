@@ -11,8 +11,8 @@ public class yI extends net.badlion.a.yv {
       short var2 = 355;
       short var3 = 157;
       net.badlion.clientcommon.util.cx var4 = var2x -> {
-         var2x = var2x.trim();
-         if (!var2x.isEmpty() && TD.matcher(var2x).matches()) {
+         var2x = ((String)var2x).trim();
+         if (!((List)var2x).isEmpty() && TD.matcher(var2x).matches()) {
             var1.update(var2x);
             this.close();
          } else {

@@ -65,7 +65,7 @@ public class aPa implements Vv {
                      var22 = new ArrayList();
                   }
 
-                  var22.add(var21);
+                  ((List)var22).add(var21);
                   var6.L((List<aeN>)var22);
                } else {
                   var1.add(var21);

@@ -21,7 +21,7 @@ class agd implements Runnable {
       synchronized (this.bdq.bdm) {
          agW var2 = agc.a(this.bdq).bcp;
 
-         for (ain var4 : this.bdn) {
+         for (ain var4 : (Iterable<ain>) this.bdn) {
             var2.aAD().a(var4);
          }
 

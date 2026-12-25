@@ -64,7 +64,7 @@ public class aLL {
 
       Map var12 = this.cOK != null && this.isActive() ? this.cOK.cOl.get() : null;
       if (var12 != null) {
-         for (Yf var16 : var12.keySet()) {
+         for (Yf var16 : (Iterable<Yf>) var12.keySet()) {
             net.badlion.clientcommon.util.U var18 = (net.badlion.clientcommon.util.U)var12.get(var16);
             Integer var6 = this.e(var18);
             if (var6 != null) {
@@ -75,7 +75,7 @@ public class aLL {
 
       Map var15 = this.cOK != null && this.isActive() ? this.cOK.cOo.get() : null;
       if (var15 != null) {
-         for (XU var19 : var15.keySet()) {
+         for (XU var19 : (Iterable<XU>) var15.keySet()) {
             net.badlion.clientcommon.util.U var20 = (net.badlion.clientcommon.util.U)var15.get(var19);
             int var7 = var20.getRed();
             int var8 = var20.getGreen();
@@ -113,7 +113,7 @@ public class aLL {
       if (this.cOK != null) {
          Map var3 = this.cOK.cOz.get();
          if (var3 != null) {
-            for (String var5 : var3.keySet()) {
+            for (String var5 : (Iterable<String>) var3.keySet()) {
                List var6 = (List)var3.get(var5);
                if (var6 != null) {
                   String var7 = var5.replace(".png", ".properties");
@@ -292,8 +292,8 @@ public class aLL {
                this.cOL.put(var3.cQj, (List<aLD>)(var4 = new CopyOnWriteArrayList()));
             }
 
-            if (!var4.contains(var1)) {
-               var4.add(var1);
+            if (!((List)var4).contains(var1)) {
+               ((List)var4).add(var1);
             }
 
             var1.bFG();
@@ -474,7 +474,7 @@ public class aLL {
          return null;
       } else {
          Map var3 = (var2 == 0 ? this.cOK.cOj : this.cOK.cOk).get();
-         net.badlion.clientcommon.util.U var4 = this.b(var3, var1);
+         net.badlion.clientcommon.util.U var4 = (U) this.b(var3, var1);
          if (var4 == null) {
             var4 = this.b(var3, "minecraft:" + var1);
          }

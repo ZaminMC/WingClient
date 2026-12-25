@@ -215,7 +215,7 @@ public class KN {
                   if (var8.toLowerCase(Locale.ROOT).endsWith(".ttf") && (!var22 || !var8.startsWith("/opt/X11/"))) {
                      File var9 = new File(var8);
                      if (var9.exists()) {
-                        var1.add(var9);
+                        ((List)var1).add(var9);
                      }
                   }
                }
@@ -1443,7 +1443,7 @@ public class KN {
       Class var2 = var1.getClass();
       Map var3 = this.aqw.remove(var2);
       if (var3 != null) {
-         for (MX var5 : var3.values()) {
+         for (MX var5 : (Iterable<MX>) var3.values()) {
             var5.destroy();
          }
       }
@@ -1745,7 +1745,7 @@ public class KN {
       this.aqv = true;
 
       for (Map var8 : this.aqw.values()) {
-         for (MX var6 : var8.values()) {
+         for (MX var6 : (Iterable<MX>) var8.values()) {
             var6.ar(var1, var2.getSize());
          }
       }

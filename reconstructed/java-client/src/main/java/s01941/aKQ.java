@@ -61,7 +61,7 @@ public class aKQ {
                         var1.put(var7, var8 = new ArrayList());
                      }
 
-                     var8.add(var4);
+                     ((List)var8).add(var4);
                   }
                } else {
                   Object var6 = (List)var1.get(null);
@@ -69,7 +69,7 @@ public class aKQ {
                      var1.put(null, var6 = new ArrayList());
                   }
 
-                  var6.add(var4);
+                  ((List)var6).add(var4);
                }
             }
          }
@@ -81,7 +81,7 @@ public class aKQ {
             aKP var25;
             while (true) {
                if (!var15.hasNext()) {
-                  for (List var18 : var1.values()) {
+                  for (List var18 : (Iterable<List>) var1.values()) {
                      Collections.sort(var18, COMPARATOR);
                   }
 
@@ -149,7 +149,7 @@ public class aKQ {
                var1.put(var23, var26 = new ArrayList());
             }
 
-            var26.add(var25);
+            ((List)var26).add(var25);
          }
       }
    }
@@ -181,7 +181,7 @@ public class aKQ {
 
             Map var8 = var6.cLH.get();
             if (var8 != null) {
-               for (WJ var10 : var8.values()) {
+               for (WJ var10 : (Iterable<WJ>) var8.values()) {
                   if (var1) {
                      aKB.z(var10);
                   } else {
@@ -203,7 +203,7 @@ public class aKQ {
 
             Map var17 = var6.cLI.get();
             if (var17 != null) {
-               for (JsonObject var12 : var17.values()) {
+               for (JsonObject var12 : (Iterable<JsonObject>) var17.values()) {
                   for (WJ var14 : this.a(var12, var6)) {
                      if (var1) {
                         aKB.z(var14);

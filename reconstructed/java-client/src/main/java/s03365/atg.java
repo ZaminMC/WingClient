@@ -333,7 +333,7 @@ public class atg extends Ys {
             }
          }
 
-         for (Vector3ic var19 : this.a(var10, false)) {
+         for (Vector3ic var19 : (Iterable<Vector3ic>) this.a(var10, false)) {
             bYA.a(new XH(var19.x(), var19.y(), var19.z()), this.ellipsoidGrid);
          }
 
@@ -417,7 +417,7 @@ public class atg extends Ys {
             }
          }
 
-         for (Vector3ic var13 : this.a(var8, true)) {
+         for (Vector3ic var13 : (Iterable<Vector3ic>) this.a(var8, true)) {
             bYA.f(var13.x(), bYC.min, var13.z(), var13.x() + 1, bYC.max, var13.z() + 1, this.polyGrid);
          }
 

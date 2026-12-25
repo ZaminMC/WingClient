@@ -191,7 +191,7 @@ public class awV extends awW {
 
       VN var33 = db.minecraft.Vp().adw();
 
-      for (Entry var39 : var12.entrySet()) {
+      for (Entry var39 : (Iterable<Entry>) var12.entrySet()) {
          var33.setShort((String)var39.getKey(), (Short)var39.getValue());
       }
 

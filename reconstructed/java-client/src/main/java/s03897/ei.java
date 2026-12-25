@@ -79,7 +79,7 @@ public class ei {
          HashMap var1 = new HashMap<>(this.values);
          Map var2 = this.jT();
          if (var2 != null) {
-            for (Entry var4 : var1.entrySet()) {
+            for (Entry var4 : (Iterable<Entry>) var1.entrySet()) {
                if ((!db.getInstance().fr().is1_14AndUp() || !"fullscreenResolution".equals(var4.getKey())) && !var2.containsKey(var4.getKey())) {
                   var2.put(var4.getKey(), var4.getValue());
                }

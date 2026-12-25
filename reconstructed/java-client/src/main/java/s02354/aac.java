@@ -47,7 +47,7 @@ public class aac implements ZS {
                var9.setAccessible(true);
             }
 
-            for (net.badlion.clientcommon.mods.render.bF var11 : var16.getChildMods()) {
+            for (net.badlion.clientcommon.mods.render.bF var11 : (Iterable<net.badlion.clientcommon.mods.render.bF>) var16.getChildMods()) {
                if (var9.getBoolean(var11)) {
                   var19.add(var11);
                }

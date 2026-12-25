@@ -71,7 +71,7 @@ public class np extends mx {
    public void sa() {
       zu var1 = this.Gy.getChildren().get(0);
 
-      for (zu var4 : var1.getChildren()) {
+      for (zu var4 : (Iterable<zu>) var1.getChildren()) {
          var4.an(true);
       }
 

@@ -155,7 +155,7 @@ public class rQ extends yM {
             rQ.a var6 = null;
             ArrayList var7 = new ArrayList(var4.size());
 
-            for (Entry var9 : var4.entrySet()) {
+            for (Entry var9 : (Iterable<Entry>) var4.entrySet()) {
                rQ.a var10 = new rQ.a((String)var9.getKey(), (ahH)var9.getValue(), null);
                if (var10.name.equals(var5)) {
                   var6 = var10;

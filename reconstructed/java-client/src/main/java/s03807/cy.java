@@ -217,8 +217,8 @@ public class cy {
                for (bnh var6 : var14) {
                   int var7 = var6.getResourcePackPosition();
 
-                  while (var3.size() <= var7) {
-                     var3.add(null);
+                  while (((List)var3).size() <= var7) {
+                     ((List)var3).add(null);
                   }
 
                   InputStreamReader var8 = new InputStreamReader(var6.b(), StandardCharsets.UTF_8);
@@ -227,10 +227,10 @@ public class cy {
             }
 
             List var15 = hU.get(var1);
-            var15.addAll(Collections.nCopies(var3.size(), null));
+            var15.addAll(Collections.nCopies(((List)var3).size(), null));
 
-            for (int var18 = 0; var18 < var3.size(); var18++) {
-               Reader var19 = (Reader)var3.get(var18);
+            for (int var18 = 0; var18 < ((List)var3).size(); var18++) {
+               Reader var19 = (Reader)((Map)var3).get(var18);
                if (var19 != null) {
                   try {
                      bgl var20 = bgl.a(var19);

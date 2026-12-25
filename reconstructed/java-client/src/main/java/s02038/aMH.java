@@ -18,7 +18,7 @@ class aMH implements net.badlion.clientcommon.util.co<Map<Integer, aMj>> {
       if (var1 != null && !var1.isEmpty() && var2 != null && !var2.isEmpty()) {
          HashMap var3 = new HashMap();
 
-         for (Integer var5 : var1.keySet()) {
+         for (Integer var5 : (Iterable<Integer>) var1.keySet()) {
             Integer var6 = (Integer)var1.get(var5);
             Integer var7 = (Integer)var2.get(var5);
             if (var6 != null && var7 != null) {

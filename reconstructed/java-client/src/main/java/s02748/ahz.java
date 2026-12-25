@@ -16,7 +16,7 @@ public class ahz extends aht {
          this.bfE.put(var1, (Set<ahD>)(var3 = new LinkedHashSet()));
       }
 
-      var3.add(var2);
+      ((List)var3).add(var2);
    }
 
    @Override
@@ -43,7 +43,7 @@ public class ahz extends aht {
          if (var6.isPresent()) {
             Object var7 = var6.get();
 
-            for (ahN var9 : var13.aAx()) {
+            for (ahN var9 : (Iterable<ahN>) var13.aAx()) {
                var11.put(var9, new ahx(var9.E(var7), 1.0, 0.0));
             }
          }

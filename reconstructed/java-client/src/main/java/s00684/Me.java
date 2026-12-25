@@ -60,14 +60,14 @@ public class Me {
          }
 
          Vector3i var6 = Mf.i(var1.x, var1.y, var1.z, LW.atU);
-         Me.c var7 = (Me.c)var5.get(var6);
+         Me.c var7 = (Me.c)((Map)var5).get(var6);
          if (var7 == null) {
             var7 = new Me.c(
                new net.badlion.clientcommon.manager.buffer.g("world-opti-storage-vertex-" + var2, LZ.getSizeForLayer(var2, var6), this.auy),
                var2 == LZ.TRANSLUCENT ? new net.badlion.clientcommon.manager.buffer.g("world-opti-storage-indices-" + var2, 100000L, null) : null,
                var6
             );
-            var5.put(var6, var7);
+            ((Map)var5).put(var6, var7);
          }
 
          int var8 = var1.x - var6.x * 16 * LW.atU;
@@ -276,7 +276,7 @@ public class Me {
       for (LZ var4 : LZ.VALUES) {
          Map var5 = this.auw[var4.ordinal()];
          if (var5 != null) {
-            for (Entry var7 : var5.entrySet()) {
+            for (Entry var7 : (Iterable<Entry>) var5.entrySet()) {
                Me.c var8 = (Me.c)var7.getValue();
                if (var8 != null) {
                   if (var8.auG != null) {

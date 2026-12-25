@@ -415,7 +415,7 @@ public class I extends Ys {
                                     .f("mod-list-options-option-sub-option-input-container-text")
                                     .c(EO.aff)
                                     .z(var1xx -> {
-                                       var1xx = var1xx.trim();
+                                       var1xx = ((String)var1xx).trim();
                                        if (!var1xx.replaceAll("/+", "").trim().isEmpty()) {
                                           var4x.alias = var1xx;
                                        }
@@ -436,7 +436,7 @@ public class I extends Ys {
                                     .f("mod-list-options-option-sub-option-input-container-text")
                                     .c(EO.aff)
                                     .z(var1xx -> {
-                                       var1xx = var1xx.trim();
+                                       var1xx = ((String)var1xx).trim();
                                        if (!var1xx.replaceAll("/+", "").trim().isEmpty()) {
                                           var4x.command = var1xx;
                                        }

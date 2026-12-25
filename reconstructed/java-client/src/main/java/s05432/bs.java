@@ -456,8 +456,8 @@ public class bs extends bF {
                boolean var14 = net.badlion.a.db.getInstance().fD().isOpen() || var2.lw();
                Object var16 = var14 ? this.ccw : net.badlion.a.db.minecraft.UP().YJ();
                int var18 = this.u((Collection<Xy>)var16);
-               int var20 = var16.size() * var18;
-               if (!var16.isEmpty()) {
+               int var20 = ((List)var16).size() * var18;
+               if (!((List)var16).isEmpty()) {
                   this.aUF.c(0.0F, 0.0F, this.ayg(), var20 + (30 - var18), this.graphicModeSettings.jg());
                }
 
@@ -465,7 +465,7 @@ public class bs extends bF {
                this.bn(this.ayg(), var20 + (30 - var18));
                if (var14) {
                   this.a(net.badlion.a.db.minecraft.UT(), this.ccw, var2.lw());
-               } else if (!var16.isEmpty()) {
+               } else if (!((List)var16).isEmpty()) {
                   this.a(net.badlion.a.db.minecraft.UT(), (Collection<Xy>)var16, var2.lw());
                }
 
@@ -542,7 +542,7 @@ public class bs extends bF {
                var3 = 26;
             }
 
-            for (br var27 : this.aB(var7)) {
+            for (br var27 : (Iterable<br>) this.aB(var7)) {
                awx var31 = this.gV(var27.bfg().ajY());
                if (var31 == null) {
                   var31 = new awx(net.badlion.a.db.minecraft.Ve().cV(var27.bfg().ajY()));
@@ -579,7 +579,7 @@ public class bs extends bF {
             this.aDZ();
          } else {
             Object var15 = net.badlion.a.db.getInstance().fD().isOpen() ? this.ccw : this.gameInstance.UP().YJ();
-            if (var15.isEmpty()) {
+            if (((List)var15).isEmpty()) {
                return;
             }
 

@@ -925,9 +925,9 @@ public abstract class h {
 
    public static void KN() {
       cCu.clear();
-      Predicate var0 = var0x -> var0x != null && var0x.toLowerCase(Locale.ROOT).endsWith(".json");
+      Predicate var0 = var0x -> var0x != null && ((String)var0x).toLowerCase(Locale.ROOT).endsWith(".json");
 
-      for (WJ var2 : db.minecraft.UN().a("font", var0)) {
+      for (WJ var2 : (Iterable<WJ>) db.minecraft.UN().a("font", var0)) {
          WI var3 = db.minecraft.UN().o(var2);
          if (var3 != null && !"Default".equals(var3.air()) && !"vanilla".equals(var3.air())) {
             try (InputStreamReader var4 = new InputStreamReader(var3.getInputStream(), StandardCharsets.UTF_8)) {

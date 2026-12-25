@@ -635,7 +635,7 @@ public final class zx {
             dn var4 = var2.b(var3);
             qd var5 = vy.a(var4);
             if (var5 != null && var5.a().getLeastSignificantBits() != 0L && var5.a().getMostSignificantBits() != 0L) {
-               var1.put(var4.j("AttributeName"), var5);
+               ((Map)var1).put(var4.j("AttributeName"), var5);
             }
          }
       } else {

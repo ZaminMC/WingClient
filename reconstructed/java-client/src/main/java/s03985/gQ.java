@@ -72,7 +72,7 @@ public class gQ extends yM {
       ArrayList var1 = new ArrayList();
       Map var2 = db.minecraft.getGameSettings().ahD();
 
-      for (Entry var4 : var2.entrySet()) {
+      for (Entry var4 : (Iterable<Entry>) var2.entrySet()) {
          var1.add(new zt().bT("controls-menu-button-category").y(new Ah(LC.translate((String)var4.getKey())).bT("controls-menu-button-category-label")));
 
          for (WD var6 : (ArrayList)var4.getValue()) {
@@ -112,7 +112,7 @@ public class gQ extends yM {
          }
       }
 
-      for (Entry var12 : var8.entrySet()) {
+      for (Entry var12 : (Iterable<Entry>) var8.entrySet()) {
          var1.add(
             new zt()
                .bT("controls-menu-button-category")

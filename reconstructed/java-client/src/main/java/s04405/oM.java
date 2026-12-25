@@ -19,7 +19,7 @@ class oM implements net.badlion.clientcommon.util.cx<String> {
 
    public void av(String var1) {
       if (var1.isEmpty()) {
-         for (Im var8 : oL.a(this.Jq)) {
+         for (Im var8 : (Iterable<Im>) oL.a(this.Jq)) {
             zI var9 = var8.BC();
             if (var9 != null) {
                var8.bU("skyblock-pages-inventory-item-active");
@@ -28,7 +28,7 @@ class oM implements net.badlion.clientcommon.util.cx<String> {
       } else {
          String var2 = var1.toLowerCase(Locale.ROOT);
 
-         for (Im var4 : oL.a(this.Jq)) {
+         for (Im var4 : (Iterable<Im>) oL.a(this.Jq)) {
             zI var5 = var4.BC();
             if (var5 != null) {
                Vg var6 = var5.BB();
