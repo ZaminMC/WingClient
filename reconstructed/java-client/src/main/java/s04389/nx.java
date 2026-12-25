@@ -12,9 +12,6 @@ public class nx extends ns {
       return this.c(var1);
    }
 
-   public Fo b(mR var1) {
-      return this.c(var1);
-   }
 
    public nx(ayS var1, boolean var2) {
       this.section = var1;

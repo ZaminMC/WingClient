@@ -35,4 +35,8 @@ public class CustomItemProperties {
    public static final int TYPE_ITEM = 0;
    public static final int TYPE_ENCHANTMENT = 1;
    public enum LocationKind { TEXTURE, MODEL }
+   public void loadModels(Object modelBase) {}
+   public void updateModelTexture(Object iconBuffer, Object itemModelGenerator) {}
+   public void updateModelsFull() {}
+   public static final int TYPE_ENCHANTMENT_2 = 2;
 }
