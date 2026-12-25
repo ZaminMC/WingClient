@@ -20,6 +20,11 @@ import net.badlion.clientcommon.util.Pair;
 import org.lwjgl.opengl.GL11;
 
 public class atV extends net.badlion.clientcommon.mods.render.bF {
+   static java.util.concurrent.ConcurrentLinkedQueue bhz() {
+      return cgm;
+   }
+
+
    static atT a(atV var0) {
       return var0.cgo;
    }

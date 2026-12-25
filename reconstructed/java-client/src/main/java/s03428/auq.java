@@ -21,6 +21,15 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class auq extends net.badlion.clientcommon.mods.render.bF {
+   static com.google.gson.JsonParser biA() {
+      return chp;
+   }
+
+   static org.apache.logging.log4j.Logger vV() {
+      return LOGGER;
+   }
+
+
    static MutableBoolean a(auq var0) {
       return var0.separateBoxes;
    }

@@ -28,6 +28,15 @@ import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 
 public class aAo {
+   static org.apache.logging.log4j.Logger eR() {
+      return LOGGER;
+   }
+
+   static java.io.File xs() {
+      return cqo;
+   }
+
+
    private static final Logger LOGGER = LogManager.getLogger(aAo.class);
    private static final String cqk = "https://api.minecraftservices.com/minecraft/profile/skins";
    private static final String cql = "https://sessionserver.mojang.com/session/minecraft/profile/";

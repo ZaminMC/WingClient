@@ -5,6 +5,11 @@ import mc.*;
 import java.util.Locale;
 
 public class RC extends ST {
+   static int Ub() {
+      return aIp;
+   }
+
+
    private static final int aIp = db.getInstance().fK().C("ofAaLevel", 0);
    private static final Float[] aIq = new Float[]{0.0F, 2.0F, 4.0F, 6.0F, 8.0F, 12.0F, 16.0F};
    private static final Um<Float> aIr = new RD();

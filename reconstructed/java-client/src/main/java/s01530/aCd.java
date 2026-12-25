@@ -9,6 +9,11 @@ import java.util.UUID;
 import net.badlion.clientcommon.main.Launch;
 
 public abstract class aCd {
+   static void d(aCd var0) {
+      this.bqh();
+   }
+
+
    protected boolean csa = true;
    protected aBZ csb;
    protected String name;

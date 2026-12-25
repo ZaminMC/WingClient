@@ -532,6 +532,9 @@ import sun.misc.Unsafe;
   where V,T are type-variables:
     V extends Object declared in method <V>immediateFuture(V)
     T extends Object declared in method <T>c(Callable<T>)
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02608/afR.java:26: error: non-static variable this cannot be referenced from a static context
+      return this.ayq();
+             ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00642/Lp.java:40: error: constructor a in class net.badlion.a.Lp.a cannot be applied to given types;
       this.arz.add(new Lp.a(var1, var2, null));
                    ^
@@ -541,29 +544,29 @@ import sun.misc.Unsafe;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03897/ei.java:82: error: incompatible types: Object cannot be converted to Entry
             for (Entry var4 : var1.entrySet()) {
                                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00561/KN.java:209: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00561/KN.java:218: error: cannot find symbol
                         var1.add(var9);
                             ^
   symbol:   method add(File)
   location: variable var1 of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00561/KN.java:227: error: for-each not applicable to expression type
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00561/KN.java:236: error: for-each not applicable to expression type
          for (File var27 : var1) {
                            ^
   required: array or java.lang.Iterable
   found:    Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00561/KN.java:237: error: constructor a in class a cannot be applied to given types;
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00561/KN.java:246: error: constructor a in class a cannot be applied to given types;
                var33.add(new KN.a(var27, var29, null));
                          ^
   required: File,Face
   found:    File,Face,<null>
   reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00561/KN.java:253: error: incompatible types: Object cannot be converted to a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00561/KN.java:262: error: incompatible types: Object cannot be converted to a
                for (KN.a var12 : var30) {
                                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00561/KN.java:1437: error: incompatible types: Object cannot be converted to MX
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00561/KN.java:1446: error: incompatible types: Object cannot be converted to MX
          for (MX var5 : var3.values()) {
                                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00561/KN.java:1739: error: incompatible types: Object cannot be converted to MX
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00561/KN.java:1748: error: incompatible types: Object cannot be converted to MX
          for (MX var6 : var8.values()) {
                                    ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01996/aLS.java:118: error: incompatible types: Object cannot be converted to aLO
@@ -789,7 +792,7 @@ import sun.misc.Unsafe;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03899/ek.java:122: error: incompatible types: Object cannot be converted to Integer
                for (Integer var102 : var18) {
                                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01430/aAj.java:214: error: incompatible types: Object cannot be converted to aCU
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01430/aAj.java:219: error: incompatible types: Object cannot be converted to aCU
          for (aCU var4 : var2) {
                          ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05133/c.java:53: error: cannot find symbol
@@ -932,6 +935,12 @@ import sun.misc.Unsafe;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01667/aFH.java:87: error: incompatible types: Object cannot be converted to Xk
             for (Xk var35 : var31) {
                             ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02362/aak.java:13: error: non-static variable this cannot be referenced from a static context
+      return this.enableAllGlints;
+             ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02362/aak.java:17: error: non-static variable this cannot be referenced from a static context
+      return this.glintSettings;
+             ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02359/aah.java:262: error: incompatible types: Object cannot be converted to List<a>
             this.modelToProcessedLinesCache.put(var13, var15);
                                                        ^
@@ -1267,6 +1276,9 @@ import sun.misc.Unsafe;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00823/PK.java:11: error: name clash: compare(Object,Object) in PK and compare(PJ,PJ) in Comparator have the same erasure, yet neither overrides the other
    public int compare(Object var1, Object var2) {
               ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01530/aCd.java:13: error: non-static variable this cannot be referenced from a static context
+      this.bqh();
+      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02670/aga.java:236: error: reference to f is ambiguous
                   var0.f(null);
                       ^
@@ -2204,11 +2216,6 @@ import sun.misc.Unsafe;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00361/GZ.java:9: error: name clash: accept(Object) in GZ and accept(Void) in adM have the same erasure, yet neither overrides the other
    public void accept(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00361/GZ.java:26: error: cannot find symbol
-         GU.a(this.aiJ, GU.Fq().submit(new Ha(this)));
-                          ^
-  symbol:   method Fq()
-  location: class GU
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00364/Gc.java:231: error: constructor a in class a cannot be applied to given types;
       Gc.a var2 = new Gc.a(null);
                   ^
@@ -2304,42 +2311,37 @@ import sun.misc.Unsafe;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00396/HH.java:12: error: name clash: update(Object) in HH and update(String) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00396/HH.java:32: error: cannot find symbol
-            HE.qI().error("An error occurred while attemping to rename a folder!", var3);
-              ^
-  symbol:   method qI()
-  location: class HE
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04779/vP.java:76: error: constructor a in class vP.a cannot be applied to given types;
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04779/vP.java:81: error: constructor a in class vP.a cannot be applied to given types;
          vP.a var4 = new vP.a(this.MO.getParentFile(), "..", true, null);
                      ^
   required: File,String,boolean
   found:    File,String,boolean,<null>
   reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04779/vP.java:91: error: constructor a in class vP.a cannot be applied to given types;
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04779/vP.java:96: error: constructor a in class vP.a cannot be applied to given types;
                vP.a var10 = new vP.a(var8, var1, var8.isDirectory(), null);
                             ^
   required: File,String,boolean
   found:    File,String,boolean,<null>
   reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04779/vP.java:105: error: constructor a in class vP.a cannot be applied to given types;
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04779/vP.java:110: error: constructor a in class vP.a cannot be applied to given types;
             var3.add(new vP.a(var21, var11, var21.isDirectory(), null));
                      ^
   required: File,String,boolean
   found:    File,String,boolean,<null>
   reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04779/vP.java:110: error: constructor a in class vP.a cannot be applied to given types;
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04779/vP.java:115: error: constructor a in class vP.a cannot be applied to given types;
          vP.a var14 = new vP.a(null, "-- " + LC.b("No schematic") + " --", false, null);
                       ^
   required: File,String,boolean
   found:    <null>,String,boolean,<null>
   reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04779/vP.java:120: error: incompatible types: Object cannot be converted to vP.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04779/vP.java:125: error: incompatible types: Object cannot be converted to vP.a
          for (vP.a var20 : var3) {
                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04896/xa.java:116: error: incompatible types: xa cannot be converted to a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04896/xa.java:121: error: incompatible types: xa cannot be converted to a
                ((IH)new IH("skin-changer-menu-submenu", (String)null, LC.b("All")).f(new xf(this))).s(new xe(this)),
                                                                                                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04833/wQ.java:139: error: reference to e is ambiguous
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04833/wQ.java:144: error: reference to e is ambiguous
          this.e(null);
              ^
   both method e(wQ) in wQ and method e(WJ) in wQ match
@@ -2351,16 +2353,6 @@ import sun.misc.Unsafe;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00409/HU.java:11: error: name clash: update(Object) in HU and update(MutableBoolean) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00409/HU.java:24: error: cannot find symbol
-               HT.eR().debug("Enabling HD skin: " + var3.bru());
-                 ^
-  symbol:   method eR()
-  location: class HT
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00409/HU.java:34: error: cannot find symbol
-               HT.eR().debug("Disabling HD skin: " + var5.bru());
-                 ^
-  symbol:   method eR()
-  location: class HT
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00411/HW.java:6: error: name clash: class HW has two methods with the same erasure, yet neither overrides the other
    public void update(Boolean var1) {
                ^
@@ -2414,11 +2406,6 @@ class HX implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.ty
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00415/Ha.java:42: error: aiJ has private access in GZ
                "Failed to load mod profile icon for '" + GU.e(this.aiL.aiJ).getName() + "' (" + GU.e(this.aiL.aiJ).randomUUID() + "): " + var3.getMessage(),
                                                                                                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00415/Ha.java:40: error: cannot find symbol
-         GU.Fp()
-           ^
-  symbol:   method Fp()
-  location: class GU
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00416/Hb.java:6: error: name clash: class Hb has two methods with the same erasure, yet neither overrides the other
    public void update(Boolean var1) {
                ^
@@ -2452,7 +2439,7 @@ public class He extends Hp<He> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00423/Hi.java:9: error: name clash: update(Object) in Hi and update(String) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04637/sg.java:181: error: a is not abstract and does not override abstract method compareTo(a) in Comparable
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04637/sg.java:190: error: a is not abstract and does not override abstract method compareTo(a) in Comparable
    public static class a implements Comparable<sg.a> {
                  ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02645/agB.java:227: error: reference to k is ambiguous
@@ -2494,26 +2481,6 @@ public class Hr extends Hp<Hr> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00463/IV.java:44: error: ame has private access in IU
             IS.a(this.amf.ame).remove(var10);
                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00465/IX.java:19: error: cannot find symbol
-         IS.qI().info("Saved menu style: " + var1.getName());
-           ^
-  symbol:   method qI()
-  location: class IS
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00465/IX.java:21: error: cannot find symbol
-         IS.qI().warn("Failed to save menu style: " + var1.getName());
-           ^
-  symbol:   method qI()
-  location: class IS
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00466/IY.java:20: error: cannot find symbol
-            IS.qI().info("Deleted menu style: " + var1.getName());
-              ^
-  symbol:   method qI()
-  location: class IS
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00466/IY.java:22: error: cannot find symbol
-            IS.qI().warn("Failed to delete menu style: " + var1.getName());
-              ^
-  symbol:   method qI()
-  location: class IS
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00472/Ie.java:6: error: name clash: class Ie has two methods with the same erasure, yet neither overrides the other
    public void update(Boolean var1) {
                ^
@@ -2621,38 +2588,21 @@ public final class J implements boq {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00513/JS.java:11: error: name clash: apply(Object) in JS and apply(Nd) in Function have the same erasure, yet neither overrides the other
    public Nd apply(Object var1) {
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00556/KI.java:7: error: KI is not abstract and does not override abstract method d(Supplier<Float>) in KB
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00556/KI.java:7: error: KI is not abstract and does not override abstract method bs(float) in KB
 public class KI extends Kx<KI> implements KB {
        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00563/KP.java:15: error: cannot find symbol
-      synchronized (KN.LA()) {
-                      ^
-  symbol:   method LA()
-  location: class KN
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00563/KP.java:16: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00556/KI.java:9: error: cannot find symbol
+      return this.o(var1);
+                    ^
+  symbol:   variable var1
+  location: class KI
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00563/KP.java:16: error: incompatible types: Object cannot be converted to Library
          for (Library var3 : KN.LA()) {
-                               ^
-  symbol:   method LA()
-  location: class KN
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00563/KP.java:20: error: cannot find symbol
-         KN.LA().clear();
-           ^
-  symbol:   method LA()
-  location: class KN
+                                  ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00564/KQ.java:23: error: cannot find symbol
          Library var1 = KN.LB();
                           ^
   symbol:   method LB()
-  location: class KN
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00564/KQ.java:48: error: cannot find symbol
-         KN.LC().warn("Failed to load gui font " + this.aqA);
-           ^
-  symbol:   method LC()
-  location: class KN
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00564/KQ.java:50: error: cannot find symbol
-         KN.LC().error("Could not load font {}", this.aqA, var14);
-           ^
-  symbol:   method LC()
   location: class KN
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00565/KR.java:19: error: cannot find symbol
          Library var1 = KN.LB();
@@ -2679,11 +2629,6 @@ public class KI extends Kx<KI> implements KB {
                                                         ^
   symbol:   method a(a)
   location: class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00565/KR.java:34: error: cannot find symbol
-         KN.LC().error("Failed to load font : " + var10.getMessage(), var10);
-           ^
-  symbol:   method LC()
-  location: class KN
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00566/KS.java:16: error: aqz has private access in KR
       MP var1 = this.aqE.aqz.aqe.getAndSet(this.aqD);
                         ^
@@ -2764,41 +2709,6 @@ public class KI extends Kx<KI> implements KB {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00628/Lb.java:48: error: cannot assign a value to static final variable aqY
       aqY = new int[aGg.values().length];
       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00629/Lc.java:19: error: cannot find symbol
-         KV.LC().catching(var2);
-           ^
-  symbol:   method LC()
-  location: class KV
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00630/Ld.java:19: error: cannot find symbol
-         KV.LC().catching(var2);
-           ^
-  symbol:   method LC()
-  location: class KV
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00631/Le.java:19: error: cannot find symbol
-         KV.LC().catching(var2);
-           ^
-  symbol:   method LC()
-  location: class KV
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00632/Lf.java:19: error: cannot find symbol
-         KV.LC().catching(var2);
-           ^
-  symbol:   method LC()
-  location: class KV
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00633/Lg.java:19: error: cannot find symbol
-         KV.LC().catching(var2);
-           ^
-  symbol:   method LC()
-  location: class KV
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00634/Lh.java:18: error: cannot find symbol
-         KV.LC().catching(var3);
-           ^
-  symbol:   method LC()
-  location: class KV
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00635/Li.java:19: error: cannot find symbol
-         KV.LC().catching(var2);
-           ^
-  symbol:   method LC()
-  location: class KV
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00638/Ll.java:8: error: name clash: class Ll has two methods with the same erasure, yet neither overrides the other
    public Nd apply(Nd var1) {
              ^
@@ -2829,16 +2739,6 @@ public class KI extends Kx<KI> implements KB {
   required: ReentrantLock
   found:    ReentrantLock,<null>
   reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00647/Lu.java:22: error: cannot find symbol
-      Lt.access$000().debug("Sending mixpanel message to stream service: " + var3);
-        ^
-  symbol:   method access$000()
-  location: class Lt
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00648/Lv.java:22: error: cannot find symbol
-      Lt.access$000().info("Sending braze message to stream service: " + var3);
-        ^
-  symbol:   method access$000()
-  location: class Lt
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00653/M.java:28: error: incompatible types: net.badlion.a.axu cannot be converted to mc.axu
       this.mc.a(new ayf(this.cU(), this.mc.h.x()));
                                ^
@@ -2929,11 +2829,6 @@ public class Ms<T> implements Iterable<T> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00709/NC.java:16: error: name clash: n(Object) in NC and n(NB) in Xg have the same erasure, yet neither overrides the other
    public void n(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00710/ND.java:95: error: cannot find symbol
-               var12 = NB.QJ()
-                         ^
-  symbol:   method QJ()
-  location: class NB
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00710/ND.java:144: error: name clash: class ND has two methods with the same erasure, yet neither overrides the other
    public void n(NB var1) {
                ^
@@ -2967,45 +2862,45 @@ public class Ms<T> implements Iterable<T> {
                       ^
   symbol:   method values()
   location: class Nc
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00770/OK.java:82: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00770/OK.java:24: error: no suitable method found for a(OJ,int,int)
+      a(var1, var2, var3);
+      ^
+    method OK.a(OJ) is not applicable
+      (actual and formal argument lists differ in length)
+    method OK.a(Vy) is not applicable
+      (actual and formal argument lists differ in length)
+    method OK.a(Vy,OJ,int,int,List<WK>,Set<String>,Phaser) is not applicable
+      (actual and formal argument lists differ in length)
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00770/OK.java:95: error: cannot find symbol
             var3 = var3.stream().map(var0x -> var0x.replaceFirst("file/", "")).collect(Collectors.toList());
                                                    ^
   symbol:   method replaceFirst(String,String)
   location: variable var0x of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00770/OK.java:82: error: incompatible types: Object cannot be converted to List
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00770/OK.java:95: error: incompatible types: Object cannot be converted to List
             var3 = var3.stream().map(var0x -> var0x.replaceFirst("file/", "")).collect(Collectors.toList());
                                                                                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00771/OL.java:13: error: cannot find symbol
-      if (OK.RC().tryLock()) {
-            ^
-  symbol:   method RC()
-  location: class OK
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00771/OL.java:17: error: cannot find symbol
-            OK.RC().unlock();
-              ^
-  symbol:   method RC()
-  location: class OK
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00771/OL.java:19: error: cannot find symbol
-            OK.RC().unlock();
-              ^
-  symbol:   method RC()
-  location: class OK
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00772/OM.java:37: error: cannot find symbol
-               OK.eR().info("An error occurred while trying to load resource pack " + this.acT.getName() + ". " + var9.getMessage());
-                 ^
-  symbol:   method eR()
-  location: class OK
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00773/ON.java:30: error: cannot find symbol
-         OK.b(this.aEc, this.aEg, this.aEh, this.aEi + 1, this.aEd, this.aEe, this.ek);
-           ^
-  symbol:   method b(Vy,OJ,int,int,List,Set,Phaser)
-  location: class OK
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00856/Pr.java:10: error: Pr is not abstract and does not override abstract method d(int,Matrix4f) in Pk
 public class Pr extends Pk<Matrix4f> {
        ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00856/Pr.java:11: error: name clash: d(int,Object) in Pr and d(int,Matrix4f) in Pk have the same erasure, yet neither overrides the other
+   protected void d(int var0, java.lang.Object var1) {
+                  ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00856/Pr.java:12: error: cannot find symbol
+      this.b(var1, var2);
+                   ^
+  symbol:   variable var2
+  location: class Pr
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00859/Pu.java:8: error: Pu is not abstract and does not override abstract method d(int,Vector3fc) in Pk
 public class Pu extends Pk<Vector3fc> {
        ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00859/Pu.java:9: error: name clash: d(int,Object) in Pu and d(int,Vector3fc) in Pk have the same erasure, yet neither overrides the other
+   protected void d(int var0, java.lang.Object var1) {
+                  ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00859/Pu.java:10: error: cannot find symbol
+      this.a(var1, var2);
+                   ^
+  symbol:   variable var2
+  location: class Pu
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00779/OT.java:8: error: name clash: class OT has two methods with the same erasure, yet neither overrides the other
    public Nd apply(Nd var1) {
              ^
@@ -3061,36 +2956,124 @@ public class Pu extends Pk<Vector3fc> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00850/Pl.java:7: error: Pl is not abstract and does not override abstract method d(int,Boolean) in Pk
 public class Pl extends Pk<Boolean> {
        ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00850/Pl.java:8: error: name clash: d(int,Object) in Pl and d(int,Boolean) in Pk have the same erasure, yet neither overrides the other
+   protected void d(int var0, java.lang.Object var1) {
+                  ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00850/Pl.java:9: error: cannot find symbol
+      this.b(var1, var2);
+                   ^
+  symbol:   variable var2
+  location: class Pl
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00851/Pm.java:7: error: Pm is not abstract and does not override abstract method d(int,Float) in Pk
 public class Pm extends Pk<Float> {
        ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00851/Pm.java:8: error: name clash: d(int,Object) in Pm and d(int,Float) in Pk have the same erasure, yet neither overrides the other
+   protected void d(int var0, java.lang.Object var1) {
+                  ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00851/Pm.java:9: error: cannot find symbol
+      this.a(var1, var2);
+                   ^
+  symbol:   variable var2
+  location: class Pm
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00852/Pn.java:5: error: Pn is not abstract and does not override abstract method d(int,Float[]) in Pk
 public class Pn extends Pk<Float[]> {
        ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00852/Pn.java:6: error: name clash: d(int,Object) in Pn and d(int,Float[]) in Pk have the same erasure, yet neither overrides the other
+   protected void d(int var0, java.lang.Object var1) {
+                  ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00852/Pn.java:7: error: cannot find symbol
+      this.a(var1, var2);
+                   ^
+  symbol:   variable var2
+  location: class Pn
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00853/Po.java:7: error: Po is not abstract and does not override abstract method d(int,Integer) in Pk
 public class Po extends Pk<Integer> {
        ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00853/Po.java:8: error: name clash: d(int,Object) in Po and d(int,Integer) in Pk have the same erasure, yet neither overrides the other
+   protected void d(int var0, java.lang.Object var1) {
+                  ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00853/Po.java:9: error: cannot find symbol
+      this.a(var1, var2);
+                   ^
+  symbol:   variable var2
+  location: class Po
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00854/Pp.java:5: error: Pp is not abstract and does not override abstract method d(int,Integer[]) in Pk
 public class Pp extends Pk<Integer[]> {
        ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00854/Pp.java:6: error: name clash: d(int,Object) in Pp and d(int,Integer[]) in Pk have the same erasure, yet neither overrides the other
+   protected void d(int var0, java.lang.Object var1) {
+                  ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00854/Pp.java:7: error: cannot find symbol
+      this.a(var1, var2);
+                   ^
+  symbol:   variable var2
+  location: class Pp
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00855/Pq.java:7: error: Pq is not abstract and does not override abstract method d(int,Matrix4f[]) in Pk
 public class Pq extends Pk<Matrix4f[]> {
        ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00855/Pq.java:8: error: name clash: d(int,Object) in Pq and d(int,Matrix4f[]) in Pk have the same erasure, yet neither overrides the other
+   protected void d(int var0, java.lang.Object var1) {
+                  ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00855/Pq.java:9: error: cannot find symbol
+      this.a(var1, var2);
+                   ^
+  symbol:   variable var2
+  location: class Pq
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00857/Ps.java:7: error: Ps is not abstract and does not override abstract method d(int,FloatBuffer) in Pk
 public class Ps extends Pk<FloatBuffer> {
        ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00857/Ps.java:8: error: name clash: d(int,Object) in Ps and d(int,FloatBuffer) in Pk have the same erasure, yet neither overrides the other
+   protected void d(int var0, java.lang.Object var1) {
+                  ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00857/Ps.java:9: error: cannot find symbol
+      this.e(var1, var2);
+                   ^
+  symbol:   variable var2
+  location: class Ps
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00858/Pt.java:8: error: Pt is not abstract and does not override abstract method d(int,Vector2f) in Pk
 public class Pt extends Pk<Vector2f> {
        ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00858/Pt.java:9: error: name clash: d(int,Object) in Pt and d(int,Vector2f) in Pk have the same erasure, yet neither overrides the other
+   protected void d(int var0, java.lang.Object var1) {
+                  ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00858/Pt.java:10: error: cannot find symbol
+      this.a(var1, var2);
+                   ^
+  symbol:   variable var2
+  location: class Pt
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00860/Pv.java:8: error: Pv is not abstract and does not override abstract method d(int,Vector4f) in Pk
 public class Pv extends Pk<Vector4f> {
        ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00860/Pv.java:9: error: name clash: d(int,Object) in Pv and d(int,Vector4f) in Pk have the same erasure, yet neither overrides the other
+   protected void d(int var0, java.lang.Object var1) {
+                  ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00860/Pv.java:10: error: cannot find symbol
+      this.a(var1, var2);
+                   ^
+  symbol:   variable var2
+  location: class Pv
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00861/Pw.java:7: error: Pw is not abstract and does not override abstract method d(int,Vector4f[]) in Pk
 public class Pw extends Pk<Vector4f[]> {
        ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00861/Pw.java:8: error: name clash: d(int,Object) in Pw and d(int,Vector4f[]) in Pk have the same erasure, yet neither overrides the other
+   protected void d(int var0, java.lang.Object var1) {
+                  ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00861/Pw.java:9: error: cannot find symbol
+      this.a(var1, var2);
+                   ^
+  symbol:   variable var2
+  location: class Pw
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00862/Px.java:7: error: Px is not abstract and does not override abstract method d(int,FloatBuffer) in Pk
 public class Px extends Pk<FloatBuffer> {
        ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00862/Px.java:8: error: name clash: d(int,Object) in Px and d(int,FloatBuffer) in Pk have the same erasure, yet neither overrides the other
+   protected void d(int var0, java.lang.Object var1) {
+                  ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00862/Px.java:9: error: cannot find symbol
+      this.e(var1, var2);
+                   ^
+  symbol:   variable var2
+  location: class Px
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00866/QA.java:6: error: name clash: class QA has two methods with the same erasure, yet neither overrides the other
    public String format(Integer var1) {
                  ^
@@ -4137,10 +4120,10 @@ final class RY implements Ui<RC.a> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00993/SV.java:11: error: name clash: format(Object) in SV and format(Float) in Um have the same erasure, yet neither overrides the other
    public String format(Object var1) {
                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00997/SZ.java:136: error: incompatible types: Object cannot be converted to aNs
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00997/SZ.java:141: error: incompatible types: Object cannot be converted to aNs
          for (aNs var9 : var6) {
                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00997/SZ.java:231: error: incompatible types: Object cannot be converted to O
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00997/SZ.java:236: error: incompatible types: Object cannot be converted to O
          if (var4.a(new Qa(var13, var14).Tz().TC(), var1, var18)) {
                                                           ^
   where O is a type-variable:
@@ -4161,11 +4144,6 @@ final class RY implements Ui<RC.a> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00999/Sb.java:11: error: name clash: format(Object) in Sb and format(Float) in Um have the same erasure, yet neither overrides the other
    public String format(Object var1) {
                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00999/Sb.java:17: error: cannot find symbol
-      int var3 = RC.Ub();
-                   ^
-  symbol:   method Ub()
-  location: class RC
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00999/Sb.java:22: error: cannot find symbol
          if (var2 == RC.Uc()[var3]) {
                        ^
@@ -4335,7 +4313,7 @@ final class RY implements Ui<RC.a> {
       db.minecraft.k(null);
                   ^
   both method k(File) in Us and method k(WJ) in Us match
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01068/Tr.java:128: error: no suitable method found for b(Qa,a,V#1[],Um<V#1>,TC)
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01068/Tr.java:133: error: no suitable method found for b(Qa,a,V#1[],Um<V#1>,TC)
       Qd var10 = (Qd)this.aJI.b(this.a(var7), var7, var1, var3, var9).a(false, PP.h("of.options.shaders." + var5, var6)).Tp();
                              ^
     method PP.<V#2>b(Qa,int,int,V#2[],Um<V#2>,Ui<V#2>) is not applicable
@@ -4361,7 +4339,7 @@ final class RY implements Ui<RC.a> {
     V#4 extends Object declared in method <V#4>b(Qa,a,V#4[],Um<V#4>,Ui<V#4>)
     V#5 extends Object declared in method <V#5>b(String,Qa,a,V#5[],Ui<V#5>)
     V#6 extends Object declared in method <V#6>b(Ui<V#6>)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01068/Tr.java:135: error: incompatible types: TF cannot be converted to Ui<V>
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01068/Tr.java:140: error: incompatible types: TF cannot be converted to Ui<V>
       return new TF(this, var1);
              ^
   where V is a type-variable:
@@ -4507,16 +4485,6 @@ final class TM implements Um<Tr.a> {
       db.minecraft.k(null);
                   ^
   both method k(File) in Us and method k(WJ) in Us match
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01059/Ti.java:25: error: cannot find symbol
-            SZ.LC().throwing(var4);
-              ^
-  symbol:   method LC()
-  location: class SZ
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01059/Ti.java:32: error: cannot find symbol
-               SZ.LC().throwing(var3);
-                 ^
-  symbol:   method LC()
-  location: class SZ
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01061/Tk.java:9: error: name clash: class Tk has two methods with the same erasure, yet neither overrides the other
    public void onChange(String var1) {
                ^
@@ -4610,11 +4578,6 @@ final class Tt implements Ui<Tr.a> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01073/Tw.java:11: error: name clash: onChange(Object) in Tw and onChange(Ql) in Ui have the same erasure, yet neither overrides the other
    public void onChange(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01073/Tw.java:31: error: cannot find symbol
-            Tr.LC().error("Error while reloading {}", db.jV.bGz().cRw, var3);
-              ^
-  symbol:   method LC()
-  location: class Tr
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01074/Tx.java:9: error: name clash: class Tx has two methods with the same erasure, yet neither overrides the other
    public void onChange(String var1) {
                ^
@@ -4709,32 +4672,12 @@ final class Tt implements Ui<Tr.a> {
   required: File,String,int,int,VV,boolean
   found:    XK,File
   reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01249/XM.java:19: error: cannot find symbol
-      XK.aki().set(false);
-        ^
-  symbol:   method aki()
-  location: class XK
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01250/XN.java:22: error: method a in class XK cannot be applied to given types;
       JsonElement var1 = XK.a(this.aPL, this.acT);
                            ^
   required: File,String,int,int,VV,boolean
   found:    XK,File
   reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01250/XN.java:23: error: cannot find symbol
-      XK.aki().set(false);
-        ^
-  symbol:   method aki()
-  location: class XK
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01251/XO.java:22: error: cannot find symbol
-      XK.LC().info("Copying screenshot " + this.acT.getAbsolutePath());
-        ^
-  symbol:   method LC()
-  location: class XK
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01251/XO.java:24: error: cannot find symbol
-      XK.LC().info("Response: " + var2);
-        ^
-  symbol:   method LC()
-  location: class XK
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01264/Xb.java:8: error: name clash: class Xb has two methods with the same erasure, yet neither overrides the other
    public Xl apply(String var1) {
              ^
@@ -4991,6 +4934,9 @@ class Xr implements Iterator<Xl.a> {
                  ^
   symbol:   method vV()
   location: class YC
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01307/YS.java:7: error: incompatible types: net.badlion.clientcommon.util.cx<Boolean> cannot be converted to net.badlion.a.cx
+      return aSg;
+             ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01308/YT.java:6: error: name clash: class YT has two methods with the same erasure, yet neither overrides the other
    public void update(Boolean var1) {
                ^
@@ -5009,9 +4955,9 @@ class Xr implements Iterator<Xl.a> {
                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01309/YU.java:21: error: cannot find symbol
       YS.aoz().update(var1);
-        ^
-  symbol:   method aoz()
-  location: class YS
+              ^
+  symbol:   method update(Boolean)
+  location: class cx
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01310/YV.java:6: error: name clash: class YV has two methods with the same erasure, yet neither overrides the other
    public void update(Boolean var1) {
                ^
@@ -5022,9 +4968,9 @@ class Xr implements Iterator<Xl.a> {
                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01310/YV.java:21: error: cannot find symbol
       YS.aoz().update(var1);
-        ^
-  symbol:   method aoz()
-  location: class YS
+              ^
+  symbol:   method update(Boolean)
+  location: class cx
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01311/YW.java:8: error: name clash: class YW has two methods with the same erasure, yet neither overrides the other
    public void update(MutableBoolean var1) {
                ^
@@ -5035,9 +4981,12 @@ class Xr implements Iterator<Xl.a> {
                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01311/YW.java:23: error: cannot find symbol
       YS.aoz().update(var1.booleanValue());
-        ^
-  symbol:   method aoz()
-  location: class YS
+              ^
+  symbol:   method update(boolean)
+  location: class cx
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01313/YY.java:7: error: incompatible types: net.badlion.clientcommon.util.cx<Boolean> cannot be converted to net.badlion.a.cx
+      return aSg;
+             ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01314/YZ.java:6: error: name clash: class YZ has two methods with the same erasure, yet neither overrides the other
    public void update(Boolean var1) {
                ^
@@ -5064,9 +5013,9 @@ class Xr implements Iterator<Xl.a> {
                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01367/Za.java:21: error: cannot find symbol
       YY.aoz().update(var1);
-        ^
-  symbol:   method aoz()
-  location: class YY
+              ^
+  symbol:   method update(Boolean)
+  location: class cx
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01368/Zb.java:6: error: name clash: class Zb has two methods with the same erasure, yet neither overrides the other
    public void update(Boolean var1) {
                ^
@@ -5077,9 +5026,9 @@ class Xr implements Iterator<Xl.a> {
                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01368/Zb.java:21: error: cannot find symbol
       YY.aoz().update(var1);
-        ^
-  symbol:   method aoz()
-  location: class YY
+              ^
+  symbol:   method update(Boolean)
+  location: class cx
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01369/Zc.java:8: error: name clash: class Zc has two methods with the same erasure, yet neither overrides the other
    public void update(MutableBoolean var1) {
                ^
@@ -5090,9 +5039,9 @@ class Xr implements Iterator<Xl.a> {
                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01369/Zc.java:23: error: cannot find symbol
       YY.aoz().update(var1.booleanValue());
-        ^
-  symbol:   method aoz()
-  location: class YY
+              ^
+  symbol:   method update(boolean)
+  location: class cx
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01394/aA.java:7: error: name clash: class aA has two methods with the same erasure, yet neither overrides the other
    public void accept(Qd var1) {
                ^
@@ -5101,102 +5050,12 @@ class Xr implements Iterator<Xl.a> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01394/aA.java:10: error: name clash: accept(Object) in aA and accept(Qd) in ac have the same erasure, yet neither overrides the other
    public void accept(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01431/aAk.java:41: error: cannot find symbol
-            aAj.vV().error("Failed to download HD skin! ( " + var1.getUrl() + " )  : " + var28.getMessage(), var28);
-               ^
-  symbol:   method vV()
-  location: class aAj
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01432/aAl.java:20: error: cqe has private access in aAk
       aAj.b(this.cqh.cqe).put(this.cqf.getId(), var1);
                     ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01432/aAl.java:21: error: cqe has private access in aAk
       aAj.c(this.cqh.cqe).remove(this.cqf.getId());
                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01433/aAm.java:31: error: cannot find symbol
-               aAj.vV().error("Error uploading skin image: " + var3.getAsJsonObject().get("code").getAsInt());
-                  ^
-  symbol:   method vV()
-  location: class aAj
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01433/aAm.java:44: error: cannot find symbol
-               aAj.vV().error("Error uploading skin image: " + var3.getAsJsonObject().get("code").getAsInt());
-                  ^
-  symbol:   method vV()
-  location: class aAj
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01433/aAm.java:57: error: cannot find symbol
-               aAj.vV().error("Error uploading skin image: " + var3.getAsJsonObject().get("code").getAsInt());
-                  ^
-  symbol:   method vV()
-  location: class aAj
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01433/aAm.java:70: error: cannot find symbol
-               aAj.vV().error("Error uploading skin image: " + var3.getAsJsonObject().get("code").getAsInt());
-                  ^
-  symbol:   method vV()
-  location: class aAj
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01433/aAm.java:88: error: cannot find symbol
-               aAj.vV().error("Error uploading skin image: " + var3.getAsJsonObject().get("code").getAsInt());
-                  ^
-  symbol:   method vV()
-  location: class aAj
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01433/aAm.java:106: error: cannot find symbol
-               aAj.vV().error("Error uploading skin image: " + var3.getAsJsonObject().get("code").getAsInt() + ". Something is wrong with your connection.");
-                  ^
-  symbol:   method vV()
-  location: class aAj
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01433/aAm.java:120: error: cannot find symbol
-               aAj.vV().debug("Uploaded skin link: " + var4);
-                  ^
-  symbol:   method vV()
-  location: class aAj
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01433/aAm.java:124: error: cannot find symbol
-               aAj.vV().error("Error uploading skin image: " + var3.getAsJsonObject().get("code").getAsInt());
-                  ^
-  symbol:   method vV()
-  location: class aAj
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01433/aAm.java:137: error: cannot find symbol
-         aAj.vV().warn("Something went wrong while uploading a skin image! " + var5.getMessage(), var5);
-            ^
-  symbol:   method vV()
-  location: class aAj
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01436/aAp.java:19: error: cannot find symbol
-      try (BufferedWriter var1 = net.badlion.clientcommon.util.x.v(aAo.xs())) {
-                                                                      ^
-  symbol:   method xs()
-  location: class aAo
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01436/aAp.java:22: error: cannot find symbol
-         aAo.eR().error("Failed to save skins", var14);
-            ^
-  symbol:   method eR()
-  location: class aAo
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01437/aAq.java:21: error: cannot find symbol
-      if (!aAo.xs().isFile()) {
-              ^
-  symbol:   method xs()
-  location: class aAo
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01437/aAq.java:24: error: cannot find symbol
-         try (BufferedReader var1 = net.badlion.clientcommon.util.x.w(aAo.xs())) {
-                                                                         ^
-  symbol:   method xs()
-  location: class aAo
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01437/aAq.java:27: error: cannot find symbol
-            aAo.eR().error("Failed to load skins", var15);
-               ^
-  symbol:   method eR()
-  location: class aAo
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01483/aBj.java:17: error: cannot find symbol
-         aBi.access$000().error("Failed to load image panels", var2);
-            ^
-  symbol:   method access$000()
-  location: class aBi
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01483/aBj.java:19: error: cannot find symbol
-         aBi.access$000().error("Not setting panorama because image panels failed to load");
-            ^
-  symbol:   method access$000()
-  location: class aBi
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01483/aBj.java:23: error: cannot find symbol
-            aBi.access$000().error("Not setting panorama because the image count is incorrect: {}", var3.size());
-               ^
-  symbol:   method access$000()
-  location: class aBi
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01483/aBj.java:27: error: a has private access in aBi
          aBi.a(this.crs, new aBi.a(var3));
                                 ^
@@ -5243,16 +5102,6 @@ public class aC extends TypeAdapter<bgk> {
                        ^
   symbol:   method values()
   location: class aCN
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01532/aCf.java:13: error: cannot find symbol
-      aCd.d(this.csg);
-         ^
-  symbol:   method d(aCd)
-  location: class aCd
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01533/aCg.java:13: error: cannot find symbol
-      aCd.d(this.csg);
-         ^
-  symbol:   method d(aCd)
-  location: class aCd
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01553/aD.java:16: error: name clash: class aD has two methods with the same erasure, yet neither overrides the other
    public void write(JsonWriter var1, bgh var2) {
                ^
@@ -5270,26 +5119,6 @@ public class aC extends TypeAdapter<bgk> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01567/aDN.java:33: error: cannot assign a value to static final variable ea
       ea = new int[aNH.values().length];
       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01602/aDw.java:19: error: cannot find symbol
-         aDu.LC().info("Saved cosmetic outfit: " + var1.getName());
-            ^
-  symbol:   method LC()
-  location: class aDu
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01602/aDw.java:21: error: cannot find symbol
-         aDu.LC().warn("Failed to load cosmetic outfit: " + var1.getName());
-            ^
-  symbol:   method LC()
-  location: class aDu
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01603/aDx.java:20: error: cannot find symbol
-            aDu.LC().info("Deleted cosmetic outfit: " + var1.getName());
-               ^
-  symbol:   method LC()
-  location: class aDu
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01603/aDx.java:22: error: cannot find symbol
-            aDu.LC().warn("Failed to delete cosmetic outfit: " + var1.getName());
-               ^
-  symbol:   method LC()
-  location: class aDu
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01606/aE.java:12: error: name clash: class aE has two methods with the same erasure, yet neither overrides the other
    public void write(JsonWriter var1, bgi var2) {
                ^
@@ -5315,31 +5144,6 @@ public class aC extends TypeAdapter<bgk> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01673/aFN.java:25: error: cannot assign a value to static final variable aNC
       aNC = new int[Xe.values().length];
       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01684/aFY.java:30: error: cannot find symbol
-         aFX.access$000().error("Failed to make datapacks dir!");
-            ^
-  symbol:   method access$000()
-  location: class aFX
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01684/aFY.java:35: error: cannot find symbol
-         aFX.access$000().info("File download failed because an invalid url has been provided.");
-            ^
-  symbol:   method access$000()
-  location: class aFX
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01684/aFY.java:49: error: cannot find symbol
-               aFX.access$000().error("Failed while encoding the url: " + var55.getMessage());
-                  ^
-  symbol:   method access$000()
-  location: class aFX
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01684/aFY.java:71: error: cannot find symbol
-                  aFX.access$000().error("Failed while downloading: " + var60.getMessage());
-                     ^
-  symbol:   method access$000()
-  location: class aFX
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01684/aFY.java:74: error: cannot find symbol
-               aFX.access$000().error("Failed to download file (" + var2 + ") : " + var61.getMessage(), var61);
-                  ^
-  symbol:   method access$000()
-  location: class aFX
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01712/aG.java:12: error: name clash: class aG has two methods with the same erasure, yet neither overrides the other
    public void write(JsonWriter var1, bgq var2) {
                ^
@@ -5348,16 +5152,11 @@ public class aC extends TypeAdapter<bgk> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01712/aG.java:15: error: name clash: write(JsonWriter,Object) in aG and write(JsonWriter,bgq) in TypeAdapter have the same erasure, yet neither overrides the other
    public void write(JsonWriter var1, Object var2) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01722/aGJ.java:84: error: incompatible types: aGK cannot be converted to TypeAdapter<T>
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01722/aGJ.java:89: error: incompatible types: aGK cannot be converted to TypeAdapter<T>
          return new aGK(this, var3);
                 ^
   where T is a type-variable:
     T extends Object declared in method <T>create(Gson,TypeToken<T>)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01723/aGK.java:28: error: cannot find symbol
-         JsonObject var4 = (JsonObject)aGJ.bxP().fromJson(var3.toString(), JsonObject.class);
-                                          ^
-  symbol:   method bxP()
-  location: class aGJ
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01725/aGM.java:12: error: aGM is not abstract and does not override abstract method read(JsonReader) in TypeAdapter
 public class aGM extends TypeAdapter<net.badlion.clientcommon.util.az> {
        ^
@@ -5474,51 +5273,6 @@ public class aI extends TypeAdapter<bgm.c> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01818/aI.java:14: error: incompatible types: mc.bgm.c cannot be converted to net.badlion.a.c
       return this.p(var1);
                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01870/aIz.java:52: error: cannot find symbol
-               aIv.eR().error("Failed to download screenshot ( " + var1.image_url + " )  : " + var28.getMessage(), var28);
-                  ^
-  symbol:   method eR()
-  location: class aIv
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01820/aIB.java:35: error: cannot find symbol
-               aIv.eR().error("Failed to get download url for pack " + var1.rp_id + " : " + var4.reason);
-                  ^
-  symbol:   method eR()
-  location: class aIv
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01820/aIB.java:60: error: cannot find symbol
-                     aIv.eR().warn("Failed to rename tmp file for pack : " + var1.rp_id);
-                        ^
-  symbol:   method eR()
-  location: class aIv
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01820/aIB.java:65: error: cannot find symbol
-                  aIv.eR().error("Failed to download resource pack ( " + var5 + " ) " + var1.rp_id + " : " + var59.getMessage(), var59);
-                     ^
-  symbol:   method eR()
-  location: class aIv
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01867/aIw.java:26: error: cannot find symbol
-                  aIv.eR().error("Failed to load RP24 categories : " + var4.reason);
-                     ^
-  symbol:   method eR()
-  location: class aIv
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01867/aIw.java:53: error: cannot find symbol
-                     aIv.eR().error("Failed to load RP24 packs for " + var15 + " : " + var5.reason);
-                        ^
-  symbol:   method eR()
-  location: class aIv
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01867/aIw.java:75: error: cannot find symbol
-                     aIv.eR().error("Failed to load RP24 packs by category for " + var15 + " : " + var17.reason);
-                        ^
-  symbol:   method eR()
-  location: class aIv
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01867/aIw.java:81: error: cannot find symbol
-            aIv.eR().error("Failed to execute RP24 native : " + var13.getMessage(), var13);
-               ^
-  symbol:   method eR()
-  location: class aIv
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01868/aIx.java:49: error: cannot find symbol
-               aIv.eR().error("Failed to download thumbnail for pack " + var1.rp_id + " ( " + var1.thumbnail + " )  : " + var28.getMessage(), var28);
-                  ^
-  symbol:   method eR()
-  location: class aIv
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01871/aJ.java:18: error: name clash: class aJ has two methods with the same erasure, yet neither overrides the other
    public void write(JsonWriter var1, bgl var2) {
                ^
@@ -5545,6 +5299,12 @@ public class aI extends TypeAdapter<bgm.c> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01886/aJO.java:8: error: aJO is not abstract and does not override abstract method getResult() in aKd
 public class aJO extends aKd<aJO.a, aJQ> {
        ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01886/aJO.java:9: error: getResult() in aJO cannot override getResult() in aKd
+   protected java.lang.Object getResult() {
+                              ^
+  return type Object is not compatible with a
+  where V is a type-variable:
+    V extends Object declared in class aKd
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01891/aJT.java:28: error: cannot find symbol
             while (var6 < var1.length() && Character.isWhitespace(var13 = var1.charAt(var6))) {
                                                                   ^
@@ -5703,11 +5463,6 @@ public class aM extends SimpleChannelInboundHandler<ff> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02067/aMk.java:9: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.aMb.a
       return this.m(var1, var2);
                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02067/aMk.java:19: error: cannot find symbol
-         String[] var8 = aMj.wG().matcher(var7).replaceAll("$1&$2").split("&");
-                            ^
-  symbol:   method wG()
-  location: class aMj
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02070/aMn.java:9: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.aMb.a
       return this.n(var1, var2);
                           ^
@@ -5952,16 +5707,9 @@ public class aPH implements Wd {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02536/adz.java:180: error: incompatible types: Object cannot be converted to Entry
       for (Entry var4 : var2) {
                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02439/acH.java:43: error: cannot find symbol
-         if (var5.d(var1) > 0 && var5.d(this.latestVersion) < 1) {
-                 ^
-  symbol:   method d(adQ)
-  location: variable var5 of type adQ
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02439/acH.java:43: error: cannot find symbol
-         if (var5.d(var1) > 0 && var5.d(this.latestVersion) < 1) {
-                                     ^
-  symbol:   method d(adQ)
-  location: variable var5 of type adQ
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02501/adQ.java:9: error: incompatible types: String cannot be converted to int
+      return this.get();
+                     ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02199/aPJ.java:10: error: incompatible types: pr cannot be converted to bet
       this.b(var1, var2, var3, var4, var5, var6, var7, var8);
              ^
@@ -6063,9 +5811,6 @@ class aPj implements bnp.a {
       return var1 != null && !var1.equals(this) && var1 instanceof bet ? ((bet)var1).i() : super.i();
                                                                                                   ^
     mc.jy cannot be converted to net.badlion.a.jy
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04291/mE.java:7: error: mE is not abstract and does not override abstract method rK() in nc
-public class mE extends nc {
-       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04367/nb.java:109: error: incompatible types: Object cannot be converted to nw
       for (nw var8 : var2) {
                      ^
@@ -6276,6 +6021,15 @@ public class aQr extends bhd<aQq> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02289/aQu.java:20: error: aQu is not abstract and does not override abstract method a(String,Xu) in Xl
 public class aQu extends Xl {
        ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02289/aQu.java:21: error: a(String,Xu) in aQu cannot override a(String,Xu) in Xl
+   public void a(java.lang.String var0, Xu var1) {
+               ^
+  return type void is not compatible with Xl
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02289/aQu.java:22: error: cannot find symbol
+      this.b(var1, var2);
+                   ^
+  symbol:   variable var2
+  location: class aQu
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02290/aQv.java:9: error: name clash: class aQv has two methods with the same erasure, yet neither overrides the other
    public Xl apply(eu var1) {
              ^
@@ -6355,7 +6109,7 @@ public class aQu extends Xl {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02326/aaA.java:11: error: name clash: update(Object) in aaA and update(MutableBoolean) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02377/aaz.java:32: error: incompatible types: net.badlion.clientcommon.util.cx<MutableBoolean> cannot be converted to net.badlion.a.cx
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02377/aaz.java:37: error: incompatible types: net.badlion.clientcommon.util.cx<MutableBoolean> cannot be converted to net.badlion.a.cx
       return var0.refreshSettings;
                  ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02327/aaB.java:7: error: aaB is not abstract and does not override abstract method update(a) in cx
@@ -6370,11 +6124,6 @@ class aaB implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.u
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02327/aaB.java:15: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.clientcommon.util.t.a
       this.a((a)var1);
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02327/aaB.java:25: error: cannot find symbol
-         aaz.access$000().warn("Failed to fetch AutoGG contents: " + var1.bAr().name());
-            ^
-  symbol:   method access$000()
-  location: class aaz
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02329/aaD.java:5: error: aaD is not abstract and does not override abstract method update(b) in cx
 class aaD implements net.badlion.clientcommon.util.cx<aaz.b> {
 ^
@@ -6554,11 +6303,6 @@ class aaZ implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.m
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02363/aal.java:11: error: name clash: update(Object) in aal and update(MutableBoolean) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02363/aal.java:21: error: cannot find symbol
-      aak.access$000(this.aSX).setValue(var1.getValue());
-         ^
-  symbol:   method access$000(aak)
-  location: class aak
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02364/aam.java:6: error: name clash: class aam has two methods with the same erasure, yet neither overrides the other
    public void update(aHf var1) {
                ^
@@ -6583,11 +6327,6 @@ class aaZ implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.m
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02366/aao.java:11: error: name clash: update(Object) in aao and update(String) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02368/aaq.java:20: error: cannot find symbol
-      aak.access$100(this.aSX).add(var3);
-         ^
-  symbol:   method access$100(aak)
-  location: class aak
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02371/aat.java:13: error: constructor a in class a cannot be applied to given types;
       aas.a var1 = new aas.a("XXXX", "XXXX", null);
                    ^
@@ -6630,30 +6369,18 @@ class aaZ implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.m
   location: class a
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02375/aax.java:16: error: cannot find symbol
       aas.eC(!aas.apr());
-                 ^
-  symbol:   method apr()
+         ^
+  symbol:   method eC(boolean)
   location: class aas
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02375/aax.java:17: error: cannot find symbol
-      List var1 = aas.aps();
-                     ^
-  symbol:   method aps()
-  location: class aas
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02375/aax.java:19: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02375/aax.java:19: error: incompatible types: Object cannot be converted to String
          for (String var3 : aas.apt()) {
-                               ^
-  symbol:   method apt()
-  location: class aas
+                                   ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02375/aax.java:20: error: constructor b in class b cannot be applied to given types;
             aas.aps().add(new aas.b(var3, null));
                           ^
   required: String
   found:    String,<null>
   reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02375/aax.java:20: error: cannot find symbol
-            aas.aps().add(new aas.b(var3, null));
-               ^
-  symbol:   method aps()
-  location: class aas
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02375/aax.java:23: error: cannot find symbol
          aas.eD(true);
             ^
@@ -6662,11 +6389,6 @@ class aaZ implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.m
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02375/aax.java:25: error: incompatible types: Object cannot be converted to b
          for (aas.b var6 : new ArrayList(var1)) {
                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02375/aax.java:26: error: cannot find symbol
-            aas.aps().remove(var6);
-               ^
-  symbol:   method aps()
-  location: class aas
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02375/aax.java:29: error: cannot find symbol
          aas.eD(false);
             ^
@@ -6680,16 +6402,6 @@ class aaZ implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.m
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02376/aay.java:9: error: name clash: update(Object) in aay and update(aHf) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02376/aay.java:19: error: cannot find symbol
-      if (var1 instanceof aas.b && !aas.apu()) {
-                                       ^
-  symbol:   method apu()
-  location: class aas
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02376/aay.java:20: error: cannot find symbol
-         aas.apt().remove(var1.getName());
-            ^
-  symbol:   method apt()
-  location: class aas
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02378/ab.java:14: error: ei has private access in Z
       return this.el.ei.c() + " x " + this.el.ei.d();
                     ^
@@ -7061,17 +6773,20 @@ class acE implements adM<acx.a> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02441/acJ.java:39: error: name clash: visitFile(Object,BasicFileAttributes) in acJ and visitFile(Path,BasicFileAttributes) in FileVisitor have the same erasure, yet neither overrides the other
    public FileVisitResult visitFile(Object var1, BasicFileAttributes var2) {
                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02441/acJ.java:57: error: cannot find symbol
-         var4 = acI.atx().parse(var3);
-                   ^
-  symbol:   method atx()
-  location: class acI
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02453/acV.java:13: error: aWJ has private access in acU
       this.aWL.aWJ.login();
               ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02457/acZ.java:10: error: acZ is not abstract and does not override abstract method serialize(Date) in acY
 public class acZ extends acY<Date> {
        ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02457/acZ.java:11: error: name clash: serialize(Object) in acZ and serialize(Date) in acY have the same erasure, yet neither overrides the other
+   protected com.google.gson.JsonElement serialize(java.lang.Object var0) {
+                                         ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02457/acZ.java:12: error: cannot find symbol
+      return this.d(var1);
+                    ^
+  symbol:   variable var1
+  location: class acZ
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02458/aca.java:8: error: name clash: class aca has two methods with the same erasure, yet neither overrides the other
    public void update(MutableBoolean var1) {
                ^
@@ -7134,11 +6849,6 @@ public class acZ extends acY<Date> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02485/adA.java:9: error: name clash: apply(Object,Object) in adA and apply(ady,ady) in adL have the same erasure, yet neither overrides the other
    public ady apply(Object var1, Object var2) {
               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02486/adB.java:15: error: cannot find symbol
-      return ((ady)var2.getValue()).b((ady)var1.getValue());
-                                   ^
-  symbol:   method b(ady)
-  location: class ady
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02487/adC.java:5: error: adC is not abstract and does not override abstract method accept(a) in adM
 class adC implements adM<acx.a> {
 ^
@@ -7489,11 +7199,6 @@ public class adc extends acY<acf> {   public acf serialize(Object var1) {
       (argument mismatch; afR cannot be converted to afZ)
     method afR.a(ain,afW) is not applicable
       (argument mismatch; afR cannot be converted to ain)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02609/afS.java:22: error: cannot find symbol
-               afR.c(this.bcC).startRecording();
-                  ^
-  symbol:   method c(afR)
-  location: class afR
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02610/afT.java:15: error: cannot find symbol
       this.bcD = var3;
           ^
@@ -7613,26 +7318,6 @@ class afu implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.u
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02637/afu.java:16: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.clientcommon.util.t.a
       this.a((a)var1);
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02637/afu.java:28: error: cannot find symbol
-            aft.eR().info("Loaded {} words", ((List)aft.a(this.bbD).get()).size());
-               ^
-  symbol:   method eR()
-  location: class aft
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02637/afu.java:31: error: cannot find symbol
-            aft.eR().error("Failed to load nick hider words", var3);
-               ^
-  symbol:   method eR()
-  location: class aft
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02639/afw.java:30: error: cannot find symbol
-            aft.eR().info("Loaded " + var5.size() + " NickHider words");
-               ^
-  symbol:   method eR()
-  location: class aft
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02639/afw.java:33: error: cannot find symbol
-         aft.eR().error("Couldn't load NickHider word list: " + var33.getMessage());
-            ^
-  symbol:   method eR()
-  location: class aft
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02642/afz.java:54: error: incompatible types: Object cannot be converted to UP
          for (UP var8 : var3) {
                         ^
@@ -8248,26 +7933,6 @@ class afu implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.u
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03120/ap.java:182: error: incompatible types: Object cannot be converted to aCU
             for (aCU var5 : var2) {
                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03138/apR.java:10: error: cannot find symbol
-         apQ.access$000().info("Checking bingo request: '" + var1 + "'");
-            ^
-  symbol:   method access$000()
-  location: class apQ
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03138/apR.java:12: error: cannot find symbol
-         apQ.access$000().info("Checking bingo response: '" + var2 + "'");
-            ^
-  symbol:   method access$000()
-  location: class apQ
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03138/apR.java:15: error: cannot find symbol
-            apQ.access$000().warn("Error checking skyblock item prices");
-               ^
-  symbol:   method access$000()
-  location: class apQ
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03138/apR.java:17: error: cannot find symbol
-            apQ.aVB().set(var3);
-               ^
-  symbol:   method aVB()
-  location: class apQ
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03138/apR.java:20: error: cannot find symbol
          apQ.fU(false);
             ^
@@ -8592,11 +8257,6 @@ class atK implements net.badlion.clientcommon.util.cx<atE.a> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03351/atS.java:159: error: incompatible types: Object cannot be converted to atR
       for (atR var9 : var4) {
                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03355/atW.java:37: error: cannot find symbol
-            atV.bhz().offer(new Pair<>(this.cgy, var3));
-               ^
-  symbol:   method bhz()
-  location: class atV
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03359/ata.java:8: error: name clash: class ata has two methods with the same erasure, yet neither overrides the other
    public aeN apply(Ve var1) {
               ^
@@ -8769,10 +8429,10 @@ class atK implements net.badlion.clientcommon.util.cx<atE.a> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03384/atz.java:9: error: name clash: update(Object) in atz and update(String) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03428/auq.java:190: error: incompatible types: b cannot be converted to T
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03428/auq.java:199: error: incompatible types: b cannot be converted to T
          this.chB.lastGameMode = (T)aun.b.UHCDEATHMATCH;
                                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03428/auq.java:477: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03428/auq.java:486: error: cannot find symbol
                   var16[var18] = new JsonPrimitive(var6.getInt(var18) - var19.getAsInt());
                                                                              ^
   symbol:   method getAsInt()
@@ -8922,16 +8582,6 @@ class atK implements net.badlion.clientcommon.util.cx<atE.a> {
                this.chM.b(this.chP[var2]);
                               ^
   symbol: variable chP
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03432/auu.java:22: error: cannot find symbol
-            this.chM.o(auq.biA().parse(var1).getAsJsonObject());
-                          ^
-  symbol:   method biA()
-  location: class auq
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03432/auu.java:24: error: cannot find symbol
-            auq.vV().error("Failed to read session file");
-               ^
-  symbol:   method vV()
-  location: class auq
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03452/avN.java:8: error: name clash: class avN has two methods with the same erasure, yet neither overrides the other
    public Boolean apply(Boolean var1) {
                   ^
@@ -8940,11 +8590,6 @@ class atK implements net.badlion.clientcommon.util.cx<atE.a> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03452/avN.java:11: error: name clash: apply(Object) in avN and apply(Boolean) in Function have the same erasure, yet neither overrides the other
    public Boolean apply(Object var1) {
                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03453/avO.java:16: error: cannot find symbol
-         avM.LC().error("Failed to update LightOverlay block information", var5);
-            ^
-  symbol:   method LC()
-  location: class avM
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03455/avQ.java:479: error: incompatible types: Object cannot be converted to b
                   for (avQ.b var50 : var38) {
                                      ^
@@ -9145,21 +8790,6 @@ class avl implements net.badlion.clientcommon.util.cx<net.badlion.a.ava.a> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03544/ax.java:9: error: name clash: accept(Object) in ax and accept(Qf) in ac have the same erasure, yet neither overrides the other
    public void accept(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03545/axA.java:20: error: cannot find symbol
-         axy.eR().info("RES " + var2.success + " ERR " + var2.error);
-            ^
-  symbol:   method eR()
-  location: class axy
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03545/axA.java:43: error: cannot find symbol
-         axy.eR().info("[Music] Error changing " + this.cmE.type + " state.");
-            ^
-  symbol:   method eR()
-  location: class axy
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03545/axA.java:44: error: cannot find symbol
-         axy.eR().catching(var5);
-            ^
-  symbol:   method eR()
-  location: class axy
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03569/axY.java:40: error: incompatible types: Object cannot be converted to String
                   var1x.lc(var0);
                            ^
@@ -9182,16 +8812,6 @@ class avl implements net.badlion.clientcommon.util.cx<net.badlion.a.ava.a> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03574/axd.java:9: error: name clash: update(Object) in axd and update(Float) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03596/axz.java:20: error: cannot find symbol
-         axy.eR().info("[Music] Error pinging spotify service.");
-            ^
-  symbol:   method eR()
-  location: class axy
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03596/axz.java:21: error: cannot find symbol
-         axy.eR().catching(var3);
-            ^
-  symbol:   method eR()
-  location: class axy
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03597/ay.java:6: error: name clash: class ay has two methods with the same erasure, yet neither overrides the other
    public void accept(Qe var1) {
                ^
@@ -10036,9 +9656,14 @@ final class cY extends AbstractIterator<cj.a> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03790/ch.java:35: error: incompatible types: net.badlion.a.cj cannot be converted to mc.cj
       return this.fj.s(var1);
                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04386/nu.java:7: error: nu is not abstract and does not override abstract method b(mR) in nt
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04386/nu.java:7: error: nu is not abstract and does not override abstract method b(nc) in nt
 public class nu extends ns {
        ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04386/nu.java:9: error: cannot find symbol
+      return this.d(var1);
+                    ^
+  symbol:   variable var1
+  location: class nu
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04491/pt.java:6: error: name clash: class pt has two methods with the same erasure, yet neither overrides the other
    public void update(String var1) {
                ^
@@ -10887,7 +10512,7 @@ class _if
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04176/jw.java:11: error: name clash: update(Object) in jw and update(Boolean) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04182/kB.java:119: error: incompatible types: Object cannot be converted to zu
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04182/kB.java:124: error: incompatible types: Object cannot be converted to zu
       for (zu var3 : var4) {
                      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04184/kD.java:6: error: name clash: class kD has two methods with the same erasure, yet neither overrides the other
@@ -10898,16 +10523,6 @@ class _if
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04184/kD.java:9: error: name clash: update(Object) in kD and update(String) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04190/kJ.java:15: error: cannot find symbol
-      kB.qI().info("Searching packs...");
-        ^
-  symbol:   method qI()
-  location: class kB
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04190/kJ.java:30: error: cannot find symbol
-         kB.qI().catching(var4);
-           ^
-  symbol:   method qI()
-  location: class kB
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04191/kK.java:13: error: Dc has private access in kJ
       this.Df.Dc.qG();
              ^
@@ -11010,16 +10625,6 @@ class _if
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04206/kZ.java:9: error: name clash: update(Object) in kZ and update(String) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04206/kZ.java:28: error: cannot find symbol
-      kW.b(this.Dx).a(kW.qP(), kW.qQ());
-                        ^
-  symbol:   method qP()
-  location: class kW
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04206/kZ.java:28: error: cannot find symbol
-      kW.b(this.Dx).a(kW.qP(), kW.qQ());
-                                 ^
-  symbol:   method qQ()
-  location: class kW
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04214/kh.java:39: error: incompatible types: invalid method reference
          var3 = var4.stream().anyMatch(aCU::isActive);
                                        ^
@@ -11166,16 +10771,6 @@ class _if
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04260/la.java:9: error: name clash: update(Object) in la and update(String) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04260/la.java:26: error: cannot find symbol
-      kW.b(this.Dx).a(kW.qP(), kW.qQ());
-                        ^
-  symbol:   method qP()
-  location: class kW
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04260/la.java:26: error: cannot find symbol
-      kW.b(this.Dx).a(kW.qP(), kW.qQ());
-                                 ^
-  symbol:   method qQ()
-  location: class kW
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04261/lb.java:6: error: name clash: class lb has two methods with the same erasure, yet neither overrides the other
    public void update(String var1) {
                ^
@@ -11184,21 +10779,6 @@ class _if
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04261/lb.java:9: error: name clash: update(Object) in lb and update(String) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04261/lb.java:21: error: cannot find symbol
-      boolean var2 = this.Dz.Ws() || db.minecraft.VM().a(kW.qP(), this.Dz, var1);
-                                                           ^
-  symbol:   method qP()
-  location: class kW
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04261/lb.java:24: error: cannot find symbol
-         kW.b(this.Dx).a(kW.qP(), kW.qQ());
-                           ^
-  symbol:   method qP()
-  location: class kW
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04261/lb.java:24: error: cannot find symbol
-         kW.b(this.Dx).a(kW.qP(), kW.qQ());
-                                    ^
-  symbol:   method qQ()
-  location: class kW
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04262/lc.java:6: error: name clash: class lc has two methods with the same erasure, yet neither overrides the other
    public void update(Boolean var1) {
                ^
@@ -11207,46 +10787,11 @@ class _if
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04262/lc.java:9: error: name clash: update(Object) in lc and update(Boolean) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04262/lc.java:22: error: cannot find symbol
-         boolean var2 = this.Dz.Ws() || db.minecraft.VM().b(kW.qP(), this.Dz);
-                                                              ^
-  symbol:   method qP()
-  location: class kW
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04262/lc.java:26: error: cannot find symbol
-               kW.qQ().remove(this.Dz);
-                 ^
-  symbol:   method qQ()
-  location: class kW
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04262/lc.java:31: error: cannot find symbol
-            kW.b(this.Dx).a(kW.qP(), kW.qQ());
-                              ^
-  symbol:   method qP()
-  location: class kW
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04262/lc.java:31: error: cannot find symbol
-            kW.b(this.Dx).a(kW.qP(), kW.qQ());
-                                       ^
-  symbol:   method qQ()
-  location: class kW
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04263/ld.java:31: error: cannot find symbol
       DA = new int[dH.values().length];
                      ^
   symbol:   method values()
   location: class dH
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04265/lf.java:13: error: cannot find symbol
-      if (kW.qO() != null && kW.qO().Wq()) {
-            ^
-  symbol:   method qO()
-  location: class kW
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04265/lf.java:13: error: cannot find symbol
-      if (kW.qO() != null && kW.qO().Wq()) {
-                               ^
-  symbol:   method qO()
-  location: class kW
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04265/lf.java:14: error: cannot find symbol
-         boolean var1 = kW.a(this.Dx, kW.qO());
-                                        ^
-  symbol:   method qO()
-  location: class kW
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04279/lt.java:17: error: incompatible types: Object cannot be converted to gq
          for (gq var5 : var3) {
                         ^
@@ -11360,16 +10905,6 @@ class _if
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04329/mq.java:12: error: name clash: accept(Object) in mq and accept(Vector2ic) in ac have the same erasure, yet neither overrides the other
    public void accept(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04332/mt.java:18: error: cannot find symbol
-      return mp.d(this.FF).bka() == this.FG ? mp.rF() : mp.rG();
-                                                ^
-  symbol:   method rF()
-  location: class mp
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04332/mt.java:18: error: cannot find symbol
-      return mp.d(this.FF).bka() == this.FG ? mp.rF() : mp.rG();
-                                                          ^
-  symbol:   method rG()
-  location: class mp
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04335/mw.java:68: error: incompatible types: Object cannot be converted to Entry
       for (Entry var4 : var9.entrySet()) {
                                      ^
@@ -11404,11 +10939,6 @@ class _if
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04345/nF.java:23: error: incompatible types: Object cannot be converted to aeW
       for (aeW var6 : this.Hk) {
                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04345/nF.java:24: error: cannot find symbol
-         Object var3 = var6.awB() != null ? nB.sS().format(var6.awB()) : "";
-                                              ^
-  symbol:   method sS()
-  location: class nB
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04345/nF.java:27: error: bad operand types for binary operator '+'
             .d(new zu[]{new Ah(" - " + var6.awA()).bT("popup-menu-label"), new Ah(WY.BOLD + var3).bT("popup-menu-label-right")});
                                                                                           ^
@@ -12055,16 +11585,13 @@ class oO implements net.badlion.clientcommon.util.cx<Map<amQ, aIR.t>> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04410/oR.java:19: error: incompatible types: Object cannot be converted to aHj
       for (aHj var6 : var3) {
                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04413/oU.java:13: error: oU is not abstract and does not override abstract method rK() in nc
-public class oU extends nc {
-       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04413/oU.java:277: error: incompatible types: Object cannot be converted to nu
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04413/oU.java:282: error: incompatible types: Object cannot be converted to nu
       for (nu var8 : var2) {
                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04413/oU.java:329: error: incompatible types: Ay cannot be converted to IH
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04413/oU.java:334: error: incompatible types: Ay cannot be converted to IH
       this.FJ.st().y(var2 = new IH("center-igm-filter-tab", (String)null, var1.getName()).s(() -> var1 == Jy).f(() -> {
                                                                                                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04413/oU.java:439: error: incompatible types: Object cannot be converted to String
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04413/oU.java:444: error: incompatible types: Object cannot be converted to String
             for (String var6 : var4) {
                                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04419/oa.java:8: error: name clash: class oa has two methods with the same erasure, yet neither overrides the other
@@ -12195,7 +11722,7 @@ class pv implements Function<VJ.b, String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04497/pz.java:9: error: name clash: update(Object) in pz and update(String) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04544/qt.java:129: error: incompatible types: Object cannot be converted to ye
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04544/qt.java:134: error: incompatible types: Object cannot be converted to ye
             for (ye var5 : var2) {
                            ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04510/qL.java:6: error: name clash: class qL has two methods with the same erasure, yet neither overrides the other
@@ -12261,7 +11788,7 @@ class qd implements net.badlion.clientcommon.util.cx<Pair<String, String>> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04530/qf.java:9: error: name clash: update(Object) in qf and update(String) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04532/qh.java:73: error: incompatible types: Object cannot be converted to ye
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04532/qh.java:78: error: incompatible types: Object cannot be converted to ye
          for (ye var5 : var2) {
                         ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04533/qi.java:6: error: name clash: class qi has two methods with the same erasure, yet neither overrides the other
@@ -12272,11 +11799,6 @@ class qd implements net.badlion.clientcommon.util.cx<Pair<String, String>> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04533/qi.java:9: error: name clash: update(Object) in qi and update(Float) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04534/qj.java:21: error: cannot find symbol
-         qh.eR().catching(var2);
-           ^
-  symbol:   method eR()
-  location: class qh
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04543/qs.java:6: error: name clash: class qs has two methods with the same erasure, yet neither overrides the other
    public void update(String var1) {
                ^
@@ -12285,11 +11807,6 @@ class qd implements net.badlion.clientcommon.util.cx<Pair<String, String>> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04543/qs.java:9: error: name clash: update(Object) in qs and update(String) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04547/qw.java:20: error: cannot find symbol
-         qt.qI().catching(var3);
-           ^
-  symbol:   method qI()
-  location: class qt
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04552/rA.java:8: error: name clash: class rA has two methods with the same erasure, yet neither overrides the other
    public int compare(YB var1, YB var2) {
               ^
@@ -12497,16 +12014,6 @@ class qd implements net.badlion.clientcommon.util.cx<Pair<String, String>> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04592/ro.java:9: error: name clash: accept(Object) in ro and accept(Yl) in ac have the same erasure, yet neither overrides the other
    public void accept(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04600/rw.java:22: error: cannot find symbol
-            rq.vV().warn("Something went wrong trying to select a file: " + var3);
-              ^
-  symbol:   method vV()
-  location: class rq
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04600/rw.java:36: error: cannot find symbol
-         rq.vV().warn("Something went wrong selecting a mod profile icon!", var6);
-           ^
-  symbol:   method vV()
-  location: class rq
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04601/rx.java:19: error: Mm has private access in rw
       rq.d(this.Mp.Mm).fb(var1);
                   ^
@@ -12708,11 +12215,6 @@ class sf implements Comparator<rQ.a> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04641/sk.java:13: error: name clash: update(Object) in sk and update(String) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04641/sk.java:44: error: cannot find symbol
-               sg.qI().error("Failed to move file {}", var2);
-                 ^
-  symbol:   method qI()
-  location: class sg
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04642/sl.java:6: error: name clash: class sl has two methods with the same erasure, yet neither overrides the other
    public void update(Boolean var1) {
                ^
@@ -12721,21 +12223,6 @@ class sf implements Comparator<rQ.a> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04642/sl.java:9: error: name clash: update(Object) in sl and update(Boolean) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04642/sl.java:27: error: cannot find symbol
-               sg.qI().warn("Replay file '" + var2.file.getAbsolutePath() + "' couldn't be deleted");
-                 ^
-  symbol:   method qI()
-  location: class sg
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04643/sm.java:30: error: cannot find symbol
-               sg.qI().warn("Replay file " + var6 + " failed to load: " + var20.getMessage(), var20);
-                 ^
-  symbol:   method qI()
-  location: class sg
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04643/sm.java:61: error: cannot find symbol
-                  var8.Nc = sg.wm().format(new Date(var11.getDate()));
-                              ^
-  symbol:   method wm()
-  location: class sg
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04645/so.java:13: error: MT has private access in sm
       sg.a(this.MU.MT, false);
                   ^
@@ -12804,11 +12291,6 @@ class sf implements Comparator<rQ.a> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04658/tA.java:9: error: name clash: update(Object) in tA and update(String) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04658/tA.java:19: error: cannot find symbol
-      if (!var1.isEmpty() && ty.wG().matcher(var1).matches()) {
-                               ^
-  symbol:   method wG()
-  location: class ty
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04659/tB.java:6: error: name clash: class tB has two methods with the same erasure, yet neither overrides the other
    public void update(String var1) {
                ^
@@ -12817,11 +12299,6 @@ class sf implements Comparator<rQ.a> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04659/tB.java:9: error: name clash: update(Object) in tB and update(String) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04659/tB.java:19: error: cannot find symbol
-      if (!var1.isEmpty() && ty.wG().matcher(var1).matches()) {
-                               ^
-  symbol:   method wG()
-  location: class ty
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04664/tG.java:8: error: name clash: class tG has two methods with the same erasure, yet neither overrides the other
    public void update(MutableBoolean var1) {
                ^
@@ -13056,6 +12533,12 @@ class uJ implements Function<uT.a, String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04750/un.java:11: error: un is not abstract and does not override abstract method wP() in uv
 public class un extends uv<aib> {
        ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04750/un.java:12: error: wP() in un cannot override wP() in uv
+   protected aia wP() {
+                 ^
+  return type aia is not compatible with aib
+  where T is a type-variable:
+    T extends aia declared in class uv
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04751/uo.java:6: error: name clash: class uo has two methods with the same erasure, yet neither overrides the other
    public void update(String var1) {
                ^
@@ -13144,11 +12627,6 @@ public class un extends uv<aib> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04777/vN.java:9: error: name clash: update(Object) in vN and update(Integer) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04782/vS.java:13: error: cannot find symbol
-      db.minecraft.k(vP.xs());
-                       ^
-  symbol:   method xs()
-  location: class vP
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04783/vT.java:14: error: cannot find symbol
          awF var1 = awW.s(vP.a.a(this.QB.QA));
                               ^
@@ -13202,11 +12680,6 @@ public class un extends uv<aib> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04790/va.java:24: error: PZ has private access in uZ
             uT.a(this.Qc.PZ).remove(this.Qc.Qa);
                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04790/va.java:26: error: cannot find symbol
-            uT.access$500().error("An error occurred while attempting to delete a resource pack folder!", var3);
-              ^
-  symbol:   method access$500()
-  location: class uT
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04796/vg.java:5: error: vg is not abstract and does not override abstract method update(a) in cx
 class vg implements net.badlion.clientcommon.util.cx<uT.a> {
 ^
@@ -13242,11 +12715,6 @@ class vi implements Function<uT.a, String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04800/vk.java:9: error: name clash: update(Object) in vk and update(String) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04801/vl.java:30: error: cannot find symbol
-                  uT.access$500().error("An error occurred while attempting to move a resource pack!", var7);
-                    ^
-  symbol:   method access$500()
-  location: class uT
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04807/vr.java:8: error: name clash: class vr has two methods with the same erasure, yet neither overrides the other
    public void update(String var1) {
                ^
@@ -13388,27 +12856,12 @@ class vi implements Function<uT.a, String> {
             db.minecraft.k(null);
                         ^
   both method k(File) in Us and method k(WJ) in Us match
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04836/wT.java:18: error: cannot find symbol
-            wQ.access$000().warn("Something went wrong trying to select a file: " + var3);
-              ^
-  symbol:   method access$000()
-  location: class wQ
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04836/wT.java:23: error: RF has private access in wS
          wQ.a(this.RG.RF).DD().Eg().cf(var2.getFile());
                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04836/wT.java:25: error: cannot find symbol
-         wQ.access$000().warn("Something went wrong selecting a file! " + var4.getMessage(), var4);
-           ^
-  symbol:   method access$000()
-  location: class wQ
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04838/wV.java:18: error: RF has private access in wU
          File var1 = new File(wQ.a(this.RH.RF).DD().Eg().DU());
                                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04838/wV.java:22: error: cannot find symbol
-         wQ.access$000().error("Something went wrong trying to preview a skin!");
-           ^
-  symbol:   method access$000()
-  location: class wQ
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04839/wW.java:19: error: RH has private access in wV
       this.RI.RH.RF.e(var1);
              ^
@@ -13443,16 +12896,6 @@ class vi implements Function<uT.a, String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04846/wd.java:35: error: incompatible types: Object cannot be converted to awO
          for (awO var10 : var1) {
                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04846/wd.java:44: error: cannot find symbol
-            vY.vV().error("Could not create directory [{}]!", var26.getAbsolutePath());
-              ^
-  symbol:   method vV()
-  location: class vY
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04846/wd.java:50: error: cannot find symbol
-            vY.vV().error("Could not dump the material list!", var23);
-              ^
-  symbol:   method vV()
-  location: class vY
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04854/wl.java:6: error: name clash: class wl has two methods with the same erasure, yet neither overrides the other
    public void update(Xe var1) {
                ^
@@ -13642,16 +13085,6 @@ class wq implements Function<wf.a, String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04899/xd.java:11: error: name clash: apply(Object) in xd and apply(xo) in Function have the same erasure, yet neither overrides the other
    public String apply(Object var1) {
                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04905/xj.java:21: error: cannot find symbol
-         xa.qI().error("Failed to load get skin future", var3);
-           ^
-  symbol:   method qI()
-  location: class xa
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04905/xj.java:30: error: cannot find symbol
-         xa.qI().error("Failed to load default skin future", var2);
-           ^
-  symbol:   method qI()
-  location: class xa
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04906/xk.java:13: error: RV has private access in xj
       this.RW.RV.ya();
              ^
@@ -13701,16 +13134,6 @@ class wq implements Function<wf.a, String> {
                    ^
   symbol:   method update(boolean)
   location: class cx
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04923/yA.java:19: error: cannot find symbol
-         this.a(yz.zi(), yz.zj());
-                  ^
-  symbol:   method zi()
-  location: class yz
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04923/yA.java:19: error: cannot find symbol
-         this.a(yz.zi(), yz.zj());
-                           ^
-  symbol:   method zj()
-  location: class yz
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04925/yC.java:33: error: incompatible types: Object cannot be converted to String
          this.KH = var2x;
                    ^
@@ -13819,11 +13242,6 @@ class wq implements Function<wf.a, String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04936/yN.java:30: error: incompatible types: Object cannot be converted to String
          for (String var5 : var2.getClasses()) {
                                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04936/yN.java:34: error: cannot find symbol
-         yM.access$000().error("Element: " + var2.getClass().getSimpleName() + " is stuck in state: " + var2.ns().name() + " with classes: " + var3);
-           ^
-  symbol:   method access$000()
-  location: class yM
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04940/yR.java:8: error: name clash: class yR has two methods with the same erasure, yet neither overrides the other
    public Boolean apply(Boolean var1) {
                   ^
@@ -13896,11 +13314,6 @@ class wq implements Function<wf.a, String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04958/yj.java:9: error: name clash: update(Object) in yj and update(Boolean) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04960/yl.java:15: error: cannot find symbol
-      yk.access$000().info(var1);
-        ^
-  symbol:   method access$000()
-  location: class yk
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04967/ys.java:68: error: incompatible types: bad type in conditional expression
       Class<yf> var2 = db.eX() ? yf.class : yc.class;
                                               ^
@@ -19096,20 +18509,10 @@ class bdb$4 implements Callable<String> {
       (actual and formal argument lists differ in length)
     method bdc.b(long) is not applicable
       (actual and formal argument lists differ in length)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06006/bdg$1.java:74: error: cannot find symbol
-               bdg.c().error("Invalid server icon (unknown format)");
-                  ^
-  symbol:   method c()
-  location: class bdg
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06006/bdg$1.java:77: error: reference to a is ambiguous
             this.val$server.a(null);
                            ^
   both method a(String) in bde and method a(bde) in bde match
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06006/bdg$1.java:95: error: cannot find symbol
-         bdg.c().error("Can't ping " + this.val$server.b + ": " + var1.c());
-            ^
-  symbol:   method c()
-  location: class bdg
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06006/bdg$1.java:99: error: no suitable method found for a(bdg,bde)
          bdg.a(this.this$0, this.val$server);
             ^
@@ -19129,11 +18532,6 @@ class bdg$2$1 extends SimpleChannelInboundHandler<ByteBuf> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06007/bdg$2$1.java:40: error: val$serveraddress has private access in bdg$2
          var2.writeInt(this.this$1.val$serveraddress.b());
                                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06007/bdg$2$1.java:51: error: cannot find symbol
-         String[] var5 = (String[])Iterables.toArray(bdg.d().split(var4), String.class);
-                                                        ^
-  symbol:   method d()
-  location: class bdg
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06007/bdg$2$1.java:58: error: val$server has private access in bdg$2
             this.this$1.val$server.f = -1;
                        ^
@@ -19525,26 +18923,6 @@ class bot$1 implements Comparator<bov> {
       (argument mismatch; bot cannot be converted to zw)
     method bot.a(String) is not applicable
       (argument mismatch; bot cannot be converted to String)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06156/bpx$1$1.java:12: error: cannot find symbol
-         bpx.g().info(var1);
-            ^
-  symbol:   method g()
-  location: class bpx
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06156/bpx$1$1.java:18: error: cannot find symbol
-         bpx.g().warn(var1);
-            ^
-  symbol:   method g()
-  location: class bpx
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06156/bpx$1$1.java:24: error: cannot find symbol
-         bpx.g().error("Error in class '" + var1 + "'");
-            ^
-  symbol:   method g()
-  location: class bpx
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06156/bpx$1$1.java:25: error: cannot find symbol
-         bpx.g().error(var2);
-            ^
-  symbol:   method g()
-  location: class bpx
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06157/bpx$1.java:13: error: constructor a in class bpx.a cannot be applied to given types;
       bpx.a(this.this$0, this.this$0.new a(null));
                                      ^
@@ -19574,16 +18952,6 @@ class bot$1 implements Comparator<bov> {
       (argument mismatch; bpx cannot be converted to bpj)
     method bpx.a(jy) is not applicable
       (argument mismatch; bpx cannot be converted to jy)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06157/bpx$1.java:16: error: cannot find symbol
-      bpx.g().info(bpx.h(), "Sound engine started");
-         ^
-  symbol:   method g()
-  location: class bpx
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06157/bpx$1.java:16: error: cannot find symbol
-      bpx.g().info(bpx.h(), "Sound engine started");
-                      ^
-  symbol:   method h()
-  location: class bpx
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06158/bpx$2$1.java:19: error: val$localvar_getURLForSoundResource_0 has private access in bpx$2
       return ave.A().Q().a(this.this$0.val$localvar_getURLForSoundResource_0).b();
                                       ^
@@ -22122,5 +21490,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-4962 errors
+4843 errors
 14 warnings

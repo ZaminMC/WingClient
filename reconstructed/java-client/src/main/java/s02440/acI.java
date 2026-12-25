@@ -13,6 +13,11 @@ import java.util.HashSet;
 import org.apache.commons.io.FileUtils;
 
 public class acI {
+   static java.text.SimpleDateFormat atx() {
+      return aWp;
+   }
+
+
    static adO a(acI var0) {
       return var0.aWq;
    }

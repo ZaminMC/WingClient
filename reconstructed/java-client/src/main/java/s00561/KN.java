@@ -39,6 +39,15 @@ import org.lwjgl.opengl.GL20;
 import org.lwjgl.opengl.GL30;
 
 public class KN {
+   static java.util.List LA() {
+      return aqa;
+   }
+
+   static org.apache.logging.log4j.Logger LC() {
+      return LOGGER;
+   }
+
+
    static Map a(KN var0) {
       return var0.aqn;
    }

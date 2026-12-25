@@ -14,6 +14,15 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class GU extends Ab<GU> {
+   static org.apache.logging.log4j.Logger Fp() {
+      return LOGGER;
+   }
+
+   static java.util.concurrent.ExecutorService Fq() {
+      return aiC;
+   }
+
+
    static void a(GU var0) {
       var0.Fo();
    }

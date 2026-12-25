@@ -8,6 +8,11 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class aBi {
+   static org.apache.logging.log4j.Logger access$000() {
+      return LOGGER;
+   }
+
+
    static aBi.c a(aBi var0, aBi.c var1) {
       var0.crr = var1;
       return var1;

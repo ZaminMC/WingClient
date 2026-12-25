@@ -5,6 +5,19 @@ import mc.*;
 import java.util.List;
 
 public class kW extends yM {
+   static UD qO() {
+      return Du;
+   }
+
+   static UE qP() {
+      return Dt;
+   }
+
+   static java.util.List qQ() {
+      return Dv;
+   }
+
+
    static void a(kW var0) {
       var0.qM();
    }

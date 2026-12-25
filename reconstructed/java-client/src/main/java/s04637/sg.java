@@ -19,6 +19,15 @@ import org.apache.logging.log4j.Logger;
 import org.jetbrains.annotations.NotNull;
 
 public class sg extends yM {
+   static org.apache.logging.log4j.Logger qI() {
+      return LOGGER;
+   }
+
+   static java.text.DateFormat wm() {
+      return Hf;
+   }
+
+
    static sg.a a(sg var0) {
       return var0.MQ;
    }

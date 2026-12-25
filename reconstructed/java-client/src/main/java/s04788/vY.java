@@ -8,6 +8,11 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class vY extends yM {
+   static org.apache.logging.log4j.Logger vV() {
+      return LOGGER;
+   }
+
+
    static awJ a(vY var0, awJ var1) {
       var0.QH = var1;
       return var1;

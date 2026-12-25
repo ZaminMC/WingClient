@@ -8,6 +8,11 @@ import java.util.Locale;
 
 @aBN
 public class ady implements Comparable<ady> {
+   public int b(ady var0) {
+      return this.atR();
+   }
+
+
    private static final DecimalFormat FORMAT = (DecimalFormat)NumberFormat.getInstance(Locale.US);
    private int coinsSent;
    private int coinsReceived;

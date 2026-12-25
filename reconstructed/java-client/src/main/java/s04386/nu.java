@@ -5,6 +5,11 @@ import mc.*;
 import java.util.Collection;
 
 public class nu extends ns {
+   public zu b(mR var0) {
+      return this.d(var1);
+   }
+
+
    private final Yq GR;
    private final net.badlion.clientcommon.util.bo GS;
    private final boolean GT;

@@ -13,6 +13,15 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public abstract class XK {
+   static org.apache.logging.log4j.Logger LC() {
+      return LOGGER;
+   }
+
+   static java.util.concurrent.atomic.AtomicBoolean aki() {
+      return aPK;
+   }
+
+
    private static final Logger LOGGER = LogManager.getLogger(XK.class);
    private static final Executor aqO = aBu.newSingleThreadExecutor(new ThreadFactoryBuilder().setNameFormat("Screenshot Thread").build());
    private static final AtomicBoolean aPK = new AtomicBoolean(false);

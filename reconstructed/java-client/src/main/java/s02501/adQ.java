@@ -5,6 +5,11 @@ import mc.*;
 import org.jetbrains.annotations.NotNull;
 
 public class adQ implements Comparable<adQ> {
+   public int d(adQ var0) {
+      return this.get();
+   }
+
+
    @aBP
    private final String version;
 

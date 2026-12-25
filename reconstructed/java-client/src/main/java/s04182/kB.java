@@ -10,6 +10,11 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class kB extends yM {
+   static org.apache.logging.log4j.Logger qI() {
+      return LOGGER;
+   }
+
+
    static String a(kB var0, String var1) {
       var0.CT = var1;
       return var1;

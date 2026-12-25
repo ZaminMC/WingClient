@@ -9,6 +9,11 @@ import java.util.Arrays;
 import java.util.Collection;
 
 public class un extends uv<aib> {
+   protected aia wP() {
+      return this.wO();
+   }
+
+
    static Hr a(un var0) {
       return var0.Pb;
    }

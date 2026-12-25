@@ -6,6 +6,11 @@ import java.text.DateFormat;
 import java.text.SimpleDateFormat;
 
 public class nB extends qH {
+   static java.text.DateFormat sS() {
+      return Hf;
+   }
+
+
    static String a(nB var0) {
       return var0.Hh;
    }

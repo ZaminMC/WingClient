@@ -11,6 +11,11 @@ import org.jetbrains.annotations.Nullable;
 
 @aBN
 public class yk {
+   static org.apache.logging.log4j.Logger access$000() {
+      return LOGGER;
+   }
+
+
    private static final Logger LOGGER = LogManager.getLogger(yk.class);
    @Nullable
    public static yk imagePanels;

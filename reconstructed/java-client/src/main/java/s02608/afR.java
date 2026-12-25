@@ -22,6 +22,11 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public abstract class afR {
+   static agW c(afR var0) {
+      return this.ayq();
+   }
+
+
    public static final String bce = "~~replay~~";
    private static final Logger LOGGER = LogManager.getLogger(afR.class);
    public static final ExecutorService bcf = aBu.newSingleThreadExecutor(new ThreadFactoryBuilder().setNameFormat("Replay Save Thread").build());

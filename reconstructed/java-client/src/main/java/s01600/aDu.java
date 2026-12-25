@@ -15,6 +15,11 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class aDu {
+   static org.apache.logging.log4j.Logger LC() {
+      return LOGGER;
+   }
+
+
    static File a(aDu var0) {
       return var0.cuY;
    }

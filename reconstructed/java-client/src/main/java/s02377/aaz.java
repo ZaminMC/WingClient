@@ -14,6 +14,11 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class aaz extends Ys {
+   static org.apache.logging.log4j.Logger access$000() {
+      return LOGGER;
+   }
+
+
    static List a(aaz var0, List var1) {
       var0.aTl = var1;
       return var1;

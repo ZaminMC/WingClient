@@ -12,6 +12,11 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class wQ extends yM {
+   static org.apache.logging.log4j.Logger access$000() {
+      return LOGGER;
+   }
+
+
    static Executor b(wQ var0) {
       return var0.NO;
    }

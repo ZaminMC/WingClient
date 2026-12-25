@@ -10,6 +10,11 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class HE extends HA {
+   static org.apache.logging.log4j.Logger qI() {
+      return LOGGER;
+   }
+
+
    static String a(HE var0) {
       return var0.FV();
    }

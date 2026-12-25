@@ -9,6 +9,11 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class HT extends Ab<HT> {
+   static org.apache.logging.log4j.Logger eR() {
+      return LOGGER;
+   }
+
+
    static aAi c(HT var0) {
       return var0.ajU;
    }

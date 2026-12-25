@@ -28,6 +28,15 @@ import paulscode.sound.codecs.CodecJOrbis;
 import paulscode.sound.libraries.LibraryLWJGLOpenAL;
 
 public class bpx {
+   static org.apache.logging.log4j.Logger g() {
+      return b;
+   }
+
+   static org.apache.logging.log4j.Marker h() {
+      return a;
+   }
+
+
    private static final Marker a = MarkerManager.getMarker("SOUNDS");
    private static final Logger b = LogManager.getLogger();
    private final bpz c;

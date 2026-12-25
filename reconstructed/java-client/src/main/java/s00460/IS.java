@@ -19,6 +19,11 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class IS {
+   static org.apache.logging.log4j.Logger qI() {
+      return LOGGER;
+   }
+
+
    static Map a(IS var0) {
       return var0.amc;
    }

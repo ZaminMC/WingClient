@@ -8,6 +8,11 @@ import com.google.gson.JsonPrimitive;
 import java.util.Date;
 
 public class acZ extends acY<Date> {
+   protected com.google.gson.JsonElement serialize(java.lang.Object var0) {
+      return this.d(var1);
+   }
+
+
    protected Date e(JsonElement var1) {
       JsonObject var2 = var1.getAsJsonObject();
       return new Date(var2.get("year").getAsInt(), var2.get("month").getAsInt(), var2.get("day").getAsInt());

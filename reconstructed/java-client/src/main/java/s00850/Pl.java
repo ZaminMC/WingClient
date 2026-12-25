@@ -5,6 +5,11 @@ import mc.*;
 import org.lwjgl.opengl.GL20;
 
 public class Pl extends Pk<Boolean> {
+   protected void d(int var0, java.lang.Object var1) {
+      this.b(var1, var2);
+   }
+
+
    public Pl(String var1) {
       super(var1);
    }

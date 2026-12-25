@@ -9,6 +9,11 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class qh extends yM {
+   static org.apache.logging.log4j.Logger eR() {
+      return LOGGER;
+   }
+
+
    static boolean a(qh var0, boolean var1) {
       var0.Lj = var1;
       return var1;

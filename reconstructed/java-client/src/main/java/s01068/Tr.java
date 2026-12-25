@@ -8,6 +8,11 @@ import org.apache.logging.log4j.Logger;
 import org.lwjgl.opengl.GL11;
 
 public class Tr {
+   static org.apache.logging.log4j.Logger LC() {
+      return LOGGER;
+   }
+
+
    static PP a(Tr var0) {
       return var0.aJI;
    }

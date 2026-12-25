@@ -15,6 +15,11 @@ import org.apache.logging.log4j.Logger;
 import org.lwjgl.opengl.GL11;
 
 public abstract class yM {
+   static org.apache.logging.log4j.Logger access$000() {
+      return LOGGER;
+   }
+
+
    private static final Logger LOGGER = LogManager.getLogger(yM.class);
    public static int TF = 0;
    private final List<yO> TG = new CopyOnWriteArrayList<>();

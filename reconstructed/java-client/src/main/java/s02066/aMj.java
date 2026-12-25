@@ -8,6 +8,11 @@ import java.util.regex.Pattern;
 import net.badlion.clientcommon.util.Pair;
 
 public class aMj {
+   static java.util.regex.Pattern wG() {
+      return cQl;
+   }
+
+
    private static final Pattern cQl = Pattern.compile("(\\d|\\))-(\\d|\\()");
    public static final aMo<aMj> cNx = new aMk();
    public final List<Pair<Integer, Integer>> ranges = new ArrayList<>();

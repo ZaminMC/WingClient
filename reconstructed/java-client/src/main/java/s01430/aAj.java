@@ -24,6 +24,11 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class aAj {
+   static org.apache.logging.log4j.Logger vV() {
+      return LOGGER;
+   }
+
+
    static BlockingQueue a(aAj var0) {
       return var0.cqb;
    }

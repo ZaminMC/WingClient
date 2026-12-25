@@ -10,6 +10,15 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class yz extends zt {
+   static Jg zi() {
+      return Tt;
+   }
+
+   static Ji zj() {
+      return Tu;
+   }
+
+
    private static final Logger LOGGER = LogManager.getLogger(yz.class);
    private static final Jg Tt = new Jg(3.0F, yx.Tl);
    private static final Ji Tu = new Ji(10.0F);

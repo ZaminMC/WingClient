@@ -15,6 +15,11 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class KV {
+   static org.apache.logging.log4j.Logger LC() {
+      return LOGGER;
+   }
+
+
    static boolean a(KV var0) {
       return var0.initialized;
    }

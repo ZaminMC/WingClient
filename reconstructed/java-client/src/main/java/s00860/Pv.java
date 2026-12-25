@@ -6,6 +6,11 @@ import org.joml.Vector4f;
 import org.lwjgl.opengl.GL20;
 
 public class Pv extends Pk<Vector4f> {
+   protected void d(int var0, java.lang.Object var1) {
+      this.a(var1, var2);
+   }
+
+
    public Pv(String var1) {
       super(var1);
    }

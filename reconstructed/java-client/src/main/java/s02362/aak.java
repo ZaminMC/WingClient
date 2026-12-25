@@ -9,6 +9,15 @@ import net.badlion.clientcommon.event.Event;
 import org.apache.commons.lang3.mutable.MutableBoolean;
 
 public abstract class aak extends Ys {
+   static org.apache.commons.lang3.mutable.MutableBoolean access$000(aak var0) {
+      return this.enableAllGlints;
+   }
+
+   static java.util.List access$100(aak var0) {
+      return this.glintSettings;
+   }
+
+
    @aBP
    private boolean legacy;
    @aBP

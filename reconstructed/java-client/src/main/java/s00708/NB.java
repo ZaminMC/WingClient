@@ -12,6 +12,11 @@ import org.lwjgl.opengl.GL11;
 import org.lwjgl.opengl.GL13;
 
 public class NB {
+   static java.util.Random QJ() {
+      return aBD;
+   }
+
+
 
    static int c(NB var0, int var1) {
       var0.aBB = var1;

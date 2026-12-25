@@ -10,6 +10,11 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class qt extends yM {
+   static org.apache.logging.log4j.Logger qI() {
+      return LOGGER;
+   }
+
+
    static AC a(qt var0) {
       return var0.Lv;
    }

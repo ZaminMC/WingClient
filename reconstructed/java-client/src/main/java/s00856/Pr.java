@@ -8,6 +8,11 @@ import org.joml.Matrix4f;
 import org.lwjgl.BufferUtils;
 
 public class Pr extends Pk<Matrix4f> {
+   protected void d(int var0, java.lang.Object var1) {
+      this.b(var1, var2);
+   }
+
+
    private final FloatBuffer aFF = BufferUtils.createFloatBuffer(16);
    private final boolean aFG;
 

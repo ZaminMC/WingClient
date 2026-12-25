@@ -5,6 +5,11 @@ import mc.*;
 import java.util.ArrayList;
 
 public class mE extends nc {
+   protected zu rK() {
+      return this.rN();
+   }
+
+
    private final Ew<?> FO;
    private final boolean FP = db.getInstance().fu().hl() == nd.SLIDEOUT_SQUARE;
 

@@ -16,6 +16,19 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class OK {
+   static java.util.concurrent.locks.ReentrantLock RC() {
+      return aDZ;
+   }
+
+   static void b(Vy var0, OJ var1, int var2, int var3, java.util.List var4, java.util.Set var5, java.util.concurrent.Phaser var6) {
+      a(var1, var2, var3);
+   }
+
+   static org.apache.logging.log4j.Logger eR() {
+      return LOGGER;
+   }
+
+
    private static final Logger LOGGER = LogManager.getLogger(OK.class);
    private static final ReentrantLock aDZ = new ReentrantLock(true);
    private static OJ aEa;

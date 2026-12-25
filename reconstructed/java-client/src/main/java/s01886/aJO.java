@@ -6,6 +6,11 @@ import java.util.Objects;
 import java.util.Stack;
 
 public class aJO extends aKd<aJO.a, aJQ> {
+   protected java.lang.Object getResult() {
+      return this.bDD();
+   }
+
+
    private final Stack<Object> stack = new Stack<>();
    private final aJV cJY;
 

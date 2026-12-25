@@ -17,6 +17,11 @@ import org.joml.Vector3dc;
 import org.lwjgl.opengl.GL11;
 
 public class avM extends Ys {
+   static org.apache.logging.log4j.Logger LC() {
+      return LOGGER;
+   }
+
+
    static boolean a(avM var0) {
       return var0.bjy();
    }

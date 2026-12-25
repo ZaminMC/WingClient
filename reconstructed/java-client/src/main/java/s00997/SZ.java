@@ -15,6 +15,11 @@ import org.apache.logging.log4j.Logger;
 import org.jetbrains.annotations.Nullable;
 
 public class SZ {
+   static org.apache.logging.log4j.Logger LC() {
+      return LOGGER;
+   }
+
+
    static int a(SZ var0) {
       return var0.maxY;
    }

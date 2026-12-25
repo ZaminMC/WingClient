@@ -3,6 +3,11 @@ import mc.*;
 
 
 public class YS implements YR {
+   static cx aoz() {
+      return aSg;
+   }
+
+
    private static final net.badlion.clientcommon.util.cx<Boolean> aSg = new YT();
 
    @Override

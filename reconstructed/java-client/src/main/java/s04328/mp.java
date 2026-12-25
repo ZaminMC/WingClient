@@ -5,6 +5,15 @@ import mc.*;
 import org.joml.Vector2i;
 
 public class mp extends yM {
+   static aCN rF() {
+      return FA;
+   }
+
+   static aCN rG() {
+      return Fz;
+   }
+
+
    static mo a(mp var0) {
       return var0.FD;
    }

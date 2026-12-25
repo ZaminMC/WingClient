@@ -13,6 +13,11 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class aIv {
+   static org.apache.logging.log4j.Logger eR() {
+      return LOGGER;
+   }
+
+
    static AtomicReference a(aIv var0) {
       return var0.cBw;
    }

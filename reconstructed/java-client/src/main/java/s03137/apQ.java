@@ -11,6 +11,15 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class apQ extends ait {
+   static java.util.concurrent.atomic.AtomicReference aVB() {
+      return bMF;
+   }
+
+   static org.apache.logging.log4j.Logger access$000() {
+      return LOGGER;
+   }
+
+
    private static final Logger LOGGER = LogManager.getLogger(apQ.class);
    private static final AtomicReference<aiw> bMF = new AtomicReference<>(null);
    private static final AtomicReference<aiw> bMG = new AtomicReference<>(null);

@@ -10,6 +10,11 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 class aft {
+   static org.apache.logging.log4j.Logger eR() {
+      return LOGGER;
+   }
+
+
    static AtomicReference a(aft var0) {
       return var0.bbB;
    }

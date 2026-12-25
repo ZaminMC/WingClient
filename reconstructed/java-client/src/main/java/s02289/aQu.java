@@ -18,6 +18,11 @@ import java.util.List;
 import java.util.Objects;
 
 public class aQu extends Xl {
+   public void a(java.lang.String var0, Xu var1) {
+      this.b(var1, var2);
+   }
+
+
    private static final Function<eu, Xl> ik = new aQv();
    private final eu cXl;
 

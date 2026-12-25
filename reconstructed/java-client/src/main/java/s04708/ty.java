@@ -6,6 +6,11 @@ import java.util.regex.Pattern;
 import org.apache.commons.lang3.mutable.MutableDouble;
 
 public class ty extends zu<ty> {
+   static java.util.regex.Pattern wG() {
+      return PATTERN;
+   }
+
+
    static long a(ty var0, String var1) {
       return var0.bt(var1);
    }

@@ -23,6 +23,11 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class uT extends yM {
+   static org.apache.logging.log4j.Logger access$500() {
+      return LOGGER;
+   }
+
+
    static LinkedHashSet a(uT var0) {
       return var0.PQ;
    }

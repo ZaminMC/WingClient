@@ -14,6 +14,11 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class aFX {
+   static org.apache.logging.log4j.Logger access$000() {
+      return LOGGER;
+   }
+
+
    public static final List<String> czp = new ArrayList<>(Arrays.asList("1.16", "1.17", "1.18", "1.19", "1.20"));
    public static final File czq = new File(db.minecraft.UE(), "BLClient-Datapacks");
    public static final File czr = new File(db.minecraft.UE(), "resourcepacks/DataPacks");

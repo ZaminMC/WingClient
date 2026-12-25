@@ -9,6 +9,23 @@ import net.badlion.clientcommon.event.Event;
 import org.apache.commons.lang3.mutable.MutableBoolean;
 
 public class aas extends Ys {
+   static boolean apr() {
+      return aTe;
+   }
+
+   static java.util.List aps() {
+      return aTc;
+   }
+
+   static java.util.List apt() {
+      return aTb;
+   }
+
+   static boolean apu() {
+      return aTd;
+   }
+
+
    static List a(aas var0) {
       return var0.blockList;
    }

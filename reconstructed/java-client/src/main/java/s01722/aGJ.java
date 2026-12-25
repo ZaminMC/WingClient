@@ -10,6 +10,11 @@ import com.google.gson.TypeAdapterFactory;
 import com.google.gson.reflect.TypeToken;
 
 public class aGJ implements TypeAdapterFactory {
+   static com.google.gson.Gson bxP() {
+      return aTv;
+   }
+
+
    private static final Gson aTv = new Gson();
 
    public void k(JsonElement var1) {

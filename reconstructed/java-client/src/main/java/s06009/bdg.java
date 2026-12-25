@@ -14,6 +14,15 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class bdg {
+   static org.apache.logging.log4j.Logger c() {
+      return b;
+   }
+
+   static com.google.common.base.Splitter d() {
+      return a;
+   }
+
+
    private static final Splitter a = Splitter.on('\u0000').limit(6);
    private static final Logger b = LogManager.getLogger();
    private final List<ek> c = Collections.synchronizedList(Lists.newArrayList());

@@ -3,6 +3,11 @@ import mc.*;
 
 
 public class Pp extends Pk<Integer[]> {
+   protected void d(int var0, java.lang.Object var1) {
+      this.a(var1, var2);
+   }
+
+
    private final Po[] aFD;
 
    public Pp(String var1, int var2) {

@@ -12,6 +12,11 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class rq extends rD {
+   static org.apache.logging.log4j.Logger vV() {
+      return LOGGER;
+   }
+
+
    static void a(rq var0) {
       var0.vT();
    }
