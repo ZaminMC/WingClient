@@ -8,9 +8,6 @@ import java.util.Map;
 import java.util.Set;
 
 class nI implements Function<Boolean, Boolean> {
-   public java.lang.Object apply(java.lang.Object var1) {
-      return this.d((Boolean)(var1));
-   }
 
 
 

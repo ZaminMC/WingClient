@@ -5,9 +5,6 @@ import mc.*;
 import com.google.common.base.Function;
 
 class mU implements Function<Yv, String> {
-   public java.lang.Object apply(java.lang.Object var1) {
-      return this.e((Yv)(var1));
-   }
 
 
 

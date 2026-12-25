@@ -3,9 +3,6 @@ import mc.*;
 
 
 public class Qi extends Qg<Float> {
-   public void u(java.lang.Object var1) {
-      this.c((Float)(var1));
-   }
 
 
 

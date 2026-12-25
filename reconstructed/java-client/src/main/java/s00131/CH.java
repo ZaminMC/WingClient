@@ -6,9 +6,6 @@ import java.util.Set;
 import net.badlion.clientcommon.mods.render.crosshair.Preset;
 
 class CH implements net.badlion.clientcommon.util.cx<Preset> {
-   public void update(java.lang.Object var1) {
-      this.a((Preset)(var1));
-   }
 
 
 

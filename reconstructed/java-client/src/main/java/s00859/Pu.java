@@ -6,9 +6,6 @@ import org.joml.Vector3fc;
 import org.lwjgl.opengl.GL20;
 
 public class Pu extends Pk<Vector3fc> {
-   protected void d(int var1, java.lang.Object var2) {
-      this.a(var1, (Vector3fc)(var2));
-   }
 
 
 

@@ -5,9 +5,6 @@ import mc.*;
 import java.util.Comparator;
 
 final class awK implements Comparator<awO> {
-   public int compare(java.lang.Object var1, java.lang.Object var2) {
-      return this.a((awO)(var1), var2);
-   }
 
 
 

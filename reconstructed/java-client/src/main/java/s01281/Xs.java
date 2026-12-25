@@ -6,9 +6,6 @@ import com.google.common.base.Function;
 import java.util.Iterator;
 
 final class Xs implements Function<Xl, Iterator<Xl>> {
-   public java.lang.Object apply(java.lang.Object var1) {
-      return this.t((Xl)(var1));
-   }
 
 
 

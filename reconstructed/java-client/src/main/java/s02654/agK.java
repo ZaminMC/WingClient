@@ -9,9 +9,6 @@ import com.google.gson.stream.JsonWriter;
 import java.util.Collection;
 
 public class agK extends ahI<agu> {
-   public void b(java.lang.Object var1, java.lang.Object var2) {
-      this.a(var1, var2);
-   }
 
 
 

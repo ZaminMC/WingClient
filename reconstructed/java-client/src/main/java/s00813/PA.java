@@ -5,9 +5,6 @@ import mc.*;
 import com.google.common.base.Function;
 
 class PA implements Function<Nd, Nd> {
-   public java.lang.Object apply(java.lang.Object var1) {
-      return this.a((Nd)(var1));
-   }
 
 
 

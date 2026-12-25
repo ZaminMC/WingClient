@@ -5,9 +5,6 @@ import mc.*;
 import java.util.Comparator;
 
 class atc implements Comparator<aeN> {
-   public int compare(java.lang.Object var1, java.lang.Object var2) {
-      return this.a((aeN)(var1), var2);
-   }
 
 
 

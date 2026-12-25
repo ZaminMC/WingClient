@@ -3,9 +3,6 @@ import mc.*;
 
 
 class QC implements Um<Double> {
-   public java.lang.String format(java.lang.Object var1) {
-      return this.a((Double)(var1));
-   }
 
 
 

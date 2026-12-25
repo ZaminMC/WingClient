@@ -3,9 +3,6 @@ import mc.*;
 
 
 class acE implements adM<acx.a> {
-   public void accept(java.lang.Object var1) {
-      this.b((a)(var1));
-   }
 
 
 

@@ -3,9 +3,6 @@ import mc.*;
 
 
 class QN implements Ui<String> {
-   public void onChange(java.lang.Object var1) {
-      this.dx((String)(var1));
-   }
 
 
 

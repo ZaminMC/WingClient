@@ -3,9 +3,6 @@ import mc.*;
 
 
 class QM implements Ui<Float> {
-   public void onChange(java.lang.Object var1) {
-      this.d((Float)(var1));
-   }
 
 
 

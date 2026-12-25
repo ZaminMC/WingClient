@@ -5,9 +5,6 @@ import mc.*;
 import java.awt.Color;
 
 class Ba implements net.badlion.clientcommon.util.cx<String> {
-   public void update(java.lang.Object var1) {
-      this.av((String)(var1));
-   }
 
 
 

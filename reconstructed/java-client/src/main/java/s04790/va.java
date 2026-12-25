@@ -5,9 +5,6 @@ import mc.*;
 import org.apache.commons.io.FileUtils;
 
 class va implements net.badlion.clientcommon.util.cx<Boolean> {
-   public void update(java.lang.Object var1) {
-      this.f((Boolean)(var1));
-   }
 
 
 

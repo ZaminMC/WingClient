@@ -3,9 +3,6 @@ import mc.*;
 
 
 class agL extends ahK<agu> {
-   public double E(java.lang.Object var1) {
-      return this.b((agu)(var1));
-   }
 
 
 

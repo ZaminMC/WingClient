@@ -3,9 +3,6 @@ import mc.*;
 
 
 final class BT extends Ch {
-   public void accept(java.lang.Object var1) {
-      this.d((aCU)(var1));
-   }
 
 
 

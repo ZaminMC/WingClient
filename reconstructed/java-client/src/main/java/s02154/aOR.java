@@ -8,9 +8,6 @@ import javax.annotation.Nullable;
 import org.jetbrains.annotations.NotNull;
 
 final class aOR implements Function<zx, Vg> {
-   public java.lang.Object apply(java.lang.Object var1) {
-      return this.n((zx)(var1));
-   }
 
 
 

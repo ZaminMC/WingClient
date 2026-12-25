@@ -5,9 +5,6 @@ import mc.*;
 import org.jetbrains.annotations.Nullable;
 
 final class SQ implements Um<Float> {
-   public java.lang.String format(java.lang.Object var1) {
-      return this.b((Float)(var1));
-   }
 
 
 

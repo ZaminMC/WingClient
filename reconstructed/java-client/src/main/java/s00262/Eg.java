@@ -5,9 +5,6 @@ import mc.*;
 import com.google.gson.JsonObject;
 
 class Eg implements net.badlion.clientcommon.util.cx<String> {
-   public void update(java.lang.Object var1) {
-      this.av((String)(var1));
-   }
 
 
 

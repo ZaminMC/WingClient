@@ -7,9 +7,6 @@ import java.io.IOException;
 import java.nio.file.Files;
 
 class sk implements net.badlion.clientcommon.util.cx<String> {
-   public void update(java.lang.Object var1) {
-      this.av((String)(var1));
-   }
 
 
 

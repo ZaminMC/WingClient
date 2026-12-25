@@ -3,9 +3,6 @@ import mc.*;
 
 
 class Ra implements net.badlion.clientcommon.util.ac<Boolean> {
-   public void accept(java.lang.Object var1) {
-      this.o((Boolean)(var1));
-   }
 
 
 

@@ -3,9 +3,6 @@ import mc.*;
 
 
 class ro implements net.badlion.clientcommon.util.ac<Yl> {
-   public void accept(java.lang.Object var1) {
-      this.f((Yl)(var1));
-   }
 
 
 

@@ -3,9 +3,6 @@ import mc.*;
 
 
 final class NC implements Xg<NB> {
-   public void o(java.lang.Object var1) {
-      this.i((NB)(var1));
-   }
 
 
 

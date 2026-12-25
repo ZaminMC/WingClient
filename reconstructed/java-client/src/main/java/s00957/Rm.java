@@ -3,9 +3,6 @@ import mc.*;
 
 
 class Rm implements Ui<Integer> {
-   public void onChange(java.lang.Object var1) {
-      this.j((Integer)(var1));
-   }
 
 
 

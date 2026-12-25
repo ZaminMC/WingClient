@@ -12,9 +12,6 @@ import java.util.Date;
 import org.apache.commons.io.FilenameUtils;
 
 class acJ implements FileVisitor<Path> {
-   public java.nio.file.FileVisitResult postVisitDirectory(java.lang.Object var1, java.io.IOException var2) {
-      return this.b(var1, var2);
-   }
 
 
 

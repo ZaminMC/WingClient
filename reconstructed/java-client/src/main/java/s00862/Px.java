@@ -5,9 +5,6 @@ import mc.*;
 import java.nio.FloatBuffer;
 
 public class Px extends Pk<FloatBuffer> {
-   protected void d(int var1, java.lang.Object var2) {
-      this.e(var1, (FloatBuffer)(var2));
-   }
 
 
 

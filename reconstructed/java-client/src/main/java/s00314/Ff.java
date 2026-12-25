@@ -3,9 +3,6 @@ import mc.*;
 
 
 class Ff implements net.badlion.clientcommon.util.cu<String> {
-   public float f(java.lang.Object var1) {
-      return this.cc((String)(var1));
-   }
 
 
 

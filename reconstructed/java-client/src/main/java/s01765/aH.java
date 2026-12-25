@@ -60,7 +60,7 @@ public class aH extends TypeAdapter<bgm> {
       if (var2 == null) {
          throw new JsonSyntaxException("Missing variants");
       } else {
-         return new bgm(var2);
+         return new mc.bgm(var2);
       }
    }
 }

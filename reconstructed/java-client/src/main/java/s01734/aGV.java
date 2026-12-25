@@ -11,9 +11,6 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class aGV extends TypeAdapter<MutableInt> {
-   public void write(com.google.gson.stream.JsonWriter var1, java.lang.Object var2) {
-      this.a(var1, (MutableInt)(var2));
-   }
 
 
 

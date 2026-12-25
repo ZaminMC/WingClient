@@ -5,9 +5,6 @@ import mc.*;
 import org.jetbrains.annotations.Nullable;
 
 final class RF implements Ui<Boolean> {
-   public void onChange(java.lang.Object var1) {
-      this.q((Boolean)(var1));
-   }
 
 
 

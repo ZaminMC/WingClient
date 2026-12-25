@@ -3,9 +3,6 @@ import mc.*;
 
 
 class jr extends Ch {
-   public void accept(java.lang.Object var1) {
-      this.d((aCU)(var1));
-   }
 
 
 

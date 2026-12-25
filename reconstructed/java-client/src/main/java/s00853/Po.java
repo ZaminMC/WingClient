@@ -5,9 +5,6 @@ import mc.*;
 import org.lwjgl.opengl.GL20;
 
 public class Po extends Pk<Integer> {
-   protected void d(int var1, java.lang.Object var2) {
-      this.a(var1, (Integer)(var2));
-   }
 
 
 

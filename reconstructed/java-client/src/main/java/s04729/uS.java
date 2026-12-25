@@ -5,9 +5,6 @@ import mc.*;
 import java.util.List;
 
 class uS implements net.badlion.clientcommon.util.cx<List<aIM>> {
-   public void update(java.lang.Object var1) {
-      this.l((List<aIM>)(var1));
-   }
 
 
 

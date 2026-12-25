@@ -3,9 +3,6 @@ import mc.*;
 
 
 final class adu implements adK<adF, adk> {
-   public void accept(java.lang.Object var1, java.lang.Object var2) {
-      this.a((adF)(var1), var2);
-   }
 
 
 

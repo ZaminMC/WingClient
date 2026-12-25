@@ -3,9 +3,6 @@ import mc.*;
 
 
 class atF implements net.badlion.clientcommon.mods.render.aO.a<atO> {
-   public boolean K(java.lang.Object var1) {
-      return this.a((atO)(var1));
-   }
 
 
 

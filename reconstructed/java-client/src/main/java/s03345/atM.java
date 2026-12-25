@@ -3,9 +3,6 @@ import mc.*;
 
 
 class atM implements net.badlion.clientcommon.util.cx<auj> {
-   public void update(java.lang.Object var1) {
-      this.a((auj)(var1));
-   }
 
 
 

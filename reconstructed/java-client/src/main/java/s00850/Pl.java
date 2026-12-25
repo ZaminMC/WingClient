@@ -5,9 +5,6 @@ import mc.*;
 import org.lwjgl.opengl.GL20;
 
 public class Pl extends Pk<Boolean> {
-   protected void d(int var1, java.lang.Object var2) {
-      this.b(var1, (Boolean)(var2));
-   }
 
 
 

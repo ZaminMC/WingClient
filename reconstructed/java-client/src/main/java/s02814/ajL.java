@@ -7,9 +7,6 @@ import com.google.gson.JsonObject;
 import java.util.LinkedList;
 
 class ajL implements adM<JsonObject> {
-   public void accept(java.lang.Object var1) {
-      this.l((JsonObject)(var1));
-   }
 
 
 

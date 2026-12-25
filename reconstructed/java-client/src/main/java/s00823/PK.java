@@ -5,9 +5,6 @@ import mc.*;
 import java.util.Comparator;
 
 public class PK implements Comparator<PJ> {
-   public int compare(java.lang.Object var1, java.lang.Object var2) {
-      return this.a((PJ)(var1), var2);
-   }
 
 
 

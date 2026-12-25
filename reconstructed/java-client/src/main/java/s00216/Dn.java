@@ -3,9 +3,6 @@ import mc.*;
 
 
 class Dn implements net.badlion.clientcommon.util.cx<IR> {
-   public void update(java.lang.Object var1) {
-      this.d((IR)(var1));
-   }
 
 
 

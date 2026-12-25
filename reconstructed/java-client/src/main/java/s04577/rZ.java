@@ -7,9 +7,6 @@ import java.util.List;
 import java.util.Map;
 
 class rZ implements net.badlion.clientcommon.util.cx<String> {
-   public void update(java.lang.Object var1) {
-      this.av((String)(var1));
-   }
 
 
 

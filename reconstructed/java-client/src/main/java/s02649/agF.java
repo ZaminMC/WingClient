@@ -10,9 +10,6 @@ import java.util.Collection;
 import org.joml.Vector3d;
 
 public class agF extends ahI<Vector3d> {
-   public void b(java.lang.Object var1, java.lang.Object var2) {
-      this.a(var1, var2);
-   }
 
 
 

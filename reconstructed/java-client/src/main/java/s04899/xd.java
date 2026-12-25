@@ -5,9 +5,6 @@ import mc.*;
 import com.google.common.base.Function;
 
 class xd implements Function<net.badlion.a.xo, String> {
-   public java.lang.Object apply(java.lang.Object var1) {
-      return this.b((xo)(var1));
-   }
 
 
 

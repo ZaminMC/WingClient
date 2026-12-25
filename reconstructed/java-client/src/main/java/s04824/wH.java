@@ -3,9 +3,6 @@ import mc.*;
 
 
 class wH implements net.badlion.clientcommon.util.cx<wF> {
-   public void update(java.lang.Object var1) {
-      this.g((wF)(var1));
-   }
 
 
 

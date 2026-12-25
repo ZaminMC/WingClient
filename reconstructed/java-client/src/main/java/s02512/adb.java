@@ -7,9 +7,6 @@ import com.google.gson.JsonPrimitive;
 import java.util.regex.Pattern;
 
 public class adb extends acY<Pattern> {
-   public com.google.gson.JsonElement serialize(java.lang.Object var1) {
-      return this.a((Pattern)(var1));
-   }
 
 
 

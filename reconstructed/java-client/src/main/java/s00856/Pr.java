@@ -8,9 +8,6 @@ import org.joml.Matrix4f;
 import org.lwjgl.BufferUtils;
 
 public class Pr extends Pk<Matrix4f> {
-   protected void d(int var1, java.lang.Object var2) {
-      this.b(var1, (Matrix4f)(var2));
-   }
 
 
 

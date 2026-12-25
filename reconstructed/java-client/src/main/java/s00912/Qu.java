@@ -5,9 +5,6 @@ import mc.*;
 import org.jetbrains.annotations.Nullable;
 
 class Qu implements Ui<String> {
-   public void onChange(java.lang.Object var1) {
-      this.dx((String)(var1));
-   }
 
 
 

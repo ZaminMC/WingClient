@@ -6,9 +6,6 @@ import org.joml.Vector2f;
 import org.lwjgl.opengl.GL20;
 
 public class Pt extends Pk<Vector2f> {
-   protected void d(int var1, java.lang.Object var2) {
-      this.a(var1, (Vector2f)(var2));
-   }
 
 
 

@@ -5,9 +5,6 @@ import mc.*;
 import org.joml.Quaternionf;
 
 public class aNC implements aNE<Quaternionf> {
-   public void setTarget(java.lang.Object var1) {
-      this.b((Quaternionf)(var1));
-   }
 
 
    public Quaternionf get() {

@@ -132,7 +132,7 @@ public class bot {
             throw new RuntimeException("Encountered an exception when loading model definition of model " + var2.toString(), var6);
          }
 
-         var3 = new bgm(var4);
+         var3 = new mc.bgm(var4);
          this.t.put(var2, var3);
          cy.registerDefinition(var2, var4);
       }

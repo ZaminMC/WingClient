@@ -5,9 +5,6 @@ import mc.*;
 import org.joml.Vector3d;
 
 class agI extends ahK<Vector3d> {
-   public double E(java.lang.Object var1) {
-      return this.d((Vector3d)(var1));
-   }
 
 
 

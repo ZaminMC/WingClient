@@ -5,9 +5,6 @@ import mc.*;
 import com.google.common.base.Function;
 
 class wa implements Function<awJ, String> {
-   public java.lang.Object apply(java.lang.Object var1) {
-      return this.b((awJ)(var1));
-   }
 
 
 

@@ -5,9 +5,6 @@ import mc.*;
 import com.google.common.base.Predicate;
 
 class atb implements Predicate<Ve> {
-   public boolean apply(java.lang.Object var1) {
-      return this.g((Ve)(var1));
-   }
 
 
 

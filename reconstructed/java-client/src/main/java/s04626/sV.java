@@ -5,9 +5,6 @@ import mc.*;
 import com.google.common.base.Function;
 
 class sV implements Function<Hp<?>, Boolean> {
-   public java.lang.Object apply(java.lang.Object var1) {
-      return this.a((Hp<?>)(var1));
-   }
 
 
 

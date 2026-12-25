@@ -5,9 +5,6 @@ import mc.*;
 import org.joml.Matrix4f;
 
 public class Pq extends Pk<Matrix4f[]> {
-   protected void d(int var1, java.lang.Object var2) {
-      this.a(var1, var2);
-   }
 
 
 

@@ -3,9 +3,6 @@ import mc.*;
 
 
 class adA implements adL<ady, ady, ady> {
-   public java.lang.Object apply(java.lang.Object var1, java.lang.Object var2) {
-      return this.a((ady)(var1), var2);
-   }
 
 
 

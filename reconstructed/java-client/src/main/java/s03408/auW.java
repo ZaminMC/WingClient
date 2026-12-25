@@ -3,9 +3,6 @@ import mc.*;
 
 
 public class auW implements Comparable<auW> {
-   public int compareTo(java.lang.Object var1) {
-      return this.a((auW)(var1));
-   }
 
 
 
