@@ -1664,7 +1664,7 @@ public class ConnectedTextures {
          }
       }
 
-      ConnectedProperties[] var7 = var0.toArray(new ConnectedProperties[var0.size()]);
+      ConnectedProperties[] var7 = (ConnectedProperties[])var0.toArray(new ConnectedProperties[var0.size()]);
       HashSet var9 = new HashSet();
       HashSet var3 = new HashSet();
 
@@ -1689,7 +1689,7 @@ public class ConnectedTextures {
       for (int var2 = 0; var2 < var0.size(); var2++) {
          List var3 = (List)var0.get(var2);
          if (var3 != null) {
-            ConnectedProperties[] var4 = var3.toArray(new ConnectedProperties[var3.size()]);
+            ConnectedProperties[] var4 = (ConnectedProperties[])var3.toArray(new ConnectedProperties[var3.size()]);
             var1[var2] = var4;
          }
       }
@@ -1700,7 +1700,7 @@ public class ConnectedTextures {
    private static void addToTileList(ConnectedProperties var0, List var1) {
       if (var0.matchTileIcons != null) {
          for (int var2 = 0; var2 < var0.matchTileIcons.length; var2++) {
-            bmi var3 = (bmi)var0.matchTileIcons()[var2];
+            bmi var3 = (bmi)var0.matchTileIcons[var2];
             if (!(var3 instanceof bmi)) {
                Config.warn("TextureAtlasSprite is not TextureAtlasSprite: " + var3 + ", name: " + var3.i());
             } else {
@@ -1770,6 +1770,6 @@ public class ConnectedTextures {
          }
       }
 
-      return var0.toArray(new String[var0.size()]);
+      return (String[])var0.toArray(new String[var0.size()]);
    }
 }

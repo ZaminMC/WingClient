@@ -53,7 +53,8 @@ if os.path.isdir(STUBS_SRC):
                  or any(os.path.getmtime(os.path.join(STUBS_OUT, os.path.relpath(p, STUBS_SRC)[:-5] + '.class')) < newest_src for p in srcs if os.path.exists(os.path.join(STUBS_OUT, os.path.relpath(p, STUBS_SRC)[:-5] + '.class')))):
         os.makedirs(STUBS_OUT, exist_ok=True)
         print('compiling %d stub sources -> stub-classes (self-heal)...' % len(srcs))
-        rs = subprocess.run([JAVAC, '-d', STUBS_OUT] + srcs, capture_output=True, text=True)
+        stub_cp = [p2 for p2 in cp if 'stub-classes' not in p2]
+        rs = subprocess.run([JAVAC, '-cp', os.pathsep.join(stub_cp), '-d', STUBS_OUT] + srcs, capture_output=True, text=True)
         if rs.returncode != 0:
             print('STUB COMPILE FAILED:\n' + (rs.stdout + rs.stderr)[:2000])
             sys.exit(1)

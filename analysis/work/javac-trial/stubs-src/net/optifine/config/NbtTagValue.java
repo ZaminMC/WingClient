@@ -8,5 +8,6 @@ public class NbtTagValue {
    public String getValue() { return this.value; }
 
    public boolean matches(Object nbt) { return false; }
+   public boolean matchesValue(String value) { return false; }
 
 }

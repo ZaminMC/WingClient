@@ -4,7 +4,7 @@
   "source_files_clean": 4853,
   "classpath_entries": 55,
   "javac_exit": 1,
-  "error_lines": 2712,
+  "error_lines": 2696,
   "failed_files": {
     "s00022/AE.java": 3,
     "s00025/AH.java": 1,
@@ -1485,7 +1485,7 @@
     "s06269/aRx.java": 1,
     "s06270/aRy.java": 8,
     "s06271/aRz.java": 1,
-    "s06273/ConnectedTextures.java": 18,
+    "s06273/ConnectedTextures.java": 2,
     "s06275/CustomItems.java": 27,
     "s06276/RandomEntities.java": 16,
     "s06277/GuiOtherSettingsOF.java": 6,
