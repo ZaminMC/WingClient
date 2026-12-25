@@ -8,6 +8,8 @@ class atH implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 
 
 
+
+
    private final atE cfo;
    atH(atE var1) {
       this.cfo = var1;

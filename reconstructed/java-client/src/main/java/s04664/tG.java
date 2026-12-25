@@ -8,6 +8,8 @@ class tG implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 
 
 
+
+
    private final tE Om;
    private final Yq Gk;
    tG(tE var1, Yq var2) {

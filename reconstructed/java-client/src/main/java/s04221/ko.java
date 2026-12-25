@@ -6,6 +6,8 @@ class ko implements net.badlion.clientcommon.util.cx<String> {
 
 
 
+
+
    private final kj CK;
    ko(kj var1) {
       this.CK = var1;

@@ -8,6 +8,8 @@ class afJ implements Function<Boolean, Boolean> {
 
 
 
+
+
    private final afH bbZ;
    afJ(afH var1) {
       this.bbZ = var1;

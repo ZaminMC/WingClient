@@ -6,6 +6,8 @@ class Co implements net.badlion.clientcommon.util.cx<Integer> {
 
 
 
+
+
    private final Ck aax;
    Co(Ck var1) {
       this.aax = var1;

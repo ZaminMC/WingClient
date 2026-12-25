@@ -8,6 +8,8 @@ class abX implements Function<Boolean, Boolean> {
 
 
 
+
+
    private final abW aVU;
    abX(abW var1) {
       this.aVU = var1;

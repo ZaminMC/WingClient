@@ -8,6 +8,8 @@ class qR implements Function<Boolean, Boolean> {
 
 
 
+
+
    private final qM LJ;
    private final qM.a LL;
    qR(qM var1, qM.a var2) {

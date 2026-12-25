@@ -4,7 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class Nh {
-   static final int[] aAq = new int[Nc.c.COLOR_FLOAT.values().length];
+   static int[] aAq = new int[Nc.c.COLOR_FLOAT.values().length];
    static final int[] aAn = new int[Nc.b.values().length];
    static {
       try {

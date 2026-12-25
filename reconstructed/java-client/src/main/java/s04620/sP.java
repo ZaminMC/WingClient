@@ -8,6 +8,8 @@ class sP implements Function<Hp<?>, Boolean> {
 
 
 
+
+
    private final sA NK;
    sP(sA var1) {
       this.NK = var1;

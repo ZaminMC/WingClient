@@ -6,6 +6,8 @@ class wv implements net.badlion.clientcommon.util.cx<Integer> {
 
 
 
+
+
    private final wf QT;
    wv(wf var1) {
       this.QT = var1;

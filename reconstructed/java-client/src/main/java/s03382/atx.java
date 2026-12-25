@@ -8,6 +8,8 @@ class atx implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 
 
 
+
+
    private final atn bZf;
    atx(atn var1) {
       this.bZf = var1;

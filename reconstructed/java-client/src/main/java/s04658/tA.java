@@ -6,6 +6,8 @@ class tA implements net.badlion.clientcommon.util.cx<String> {
 
 
 
+
+
    private final ty Oi;
    tA(ty var1) {
       this.Oi = var1;

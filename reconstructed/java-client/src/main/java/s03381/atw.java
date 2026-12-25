@@ -6,6 +6,8 @@ class atw implements net.badlion.clientcommon.util.cx<aCN> {
 
 
 
+
+
    private final atn bZf;
    atw(atn var1) {
       this.bZf = var1;

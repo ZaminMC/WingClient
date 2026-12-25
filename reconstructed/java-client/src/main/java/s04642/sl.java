@@ -6,6 +6,8 @@ class sl implements net.badlion.clientcommon.util.cx<Boolean> {
 
 
 
+
+
    private final sg MT;
    sl(sg var1) {
       this.MT = var1;

@@ -6,6 +6,8 @@ class FJ implements net.badlion.clientcommon.util.cx<String> {
 
 
 
+
+
    private final FH agG;
    private final Iv agF;
    FJ(FH var1, Iv var2) {

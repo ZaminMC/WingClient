@@ -8,6 +8,8 @@ final class RD implements Um<Float> {
 
 
 
+
+
    public String b(@Nullable Float var1) {
       int var2 = var1.intValue();
       return var2 == 0

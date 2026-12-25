@@ -8,6 +8,8 @@ class uY implements net.badlion.clientcommon.util.cx<String> {
 
 
 
+
+
    private final uX Qb;
    uY(uX var1) {
       this.Qb = var1;

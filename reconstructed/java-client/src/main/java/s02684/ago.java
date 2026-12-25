@@ -8,6 +8,8 @@ class ago implements Function<Boolean, Boolean> {
 
 
 
+
+
    private final agf bdG;
    ago(agf var1) {
       this.bdG = var1;

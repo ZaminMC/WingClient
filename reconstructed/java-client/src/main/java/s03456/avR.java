@@ -8,6 +8,8 @@ class avR implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 
 
 
+
+
    private final avQ cjs;
    avR(avQ var1) {
       this.cjs = var1;

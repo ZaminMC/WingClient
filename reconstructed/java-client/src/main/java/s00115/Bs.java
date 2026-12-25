@@ -6,6 +6,8 @@ class Bs implements net.badlion.clientcommon.util.cx<aCN> {
 
 
 
+
+
    private final Bk ZI;
    Bs(Bk var1) {
       this.ZI = var1;

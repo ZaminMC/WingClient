@@ -8,6 +8,8 @@ class lL implements net.badlion.clientcommon.util.cx<Boolean> {
 
 
 
+
+
    private final lK DW;
    lL(lK var1) {
       this.DW = var1;

@@ -4,7 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class aCO {
-   static final int[] csv = new int[aCN.b.TOP_LEFT.values().length];
+   static int[] csv = new int[aCN.b.TOP_LEFT.values().length];
    static final int[] cns = new int[aCN.a.values().length];
    static {
       try {

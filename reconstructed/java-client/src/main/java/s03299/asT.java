@@ -8,6 +8,8 @@ class asT implements Function<Boolean, Boolean> {
 
 
 
+
+
    private final asQ bYg;
    asT(asQ var1) {
       this.bYg = var1;

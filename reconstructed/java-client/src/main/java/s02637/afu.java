@@ -11,6 +11,8 @@ class afu implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.u
 
 
 
+
+
    private final aft bbD;
    afu(aft var1) {
       this.bbD = var1;

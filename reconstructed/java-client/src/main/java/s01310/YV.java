@@ -6,6 +6,8 @@ class YV implements net.badlion.clientcommon.util.cx<Boolean> {
 
 
 
+
+
    private final YS aSi;
    private final Zk aSj;
    YV(YS var1, Zk var2) {

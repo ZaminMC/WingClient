@@ -9,6 +9,8 @@ class aQe implements net.badlion.clientcommon.util.cx<Boolean> {
 
 
 
+
+
    private final aQc cWW;
    private final avb cWX;
    aQe(aQc var1, avb var2) {

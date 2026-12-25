@@ -8,6 +8,8 @@ class atr implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 
 
 
+
+
    private final atn bZf;
    atr(atn var1) {
       this.bZf = var1;

@@ -5,6 +5,8 @@ import mc.*;
 class jy implements net.badlion.clientcommon.util.cx<String> {
 
 
+
+
    public int c;
    public int h;
    public int j;

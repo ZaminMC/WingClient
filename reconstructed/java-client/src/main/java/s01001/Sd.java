@@ -8,6 +8,8 @@ final class Sd implements Ui<Boolean> {
 
 
 
+
+
    public void q(@Nullable Boolean var1) {
       db.getInstance().fK().k("ofEmissiveTextures", var1);
       db.jW.update(var1);

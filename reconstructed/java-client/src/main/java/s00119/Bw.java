@@ -6,6 +6,8 @@ class Bw implements net.badlion.clientcommon.util.cx<Boolean> {
 
 
 
+
+
    private final Bv ZP;
    Bw(Bv var1) {
       this.ZP = var1;

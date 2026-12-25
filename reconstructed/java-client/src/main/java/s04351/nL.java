@@ -8,6 +8,8 @@ final class nL implements Predicate<aoH> {
 
 
 
+
+
    public boolean a(aoH var1) {
       return var1.aSe().contains(nK.REFORGES.getCategory());
    }

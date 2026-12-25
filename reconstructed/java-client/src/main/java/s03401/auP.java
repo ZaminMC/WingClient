@@ -8,6 +8,8 @@ class auP implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 
 
 
+
+
    private final auK cig;
    auP(auK var1) {
       this.cig = var1;

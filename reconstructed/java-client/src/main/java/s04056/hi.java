@@ -6,6 +6,8 @@ class hi implements net.badlion.clientcommon.util.cx<Boolean> {
 
 
 
+
+
    private final hh Ai;
    hi(hh var1) {
       this.Ai = var1;

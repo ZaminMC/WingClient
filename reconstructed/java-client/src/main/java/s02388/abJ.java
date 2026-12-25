@@ -8,6 +8,8 @@ class abJ implements net.badlion.clientcommon.util.cx<abF.a> {
 
 
 
+
+
    private final abF aUX;
    abJ(abF var1) {
       this.aUX = var1;

@@ -8,6 +8,8 @@ class agj implements Function<Boolean, Boolean> {
 
 
 
+
+
    private final agf bdG;
    agj(agf var1) {
       this.bdG = var1;

@@ -13,6 +13,8 @@ public class agF extends ahI<Vector3d> {
 
 
 
+
+
    public Vector3d x(JsonReader var1) {
       return this.y(var1);
    }

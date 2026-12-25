@@ -6,6 +6,8 @@ class Cg implements net.badlion.clientcommon.util.cx<aCN> {
 
 
 
+
+
    private final BY aal;
    Cg(BY var1) {
       this.aal = var1;

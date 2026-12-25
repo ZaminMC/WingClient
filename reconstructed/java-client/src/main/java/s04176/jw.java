@@ -8,6 +8,8 @@ class jw implements net.badlion.clientcommon.util.cx<Boolean> {
 
 
 
+
+
    private final jn BR;
    private final MutableBoolean BV;
    jw(jn var1, MutableBoolean var2) {

@@ -8,6 +8,8 @@ class auI implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 
 
 
+
+
    private final auG cie;
    auI(auG var1) {
       this.cie = var1;

@@ -14,7 +14,7 @@
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00493/Iz.java:11: error: method o(a) is already defined in class Iz
    public Iz o(At.a var1) {
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00556/KI.java:17: error: method c(Supplier) is already defined in class KI
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00556/KI.java:22: error: method c(Supplier) is already defined in class KI
    public KB c(java.util.function.Supplier var0) {
              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00698/Ms.java:16: error: method iterator() is already defined in class Ms
@@ -299,10 +299,7 @@
                  ^
   symbol:   class adm
   location: class mc
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03857/dv.java:18: error: method compare(b,b) is already defined in class dv
-   public int compare(net.badlion.a.dt.b var1, net.badlion.a.dt.b var2) {
-              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03857/dv.java:21: error: method compare(Object,Object) is already defined in class dv
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03857/dv.java:18: error: method compare(Object,Object) is already defined in class dv
    public int compare(Object var1, Object var2) {
               ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04387/nv.java:15: error: method b(mR) is already defined in class nv
@@ -317,10 +314,7 @@
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04389/nx.java:18: error: method b(mR) is already defined in class nx
    public Fo b(mR var1) {
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04636/sf.java:18: error: method compare(a,a) is already defined in class sf
-   public int compare(net.badlion.a.rQ.a var1, net.badlion.a.rQ.a var2) {
-              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04636/sf.java:21: error: method compare(Object,Object) is already defined in class sf
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04636/sf.java:18: error: method compare(Object,Object) is already defined in class sf
    public int compare(Object var1, Object var2) {
               ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05049/b.java:33: warning: FwDispatcher is internal proprietary API and may be removed in a future release
@@ -337,13 +331,10 @@ import sun.misc.Unsafe;
                       ^
   symbol:   class DotType
   location: class f
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05545/u.java:17: error: method compare(Object,Object) is already defined in class u
-   public int compare(Object var1, Object var2) {
-              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05545/u.java:21: error: method compare(c,c) is already defined in class u
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05545/u.java:18: error: method compare(c,c) is already defined in class u
    public int compare(net.badlion.clientcommon.mods.render.g.c var1, net.badlion.clientcommon.mods.render.g.c var2) {
               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05545/u.java:24: error: method compare(Object,Object) is already defined in class u
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05545/u.java:21: error: method compare(Object,Object) is already defined in class u
    public int compare(Object var1, Object var2) {
               ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05607/Internals.java:9: warning: Unsafe is internal proprietary API and may be removed in a future release
@@ -1241,7 +1232,7 @@ class BF implements net.badlion.clientcommon.util.cx<aCN> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00080/BJ.java:5: error: BJ is not abstract and does not override abstract method update(Boolean) in cx
 class BJ implements net.badlion.clientcommon.util.cx<Boolean> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00080/BJ.java:15: error: ZN has private access in BI
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00080/BJ.java:17: error: ZN has private access in BI
       this.aaa.ZN.update(var1);
               ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00081/BK.java:29: error: reference to a is ambiguous
@@ -1290,7 +1281,7 @@ class Bl implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00109/Bm.java:5: error: Bm is not abstract and does not override abstract method update(Boolean) in cx
 class Bm implements net.badlion.clientcommon.util.cx<Boolean> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00109/Bm.java:15: error: ZI has private access in Bl
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00109/Bm.java:17: error: ZI has private access in Bl
       this.ZJ.ZI.ZF.pV();
              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00114/Br.java:5: error: Br is not abstract and does not override abstract method update(aCN) in cx
@@ -1302,7 +1293,7 @@ class Bs implements net.badlion.clientcommon.util.cx<aCN> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00119/Bw.java:5: error: Bw is not abstract and does not override abstract method update(Boolean) in cx
 class Bw implements net.badlion.clientcommon.util.cx<Boolean> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00119/Bw.java:15: error: ZN has private access in Bv
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00119/Bw.java:17: error: ZN has private access in Bv
       this.ZP.ZN.update(var1);
              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05377/aq.java:221: error: incompatible types: ImmutableList<Object> cannot be converted to ImmutableList<Preset>
@@ -1434,7 +1425,7 @@ class Cn implements net.badlion.clientcommon.util.cx<Integer> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00164/Co.java:5: error: Co is not abstract and does not override abstract method update(Integer) in cx
 class Co implements net.badlion.clientcommon.util.cx<Integer> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00164/Co.java:16: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00164/Co.java:18: error: cannot find symbol
          Ck.d(this.aax).update(this.aax.aN(var1));
                        ^
   symbol:   method update(int)
@@ -1546,37 +1537,37 @@ class Dn implements net.badlion.clientcommon.util.cx<IR> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00218/Dp.java:5: error: Dp is not abstract and does not override abstract method update(Boolean) in cx
 class Dp implements net.badlion.clientcommon.util.cx<Boolean> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00218/Dp.java:16: error: acE has private access in Do
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00218/Dp.java:18: error: acE has private access in Do
          Dm.a(this.acF.acE).yl();
                       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00220/Dr.java:5: error: Dr is not abstract and does not override abstract method update(Boolean) in cx
 class Dr implements net.badlion.clientcommon.util.cx<Boolean> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00220/Dr.java:15: error: Si has private access in Dq
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00220/Dr.java:17: error: Si has private access in Dq
          boolean var2 = Dm.b(this.acG.acE).HX() == this.acG.Si;
                                                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00220/Dr.java:16: error: Si has private access in Dq
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00220/Dr.java:18: error: Si has private access in Dq
          IR var3 = Dm.b(this.acG.acE).cD(this.acG.Si.Hy().getName());
                                                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00220/Dr.java:25: error: Si has private access in Dq
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00220/Dr.java:27: error: Si has private access in Dq
             var6.setName(this.acG.Si.getName());
                                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00220/Dr.java:31: error: Si has private access in Dq
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00220/Dr.java:33: error: Si has private access in Dq
             Dm.b(this.acG.acE).k(this.acG.Si);
                                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00220/Dr.java:35: error: Si has private access in Dq
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00220/Dr.java:37: error: Si has private access in Dq
                Dm.b(this.acG.acE).cE(this.acG.Si.getName());
                                              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00222/Dt.java:5: error: Dt is not abstract and does not override abstract method update(Boolean) in cx
 class Dt implements net.badlion.clientcommon.util.cx<Boolean> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00222/Dt.java:15: error: Si has private access in Ds
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00222/Dt.java:17: error: Si has private access in Ds
          if (Dm.b(this.acH.acE).HX() == this.acH.Si) {
                                                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00222/Dt.java:19: error: Si has private access in Ds
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00222/Dt.java:21: error: Si has private access in Ds
          Dm.b(this.acH.acE).k(this.acH.Si);
                                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00222/Dt.java:20: error: Si has private access in Ds
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00222/Dt.java:22: error: Si has private access in Ds
          Dm.b(this.acH.acE).m(this.acH.Si);
                                       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00235/EF.java:5: error: EF is not abstract and does not override abstract method update(String) in cx
@@ -1640,22 +1631,22 @@ class Ff implements net.badlion.clientcommon.util.cu<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00331/Fw.java:5: error: Fw is not abstract and does not override abstract method update(Boolean) in cx
 class Fw implements net.badlion.clientcommon.util.cx<Boolean> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00331/Fw.java:16: error: agg has private access in Fv
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00331/Fw.java:18: error: agg has private access in Fv
          this.agh.agg.GR.setModAdded(false);
                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00331/Fw.java:17: error: agg has private access in Fv
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00331/Fw.java:19: error: agg has private access in Fv
          this.agh.agg.GR.setEnabled(false);
                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00331/Fw.java:18: error: agg has private access in Fv
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00331/Fw.java:20: error: agg has private access in Fv
          this.agh.agg.GV.sd();
                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00331/Fw.java:19: error: agg has private access in Fv
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00331/Fw.java:21: error: agg has private access in Fv
          this.agh.agg.GV.sa();
                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00331/Fw.java:20: error: agg has private access in Fv
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00331/Fw.java:22: error: agg has private access in Fv
          this.agh.agg.GV.sh();
                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00331/Fw.java:21: error: agg has private access in Fv
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00331/Fw.java:23: error: agg has private access in Fv
          db.getInstance().fJ().a(new aHI().a(aHH.a.SUCCESS).lM(LC.b("Mods")).lN(LC.b("Successfully removed {0}", this.agh.agg.GR.getDisplayName())).byS());
                                                                                                                          ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00332/Fx.java:7: error: Fx is not abstract and does not override abstract method update(MutableBoolean) in cx
@@ -1759,7 +1750,7 @@ class HU implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00411/HW.java:5: error: HW is not abstract and does not override abstract method update(Boolean) in cx
 class HW implements net.badlion.clientcommon.util.cx<Boolean> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00411/HW.java:17: error: ajX has private access in HV
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00411/HW.java:19: error: ajX has private access in HV
          aAi var3 = HT.c(this.ajY.ajX);
                                  ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00412/HX.java:5: error: HX is not abstract and does not override abstract method update(f) in cx
@@ -1921,15 +1912,15 @@ class JP implements Function<Nd, Nd> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00513/JS.java:7: error: JS is not abstract and does not override abstract method apply(Nd) in Function
 class JS implements Function<Nd, Nd> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00556/KI.java:7: error: KI is not abstract and does not override abstract method br(float) in KB
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00556/KI.java:7: error: KI is not abstract and does not override abstract method bq(float) in KB
 public class KI extends Kx<KI> implements KB {
        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00556/KI.java:18: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00556/KI.java:23: error: cannot find symbol
       return this.n(var1);
                     ^
   symbol:   variable var1
   location: class KI
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00556/KI.java:28: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00556/KI.java:33: error: cannot find symbol
       return this.o(var1);
                     ^
   symbol:   variable var1
@@ -2000,12 +1991,6 @@ public class KI extends Kx<KI> implements KB {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00627/La.java:7: error: La is not abstract and does not override abstract method compare(aGa,aGa) in Comparator
 class La implements Comparator<aGa> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00628/Lb.java:26: error: cannot assign a value to static final variable aqZ
-      aqZ = new int[aGh.values().length];
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00628/Lb.java:48: error: cannot assign a value to static final variable aqY
-      aqY = new int[aGg.values().length];
-      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00638/Ll.java:7: error: Ll is not abstract and does not override abstract method apply(Nd) in Function
 class Ll implements Function<Nd, Nd> {
 ^
@@ -2079,7 +2064,7 @@ final class NC implements Xg<NB> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00710/ND.java:5: error: ND is not abstract and does not override abstract method n(NB) in Xg
 final class ND implements Xg<NB> {
       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00710/ND.java:149: error: name clash: o(Object) in ND and o(NB) in Xg have the same erasure, yet neither overrides the other
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00710/ND.java:151: error: name clash: o(Object) in ND and o(NB) in Xg have the same erasure, yet neither overrides the other
    public void o(Object var1) {
                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00711/NE.java:7: error: a has private access in NB
@@ -2091,9 +2076,6 @@ final class ND implements Xg<NB> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00711/NE.java:15: error: a has private access in NB
          aCc[NB.a.UNDERLINE.ordinal()] = 2;
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00740/Nh.java:25: error: cannot assign a value to static final variable aAq
-      aAq = new int[Nc.values().length];
-      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00740/Nh.java:25: error: cannot find symbol
       aAq = new int[Nc.values().length];
                       ^
@@ -2187,11 +2169,11 @@ public class Px extends Pk<FloatBuffer> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00866/QA.java:5: error: QA is not abstract and does not override abstract method format(Integer) in Um
 class QA implements Um<Integer> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00866/QA.java:16: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00866/QA.java:18: error: cannot find symbol
       this.aHP = var4;
           ^
   symbol: variable aHP
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00866/QA.java:20: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00866/QA.java:22: error: cannot find symbol
       return this.aHG.c(this.aHO, this.aHP[var1]);
                                       ^
   symbol: variable aHP
@@ -2265,11 +2247,11 @@ class QA implements Um<Integer> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00867/QB.java:5: error: QB is not abstract and does not override abstract method onChange(Integer) in Ui
 class QB implements Ui<Integer> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00867/QB.java:15: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00867/QB.java:17: error: cannot find symbol
       this.aHP = var3;
           ^
   symbol: variable aHP
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00867/QB.java:20: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00867/QB.java:22: error: cannot find symbol
       boolean var2 = this.aHQ.equals(this.aHP[var1]);
                                          ^
   symbol: variable aHP
@@ -2297,11 +2279,11 @@ class QI implements Um<Float> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00875/QJ.java:5: error: QJ is not abstract and does not override abstract method format(Integer) in Um
 class QJ implements Um<Integer> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00875/QJ.java:16: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00875/QJ.java:18: error: cannot find symbol
       this.aHV = var4;
           ^
   symbol: variable aHV
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00875/QJ.java:20: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00875/QJ.java:22: error: cannot find symbol
       return this.aHG.c(this.aHU, this.aHV[var1]);
                                       ^
   symbol: variable aHV
@@ -2317,15 +2299,15 @@ class QM implements Ui<Float> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00879/QN.java:5: error: QN is not abstract and does not override abstract method onChange(String) in Ui
 class QN implements Ui<String> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00879/QN.java:12: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00879/QN.java:14: error: cannot find symbol
       this.aHX = var2;
           ^
   symbol: variable aHX
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00879/QN.java:16: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00879/QN.java:18: error: cannot find symbol
       for (int var2 = 0; var2 < this.aHX.length; var2++) {
                                     ^
   symbol: variable aHX
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00879/QN.java:17: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00879/QN.java:19: error: cannot find symbol
          if (this.aHX[var2].equalsIgnoreCase(var1)) {
                  ^
   symbol: variable aHX
@@ -2338,11 +2320,11 @@ class QQ implements Ui<Float> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00883/QR.java:5: error: QR is not abstract and does not override abstract method format(Integer) in Um
 class QR implements Um<Integer> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00883/QR.java:16: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00883/QR.java:18: error: cannot find symbol
       this.aHZ = var4;
           ^
   symbol: variable aHZ
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00883/QR.java:20: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00883/QR.java:22: error: cannot find symbol
       return this.aHG.c(this.aHY, this.aHZ[var1]);
                                       ^
   symbol: variable aHZ
@@ -2352,11 +2334,11 @@ class QS implements Ui<Integer> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00885/QT.java:5: error: QT is not abstract and does not override abstract method format(Integer) in Um
 class QT implements Um<Integer> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00885/QT.java:16: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00885/QT.java:18: error: cannot find symbol
       this.aIb = var4;
           ^
   symbol: variable aIb
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00885/QT.java:20: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00885/QT.java:22: error: cannot find symbol
       return this.aHG.c(this.aIa, this.aIb[var1]);
                                       ^
   symbol: variable aIb
@@ -2381,7 +2363,7 @@ class Qn implements Um<Integer> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00906/Qo.java:5: error: Qo is not abstract and does not override abstract method onChange(Integer) in Ui
 class Qo implements Ui<Integer> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00906/Qo.java:19: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00906/Qo.java:21: error: cannot find symbol
       this.aHF.k(Qm.a.access$000(this.aHD), var1);
                      ^
   symbol:   method access$000(a)
@@ -2389,7 +2371,7 @@ class Qo implements Ui<Integer> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00907/Qp.java:7: error: Qp is not abstract and does not override abstract method onChange(String) in Ui
 class Qp implements Ui<String> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00907/Qp.java:23: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00907/Qp.java:25: error: cannot find symbol
       this.aHF.k(Qm.a.access$000(this.aHD), this.aHG.translate("options.on").equals(var1));
                      ^
   symbol:   method access$000(a)
@@ -2397,15 +2379,15 @@ class Qp implements Ui<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00908/Qq.java:7: error: Qq is not abstract and does not override abstract method onChange(String) in Ui
 class Qq implements Ui<String> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00908/Qq.java:14: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00908/Qq.java:16: error: cannot find symbol
       this.aHH = var2;
           ^
   symbol: variable aHH
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00908/Qq.java:18: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00908/Qq.java:20: error: cannot find symbol
       for (int var2 = 0; var2 < this.aHH.length; var2++) {
                                     ^
   symbol: variable aHH
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00908/Qq.java:19: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00908/Qq.java:21: error: cannot find symbol
          if (this.aHH[var2].equals(var1)) {
                  ^
   symbol: variable aHH
@@ -2421,15 +2403,15 @@ class Qu implements Ui<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00915/Qx.java:7: error: Qx is not abstract and does not override abstract method onChange(String) in Ui
 class Qx implements Ui<String> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00915/Qx.java:15: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00915/Qx.java:17: error: cannot find symbol
       this.aHL = var2;
           ^
   symbol: variable aHL
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00915/Qx.java:22: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00915/Qx.java:24: error: cannot find symbol
       for (int var3 = 0; var3 < this.aHL.length; var3++) {
                                     ^
   symbol: variable aHL
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00915/Qx.java:23: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00915/Qx.java:25: error: cannot find symbol
          if (this.aHL[var3].equals(var1)) {
                  ^
   symbol: variable aHL
@@ -2462,7 +2444,7 @@ class Qz implements Ui<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00919/RA.java:7: error: RA is not abstract and does not override abstract method onChange(String) in Ui
 class RA implements Ui<String> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00919/RA.java:22: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00919/RA.java:24: error: cannot find symbol
       this.aHF.k(Rq.a.access$000(Rq.a.LAZY_CHUNK_LOADING), var2);
                      ^
   symbol:   method access$000(a)
@@ -2470,15 +2452,15 @@ class RA implements Ui<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00920/RB.java:7: error: RB is not abstract and does not override abstract method onChange(String) in Ui
 class RB implements Ui<String> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00920/RB.java:14: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00920/RB.java:16: error: cannot find symbol
       this.aIo = var2;
           ^
   symbol: variable aIo
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00920/RB.java:18: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00920/RB.java:20: error: cannot find symbol
       for (int var2 = 0; var2 < this.aIo.length; var2++) {
                                     ^
   symbol: variable aIo
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00920/RB.java:19: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00920/RB.java:21: error: cannot find symbol
          String var3 = this.aIo[var2];
                            ^
   symbol: variable aIo
@@ -2551,10 +2533,10 @@ final class RZ implements Um<Float> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00945/Ra.java:5: error: Ra is not abstract and does not override abstract method accept(Boolean) in ac
 class Ra implements net.badlion.clientcommon.util.ac<Boolean> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00945/Ra.java:17: error: aIi has private access in QZ
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00945/Ra.java:19: error: aIi has private access in QZ
          Sf var2 = new Sf(this.aIk.aIi.aJp);
                                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00945/Ra.java:20: error: aIj has private access in QZ
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00945/Ra.java:22: error: aIj has private access in QZ
          db.minecraft.k((Wr)this.aIk.aIj.get());
                                     ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00947/Rc.java:7: error: Rc is not abstract and does not override abstract method onChange(String) in Ui
@@ -2578,7 +2560,7 @@ class Rj implements Um<Integer> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00955/Rk.java:5: error: Rk is not abstract and does not override abstract method onChange(Integer) in Ui
 class Rk implements Ui<Integer> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00955/Rk.java:20: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00955/Rk.java:22: error: cannot find symbol
       this.aHF.k(QX.a.access$000(this.aIg), var2);
                      ^
   symbol:   method access$000(a)
@@ -2589,7 +2571,7 @@ class Rl implements Um<Integer> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00957/Rm.java:5: error: Rm is not abstract and does not override abstract method onChange(Integer) in Ui
 class Rm implements Ui<Integer> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00957/Rm.java:19: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00957/Rm.java:21: error: cannot find symbol
       this.aHF.k(QX.a.access$000(this.aIg), var1);
                      ^
   symbol:   method access$000(a)
@@ -2603,7 +2585,7 @@ class Ro implements Ui<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00960/Rp.java:7: error: Rp is not abstract and does not override abstract method onChange(String) in Ui
 class Rp implements Ui<String> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00960/Rp.java:23: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00960/Rp.java:25: error: cannot find symbol
       this.aHF.k(QX.a.access$000(this.aIg), this.aHN.equals(var1));
                      ^
   symbol:   method access$000(a)
@@ -2611,7 +2593,7 @@ class Rp implements Ui<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00962/Rr.java:7: error: Rr is not abstract and does not override abstract method onChange(String) in Ui
 class Rr implements Ui<String> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00962/Rr.java:21: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00962/Rr.java:23: error: cannot find symbol
       this.aHF.k(Rq.a.access$000(Rq.a.FAST_RENDER), this.aHN.equals(var1));
                      ^
   symbol:   method access$000(a)
@@ -2622,7 +2604,7 @@ class Rt implements Ui<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00965/Ru.java:7: error: Ru is not abstract and does not override abstract method onChange(String) in Ui
 class Ru implements Ui<String> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00965/Ru.java:22: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00965/Ru.java:24: error: cannot find symbol
       this.aHF.k(Rq.a.access$000(Rq.a.SMART_ANIMATIONS), var2);
                      ^
   symbol:   method access$000(a)
@@ -2630,7 +2612,7 @@ class Ru implements Ui<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00966/Rv.java:7: error: Rv is not abstract and does not override abstract method onChange(String) in Ui
 class Rv implements Ui<String> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00966/Rv.java:21: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00966/Rv.java:23: error: cannot find symbol
       this.aHF.k(Rq.a.access$000(Rq.a.FAST_MATH), this.aHN.equals(var1));
                      ^
   symbol:   method access$000(a)
@@ -2638,7 +2620,7 @@ class Rv implements Ui<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00967/Rw.java:7: error: Rw is not abstract and does not override abstract method onChange(String) in Ui
 class Rw implements Ui<String> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00967/Rw.java:21: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00967/Rw.java:23: error: cannot find symbol
       this.aHF.k(Rq.a.access$000(Rq.a.SMOOTH_WORLD), this.aHN.equals(var1));
                      ^
   symbol:   method access$000(a)
@@ -2649,7 +2631,7 @@ class Rx implements Um<Integer> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00969/Ry.java:5: error: Ry is not abstract and does not override abstract method onChange(Integer) in Ui
 class Ry implements Ui<Integer> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00969/Ry.java:17: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00969/Ry.java:19: error: cannot find symbol
       this.aHF.k(Rq.a.access$000(Rq.a.CHUNK_UPDATES), var1);
                      ^
   symbol:   method access$000(a)
@@ -2657,7 +2639,7 @@ class Ry implements Ui<Integer> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00970/Rz.java:7: error: Rz is not abstract and does not override abstract method onChange(String) in Ui
 class Rz implements Ui<String> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00970/Rz.java:21: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00970/Rz.java:23: error: cannot find symbol
       this.aHF.k(Rq.a.access$000(Rq.a.DYNAMIC_UPDATES), this.aHN.equals(var1));
                      ^
   symbol:   method access$000(a)
@@ -2724,7 +2706,7 @@ final class Sa implements Ui<Float> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00999/Sb.java:7: error: Sb is not abstract and does not override abstract method format(Float) in Um
 final class Sb implements Um<Float> {
       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00999/Sb.java:18: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00999/Sb.java:20: error: cannot find symbol
          if (var2 == RC.Uc()[var3]) {
                        ^
   symbol:   method Uc()
@@ -2876,7 +2858,7 @@ class Td implements Ui<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01056/Tf.java:7: error: Tf is not abstract and does not override abstract method onChange(String) in Ui
 class Tf implements Ui<String> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01056/Tf.java:24: error: reference to k is ambiguous
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01056/Tf.java:26: error: reference to k is ambiguous
       db.minecraft.k(null);
                   ^
   both method k(File) in Us and method k(WJ) in Us match
@@ -2890,25 +2872,25 @@ class Tg implements Ui<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01061/Tk.java:8: error: Tk is not abstract and does not override abstract method onChange(String) in Ui
 class Tk implements Ui<String> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01061/Tk.java:20: error: aJK has private access in Tj
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01061/Tk.java:22: error: aJK has private access in Tj
       new SZ(SZ.c(this.aJS.aJK), (Wr)SZ.d(this.aJS.aJK).get(), (aNr)this.aJR.getValue(), SZ.a(this.aJS.aJK));
                                                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01061/Tk.java:20: error: aJK has private access in Tj
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01061/Tk.java:22: error: aJK has private access in Tj
       new SZ(SZ.c(this.aJS.aJK), (Wr)SZ.d(this.aJS.aJK).get(), (aNr)this.aJR.getValue(), SZ.a(this.aJS.aJK));
                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01061/Tk.java:20: error: aJK has private access in Tj
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01061/Tk.java:22: error: aJK has private access in Tj
       new SZ(SZ.c(this.aJS.aJK), (Wr)SZ.d(this.aJS.aJK).get(), (aNr)this.aJR.getValue(), SZ.a(this.aJS.aJK));
                                                                                                       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01063/Tm.java:7: error: Tm is not abstract and does not override abstract method onChange(String) in Ui
 class Tm implements Ui<String> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01063/Tm.java:20: error: aJK has private access in Tl
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01063/Tm.java:22: error: aJK has private access in Tl
          new SZ(SZ.c(this.aJV.aJK), (Wr)SZ.d(this.aJV.aJK).get(), this.aJQ, SZ.a(this.aJV.aJK));
                                                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01063/Tm.java:20: error: aJK has private access in Tl
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01063/Tm.java:22: error: aJK has private access in Tl
          new SZ(SZ.c(this.aJV.aJK), (Wr)SZ.d(this.aJV.aJK).get(), this.aJQ, SZ.a(this.aJV.aJK));
                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01063/Tm.java:20: error: aJK has private access in Tl
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01063/Tm.java:22: error: aJK has private access in Tl
          new SZ(SZ.c(this.aJV.aJK), (Wr)SZ.d(this.aJV.aJK).get(), this.aJQ, SZ.a(this.aJV.aJK));
                                                                                          ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01064/Tn.java:14: error: aJK has private access in Tl
@@ -2997,9 +2979,6 @@ final class Ue implements Um<Boolean> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01264/Xb.java:7: error: Xb is not abstract and does not override abstract method apply(String) in Function
 final class Xb implements Function<String, Xl> {
       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01268/Xf.java:20: error: cannot assign a value to static final variable aNC
-      aNC = new int[Xe.values().length];
-      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01275/Xm.java:18: error: no suitable method found for b(<null>,Xl,boolean)
       return Xl.b(null, var1, this.aNJ && !var1.ajn() && Xl.aNG);
                ^
@@ -3032,7 +3011,7 @@ class Xr implements Iterator<Xl.a> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01281/Xs.java:8: error: Xs is not abstract and does not override abstract method apply(Xl) in Function
 final class Xs implements Function<Xl, Iterator<Xl>> {
       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01281/Xs.java:20: error: no suitable method found for b(Xl,Xl,boolean)
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01281/Xs.java:22: error: no suitable method found for b(Xl,Xl,boolean)
       return Xl.b(this.aNX, var1, this.aNJ);
                ^
     method Xl.b(WW) is not applicable
@@ -3239,7 +3218,7 @@ final class YT implements net.badlion.clientcommon.util.cx<Boolean> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01309/YU.java:5: error: YU is not abstract and does not override abstract method update(Boolean) in cx
 class YU implements net.badlion.clientcommon.util.cx<Boolean> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01309/YU.java:17: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01309/YU.java:19: error: cannot find symbol
       YS.aoz().update(var1);
               ^
   symbol:   method update(Boolean)
@@ -3247,7 +3226,7 @@ class YU implements net.badlion.clientcommon.util.cx<Boolean> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01310/YV.java:5: error: YV is not abstract and does not override abstract method update(Boolean) in cx
 class YV implements net.badlion.clientcommon.util.cx<Boolean> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01310/YV.java:17: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01310/YV.java:19: error: cannot find symbol
       YS.aoz().update(var1);
               ^
   symbol:   method update(Boolean)
@@ -3255,7 +3234,7 @@ class YV implements net.badlion.clientcommon.util.cx<Boolean> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01311/YW.java:7: error: YW is not abstract and does not override abstract method update(MutableBoolean) in cx
 class YW implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01311/YW.java:19: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01311/YW.java:21: error: cannot find symbol
       YS.aoz().update(var1.booleanValue());
               ^
   symbol:   method update(boolean)
@@ -3272,7 +3251,7 @@ class Ym implements Comparator<Yq> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01367/Za.java:5: error: Za is not abstract and does not override abstract method update(Boolean) in cx
 class Za implements net.badlion.clientcommon.util.cx<Boolean> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01367/Za.java:17: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01367/Za.java:19: error: cannot find symbol
       YY.aoz().update(var1);
               ^
   symbol:   method update(Boolean)
@@ -3280,7 +3259,7 @@ class Za implements net.badlion.clientcommon.util.cx<Boolean> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01368/Zb.java:5: error: Zb is not abstract and does not override abstract method update(Boolean) in cx
 class Zb implements net.badlion.clientcommon.util.cx<Boolean> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01368/Zb.java:17: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01368/Zb.java:19: error: cannot find symbol
       YY.aoz().update(var1);
               ^
   symbol:   method update(Boolean)
@@ -3288,7 +3267,7 @@ class Zb implements net.badlion.clientcommon.util.cx<Boolean> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01369/Zc.java:7: error: Zc is not abstract and does not override abstract method update(MutableBoolean) in cx
 class Zc implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01369/Zc.java:19: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01369/Zc.java:21: error: cannot find symbol
       YY.aoz().update(var1.booleanValue());
               ^
   symbol:   method update(boolean)
@@ -3326,9 +3305,6 @@ class aBk implements Predicate<ye> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01500/aC.java:10: error: aC is not abstract and does not override abstract method read(JsonReader) in TypeAdapter
 public class aC extends TypeAdapter<bgk> {
        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01515/aCO.java:25: error: cannot assign a value to static final variable csv
-      csv = new int[aCN.values().length];
-      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01515/aCO.java:25: error: cannot find symbol
       csv = new int[aCN.values().length];
                        ^
@@ -3340,12 +3316,6 @@ public class aD extends TypeAdapter<bgh> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01553/aD.java:62: error: incompatible types: cq cannot be converted to a
                         var16 = cq.a.a(var14.toLowerCase());
                                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01567/aDN.java:21: error: cannot assign a value to static final variable cwm
-      cwm = new int[aOd.values().length];
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01567/aDN.java:33: error: cannot assign a value to static final variable ea
-      ea = new int[aNH.values().length];
-      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01606/aE.java:11: error: aE is not abstract and does not override abstract method write(JsonWriter,bgi) in TypeAdapter
 public class aE extends TypeAdapter<bgi> {
        ^
@@ -3358,9 +3328,6 @@ public class aE extends TypeAdapter<bgi> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01659/aF.java:9: error: aF is not abstract and does not override abstract method write(JsonWriter,bgr) in TypeAdapter
 public class aF extends TypeAdapter<bgr> {
        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01673/aFN.java:25: error: cannot assign a value to static final variable aNC
-      aNC = new int[Xe.values().length];
-      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01712/aG.java:11: error: aG is not abstract and does not override abstract method write(JsonWriter,bgq) in TypeAdapter
 public class aG extends TypeAdapter<bgq> {
        ^
@@ -3806,9 +3773,6 @@ public class aPH implements Wd {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02184/aOv.java:8: error: aOv is not abstract and does not override abstract method apply(pf) in Function
 final class aOv implements Function<pf, Xy> {
       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02185/aOw.java:31: error: cannot assign a value to static final variable cUi
-      cUi = new int[UF.values().length];
-      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05959/aze.java:78: error: int cannot be dereferenced
       if (f.a(var1) && this.q.a(var3 + var1) <= 90) {
            ^
@@ -3971,7 +3935,7 @@ class ato implements net.badlion.clientcommon.util.cx<aCN> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03383/aty.java:5: error: aty is not abstract and does not override abstract method update(Boolean) in cx
 class aty implements net.badlion.clientcommon.util.cx<Boolean> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03383/aty.java:17: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03383/aty.java:19: error: cannot find symbol
       atn.c(this.bZf).update(var1);
                      ^
   symbol:   method update(Boolean)
@@ -4061,9 +4025,6 @@ public class aQu extends Xl {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02290/aQv.java:8: error: aQv is not abstract and does not override abstract method apply(eu) in Function
 final class aQv implements Function<eu, Xl> {
       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02293/aQy.java:36: error: cannot assign a value to static final variable cXp
-      cXp = new int[a.values().length];
-      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02295/aR.java:57: error: reference to a is ambiguous
          ave.A().a(null);
                 ^
@@ -4150,10 +4111,10 @@ class aaG implements net.badlion.clientcommon.util.cx<aHf> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02334/aaI.java:5: error: aaI is not abstract and does not override abstract method update(String) in cx
 class aaI implements net.badlion.clientcommon.util.cx<String> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02334/aaI.java:15: error: aTn has private access in aaH
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02334/aaI.java:17: error: aTn has private access in aaH
       aaz.b(this.aTp.aTn).update(null);
                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02334/aaI.java:15: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02334/aaI.java:17: error: cannot find symbol
       aaz.b(this.aTp.aTn).update(null);
                          ^
   symbol:   method update(<null>)
@@ -4285,7 +4246,7 @@ class aau implements net.badlion.clientcommon.util.cx<aHf> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02374/aaw.java:5: error: aaw is not abstract and does not override abstract method update(String) in cx
 class aaw implements net.badlion.clientcommon.util.cx<String> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02374/aaw.java:17: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02374/aaw.java:19: error: cannot find symbol
       aas.a.a(this.aTg, var1);
            ^
   symbol:   method a(a,String)
@@ -4337,13 +4298,13 @@ class abA implements net.badlion.clientcommon.util.cx<aHf> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02381/abC.java:7: error: abC is not abstract and does not override abstract method update(String) in cx
 class abC implements net.badlion.clientcommon.util.cx<String> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02381/abC.java:23: error: aUT has private access in abB
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02381/abC.java:25: error: aUT has private access in abB
             var2 = abq.a(this.aUV.aUT, var2);
                                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02381/abC.java:34: error: aUT has private access in abB
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02381/abC.java:36: error: aUT has private access in abB
                String var6 = abq.a(this.aUV.aUT, var3);
                                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02381/abC.java:37: error: aUT has private access in abB
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02381/abC.java:39: error: aUT has private access in abB
                   this.aUV.aUT.refreshSettingsPage();
                           ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02382/abD.java:19: error: aUT has private access in abB
@@ -4389,7 +4350,7 @@ class abM implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02395/abQ.java:7: error: abQ is not abstract and does not override abstract method apply(aHF) in Function
 class abQ implements Function<aHF, Float> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02395/abQ.java:20: error: abP.b has private access in abP
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02395/abQ.java:22: error: abP.b has private access in abP
          double var2 = abP.a(this.aVf, (abP.b)var1);
                                            ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02400/abV.java:5: error: abV is not abstract and does not override abstract method update(a) in cx
@@ -4462,7 +4423,7 @@ class abr implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02425/abu.java:7: error: abu is not abstract and does not override abstract method update(MutableBoolean) in cx
 class abu implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02425/abu.java:17: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02425/abu.java:19: error: cannot find symbol
       abq.a(this.aUT).setValue(var1.getValue());
                      ^
   symbol:   method setValue(Boolean)
@@ -4944,9 +4905,6 @@ class ajd implements net.badlion.clientcommon.util.cx<String[]> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02869/akN.java:12: error: akN is not abstract and does not override abstract method postVisitDirectory(Path,IOException) in FileVisitor
 class akN implements FileVisitor<Path> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02871/akP.java:20: error: cannot assign a value to static final variable btH
-      btH = new int[alJ.values().length];
-      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02935/ala.java:88: error: reference to a is ambiguous
       this.bsC.a(null);
               ^
@@ -4966,18 +4924,6 @@ class akN implements FileVisitor<Path> {
                                 ^
   first type:  WY
   second type: Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02947/alm.java:38: error: cannot assign a value to static final variable buK
-      buK = new int[alv.values().length];
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02947/alm.java:60: error: cannot assign a value to static final variable buJ
-      buJ = new int[alE.values().length];
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02947/alm.java:82: error: cannot assign a value to static final variable buI
-      buI = new int[alL.values().length];
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02947/alm.java:129: error: cannot assign a value to static final variable buH
-      buH = new int[alu.values().length];
-      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02961/am.java:30: error: cannot find symbol
                   ad.access$000().warn("Unable to load item model: '" + var3 + "' for item: '" + zw.e.c(this.eB) + "'", var8);
                     ^
@@ -5052,18 +4998,6 @@ class arM implements Comparator<UI> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03241/arO.java:27: error: a has private access in arN
          bUx[arN.a.RIGHT.ordinal()] = 4;
                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03241/arO.java:31: error: cannot assign a value to static final variable aNC
-      aNC = new int[Xe.values().length];
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03241/arO.java:53: error: cannot assign a value to static final variable btH
-      btH = new int[alJ.values().length];
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03246/arT.java:30: error: cannot assign a value to static final variable btH
-      btH = new int[alJ.values().length];
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03252/arZ.java:65: error: cannot assign a value to static final variable btH
-      btH = new int[alJ.values().length];
-      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03260/arh.java:7: error: b has private access in arg
    static final int[] bSq = new int[arg.b.values().length];
                                        ^
@@ -5163,7 +5097,7 @@ class asT implements Function<Boolean, Boolean> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03333/atA.java:5: error: atA is not abstract and does not override abstract method update(Boolean) in cx
 class atA implements net.badlion.clientcommon.util.cx<Boolean> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03333/atA.java:17: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03333/atA.java:19: error: cannot find symbol
       atn.c(this.bZf).update(var1);
                      ^
   symbol:   method update(Boolean)
@@ -5201,9 +5135,6 @@ class atM implements net.badlion.clientcommon.util.cx<auj> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03346/atN.java:5: error: atN is not abstract and does not override abstract method update(aHf) in cx
 class atN implements net.badlion.clientcommon.util.cx<aHf> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03348/atP.java:30: error: cannot assign a value to static final variable cfz
-      cfz = new int[atE.values().length];
-      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03348/atP.java:30: error: cannot find symbol
       cfz = new int[atE.values().length];
                        ^
@@ -5233,7 +5164,7 @@ class atc implements Comparator<aeN> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03363/ate.java:5: error: ate is not abstract and does not override abstract method update(String) in cx
 class ate implements net.badlion.clientcommon.util.cx<String> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03363/ate.java:22: error: bYs has private access in atd
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03363/ate.java:24: error: bYs has private access in atd
             this.bYw.bYs.gP(var2);
                     ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03365/atg.java:441: error: bad operand types for binary operator '=='
@@ -5271,7 +5202,7 @@ class atr implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03377/ats.java:5: error: ats is not abstract and does not override abstract method update(Boolean) in cx
 class ats implements net.badlion.clientcommon.util.cx<Boolean> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03377/ats.java:17: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03377/ats.java:19: error: cannot find symbol
       atn.c(this.bZf).update(var1);
                      ^
   symbol:   method update(Boolean)
@@ -5331,7 +5262,7 @@ class auP implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03402/auQ.java:7: error: auQ is not abstract and does not override abstract method update(MutableBoolean) in cx
 class auQ implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03402/auQ.java:19: error: cie has private access in auK
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03402/auQ.java:21: error: cie has private access in auK
       for (auV var3 : auG.c(this.cig.cie)) {
                                     ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03403/auR.java:5: error: auR is not abstract and does not override abstract method update(aHf) in cx
@@ -5355,19 +5286,19 @@ class aur implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03431/aut.java:5: error: aut is not abstract and does not override abstract method update(String) in cx
 class aut implements net.badlion.clientcommon.util.cx<String> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03431/aut.java:16: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03431/aut.java:18: error: cannot find symbol
       this.chO = var4;
           ^
   symbol: variable chO
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03431/aut.java:17: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03431/aut.java:19: error: cannot find symbol
       this.chP = var5;
           ^
   symbol: variable chP
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03431/aut.java:25: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03431/aut.java:27: error: cannot find symbol
          for (String var6 : this.chO) {
                                 ^
   symbol: variable chO
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03431/aut.java:27: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03431/aut.java:29: error: cannot find symbol
                this.chM.b(this.chP[var2]);
                               ^
   symbol: variable chP
@@ -5401,12 +5332,6 @@ class avU implements net.badlion.clientcommon.util.cx<awa> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03460/avV.java:7: error: avV is not abstract and does not override abstract method update(MutableBoolean) in cx
 class avV implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03463/avY.java:21: error: cannot assign a value to static final variable ceh
-      ceh = new int[aBR.values().length];
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03463/avY.java:38: error: cannot assign a value to static final variable cjt
-      cjt = new int[avQ.values().length];
-      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03463/avY.java:38: error: cannot find symbol
       cjt = new int[avQ.values().length];
                        ^
@@ -6219,7 +6144,7 @@ class dK implements Function<Boolean, Boolean> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03821/dL.java:8: error: dL is not abstract and does not override abstract method apply(Boolean) in Function
 class dL implements Function<Boolean, Boolean> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03821/dL.java:21: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03821/dL.java:23: error: cannot find symbol
          for (String var5 : dI.a(this.oD)) {
                               ^
   symbol:   method a(dI)
@@ -6269,20 +6194,15 @@ class dZ implements Function<Boolean, Boolean> {
            ^
   symbol:   method eR()
   location: class db
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03857/dv.java:11: error: name clash: class dv has two methods with the same erasure, yet neither overrides the other
-   public int compare(net.badlion.a.dt.b var1, net.badlion.a.dt.b var2) {
-              ^
-  first method:  compare(b,b) in Comparator
-  second method: compare(Object,Object) in dv
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03857/dv.java:14: error: name clash: compare(Object,Object) in dv and compare(b,b) in Comparator have the same erasure, yet neither overrides the other
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03857/dv.java:11: error: name clash: compare(Object,Object) in dv and compare(b,b) in Comparator have the same erasure, yet neither overrides the other
    public int compare(Object var1, Object var2) {
               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03857/dv.java:31: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03857/dv.java:28: error: cannot find symbol
       return Long.compare(dt.b.g(var2).getAverage(), dt.b.g(var1).getAverage());
                               ^
   symbol:   method g(b)
   location: class b
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03857/dv.java:31: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03857/dv.java:28: error: cannot find symbol
       return Long.compare(dt.b.g(var2).getAverage(), dt.b.g(var1).getAverage());
                                                          ^
   symbol:   method g(b)
@@ -6311,7 +6231,7 @@ class ef implements Function<Boolean, Boolean> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03895/eg.java:8: error: eg is not abstract and does not override abstract method apply(Boolean) in Function
 class eg implements Function<Boolean, Boolean> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03895/eg.java:21: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03895/eg.java:23: error: cannot find symbol
          for (String var5 : ed.a(this.oJ)) {
                               ^
   symbol:   method a(ed)
@@ -6356,7 +6276,7 @@ class hd implements Function<Boolean, String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04056/hi.java:5: error: hi is not abstract and does not override abstract method update(Boolean) in cx
 class hi implements net.badlion.clientcommon.util.cx<Boolean> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04056/hi.java:16: error: Ah has private access in hh
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04056/hi.java:18: error: Ah has private access in hh
          this.Ai.Ah.mr().reset();
                 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04057/hj.java:5: error: hj is not abstract and does not override abstract method update(Boolean) in cx
@@ -6449,7 +6369,7 @@ class in implements net.badlion.clientcommon.util.cx<aGe> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04115/io.java:5: error: io is not abstract and does not override abstract method update(String) in cx
 class io implements net.badlion.clientcommon.util.cx<String> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04115/io.java:15: error: a has private access in im
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04115/io.java:17: error: a has private access in im
       if (im.c(this.Bb) == im.a.FRIENDS) {
                              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04116/ip.java:5: error: ip is not abstract and does not override abstract method update(String) in cx
@@ -6503,9 +6423,6 @@ class ip implements net.badlion.clientcommon.util.cx<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04126/iz.java:11: error: name clash: apply(Object) in iz and apply(String) in Function have the same erasure, yet neither overrides the other
    public zu<?> apply(Object var1) {
                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04128/jA.java:55: error: cannot assign a value to static final variable ea
-      ea = new int[aNH.values().length];
-      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04131/jD.java:7: error: jD is not abstract and does not override abstract method compare(aCU,aCU) in Comparator
 class jD implements Comparator<aCU> {
 ^
@@ -6671,67 +6588,67 @@ class kD implements net.badlion.clientcommon.util.cx<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04195/kO.java:5: error: kO is not abstract and does not override abstract method update(String) in cx
 class kO implements net.badlion.clientcommon.util.cx<String> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04195/kO.java:15: error: Dm has private access in kN
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04195/kO.java:17: error: Dm has private access in kN
       kL.a(this.Dn.Dm).setLabel(var1);
                   ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04196/kP.java:5: error: kP is not abstract and does not override abstract method update(Boolean) in cx
 class kP implements net.badlion.clientcommon.util.cx<Boolean> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04196/kP.java:16: error: Dm has private access in kN
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04196/kP.java:18: error: Dm has private access in kN
          kL.a(this.Dn.Dm).setLabel(LC.b("Downloaded Resource Pack"));
                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04196/kP.java:17: error: Dm has private access in kN
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04196/kP.java:19: error: Dm has private access in kN
          kL.a(this.Dn.Dm).bT("data-pack-view-menu-download-success");
                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04196/kP.java:19: error: Dm has private access in kN
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04196/kP.java:21: error: Dm has private access in kN
          kL.a(this.Dn.Dm).setLabel(LC.b("Download Resource Pack"));
                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04196/kP.java:20: error: Dm has private access in kN
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04196/kP.java:22: error: Dm has private access in kN
          kL.a(this.Dn.Dm).bT("data-pack-view-menu-download-error");
                      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04199/kS.java:5: error: kS is not abstract and does not override abstract method update(String) in cx
 class kS implements net.badlion.clientcommon.util.cx<String> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04199/kS.java:15: error: Dm has private access in kR
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04199/kS.java:17: error: Dm has private access in kR
       kL.b(this.Do.Dm).setLabel(var1);
                   ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04200/kT.java:5: error: kT is not abstract and does not override abstract method update(Boolean) in cx
 class kT implements net.badlion.clientcommon.util.cx<Boolean> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04200/kT.java:16: error: Dl has private access in kR
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04200/kT.java:18: error: Dl has private access in kR
          db.getInstance().fT().c(this.Do.Dl);
                                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04200/kT.java:17: error: Dm has private access in kR
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04200/kT.java:19: error: Dm has private access in kR
          kL.c(this.Do.Dm).ca(LC.b("{0} downloads", this.Do.Dl.anN() + 1));
                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04200/kT.java:17: error: Dl has private access in kR
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04200/kT.java:19: error: Dl has private access in kR
          kL.c(this.Do.Dm).ca(LC.b("{0} downloads", this.Do.Dl.anN() + 1));
                                                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04200/kT.java:18: error: Dm has private access in kR
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04200/kT.java:20: error: Dm has private access in kR
          kL.b(this.Do.Dm).setLabel(LC.b("Downloaded Pack"));
                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04200/kT.java:19: error: Dm has private access in kR
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04200/kT.java:21: error: Dm has private access in kR
          kL.b(this.Do.Dm).bT("data-pack-view-menu-download-success");
                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04200/kT.java:21: error: Dm has private access in kR
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04200/kT.java:23: error: Dm has private access in kR
          kL.b(this.Do.Dm).setLabel(LC.b("Download Pack"));
                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04200/kT.java:22: error: Dm has private access in kR
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04200/kT.java:24: error: Dm has private access in kR
          kL.b(this.Do.Dm).bT("data-pack-view-menu-download-error");
                      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04202/kV.java:5: error: kV is not abstract and does not override abstract method update(Boolean) in cx
 class kV implements net.badlion.clientcommon.util.cx<Boolean> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04202/kV.java:16: error: Dm has private access in kU
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04202/kV.java:18: error: Dm has private access in kU
          String[] var2 = kL.d(this.Dp.Dm).getText().split(" ");
                                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04202/kV.java:21: error: Dl has private access in kU
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04202/kV.java:23: error: Dl has private access in kU
             var3 = this.Dp.Dl.bxe();
                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04202/kV.java:29: error: Dm has private access in kU
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04202/kV.java:31: error: Dm has private access in kU
          kL.d(this.Dp.Dm).ca(LC.b("{0} likes", var3));
                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04202/kV.java:30: error: Dm has private access in kU
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04202/kV.java:32: error: Dm has private access in kU
          kL.e(this.Dp.Dm).setLabel(var1 ? LC.b("Unlike Pack") : LC.b("Like Pack"));
                      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04206/kZ.java:5: error: kZ is not abstract and does not override abstract method update(String) in cx
@@ -6775,7 +6692,7 @@ class kZ implements net.badlion.clientcommon.util.cx<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04221/ko.java:5: error: ko is not abstract and does not override abstract method update(String) in cx
 class ko implements net.badlion.clientcommon.util.cx<String> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04221/ko.java:15: error: no suitable method found for a(kj)
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04221/ko.java:17: error: no suitable method found for a(kj)
       kj.a(this.CK).aK(var1);
         ^
     method yM.a(zj) is not applicable
@@ -6785,16 +6702,16 @@ class ko implements net.badlion.clientcommon.util.cx<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04222/kp.java:5: error: kp is not abstract and does not override abstract method update(Integer) in cx
 class kp implements net.badlion.clientcommon.util.cx<Integer> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04222/kp.java:15: error: non-static method b(yM) cannot be referenced from a static context
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04222/kp.java:17: error: non-static method b(yM) cannot be referenced from a static context
       String var2 = kj.b(this.CK).U(var1);
                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04222/kp.java:15: error: void cannot be dereferenced
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04222/kp.java:17: error: void cannot be dereferenced
       String var2 = kj.b(this.CK).U(var1);
                                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04222/kp.java:16: error: incompatible types: kj cannot be converted to int
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04222/kp.java:18: error: incompatible types: kj cannot be converted to int
       kj.a(this.CK, var1);
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04222/kp.java:17: error: incompatible types: kj cannot be converted to int
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04222/kp.java:19: error: incompatible types: kj cannot be converted to int
       kj.a(this.CK, var2);
                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04226/kt.java:5: error: kt is not abstract and does not override abstract method update(Integer) in cx
@@ -6849,13 +6766,13 @@ class ly implements net.badlion.clientcommon.util.cx<Boolean> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04301/mO.java:5: error: mO is not abstract and does not override abstract method update(Boolean) in cx
 class mO implements net.badlion.clientcommon.util.cx<Boolean> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04301/mO.java:16: error: FY has private access in mN
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04301/mO.java:18: error: FY has private access in mN
          mF.a(this.FZ.FX).bid().remove(this.FZ.FY);
                                               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04301/mO.java:16: error: FX has private access in mN
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04301/mO.java:18: error: FX has private access in mN
          mF.a(this.FZ.FX).bid().remove(this.FZ.FY);
                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04301/mO.java:17: error: FX has private access in mN
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04301/mO.java:19: error: FX has private access in mN
          this.FZ.FX.rR();
                 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04306/mT.java:5: error: mT is not abstract and does not override abstract method update(Yv) in cx
@@ -7299,21 +7216,6 @@ class oF implements net.badlion.clientcommon.util.cx<MutableBoolean> {
                                   ^
   symbol:   variable a
   location: variable Ii of type String[]
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04399/oG.java:3030: error: incompatible types: Object cannot be converted to boolean
-         WY var7 = (boolean)((boolean)((boolean)(var6.getValue() ? WY.GREEN : WY.RED)));
-                                                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04399/oG.java:3030: error: incompatible types: WY cannot be converted to boolean
-         WY var7 = (boolean)((boolean)((boolean)(var6.getValue() ? WY.GREEN : WY.RED)));
-                                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04399/oG.java:3030: error: incompatible types: boolean cannot be converted to WY
-         WY var7 = (boolean)((boolean)((boolean)(var6.getValue() ? WY.GREEN : WY.RED)));
-                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04399/oG.java:3031: error: incompatible types: Object cannot be converted to boolean
-         Object var8 = (boolean)((boolean)((boolean)(var6.getValue() ? WY.GREEN + "✓" : WY.RED + "X")));
-                                                                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04399/oG.java:3031: error: incompatible types: String cannot be converted to boolean
-         Object var8 = (boolean)((boolean)((boolean)(var6.getValue() ? WY.GREEN + "✓" : WY.RED + "X")));
-                                                    ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04399/oG.java:3036: error: bad operand types for binary operator '+'
                var10.setB(var7 + var9 + "  " + var8);
                                ^
@@ -7388,12 +7290,6 @@ class oF implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04402/oJ.java:27: error: b has private access in oG
          Ja[oG.b.SPECIAL.ordinal()] = 4;
               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04402/oJ.java:31: error: cannot assign a value to static final variable IZ
-      IZ = new int[UX.values().length];
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04402/oJ.java:78: error: cannot assign a value to static final variable IY
-      IY = new int[Vl.values().length];
-      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04405/oM.java:7: error: oM is not abstract and does not override abstract method update(String) in cx
 class oM implements net.badlion.clientcommon.util.cx<String> {
 ^
@@ -7517,7 +7413,7 @@ class qY implements net.badlion.clientcommon.util.cx<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04526/qb.java:5: error: qb is not abstract and does not override abstract method update(String) in cx
 class qb implements net.badlion.clientcommon.util.cx<String> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04526/qb.java:15: error: Lc has private access in qa
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04526/qb.java:17: error: Lc has private access in qa
       pY.a(this.Ld.Lc, var1, null);
                   ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04528/qd.java:7: error: qd is not abstract and does not override abstract method update(Pair<String,String>) in cx
@@ -7587,32 +7483,32 @@ class rL implements Function<Boolean, Boolean> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04576/rY.java:9: error: rY is not abstract and does not override abstract method update(String) in cx
 class rY implements net.badlion.clientcommon.util.cx<String> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04576/rY.java:24: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04576/rY.java:26: error: cannot find symbol
       if (!rQ.a.a(var2).equals(var1)) {
                ^
   symbol:   method a(a)
   location: class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04576/rY.java:27: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04576/rY.java:29: error: cannot find symbol
          var4.remove(rQ.a.a(var2));
                          ^
   symbol:   method a(a)
   location: class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04576/rY.java:32: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04576/rY.java:34: error: cannot find symbol
             if (rQ.a.a(var6).equals(var1)) {
                     ^
   symbol:   method a(a)
   location: class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04576/rY.java:38: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04576/rY.java:40: error: cannot find symbol
          rQ.a.a(var2, var1);
              ^
   symbol:   method a(a,String)
   location: class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04576/rY.java:39: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04576/rY.java:41: error: cannot find symbol
          var4.put(rQ.a.a(var2), rQ.a.b(var2));
                       ^
   symbol:   method a(a)
   location: class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04576/rY.java:39: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04576/rY.java:41: error: cannot find symbol
          var4.put(rQ.a.a(var2), rQ.a.b(var2));
                                     ^
   symbol:   method b(a)
@@ -7620,19 +7516,19 @@ class rY implements net.badlion.clientcommon.util.cx<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04577/rZ.java:9: error: rZ is not abstract and does not override abstract method update(String) in cx
 class rZ implements net.badlion.clientcommon.util.cx<String> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04577/rZ.java:27: error: no suitable method found for a(rQ,String,sa)
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04577/rZ.java:29: error: no suitable method found for a(rQ,String,sa)
             rQ.a(this.MH, LC.b("You can not create more than 7 timelines!"), new sa(this));
               ^
     method yM.a(int,Kc,Kd) is not applicable
       (argument mismatch; rQ cannot be converted to int)
     method rQ.a(rQ,String,cx) is not applicable
       (argument mismatch; sa cannot be converted to cx)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04577/rZ.java:37: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04577/rZ.java:39: error: cannot find symbol
             if (rQ.a.a(var7).equals(var1)) {
                     ^
   symbol:   method a(a)
   location: class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04577/rZ.java:52: error: no suitable method found for a(rQ,String,sb)
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04577/rZ.java:54: error: no suitable method found for a(rQ,String,sb)
          rQ.a(this.MH, LC.b("You can not use an existing layer name!"), new sb(this));
            ^
     method yM.a(int,Kc,Kd) is not applicable
@@ -7692,7 +7588,7 @@ class sP implements Function<Hp<?>, Boolean> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04622/sR.java:5: error: sR is not abstract and does not override abstract method update(Boolean) in cx
 class sR implements net.badlion.clientcommon.util.cx<Boolean> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04622/sR.java:20: error: reference to k is ambiguous
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04622/sR.java:22: error: reference to k is ambiguous
       db.minecraft.k(null);
                   ^
   both method k(File) in Us and method k(WJ) in Us match
@@ -7709,26 +7605,26 @@ class sV implements Function<Hp<?>, Boolean> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04631/sa.java:5: error: sa is not abstract and does not override abstract method update(Boolean) in cx
 class sa implements net.badlion.clientcommon.util.cx<Boolean> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04631/sa.java:15: error: MH has private access in rZ
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04631/sa.java:17: error: MH has private access in rZ
       rQ.b(this.MJ.MH);
                   ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04632/sb.java:5: error: sb is not abstract and does not override abstract method update(Boolean) in cx
 class sb implements net.badlion.clientcommon.util.cx<Boolean> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04632/sb.java:15: error: MH has private access in rZ
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04632/sb.java:17: error: MH has private access in rZ
       rQ.b(this.MJ.MH);
                   ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04633/sc.java:7: error: sc is not abstract and does not override abstract method update(String) in cx
 class sc implements net.badlion.clientcommon.util.cx<String> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04633/sc.java:28: error: no suitable method found for a(rQ,String,sd)
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04633/sc.java:30: error: no suitable method found for a(rQ,String,sd)
          rQ.a(this.MH, LC.b("You can not create more than 7 timelines!"), new sd(this));
            ^
     method yM.a(int,Kc,Kd) is not applicable
       (argument mismatch; rQ cannot be converted to int)
     method rQ.a(rQ,String,cx) is not applicable
       (argument mismatch; sd cannot be converted to cx)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04633/sc.java:38: error: no suitable method found for a(rQ,String,se)
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04633/sc.java:40: error: no suitable method found for a(rQ,String,se)
             rQ.a(this.MH, LC.b("You can not use an existing layer name!"), new se(this));
               ^
     method yM.a(int,Kc,Kd) is not applicable
@@ -7738,29 +7634,24 @@ class sc implements net.badlion.clientcommon.util.cx<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04634/sd.java:5: error: sd is not abstract and does not override abstract method update(Boolean) in cx
 class sd implements net.badlion.clientcommon.util.cx<Boolean> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04634/sd.java:15: error: MH has private access in sc
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04634/sd.java:17: error: MH has private access in sc
       rQ.e(this.MK.MH);
                   ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04635/se.java:5: error: se is not abstract and does not override abstract method update(Boolean) in cx
 class se implements net.badlion.clientcommon.util.cx<Boolean> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04635/se.java:15: error: MH has private access in sc
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04635/se.java:17: error: MH has private access in sc
       rQ.e(this.MK.MH);
                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04636/sf.java:11: error: name clash: class sf has two methods with the same erasure, yet neither overrides the other
-   public int compare(net.badlion.a.rQ.a var1, net.badlion.a.rQ.a var2) {
-              ^
-  first method:  compare(a,a) in Comparator
-  second method: compare(Object,Object) in sf
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04636/sf.java:14: error: name clash: compare(Object,Object) in sf and compare(a,a) in Comparator have the same erasure, yet neither overrides the other
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04636/sf.java:11: error: name clash: compare(Object,Object) in sf and compare(a,a) in Comparator have the same erasure, yet neither overrides the other
    public int compare(Object var1, Object var2) {
               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04636/sf.java:31: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04636/sf.java:28: error: cannot find symbol
       return rQ.a.a(var1).compareTo(rQ.a.a(var2));
                  ^
   symbol:   method a(a)
   location: class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04636/sf.java:31: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04636/sf.java:28: error: cannot find symbol
       return rQ.a.a(var1).compareTo(rQ.a.a(var2));
                                         ^
   symbol:   method a(a)
@@ -7891,7 +7782,7 @@ class uV implements net.badlion.clientcommon.util.cx<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04735/uY.java:7: error: uY is not abstract and does not override abstract method update(String) in cx
 class uY implements net.badlion.clientcommon.util.cx<String> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04735/uY.java:17: error: PZ has private access in uX
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04735/uY.java:19: error: PZ has private access in uX
       File var2 = this.Qb.PZ.PK;
                          ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04738/ub.java:5: error: ub is not abstract and does not override abstract method update(String) in cx
@@ -7988,13 +7879,13 @@ class vZ implements net.badlion.clientcommon.util.cx<awJ> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04790/va.java:7: error: va is not abstract and does not override abstract method update(Boolean) in cx
 class va implements net.badlion.clientcommon.util.cx<Boolean> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04790/va.java:19: error: Qa has private access in uZ
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04790/va.java:21: error: Qa has private access in uZ
             FileUtils.deleteDirectory(this.Qc.Qa.FX());
                                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04790/va.java:20: error: Qa has private access in uZ
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04790/va.java:22: error: Qa has private access in uZ
             uT.a(this.Qc.PZ).remove(this.Qc.Qa);
                                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04790/va.java:20: error: PZ has private access in uZ
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04790/va.java:22: error: PZ has private access in uZ
             uT.a(this.Qc.PZ).remove(this.Qc.Qa);
                         ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04796/vg.java:5: error: vg is not abstract and does not override abstract method update(a) in cx
@@ -8012,13 +7903,13 @@ class vk implements net.badlion.clientcommon.util.cx<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04807/vr.java:7: error: vr is not abstract and does not override abstract method update(String) in cx
 class vr implements net.badlion.clientcommon.util.cx<String> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04807/vr.java:17: error: PZ has private access in vq
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04807/vr.java:19: error: PZ has private access in vq
       if (!uT.i(this.Qe.PZ).containsKey(var1)) {
                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04807/vr.java:18: error: PZ has private access in vq
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04807/vr.java:20: error: PZ has private access in vq
          uT.i(this.Qe.PZ).put(var1, new ArrayList());
                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04807/vr.java:19: error: PZ has private access in vq
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04807/vr.java:21: error: PZ has private access in vq
          uT.b(this.Qe.PZ, var1);
                      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04808/vs.java:7: error: vs is not abstract and does not override abstract method compare(OJ,OJ) in Comparator
@@ -8088,7 +7979,7 @@ class wa implements Function<awJ, String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04845/wc.java:5: error: wc is not abstract and does not override abstract method update(String) in cx
 class wc implements net.badlion.clientcommon.util.cx<String> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04845/wc.java:16: error: QJ has private access in wb
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04845/wc.java:18: error: QJ has private access in wb
          vY.a(this.QK.QJ, var1);
                      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04854/wl.java:5: error: wl is not abstract and does not override abstract method update(Xe) in cx
@@ -8121,9 +8012,6 @@ class wt implements net.badlion.clientcommon.util.cx<Integer> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04864/wv.java:5: error: wv is not abstract and does not override abstract method update(Integer) in cx
 class wv implements net.badlion.clientcommon.util.cx<Integer> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04867/wy.java:25: error: cannot assign a value to static final variable ea
-      ea = new int[aNH.values().length];
-      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04870/xA.java:35: error: cannot find symbol
             xw.a(this.Sf).update(true);
                          ^
@@ -8170,7 +8058,7 @@ class xJ implements net.badlion.clientcommon.util.cx<aCN> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04883/xN.java:5: error: xN is not abstract and does not override abstract method update(Boolean) in cx
 class xN implements net.badlion.clientcommon.util.cx<Boolean> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04883/xN.java:16: error: Sj has private access in xM
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04883/xN.java:18: error: Sj has private access in xM
          this.Sn.Sj.yl();
                 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04891/xV.java:5: error: xV is not abstract and does not override abstract method update(IR) in cx
@@ -8298,7 +8186,7 @@ class yU implements Function<Boolean, Boolean> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04950/yb.java:5: error: yb is not abstract and does not override abstract method update(Boolean) in cx
 class yb implements net.badlion.clientcommon.util.cx<Boolean> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04950/yb.java:16: error: St has private access in ya
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04950/yb.java:18: error: St has private access in ya
          this.Su.St.yl();
                 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04951/yc.java:354: error: cannot find symbol
@@ -8470,9 +8358,6 @@ class c implements FileVisitor<Path> {
           ^
   symbol:   method access$000()
   location: class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05192/v.java:130: error: cannot assign a value to static final variable bmq
-      bmq = new int[u.values().length];
-      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05192/v.java:130: error: cannot find symbol
       bmq = new int[u.values().length];
                      ^
@@ -8498,11 +8383,8 @@ class U implements cx<String> {
   symbol:   method setSize(int,int)
   location: class f
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05252/ar.java:9: error: b has private access in aq
-   static final int[] bLa = new int[aq.b.RED_WOOL.values().length];
-                                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05252/ar.java:43: error: cannot assign a value to static final variable bLa
-      bLa = new int[aq.values().length];
-      ^
+   static int[] bLa = new int[aq.b.RED_WOOL.values().length];
+                                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05252/ar.java:43: error: cannot find symbol
       bLa = new int[aq.values().length];
                       ^
@@ -8514,9 +8396,6 @@ class U implements cx<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05252/ar.java:51: error: b has private access in aq
          bLa[aq.b.GREEN_WOOL.ordinal()] = 2;
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05252/ar.java:55: error: cannot assign a value to static final variable bKZ
-      bKZ = new int[aq.values().length];
-      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05252/ar.java:55: error: cannot find symbol
       bKZ = new int[aq.values().length];
                       ^
@@ -8782,17 +8661,11 @@ class ap implements net.badlion.clientcommon.util.cx<String> {
                    ^
   symbol:   method update(<null>)
   location: class cx
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05378/ar.java:31: error: cannot assign a value to static final variable cbm
-      cbm = new int[aq.values().length];
-      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05378/ar.java:31: error: cannot find symbol
       cbm = new int[aq.values().length];
                       ^
   symbol:   method values()
   location: class aq
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05378/ar.java:73: error: cannot assign a value to static final variable cbl
-      cbl = new int[net.badlion.clientcommon.mods.render.crosshair.values().length];
-      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05378/ar.java:73: error: cannot find symbol
       cbl = new int[net.badlion.clientcommon.mods.render.crosshair.values().length];
                                                         ^
@@ -8885,11 +8758,8 @@ class bA implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 class bB implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05392/bE.java:9: error: a has private access in bC
-   static final int[] ccI = new int[bC.a.NOT_ON_TARGET.values().length];
-                                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05392/bE.java:22: error: cannot assign a value to static final variable ccI
-      ccI = new int[bC.values().length];
-      ^
+   static int[] ccI = new int[bC.a.NOT_ON_TARGET.values().length];
+                                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05392/bE.java:22: error: cannot find symbol
       ccI = new int[bC.values().length];
                       ^
@@ -8958,9 +8828,6 @@ class bT implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05408/bU.java:7: error: bU is not abstract and does not override abstract method update(MutableBoolean) in cx
 class bU implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05410/bW.java:25: error: cannot assign a value to static final variable VR
-      VR = new int[aY.values().length];
-      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05414/ba.java:7: error: ba is not abstract and does not override abstract method update(MutableBoolean) in cx
 class ba implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 ^
@@ -8970,9 +8837,6 @@ class bd implements net.badlion.clientcommon.util.cx<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05425/bl.java:5: error: bl is not abstract and does not override abstract method update(a) in cx
 class bl implements net.badlion.clientcommon.util.cx<bh.a> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05426/bm.java:22: error: cannot assign a value to static final variable ccb
-      ccb = new int[bh.values().length];
-      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05426/bm.java:22: error: cannot find symbol
       ccb = new int[bh.values().length];
                       ^
@@ -9007,20 +8871,11 @@ class cA implements net.badlion.clientcommon.util.cx<cz.b> {   public void updat
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05441/cA.java:6: error: incompatible types: net.badlion.clientcommon.mods.render.b cannot be converted to net.badlion.clientcommon.mods.render.cz.b
       this.a((b)var1);
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05442/cB.java:25: error: cannot assign a value to static final variable ceh
-      ceh = new int[aBR.values().length];
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05442/cB.java:42: error: cannot assign a value to static final variable ceg
-      ceg = new int[cz.values().length];
-      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05442/cB.java:42: error: cannot find symbol
       ceg = new int[cz.values().length];
                       ^
   symbol:   method values()
   location: class cz
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05442/cB.java:84: error: cannot assign a value to static final variable cef
-      cef = new int[cz.values().length];
-      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05442/cB.java:84: error: cannot find symbol
       cef = new int[cz.values().length];
                       ^
@@ -9033,11 +8888,8 @@ class cE implements net.badlion.clientcommon.util.cx<String> {
 class cF implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05452/cL.java:9: error: a has private access in cJ
-   static final int[] cew = new int[cJ.a.ICON.values().length];
-                                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05452/cL.java:22: error: cannot assign a value to static final variable cew
-      cew = new int[cJ.values().length];
-      ^
+   static int[] cew = new int[cJ.a.ICON.values().length];
+                                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05452/cL.java:22: error: cannot find symbol
       cew = new int[cJ.values().length];
                       ^
@@ -9331,15 +9183,20 @@ class t implements net.badlion.clientcommon.util.cx<String> {
          ^
   symbol:   method a(b,String)
   location: class b
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05545/u.java:10: error: name clash: compare(Object,Object) in u and compare(c,c) in Comparator have the same erasure, yet neither overrides the other
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05545/u.java:11: error: name clash: class u has two methods with the same erasure, yet neither overrides the other
+   public int compare(net.badlion.clientcommon.mods.render.g.c var1, net.badlion.clientcommon.mods.render.g.c var2) {
+              ^
+  first method:  compare(c,c) in Comparator
+  second method: compare(Object,Object) in u
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05545/u.java:14: error: name clash: compare(Object,Object) in u and compare(c,c) in Comparator have the same erasure, yet neither overrides the other
    public int compare(Object var1, Object var2) {
               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05545/u.java:34: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05545/u.java:31: error: cannot find symbol
       return g.c.d(var1).compareTo(g.c.d(var2));
                 ^
   symbol:   method d(c)
   location: class c
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05545/u.java:34: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05545/u.java:31: error: cannot find symbol
       return g.c.d(var1).compareTo(g.c.d(var2));
                                       ^
   symbol:   method d(c)
@@ -13267,161 +13124,6 @@ public class aRv implements Ut {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:529: error: incompatible types: int cannot be converted to int[]
             int[] var9 = var0.sumWeights;
                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:607: error: cannot find symbol
-      return ConnectedTexturesCompact.getConnectedTextureCtmCompact(var10, var0, var5, var6, var8);
-             ^
-  symbol:   variable ConnectedTexturesCompact
-  location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:630: error: method addQuad in class ListQuadsOverlay cannot be applied to given types;
-                  var22.addQuad(getQuadFull((bmi)var0.tileIcons[5], var6, var0.tintIndex), var0.tintBlockState);
-                       ^
-  required: Object
-  found:    bgg,Object
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:636: error: method addQuad in class ListQuadsOverlay cannot be applied to given types;
-                  var22.addQuad(getQuadFull((bmi)var0.tileIcons[6], var6, var0.tintIndex), var0.tintBlockState);
-                       ^
-  required: Object
-  found:    bgg,Object
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:642: error: method addQuad in class ListQuadsOverlay cannot be applied to given types;
-                  var22.addQuad(getQuadFull((bmi)var0.tileIcons[12], var6, var0.tintIndex), var0.tintBlockState);
-                       ^
-  required: Object
-  found:    bgg,Object
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:648: error: method addQuad in class ListQuadsOverlay cannot be applied to given types;
-                  var22.addQuad(getQuadFull((bmi)var0.tileIcons[13], var6, var0.tintIndex), var0.tintBlockState);
-                       ^
-  required: Object
-  found:    bgg,Object
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:661: error: method addQuad in class ListQuadsOverlay cannot be applied to given types;
-                  var22.addQuad(getQuadFull((bmi)var0.tileIcons[3], var6, var0.tintIndex), var0.tintBlockState);
-                       ^
-  required: Object
-  found:    bgg,Object
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:663: error: method addQuad in class ListQuadsOverlay cannot be applied to given types;
-                     var22.addQuad(getQuadFull((bmi)var0.tileIcons[16], var6, var0.tintIndex), var0.tintBlockState);
-                          ^
-  required: Object
-  found:    bgg,Object
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:671: error: method addQuad in class ListQuadsOverlay cannot be applied to given types;
-                  var22.addQuad(getQuadFull((bmi)var0.tileIcons[4], var6, var0.tintIndex), var0.tintBlockState);
-                       ^
-  required: Object
-  found:    bgg,Object
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:673: error: method addQuad in class ListQuadsOverlay cannot be applied to given types;
-                     var22.addQuad(getQuadFull((bmi)var0.tileIcons[14], var6, var0.tintIndex), var0.tintBlockState);
-                          ^
-  required: Object
-  found:    bgg,Object
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:681: error: method addQuad in class ListQuadsOverlay cannot be applied to given types;
-                  var22.addQuad(getQuadFull((bmi)var0.tileIcons[10], var6, var0.tintIndex), var0.tintBlockState);
-                       ^
-  required: Object
-  found:    bgg,Object
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:683: error: method addQuad in class ListQuadsOverlay cannot be applied to given types;
-                     var22.addQuad(getQuadFull((bmi)var0.tileIcons[2], var6, var0.tintIndex), var0.tintBlockState);
-                          ^
-  required: Object
-  found:    bgg,Object
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:691: error: method addQuad in class ListQuadsOverlay cannot be applied to given types;
-                  var22.addQuad(getQuadFull((bmi)var0.tileIcons[11], var6, var0.tintIndex), var0.tintBlockState);
-                       ^
-  required: Object
-  found:    bgg,Object
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:693: error: method addQuad in class ListQuadsOverlay cannot be applied to given types;
-                     var22.addQuad(getQuadFull((bmi)var0.tileIcons[0], var6, var0.tintIndex), var0.tintBlockState);
-                          ^
-  required: Object
-  found:    bgg,Object
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:707: error: method addQuad in class ListQuadsOverlay cannot be applied to given types;
-                  var22.addQuad(getQuadFull((bmi)var0.tileIcons[9], var6, var0.tintIndex), var0.tintBlockState);
-                       ^
-  required: Object
-  found:    bgg,Object
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:711: error: method addQuad in class ListQuadsOverlay cannot be applied to given types;
-                  var22.addQuad(getQuadFull((bmi)var0.tileIcons[7], var6, var0.tintIndex), var0.tintBlockState);
-                       ^
-  required: Object
-  found:    bgg,Object
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:715: error: method addQuad in class ListQuadsOverlay cannot be applied to given types;
-                  var22.addQuad(getQuadFull((bmi)var0.tileIcons[1], var6, var0.tintIndex), var0.tintBlockState);
-                       ^
-  required: Object
-  found:    bgg,Object
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:719: error: method addQuad in class ListQuadsOverlay cannot be applied to given types;
-                  var22.addQuad(getQuadFull((bmi)var0.tileIcons[15], var6, var0.tintIndex), var0.tintBlockState);
-                       ^
-  required: Object
-  found:    bgg,Object
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:723: error: method addQuad in class ListQuadsOverlay cannot be applied to given types;
-                  var22.addQuad(getQuadFull((bmi)var0.tileIcons[0], var6, var0.tintIndex), var0.tintBlockState);
-                       ^
-  required: Object
-  found:    bgg,Object
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:727: error: method addQuad in class ListQuadsOverlay cannot be applied to given types;
-                  var22.addQuad(getQuadFull((bmi)var0.tileIcons[2], var6, var0.tintIndex), var0.tintBlockState);
-                       ^
-  required: Object
-  found:    bgg,Object
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:731: error: method addQuad in class ListQuadsOverlay cannot be applied to given types;
-                  var22.addQuad(getQuadFull((bmi)var0.tileIcons[14], var6, var0.tintIndex), var0.tintBlockState);
-                       ^
-  required: Object
-  found:    bgg,Object
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:735: error: method addQuad in class ListQuadsOverlay cannot be applied to given types;
-                  var22.addQuad(getQuadFull((bmi)var0.tileIcons[16], var6, var0.tintIndex), var0.tintBlockState);
-                       ^
-  required: Object
-  found:    bgg,Object
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:742: error: method addQuad in class ListQuadsOverlay cannot be applied to given types;
-            var22.addQuad(getQuadFull((bmi)var0.tileIcons[8], var6, var0.tintIndex), var0.tintBlockState);
-                 ^
-  required: Object
-  found:    bgg,Object
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:764: error: method addQuad in class ListQuadsOverlay cannot be applied to given types;
-               var3.addQuad(getQuadFull(var5, var1, var0.tintIndex), var0.tintBlockState);
-                   ^
-  required: Object
-  found:    bgg,Object
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:788: error: method addQuad in class ListQuadsOverlay cannot be applied to given types;
-               var7.addQuad(getQuadFull(var9, var5, var0.tintIndex), var0.tintBlockState);
-                   ^
-  required: Object
-  found:    bgg,Object
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:812: error: method addQuad in class ListQuadsOverlay cannot be applied to given types;
-               var5.addQuad(getQuadFull(var7, var3, var0.tintIndex), var0.tintBlockState);
-                   ^
-  required: Object
-  found:    bgg,Object
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:838: error: method addQuad in class ListQuadsOverlay cannot be applied to given types;
-               var9.addQuad(getQuadFull(var11, var6, var0.tintIndex), var0.tintBlockState);
-                   ^
-  required: Object
-  found:    bgg,Object
-  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:1211: error: incompatible types: Object cannot be converted to String
             if (!Matches.block(var8.getBlockId(), var8.getMetadata(), var0.connectBlocks)) {
                                                                           ^
@@ -14303,5 +14005,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-3090 errors
+3017 errors
 14 warnings

@@ -8,6 +8,8 @@ class aff implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 
 
 
+
+
    private final afa baX;
    aff(afa var1) {
       this.baX = var1;

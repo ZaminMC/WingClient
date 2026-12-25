@@ -6,6 +6,8 @@ class gZ implements net.badlion.clientcommon.util.cx<Boolean> {
 
 
 
+
+
    private final gQ Af;
    gZ(gQ var1) {
       this.Af = var1;

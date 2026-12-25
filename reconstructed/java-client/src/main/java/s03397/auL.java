@@ -8,6 +8,8 @@ class auL implements net.badlion.clientcommon.util.cx<String> {
 
 
 
+
+
    private final auK cig;
    private final auV cif;
    auL(auK var1, auV var2) {

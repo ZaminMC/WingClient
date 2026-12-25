@@ -8,6 +8,8 @@ class FY implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 
 
 
+
+
    private final FW ahb;
    private final nc agj;
    FY(FW var1, nc var2) {

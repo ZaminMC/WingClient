@@ -8,6 +8,8 @@ class aaQ implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 
 
 
+
+
    private final aaP aTR;
    aaQ(aaP var1) {
       this.aTR = var1;

@@ -6,6 +6,8 @@ class auM implements net.badlion.clientcommon.util.cx<String> {
 
 
 
+
+
    private final auK cig;
    private final auV cif;
    auM(auK var1, auV var2) {

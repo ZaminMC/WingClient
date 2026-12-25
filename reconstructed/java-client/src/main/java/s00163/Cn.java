@@ -6,6 +6,8 @@ class Cn implements net.badlion.clientcommon.util.cx<Integer> {
 
 
 
+
+
    private final Ck aax;
    Cn(Ck var1) {
       this.aax = var1;

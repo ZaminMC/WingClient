@@ -8,6 +8,8 @@ class SG implements Ui<String> {
 
 
 
+
+
    private final Sf aJr;
    SG(Sf var1) {
       this.aJr = var1;

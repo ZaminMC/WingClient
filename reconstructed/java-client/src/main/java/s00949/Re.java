@@ -8,6 +8,8 @@ final class Re implements Ui<Boolean> {
 
 
 
+
+
    public void q(@Nullable Boolean var1) {
       if (var1 != null) {
          db.getInstance().fK().k("ofWeather", var1);

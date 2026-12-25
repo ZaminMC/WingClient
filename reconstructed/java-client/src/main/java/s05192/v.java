@@ -4,7 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class v {
-   static final int[] bmq = new int[u.a.FULL_INVENTORY_WARNING.values().length];
+   static int[] bmq = new int[u.a.FULL_INVENTORY_WARNING.values().length];
    static final int[] bmr = new int[u.b.values().length];
    static {
       try {

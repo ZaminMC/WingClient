@@ -6,6 +6,8 @@ class sD implements net.badlion.clientcommon.util.cx<Boolean> {
 
 
 
+
+
    private final sC NL;
    sD(sC var1) {
       this.NL = var1;

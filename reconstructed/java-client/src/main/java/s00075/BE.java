@@ -6,6 +6,8 @@ class BE implements net.badlion.clientcommon.util.cx<aCN> {
 
 
 
+
+
    private final Bz ZY;
    BE(Bz var1) {
       this.ZY = var1;

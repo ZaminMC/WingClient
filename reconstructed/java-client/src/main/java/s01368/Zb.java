@@ -6,6 +6,8 @@ class Zb implements net.badlion.clientcommon.util.cx<Boolean> {
 
 
 
+
+
    private final YY aSm;
    private final Zk aSj;
    Zb(YY var1, Zk var2) {

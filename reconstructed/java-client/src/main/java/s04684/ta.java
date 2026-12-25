@@ -8,6 +8,8 @@ class ta implements net.badlion.clientcommon.util.cx<aic.a> {
 
 
 
+
+
    private final sZ NY;
    ta(sZ var1) {
       this.NY = var1;

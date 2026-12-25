@@ -13,6 +13,8 @@ class amj implements FileVisitor<Path> {
 
 
 
+
+
    public FileVisitResult visitFileFailed(Path var1, IOException var2) {
       return this.a(var1, (BasicFileAttributes)var2);
    }

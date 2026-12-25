@@ -8,6 +8,8 @@ final class nM implements Predicate<aoH> {
 
 
 
+
+
    public boolean a(aoH var1) {
       return !var1.BB().isEmpty() && var1.BB().kC().aay();
    }

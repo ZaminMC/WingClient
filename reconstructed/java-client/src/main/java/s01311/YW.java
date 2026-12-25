@@ -8,6 +8,8 @@ class YW implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 
 
 
+
+
    private final YS aSi;
    private final Zo aSk;
    YW(YS var1, Zo var2) {

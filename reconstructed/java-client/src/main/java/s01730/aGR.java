@@ -14,6 +14,8 @@ public class aGR extends TypeAdapter<MutableBoolean> {
 
 
 
+
+
    public MutableBoolean read(JsonReader var1) {
       return this.G(var1);
    }

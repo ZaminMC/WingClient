@@ -8,6 +8,8 @@ class avS implements net.badlion.clientcommon.util.cx<avQ.a> {
 
 
 
+
+
    private final avQ cjs;
    avS(avQ var1) {
       this.cjs = var1;

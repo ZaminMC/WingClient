@@ -4,7 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class akP {
-   static final int[] btH = new int[alJ.NORTH_EAST.values().length];
+   static int[] btH = new int[alJ.NORTH_EAST.values().length];
    static final int[] btI = new int[alK.values().length];
    static {
       try {

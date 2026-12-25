@@ -14,6 +14,8 @@ public class aGT extends TypeAdapter<MutableDouble> {
 
 
 
+
+
    public MutableDouble read(JsonReader var1) {
       return this.H(var1);
    }

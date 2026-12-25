@@ -6,6 +6,8 @@ class Ie implements net.badlion.clientcommon.util.cx<Boolean> {
 
 
 
+
+
    private final Id akn;
    Ie(Id var1) {
       this.akn = var1;

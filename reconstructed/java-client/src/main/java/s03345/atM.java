@@ -6,6 +6,8 @@ class atM implements net.badlion.clientcommon.util.cx<auj> {
 
 
 
+
+
    private final atE cfo;
    atM(atE var1) {
       this.cfo = var1;

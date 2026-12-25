@@ -8,6 +8,8 @@ final class vs implements Comparator<OJ> {
 
 
 
+
+
    public int a(OJ var1, OJ var2) {
       return var1.getFile().getName().compareToIgnoreCase(var2.getFile().getName());
    }

@@ -8,6 +8,8 @@ class tc implements Function<Boolean, Boolean> {
 
 
 
+
+
    private final sZ NY;
    tc(sZ var1) {
       this.NY = var1;

@@ -4,7 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class bW {
-   static final int[] VR = new int[aY.LEFT.values().length];
+   static int[] VR = new int[aY.LEFT.values().length];
    static final int[] VS = new int[dq.values().length];
    static {
       try {

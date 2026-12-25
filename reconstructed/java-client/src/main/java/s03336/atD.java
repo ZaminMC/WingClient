@@ -8,6 +8,8 @@ class atD implements net.badlion.clientcommon.util.cx<atn.a> {
 
 
 
+
+
    private final atn bZf;
    atD(atn var1) {
       this.bZf = var1;

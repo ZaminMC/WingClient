@@ -5,6 +5,8 @@ import mc.*;
 final class ND implements Xg<NB> {
 
 
+
+
    public void i(NB var1) {
       var1.aBQ = false;
       var1.aBR = 0.0F;

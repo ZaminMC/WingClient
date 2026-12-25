@@ -8,6 +8,8 @@ final class Rg implements Ui<String> {
 
 
 
+
+
    public void dx(@Nullable String var1) {
       if (!"Current".equals(var1) && !"Unknown".equals(var1)) {
          db.minecraft.dL(var1);

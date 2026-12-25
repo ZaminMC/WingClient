@@ -6,6 +6,8 @@ class aty implements net.badlion.clientcommon.util.cx<Boolean> {
 
 
 
+
+
    private final atn bZf;
    aty(atn var1) {
       this.bZf = var1;

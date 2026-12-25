@@ -11,6 +11,8 @@ public class es extends TypeAdapter<net.badlion.a.eq> {
 
 
 
+
+
    public eq read(JsonReader var1) {
       return this.t(var1);
    }

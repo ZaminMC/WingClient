@@ -8,6 +8,8 @@ class ec implements Function<Boolean, Boolean> {
 
 
 
+
+
    private final eb oI;
    ec(eb var1) {
       this.oI = var1;

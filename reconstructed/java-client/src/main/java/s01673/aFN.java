@@ -5,7 +5,7 @@ import mc.*;
 // $VF: synthetic class
 class aFN {
    static final int[] czc = new int[Xe.a.X.values().length];
-   static final int[] aNC = new int[Xe.values().length];
+   static int[] aNC = new int[Xe.values().length];
    static {
       try {
          czc[Xe.a.X.ordinal()] = 1;

@@ -6,6 +6,8 @@ class nA implements net.badlion.clientcommon.util.cx<String> {
 
 
 
+
+
    private final nz He;
    nA(nz var1) {
       this.He = var1;

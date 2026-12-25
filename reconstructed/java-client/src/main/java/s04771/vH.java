@@ -6,6 +6,8 @@ class vH implements net.badlion.clientcommon.util.cx<Integer> {
 
 
 
+
+
    private final vC Qt;
    vH(vC var1) {
       this.Qt = var1;

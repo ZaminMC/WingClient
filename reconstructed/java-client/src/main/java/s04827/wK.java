@@ -6,6 +6,8 @@ class wK implements net.badlion.clientcommon.util.cx<wF> {
 
 
 
+
+
    private final wG Rx;
    wK(wG var1) {
       this.Rx = var1;

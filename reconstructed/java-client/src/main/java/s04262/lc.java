@@ -6,6 +6,8 @@ class lc implements net.badlion.clientcommon.util.cx<Boolean> {
 
 
 
+
+
    private final kW Dx;
    private final UD Dz;
    lc(kW var1, UD var2) {

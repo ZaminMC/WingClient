@@ -6,6 +6,8 @@ class wl implements net.badlion.clientcommon.util.cx<Xe> {
 
 
 
+
+
    private final wf QT;
    wl(wf var1) {
       this.QT = var1;

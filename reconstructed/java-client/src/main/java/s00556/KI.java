@@ -5,6 +5,11 @@ import mc.*;
 import java.util.function.Supplier;
 
 public class KI extends Kx<KI> implements KB {
+   public KB br(float var1) {
+      return this.by(var1);
+   }
+
+
    public KB b(java.util.function.Supplier var1) {
       return this.m(var1);
    }

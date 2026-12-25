@@ -6,6 +6,8 @@ class aam implements net.badlion.clientcommon.util.cx<aHf> {
 
 
 
+
+
    private final aak aSX;
    aam(aak var1) {
       this.aSX = var1;

@@ -6,6 +6,8 @@ class ats implements net.badlion.clientcommon.util.cx<Boolean> {
 
 
 
+
+
    private final atn bZf;
    ats(atn var1) {
       this.bZf = var1;

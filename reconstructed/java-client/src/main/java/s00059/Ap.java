@@ -6,6 +6,8 @@ class Ap implements net.badlion.clientcommon.util.cx<VL> {
 
 
 
+
+
    private final Ak Yb;
    Ap(Ak var1) {
       this.Yb = var1;

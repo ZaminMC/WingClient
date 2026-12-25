@@ -6,6 +6,8 @@ class ic implements net.badlion.clientcommon.util.cx<Boolean> {
 
 
 
+
+
    private final hX AL;
    ic(hX var1) {
       this.AL = var1;

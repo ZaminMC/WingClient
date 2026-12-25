@@ -6,6 +6,8 @@ class mi implements net.badlion.clientcommon.util.cx<String> {
 
 
 
+
+
    private final mh EW;
    mi(mh var1) {
       this.EW = var1;

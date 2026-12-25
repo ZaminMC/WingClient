@@ -6,6 +6,8 @@ class Ff implements net.badlion.clientcommon.util.cu<String> {
 
 
 
+
+
    private final Fe afJ;
    private final float afI;
    Ff(Fe var1, float var2) {

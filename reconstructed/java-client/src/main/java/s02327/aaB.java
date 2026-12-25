@@ -10,6 +10,8 @@ class aaB implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.u
 
 
 
+
+
    private final aaz aTn;
    aaB(aaz var1) {
       this.aTn = var1;

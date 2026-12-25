@@ -6,6 +6,8 @@ class abZ implements net.badlion.clientcommon.util.cx<Integer> {
 
 
 
+
+
    private final abW aVU;
    abZ(abW var1) {
       this.aVU = var1;

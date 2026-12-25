@@ -6,6 +6,8 @@ class Br implements net.badlion.clientcommon.util.cx<aCN> {
 
 
 
+
+
    private final Bk ZI;
    Br(Bk var1) {
       this.ZI = var1;

@@ -8,6 +8,8 @@ final class Sr implements Ui<Integer> {
 
 
 
+
+
    public void j(@Nullable Integer var1) {
       if (db.getInstance().fK().C("ofClouds", 0) == 0) {
          db.minecraft.getGameSettings().dy(var1 == 0 ? 1 : 2);

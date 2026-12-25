@@ -6,6 +6,8 @@ class sT implements net.badlion.clientcommon.util.cx<Float> {
 
 
 
+
+
    private final sA NK;
    sT(sA var1) {
       this.NK = var1;

@@ -6,6 +6,8 @@ class iG implements net.badlion.clientcommon.util.cx<String> {
 
 
 
+
+
    private final iE Bx;
    iG(iE var1) {
       this.Bx = var1;

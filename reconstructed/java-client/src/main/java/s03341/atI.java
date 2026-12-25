@@ -8,6 +8,8 @@ class atI implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 
 
 
+
+
    private final atE cfo;
    atI(atE var1) {
       this.cfo = var1;

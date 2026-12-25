@@ -6,6 +6,8 @@ class wH implements net.badlion.clientcommon.util.cx<wF> {
 
 
 
+
+
    private final wG Rx;
    wH(wG var1) {
       this.Rx = var1;

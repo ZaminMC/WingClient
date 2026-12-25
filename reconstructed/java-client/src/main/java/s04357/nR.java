@@ -8,6 +8,8 @@ final class nR implements Predicate<aoH> {
 
 
 
+
+
    public boolean a(aoH var1) {
       return var1.aSe().contains(nK.PETS.getCategory());
    }

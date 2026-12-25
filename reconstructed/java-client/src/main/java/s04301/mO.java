@@ -6,6 +6,8 @@ class mO implements net.badlion.clientcommon.util.cx<Boolean> {
 
 
 
+
+
    private final mN FZ;
    mO(mN var1) {
       this.FZ = var1;

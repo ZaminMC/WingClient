@@ -8,6 +8,8 @@ class auQ implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 
 
 
+
+
    private final auK cig;
    auQ(auK var1) {
       this.cig = var1;

@@ -6,6 +6,8 @@ class sb implements net.badlion.clientcommon.util.cx<Boolean> {
 
 
 
+
+
    private final rZ MJ;
    sb(rZ var1) {
       this.MJ = var1;

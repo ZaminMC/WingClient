@@ -6,6 +6,8 @@ class atz implements net.badlion.clientcommon.util.cx<String> {
 
 
 
+
+
    private final atn bZf;
    atz(atn var1) {
       this.bZf = var1;

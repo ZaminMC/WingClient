@@ -6,6 +6,8 @@ class ato implements net.badlion.clientcommon.util.cx<aCN> {
 
 
 
+
+
    private final atn bZf;
    ato(atn var1) {
       this.bZf = var1;

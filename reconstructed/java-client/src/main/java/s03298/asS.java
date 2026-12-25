@@ -8,6 +8,8 @@ class asS implements Function<Boolean, Boolean> {
 
 
 
+
+
    private final asQ bYg;
    asS(asQ var1) {
       this.bYg = var1;

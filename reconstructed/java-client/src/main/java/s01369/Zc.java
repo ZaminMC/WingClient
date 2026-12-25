@@ -8,6 +8,8 @@ class Zc implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 
 
 
+
+
    private final YY aSm;
    private final Zo aSk;
    Zc(YY var1, Zo var2) {

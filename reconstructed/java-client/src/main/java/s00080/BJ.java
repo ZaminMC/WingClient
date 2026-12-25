@@ -6,6 +6,8 @@ class BJ implements net.badlion.clientcommon.util.cx<Boolean> {
 
 
 
+
+
    private final BI aaa;
    BJ(BI var1) {
       this.aaa = var1;

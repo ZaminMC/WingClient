@@ -6,6 +6,8 @@ class wr implements net.badlion.clientcommon.util.cx<Integer> {
 
 
 
+
+
    private final wf QT;
    wr(wf var1) {
       this.QT = var1;

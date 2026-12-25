@@ -6,6 +6,8 @@ class hj implements net.badlion.clientcommon.util.cx<Boolean> {
 
 
 
+
+
    private final gQ Af;
    hj(gQ var1) {
       this.Af = var1;

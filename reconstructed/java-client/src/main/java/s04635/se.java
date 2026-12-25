@@ -6,6 +6,8 @@ class se implements net.badlion.clientcommon.util.cx<Boolean> {
 
 
 
+
+
    private final sc MK;
    se(sc var1) {
       this.MK = var1;

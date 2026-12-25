@@ -6,6 +6,8 @@ class atF implements net.badlion.clientcommon.mods.render.aO.a<atO> {
 
 
 
+
+
    private final atE cfo;
    atF(atE var1) {
       this.cfo = var1;

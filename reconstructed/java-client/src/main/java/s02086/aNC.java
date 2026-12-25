@@ -7,6 +7,8 @@ import org.joml.Quaternionf;
 public class aNC implements aNE<Quaternionf> {
 
 
+
+
    public Quaternionf get() {
       return this.bHm();
    }

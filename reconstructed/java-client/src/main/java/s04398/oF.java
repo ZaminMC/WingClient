@@ -8,6 +8,8 @@ class oF implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 
 
 
+
+
    private final oE Ig;
    oF(oE var1) {
       this.Ig = var1;

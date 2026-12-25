@@ -8,6 +8,8 @@ class aur implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 
 
 
+
+
    private final auq chL;
    aur(auq var1) {
       this.chL = var1;

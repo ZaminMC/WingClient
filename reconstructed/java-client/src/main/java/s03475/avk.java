@@ -8,6 +8,8 @@ class avk implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 
 
 
+
+
    private final net.badlion.a.ava civ;
    avk(net.badlion.a.ava var1) {
       this.civ = var1;

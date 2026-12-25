@@ -8,6 +8,8 @@ class afd implements Function<Boolean, Boolean> {
 
 
 
+
+
    private final afa baX;
    afd(afa var1) {
       this.baX = var1;

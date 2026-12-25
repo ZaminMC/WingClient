@@ -6,6 +6,8 @@ class kS implements net.badlion.clientcommon.util.cx<String> {
 
 
 
+
+
    private final kR Do;
    kS(kR var1) {
       this.Do = var1;

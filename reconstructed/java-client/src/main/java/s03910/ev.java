@@ -11,6 +11,8 @@ public class ev extends TypeAdapter<net.badlion.a.ey> {
 
 
 
+
+
    public ey read(JsonReader var1) {
       return this.u(var1);
    }

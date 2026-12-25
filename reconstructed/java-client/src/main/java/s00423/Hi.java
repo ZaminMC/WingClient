@@ -6,6 +6,8 @@ class Hi implements net.badlion.clientcommon.util.cx<String> {
 
 
 
+
+
    private final Hf aiU;
    Hi(Hf var1) {
       this.aiU = var1;

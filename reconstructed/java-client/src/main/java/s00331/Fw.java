@@ -6,6 +6,8 @@ class Fw implements net.badlion.clientcommon.util.cx<Boolean> {
 
 
 
+
+
    private final Fv agh;
    Fw(Fv var1) {
       this.agh = var1;

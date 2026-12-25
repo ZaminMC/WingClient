@@ -6,6 +6,8 @@ class uN implements net.badlion.clientcommon.util.cx<String> {
 
 
 
+
+
    private final uM Py;
    uN(uM var1) {
       this.Py = var1;

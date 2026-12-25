@@ -8,6 +8,8 @@ class Fx implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 
 
 
+
+
    private final Fu agg;
    Fx(Fu var1) {
       this.agg = var1;

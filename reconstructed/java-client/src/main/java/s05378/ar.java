@@ -4,8 +4,8 @@ import mc.*;
 
 // $VF: synthetic class
 class ar {
-   static final int[] cbm = new int[aq.b.CIRCLE.values().length];
-   static final int[] cbl = new int[net.badlion.clientcommon.mods.render.crosshair.a.CUSTOM.values().length];
+   static int[] cbm = new int[aq.b.CIRCLE.values().length];
+   static int[] cbl = new int[net.badlion.clientcommon.mods.render.crosshair.a.CUSTOM.values().length];
    static final int[] aba = new int[net.badlion.clientcommon.mods.render.crosshair.b.values().length];
    static {
       try {

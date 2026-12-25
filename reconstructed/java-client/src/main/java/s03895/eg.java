@@ -9,6 +9,8 @@ class eg implements Function<Boolean, Boolean> {
 
 
 
+
+
    private final ed oJ;
    private final Entry oE;
    eg(ed var1, Entry var2) {
