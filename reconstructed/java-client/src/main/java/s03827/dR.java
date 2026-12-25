@@ -5,6 +5,13 @@ import mc.*;
 import com.google.common.base.Function;
 
 class dR implements Function<Boolean, Boolean> {
+   public Boolean apply(Boolean var1) {
+      return this.d(var1);
+   }
+   public Boolean apply(Object var1) {
+      return this.d((Boolean)var1);
+   }
+
    private final dQ oG;
    dR(dQ var1) {
       this.oG = var1;

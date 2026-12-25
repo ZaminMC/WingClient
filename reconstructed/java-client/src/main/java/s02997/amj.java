@@ -10,6 +10,13 @@ import java.nio.file.attribute.BasicFileAttributes;
 import java.util.List;
 
 class amj implements FileVisitor<Path> {
+   public FileVisitResult visitFile(Path var1, BasicFileAttributes var2) {
+      return this.b(var1, var2);
+   }
+   public FileVisitResult visitFile(Object var1, BasicFileAttributes var2) {
+      return this.b((Path)var1, var2);
+   }
+
    private final ami bxp;
    private final List btE;
    amj(ami var1, List var2) {

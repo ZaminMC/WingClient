@@ -7,6 +7,13 @@ import java.util.List;
 import org.apache.commons.lang3.mutable.MutableBoolean;
 
 class aan implements adL<aHf, Float, List<zu<?>>> {
+   public List<zu<?>> apply(aHf var1, Float var2) {
+      return this.a(var1, var2);
+   }
+   public List<zu<?>> apply(Object var1, Object var2) {
+      return this.a((aHf)var1, (Float)var2);
+   }
+
    private final aak aSX;
    aan(aak var1) {
       this.aSX = var1;

@@ -5,6 +5,13 @@ import mc.*;
 import java.util.Locale;
 
 public class Iz extends Iw implements Iv<Iz, Iw> {
+   public Iz o(a var1) {
+      return this.p(var1);
+   }
+   public Iz o(At.a var1) {
+      return this.p(var1);
+   }
+
    private EI<?> alb;
    private ET alc = EP.aff;
    private At.a ald;

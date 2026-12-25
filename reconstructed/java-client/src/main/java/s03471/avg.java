@@ -3,6 +3,13 @@ import mc.*;
 
 
 class avg implements net.badlion.clientcommon.util.cx<net.badlion.a.ava.a> {
+   public void update(a var1) {
+      this.a(var1);
+   }
+   public void update(Object var1) {
+      this.a((a)var1);
+   }
+
    private final avd cix;
    private final net.badlion.a.avo ciw;
    avg(avd var1, net.badlion.a.avo var2) {

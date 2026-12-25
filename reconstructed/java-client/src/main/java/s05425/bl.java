@@ -3,6 +3,13 @@ import mc.*;
 
 
 class bl implements net.badlion.clientcommon.util.cx<bh.a> {
+   public void update(a var1) {
+      this.a(var1);
+   }
+   public void update(Object var1) {
+      this.a((a)var1);
+   }
+
    private final bh cca;
    bl(bh var1) {
       this.cca = var1;

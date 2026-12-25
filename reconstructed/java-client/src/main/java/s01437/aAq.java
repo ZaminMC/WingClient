@@ -8,6 +8,10 @@ import java.util.Set;
 import java.util.concurrent.Callable;
 
 class aAq implements Callable<Set<aAn>> {
+   public Set call() {
+      return this.bpg();
+   }
+
    private final aAo cqq;
    aAq(aAo var1) {
       this.cqq = var1;

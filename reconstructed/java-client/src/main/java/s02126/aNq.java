@@ -3,6 +3,13 @@ import mc.*;
 
 
 final class aNq implements aMo<aNp> {
+   public aNp parse(String var1, a var2) {
+      return this.G(var1, var2);
+   }
+   public aNp parse(String var1, aMb.a var2) {
+      return this.G(var1, var2);
+   }
+
    public aNp G(String var1, aMb.a var2) {
       var1 = var1.trim();
       String[] var3 = var1.split("[:=]");

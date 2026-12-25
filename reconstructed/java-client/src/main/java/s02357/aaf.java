@@ -3,6 +3,10 @@ import mc.*;
 
 
 public class aaf implements ZT<WY> {
+   public WY e(Object[] var1) {
+      return this.g(var1);
+   }
+
    public WY g(Object[] var1) {
       if (var1.length == 0) {
          return WY.WHITE;

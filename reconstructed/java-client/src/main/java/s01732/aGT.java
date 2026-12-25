@@ -11,6 +11,10 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class aGT extends TypeAdapter<MutableDouble> {
+   public MutableDouble read(JsonReader var1) {
+      return this.H(var1);
+   }
+
    private static final Logger LOGGER = LogManager.getLogger(aGT.class);
 
    public void a(JsonWriter var1, MutableDouble var2) {

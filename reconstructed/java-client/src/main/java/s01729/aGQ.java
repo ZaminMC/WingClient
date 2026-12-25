@@ -7,6 +7,10 @@ import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 
 public class aGQ extends TypeAdapter<gD.a> {
+   public a read(JsonReader var1) {
+      return this.F(var1);
+   }
+
    private static final gD.a[] czN = gD.a.values();
 
    public void a(JsonWriter var1, gD.a var2) {

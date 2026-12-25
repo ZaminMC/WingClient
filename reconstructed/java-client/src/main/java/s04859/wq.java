@@ -5,6 +5,13 @@ import mc.*;
 import com.google.common.base.Function;
 
 class wq implements Function<wf.a, String> {
+   public String apply(a var1) {
+      return this.b(var1);
+   }
+   public String apply(Object var1) {
+      return this.b((a)var1);
+   }
+
    private final wf QT;
    wq(wf var1) {
       this.QT = var1;

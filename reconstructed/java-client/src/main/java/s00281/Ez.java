@@ -3,6 +3,10 @@ import mc.*;
 
 
 class Ez implements net.badlion.clientcommon.util.co<Boolean> {
+   public Boolean get() {
+      return this.oX();
+   }
+
    private final Ew adK;
    private final aHj adH;
    Ez(Ew var1, aHj var2) {

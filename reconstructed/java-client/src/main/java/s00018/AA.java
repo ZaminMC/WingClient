@@ -2,6 +2,10 @@ package net.badlion.a;
 import mc.*;
 
 class AA implements net.badlion.clientcommon.util.co<aCN> {
+   public aCN get() {
+      return this.rH();
+   }
+
    private final Az YA;
    AA(Az var1) {
       this.YA = var1;

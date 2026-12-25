@@ -3,6 +3,10 @@ import mc.*;
 
 
 final class aEZ extends aEJ.a<NN> {
+   public NN b(aFj var1) {
+      return this.d(var1);
+   }
+
    aEZ(Class var1) {
       super(var1);
    }

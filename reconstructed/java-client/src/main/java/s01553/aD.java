@@ -13,6 +13,10 @@ import java.util.EnumMap;
 import org.lwjgl.util.vector.Vector3f;
 
 public class aD extends TypeAdapter<bgh> {
+   public bgh read(JsonReader var1) {
+      return this.e(var1);
+   }
+
    public void a(JsonWriter var1, bgh var2) {
       throw new UnsupportedOperationException("Not implemented");
    }

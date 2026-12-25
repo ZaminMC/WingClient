@@ -3,6 +3,13 @@ import mc.*;
 
 
 class vg implements net.badlion.clientcommon.util.cx<uT.a> {
+   public void update(a var1) {
+      this.b(var1);
+   }
+   public void update(Object var1) {
+      this.b((a)var1);
+   }
+
    private final uT PZ;
    vg(uT var1) {
       this.PZ = var1;

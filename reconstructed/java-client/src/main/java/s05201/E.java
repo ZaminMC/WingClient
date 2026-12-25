@@ -7,6 +7,13 @@ import net.badlion.a.db;
 import net.badlion.clientcommon.util.cx;
 
 class E implements cx<net.badlion.clientcommon.util.t.a> {
+   public void update(a var1) {
+      this.a(var1);
+   }
+   public void update(Object var1) {
+      this.a((a)var1);
+   }
+
    private final D bHM;
    E(D var1) {
       this.bHM = var1;

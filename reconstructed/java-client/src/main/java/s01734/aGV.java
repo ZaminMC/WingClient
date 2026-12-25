@@ -11,6 +11,10 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class aGV extends TypeAdapter<MutableInt> {
+   public MutableInt read(JsonReader var1) {
+      return this.I(var1);
+   }
+
    private static final Logger LOGGER = LogManager.getLogger(aGV.class);
 
    public void a(JsonWriter var1, MutableInt var2) {

@@ -6,6 +6,10 @@ import java.util.Iterator;
 import java.util.concurrent.Callable;
 
 final class yl implements Callable<yk> {
+   public yk call() {
+      return this.zb();
+   }
+
    public yk zb() {
       String var1 = db.getInstance().getWrapper().getMenu();
       yk.access$000().info(var1);

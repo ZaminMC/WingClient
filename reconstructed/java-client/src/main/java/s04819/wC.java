@@ -3,6 +3,10 @@ import mc.*;
 
 
 class wC implements net.badlion.clientcommon.util.co<Boolean> {
+   public Boolean get() {
+      return this.oX();
+   }
+
    private final wz Rp;
    private final wF Rq;
    wC(wz var1, wF var2) {

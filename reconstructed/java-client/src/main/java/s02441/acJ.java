@@ -12,6 +12,13 @@ import java.util.Date;
 import org.apache.commons.io.FilenameUtils;
 
 class acJ implements FileVisitor<Path> {
+   public FileVisitResult visitFile(Path var1, BasicFileAttributes var2) {
+      return this.b(var1, var2);
+   }
+   public FileVisitResult visitFile(Object var1, BasicFileAttributes var2) {
+      return this.b((Path)var1, var2);
+   }
+
    private final acI aWs;
    acJ(acI var1) {
       this.aWs = var1;

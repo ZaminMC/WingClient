@@ -9,6 +9,10 @@ import com.google.gson.stream.JsonWriter;
 import org.lwjgl.util.vector.Vector3f;
 
 public class aG extends TypeAdapter<bgq> {
+   public bgq read(JsonReader var1) {
+      return this.l(var1);
+   }
+
    private static final Vector3f eV = new Vector3f(0.0F, 0.0F, 0.0F);
    private static final Vector3f eW = new Vector3f(0.0F, 0.0F, 0.0F);
    private static final Vector3f eX = new Vector3f(1.0F, 1.0F, 1.0F);

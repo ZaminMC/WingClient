@@ -8,6 +8,13 @@ import java.util.Map;
 import net.badlion.a.db;
 
 final class B implements cx<t.a> {
+   public void update(a var1) {
+      this.a(var1);
+   }
+   public void update(Object var1) {
+      this.a((a)var1);
+   }
+
    public void a(t.a var1) {
       String var2 = var1.getContent();
       if (var1.isSuccess() && !var2.isEmpty() && !var2.startsWith("<?xml")) {

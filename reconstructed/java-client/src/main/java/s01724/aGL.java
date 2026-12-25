@@ -13,6 +13,10 @@ import java.lang.reflect.Type;
 import net.badlion.clientcommon.emotes.emotes.Emote;
 
 public class aGL implements JsonDeserializer<Emote> {
+   public Emote deserialize(JsonElement var1, Type var2, JsonDeserializationContext var3) {
+      return this.c(var1, var2, var3);
+   }
+
    private final Gson ce = new Gson();
 
    public Emote c(JsonElement var1, Type var2, JsonDeserializationContext var3) {

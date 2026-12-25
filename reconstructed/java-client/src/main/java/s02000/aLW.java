@@ -3,6 +3,13 @@ import mc.*;
 
 
 final class aLW implements aMo<aLV.a> {
+   public a parse(String var1, a var2) {
+      return this.i(var1, var2);
+   }
+   public a parse(String var1, aMb.a var2) {
+      return this.i(var1, var2);
+   }
+
    public aLV.a i(String var1, aMb.a var2) {
       String[] var3 = var1.split(":");
       String var4 = var3.length == 2 ? var3[0] : var3[1];

@@ -3,6 +3,10 @@ import mc.*;
 
 
 class sq implements net.badlion.clientcommon.util.co<Boolean> {
+   public Boolean get() {
+      return this.oX();
+   }
+
    private final sg MT;
    private final Hj MW;
    sq(sg var1, Hj var2) {

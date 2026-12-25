@@ -5,6 +5,13 @@ import mc.*;
 import java.util.Comparator;
 
 class sf implements Comparator<rQ.a> {
+   public int compare(a var1, a var2) {
+      return this.a(var1, var2);
+   }
+   public int compare(Object var1, Object var2) {
+      return this.a((a)var1, (a)var2);
+   }
+
    private final rQ MH;
    sf(rQ var1) {
       this.MH = var1;

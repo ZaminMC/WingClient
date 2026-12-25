@@ -10,6 +10,10 @@ import com.google.gson.stream.JsonToken;
 import com.google.gson.stream.JsonWriter;
 
 public class aI extends TypeAdapter<bgm.c> {
+   public c read(JsonReader var1) {
+      return this.p(var1);
+   }
+
    public void a(JsonWriter var1, bgm.c var2) {
       throw new UnsupportedOperationException("Not implemented");
    }

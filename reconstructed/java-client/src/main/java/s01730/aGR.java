@@ -11,6 +11,10 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class aGR extends TypeAdapter<MutableBoolean> {
+   public MutableBoolean read(JsonReader var1) {
+      return this.G(var1);
+   }
+
    private static final Logger LOGGER = LogManager.getLogger(aGR.class);
 
    public void a(JsonWriter var1, MutableBoolean var2) {

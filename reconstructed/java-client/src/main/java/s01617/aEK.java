@@ -3,6 +3,10 @@ import mc.*;
 
 
 final class aEK extends aEJ.a<Oh> {
+   public Oh b(aFj var1) {
+      return this.a(var1);
+   }
+
    aEK(Class var1) {
       super(var1);
    }

@@ -5,6 +5,10 @@ import mc.*;
 import java.util.concurrent.Callable;
 
 class acL implements Callable<acj> {
+   public acj call() {
+      return this.atG();
+   }
+
    private final acK aWB;
    private final acr aWA;
    acL(acK var1, acr var2) {

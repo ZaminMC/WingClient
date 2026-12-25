@@ -3,6 +3,10 @@ import mc.*;
 
 
 final class aEW extends aEJ.a<NL> {
+   public NL b(aFj var1) {
+      return this.j(var1);
+   }
+
    private final aOh cxX;
    aEW(Class var1, aOh var2) {
       super(var1);

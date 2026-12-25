@@ -5,6 +5,10 @@ import mc.*;
 import java.util.function.Supplier;
 
 public class KI extends Kx<KI> implements KB {
+   public KI e(Supplier var1) {
+      return this.p(var1);
+   }
+
    private final KA<Float> apL = new KA<>(0.0F, false, true);
    private final KA<Float> apM = new KA<>(0.0F, false, true);
    private final KA<Float> apN = new KA<>(0.0F, false, true);

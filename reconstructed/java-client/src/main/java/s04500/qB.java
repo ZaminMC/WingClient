@@ -3,6 +3,10 @@ import mc.*;
 
 
 class qB implements net.badlion.clientcommon.util.co<Boolean> {
+   public Boolean get() {
+      return this.oX();
+   }
+
    private final qt LB;
    private final int LC;
    qB(qt var1, int var2) {

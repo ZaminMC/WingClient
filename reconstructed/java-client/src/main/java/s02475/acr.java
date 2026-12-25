@@ -7,6 +7,10 @@ import org.apache.http.client.methods.HttpUriRequest;
 
 @aBN
 public class acr implements aco<acj> {
+   public acj asO() {
+      return this.asS();
+   }
+
    private final String profileName;
    private final UUID profileId;
    private final String hash;

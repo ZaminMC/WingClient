@@ -5,6 +5,10 @@ import mc.*;
 import org.apache.http.client.methods.HttpUriRequest;
 
 public class acp implements aco<ach> {
+   public ach asO() {
+      return this.asQ();
+   }
+
    @aBP
    private final acf sessionKey;
 

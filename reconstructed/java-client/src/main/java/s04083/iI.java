@@ -3,6 +3,13 @@ import mc.*;
 
 
 class iI implements adM<gL.a> {
+   public void accept(a var1) {
+      this.d(var1);
+   }
+   public void accept(Object var1) {
+      this.d((a)var1);
+   }
+
    private final iE Bx;
    iI(iE var1) {
       this.Bx = var1;

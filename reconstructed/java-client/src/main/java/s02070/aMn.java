@@ -5,6 +5,13 @@ import mc.*;
 import net.badlion.clientcommon.util.Pair;
 
 final class aMn implements aMo<aMm> {
+   public aMm parse(String var1, a var2) {
+      return this.n(var1, var2);
+   }
+   public aMm parse(String var1, aMb.a var2) {
+      return this.n(var1, var2);
+   }
+
    public aMm n(String var1, aMb.a var2) {
       aMm var3 = new aMm();
 

@@ -3,6 +3,10 @@ import mc.*;
 
 
 class DN implements net.badlion.clientcommon.util.co<Boolean> {
+   public Boolean get() {
+      return this.oX();
+   }
+
    private final DM ada;
    private final hX acZ;
    private final YB Md;

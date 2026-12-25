@@ -3,6 +3,10 @@ import mc.*;
 
 
 class jQ implements net.badlion.clientcommon.util.co<Boolean> {
+   public Boolean get() {
+      return this.oX();
+   }
+
    private final jL Cb;
    private final aDt BG;
    jQ(jL var1, aDt var2) {

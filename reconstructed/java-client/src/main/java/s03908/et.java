@@ -13,6 +13,10 @@ import java.util.Map;
 import java.util.Map.Entry;
 
 public class et implements JsonDeserializer<net.badlion.a.ex> {
+   public ex deserialize(JsonElement var1, Type var2, JsonDeserializationContext var3) {
+      return this.b(var1, var2, var3);
+   }
+
    public net.badlion.a.ex b(JsonElement var1, Type var2, JsonDeserializationContext var3) {
       if (!var1.isJsonObject()) {
          return null;

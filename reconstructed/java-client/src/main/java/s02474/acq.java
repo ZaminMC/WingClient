@@ -7,6 +7,10 @@ import org.apache.http.client.methods.HttpUriRequest;
 
 @aBN
 public class acq implements aco<aci> {
+   public aci asO() {
+      return this.asR();
+   }
+
    private final Locale locale;
 
    private acq(aaN var1) {

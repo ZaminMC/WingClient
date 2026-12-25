@@ -5,6 +5,10 @@ import mc.*;
 import org.joml.Quaternionf;
 
 public class aNC implements aNE<Quaternionf> {
+   public Quaternionf getTarget() {
+      return this.bHn();
+   }
+
    private float ale;
    private Quaternionf cTm;
    private Quaternionf cTn;

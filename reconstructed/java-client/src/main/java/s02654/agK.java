@@ -9,6 +9,10 @@ import com.google.gson.stream.JsonWriter;
 import java.util.Collection;
 
 public class agK extends ahI<agu> {
+   public agu x(JsonReader var1) {
+      return this.z(var1);
+   }
+
    public ahN<agu> bef = new agL(this, this, true, 360.0);
    public ahN<agu> beg = new agM(this, this, true, 360.0);
    public ahN<agu> beh = new agN(this, this, true);

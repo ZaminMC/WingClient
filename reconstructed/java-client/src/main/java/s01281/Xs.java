@@ -6,6 +6,13 @@ import com.google.common.base.Function;
 import java.util.Iterator;
 
 final class Xs implements Function<Xl, Iterator<Xl>> {
+   public Iterator apply(Xl var1) {
+      return this.t(var1);
+   }
+   public Iterator apply(Object var1) {
+      return this.t((Xl)var1);
+   }
+
    private final Xl aNX;
    private final boolean aNJ;
    Xs(Xl var1, boolean var2) {

@@ -10,6 +10,10 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class aGM extends TypeAdapter<net.badlion.clientcommon.util.az> {
+   public az read(JsonReader var1) {
+      return this.D(var1);
+   }
+
    private static final Logger LOGGER = LogManager.getLogger(aGM.class);
 
    public void a(JsonWriter var1, net.badlion.clientcommon.util.az var2) {

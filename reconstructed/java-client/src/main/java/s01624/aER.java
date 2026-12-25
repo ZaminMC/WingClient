@@ -5,6 +5,10 @@ import mc.*;
 import java.util.concurrent.ThreadLocalRandom;
 
 final class aER extends aEJ.a<Or> {
+   public Or b(aFj var1) {
+      return this.e(var1);
+   }
+
    aER(Class var1) {
       super(var1);
    }

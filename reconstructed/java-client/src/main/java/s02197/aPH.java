@@ -13,6 +13,13 @@ import net.badlion.client.Wrapper;
 import org.jetbrains.annotations.NotNull;
 
 public class aPH implements Wd {
+   public void a(Vg var1, int var2, String var3) {
+      this.a(var1, var2, (int)var3);
+   }
+   public void a(Vg var1, int var2, int var3) {
+      this.a(var1, var2, var3);
+   }
+
    public static boolean cVK = false;
    private static final wn cVL = new aPI(new bdb(null, new adp(0L, adp.a.b, false, false, adr.b), 0, null, null), new GameProfile(new UUID(0L, 0L), ""));
    private final bjh cVM;

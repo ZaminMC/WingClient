@@ -5,6 +5,13 @@ import mc.*;
 import java.util.Map;
 
 final class aMq implements aMo<aMx> {
+   public aMx parse(String var1, a var2) {
+      return this.x(var1, var2);
+   }
+   public aMx parse(String var1, aMb.a var2) {
+      return this.x(var1, var2);
+   }
+
    private final aMo<Map<String, String>> cQi = aMp.b(aMp.cQr, aMp.cQr);
 
    public aMx x(String var1, aMb.a var2) {

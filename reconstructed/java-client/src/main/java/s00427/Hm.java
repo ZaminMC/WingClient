@@ -3,6 +3,10 @@ import mc.*;
 
 
 class Hm implements net.badlion.clientcommon.util.co<Boolean> {
+   public Boolean get() {
+      return this.oX();
+   }
+
    private final Hk aja;
    private final UP aiZ;
    Hm(Hk var1, UP var2) {

@@ -15,6 +15,10 @@ import java.util.Map;
 import org.apache.commons.lang3.StringUtils;
 
 public class aJ extends TypeAdapter<bgl> {
+   public bgl read(JsonReader var1) {
+      return this.r(var1);
+   }
+
    public void a(JsonWriter var1, bgl var2) {
       throw new UnsupportedOperationException("Not implemented");
    }

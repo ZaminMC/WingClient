@@ -5,6 +5,10 @@ import mc.*;
 import java.util.concurrent.ThreadLocalRandom;
 
 final class aEQ extends aEJ.a<NN> {
+   public NN b(aFj var1) {
+      return this.d(var1);
+   }
+
    aEQ(Class var1) {
       super(var1);
    }

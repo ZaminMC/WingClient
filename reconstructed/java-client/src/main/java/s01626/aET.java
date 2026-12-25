@@ -3,6 +3,10 @@ import mc.*;
 
 
 final class aET extends aEJ.a<NS> {
+   public NS b(aFj var1) {
+      return this.g(var1);
+   }
+
    aET(Class var1) {
       super(var1);
    }

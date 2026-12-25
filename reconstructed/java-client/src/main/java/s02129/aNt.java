@@ -3,6 +3,13 @@ import mc.*;
 
 
 final class aNt implements aMo<aNs> {
+   public aNs parse(String var1, a var2) {
+      return this.H(var1, var2);
+   }
+   public aNs parse(String var1, aMb.a var2) {
+      return this.H(var1, var2);
+   }
+
    public aNs H(String var1, aMb.a var2) {
       var1 = var1.trim();
       if (var1.startsWith("[") && var1.endsWith("]")) {

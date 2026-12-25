@@ -5,6 +5,10 @@ import mc.*;
 import java.util.concurrent.ThreadLocalRandom;
 
 final class aES extends aEJ.a<Oy> {
+   public Oy b(aFj var1) {
+      return this.f(var1);
+   }
+
    aES(Class var1) {
       super(var1);
    }

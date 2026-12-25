@@ -9,6 +9,10 @@ import com.google.gson.JsonObject;
 import java.lang.reflect.Type;
 
 public class aHb implements JsonDeserializer<afD> {
+   public afD deserialize(JsonElement var1, Type var2, JsonDeserializationContext var3) {
+      return this.d(var1, var2, var3);
+   }
+
    public afD d(JsonElement var1, Type var2, JsonDeserializationContext var3) {
       JsonObject var4 = var1.getAsJsonObject();
       if (var4.has("pvpStatisticType")) {

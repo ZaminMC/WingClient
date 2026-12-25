@@ -54,6 +54,10 @@ import org.lwjgl.opengl.Display;
 import org.lwjgl.opengl.DisplayMode;
 
 public class aOl implements Us {
+   public aPH UV() {
+      return this.bJc();
+   }
+
    private ave minecraft;
    private Vx cTp;
    private VB cTq;

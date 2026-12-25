@@ -3,6 +3,10 @@ import mc.*;
 
 
 public class aae implements ZT<aCN> {
+   public aCN e(Object[] var1) {
+      return this.f(var1);
+   }
+
    public aCN f(Object[] var1) {
       if (var1.length == 0) {
          return new aCN();

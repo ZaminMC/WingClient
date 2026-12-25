@@ -8,6 +8,10 @@ import java.util.Iterator;
 import java.util.List;
 
 public class anj implements Iterator<ani> {
+   public ani next() {
+      return this.aPy();
+   }
+
    public static final int bAF = 9;
    public static final int bAG = 6;
    private final List<anh> bAH = Lists.newArrayList(anh.values());

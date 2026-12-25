@@ -8,6 +8,10 @@ import com.google.gson.stream.JsonToken;
 import com.google.gson.stream.JsonWriter;
 
 public class es extends TypeAdapter<net.badlion.a.eq> {
+   public eq read(JsonReader var1) {
+      return this.t(var1);
+   }
+
    public void a(JsonWriter var1, net.badlion.a.eq var2) {
       throw new UnsupportedOperationException("Not implemented");
    }

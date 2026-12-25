@@ -3,6 +3,10 @@ import mc.*;
 
 
 class qQ implements net.badlion.clientcommon.util.co<aCN> {
+   public aCN get() {
+      return this.rH();
+   }
+
    private final qM LJ;
    private final aCN LK;
 

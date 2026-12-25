@@ -3,6 +3,10 @@ import mc.*;
 
 
 class sB implements net.badlion.clientcommon.util.co<gN> {
+   public gN get() {
+      return this.oY();
+   }
+
    private final sA NK;
    private final agf NJ;
    sB(sA var1, agf var2) {

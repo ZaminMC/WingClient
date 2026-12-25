@@ -3,6 +3,10 @@ import mc.*;
 
 
 public class Qi extends Qg<Float> {
+   public Float TP() {
+      return this.TT();
+   }
+
    private final float aeQ;
    private final float aeR;
    private final boolean aHw;

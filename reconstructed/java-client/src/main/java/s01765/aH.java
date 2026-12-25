@@ -12,6 +12,10 @@ import java.util.Collections;
 import java.util.List;
 
 public class aH extends TypeAdapter<bgm> {
+   public bgm read(JsonReader var1) {
+      return this.o(var1);
+   }
+
    public void a(JsonWriter var1, bgm var2) {
       throw new UnsupportedOperationException("Not implemented");
    }

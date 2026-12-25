@@ -5,6 +5,10 @@ import mc.*;
 import org.apache.http.client.methods.HttpUriRequest;
 
 public class act implements aco<acl> {
+   public acl asO() {
+      return this.asV();
+   }
+
    @aBP
    private final adQ version = aaN.aTx;
 

@@ -3,6 +3,10 @@ import mc.*;
 
 
 class BB implements net.badlion.clientcommon.util.co<Boolean> {
+   public Boolean get() {
+      return this.oX();
+   }
+
    private final Bz ZY;
    BB(Bz var1) {
       this.ZY = var1;

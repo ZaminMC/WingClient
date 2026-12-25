@@ -3,6 +3,10 @@ import mc.*;
 
 
 class DQ implements net.badlion.clientcommon.util.co<aCN> {
+   public aCN get() {
+      return this.rH();
+   }
+
    private final DP ade;
    private final aCN Sl;
    DQ(DP var1, aCN var2) {

@@ -6,6 +6,10 @@ import java.util.concurrent.ThreadLocalRandom;
 import org.joml.Vector4f;
 
 final class aFa extends aEJ.a<NN> {
+   public NN b(aFj var1) {
+      return this.d(var1);
+   }
+
    aFa(Class var1) {
       super(var1);
    }

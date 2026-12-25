@@ -3,6 +3,10 @@ import mc.*;
 
 
 class agl implements net.badlion.clientcommon.util.co<Yq> {
+   public Yq get() {
+      return this.aAb();
+   }
+
    private final agf bdG;
    private final Yq Gk;
    agl(agf var1, Yq var2) {

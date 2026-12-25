@@ -3,6 +3,13 @@ import mc.*;
 
 
 final class aMi implements aMo<aMh> {
+   public aMh parse(String var1, a var2) {
+      return this.l(var1, var2);
+   }
+   public aMh parse(String var1, aMb.a var2) {
+      return this.l(var1, var2);
+   }
+
    public aMh l(String var1, aMb.a var2) {
       aMh var3 = new aMh();
 

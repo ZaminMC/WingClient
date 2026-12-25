@@ -7,6 +7,10 @@ import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 
 public class aF extends TypeAdapter<bgr> {
+   public bgr read(JsonReader var1) {
+      return this.j(var1);
+   }
+
    public void a(JsonWriter var1, bgr var2) {
       throw new UnsupportedOperationException("Not implemented");
    }

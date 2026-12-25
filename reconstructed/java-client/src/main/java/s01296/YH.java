@@ -8,6 +8,10 @@ import java.util.concurrent.Callable;
 import net.badlion.clientcommon.util.Pair;
 
 class YH implements Callable<Yl> {
+   public Yl call() {
+      return this.aot();
+   }
+
    private final YC aRP;
    private final File acT;
    private final List aRU;

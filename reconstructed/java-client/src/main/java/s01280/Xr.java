@@ -6,6 +6,10 @@ import java.util.Iterator;
 import java.util.NoSuchElementException;
 
 class Xr implements Iterator<Xl.a> {
+   public a next() {
+      return this.ajH();
+   }
+
    private final Xl aNK;
    private final Iterator aNW;
    Xr(Xl var1, Iterator var2) {

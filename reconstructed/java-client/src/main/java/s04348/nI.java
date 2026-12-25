@@ -8,6 +8,13 @@ import java.util.Map;
 import java.util.Set;
 
 class nI implements Function<Boolean, Boolean> {
+   public Boolean apply(Boolean var1) {
+      return this.d(var1);
+   }
+   public Boolean apply(Object var1) {
+      return this.d((Boolean)var1);
+   }
+
    private final nG Ho;
    private final Set Hp;
    private final Map Hq;

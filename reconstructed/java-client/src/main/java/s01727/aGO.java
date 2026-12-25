@@ -7,6 +7,10 @@ import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 
 public class aGO extends TypeAdapter<Xv.a> {
+   public a read(JsonReader var1) {
+      return this.E(var1);
+   }
+
    public void a(JsonWriter var1, Xv.a var2) {
       if (var2 != null) {
          var1.value(var2.name());

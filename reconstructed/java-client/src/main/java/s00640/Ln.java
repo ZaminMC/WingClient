@@ -5,6 +5,13 @@ import mc.*;
 import com.google.common.base.Function;
 
 class Ln implements Function<Nd, Nd> {
+   public Nd apply(Nd var1) {
+      return this.a(var1);
+   }
+   public Nd apply(Object var1) {
+      return this.a((Nd)var1);
+   }
+
    private final Lk arp;
    Ln(Lk var1) {
       this.arp = var1;

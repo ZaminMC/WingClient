@@ -7,6 +7,10 @@ import java.util.Deque;
 import java.util.Iterator;
 
 public class anE implements Iterator<anF> {
+   public anF next() {
+      return this.aQb();
+   }
+
    private final Deque<anF> bBt = new ArrayDeque<>();
    private final int bBu;
    private final int bBv;

@@ -3,6 +3,10 @@ import mc.*;
 
 
 class lH implements net.badlion.clientcommon.util.co<Boolean> {
+   public Boolean get() {
+      return this.oX();
+   }
+
    private final lF DV;
    private final dF DU;
    lH(lF var1, dF var2) {

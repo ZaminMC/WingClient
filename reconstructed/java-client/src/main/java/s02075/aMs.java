@@ -3,6 +3,13 @@ import mc.*;
 
 
 final class aMs implements aMo<aMr> {
+   public aMr parse(String var1, a var2) {
+      return this.y(var1, var2);
+   }
+   public aMr parse(String var1, aMb.a var2) {
+      return this.y(var1, var2);
+   }
+
    public aMr y(String var1, aMb.a var2) {
       aMr var3 = new aMr();
 

@@ -3,6 +3,13 @@ import mc.*;
 
 
 class adC implements adM<acx.a> {
+   public void accept(a var1) {
+      this.b(var1);
+   }
+   public void accept(Object var1) {
+      this.b((a)var1);
+   }
+
    private final adz aWM;
    private final String aWN;
    private final ady aWO;

@@ -15,6 +15,13 @@ import net.badlion.a.zt;
 import net.badlion.a.zu;
 
 class j implements adL<aHf, Float, List<zu<?>>> {
+   public List<zu<?>> apply(aHf var1, Float var2) {
+      return this.a(var1, var2);
+   }
+   public List<zu<?>> apply(Object var1, Object var2) {
+      return this.a((aHf)var1, (Float)var2);
+   }
+
    private final g bZw;
    j(g var1) {
       this.bZw = var1;

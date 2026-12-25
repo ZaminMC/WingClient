@@ -3,6 +3,10 @@ import mc.*;
 
 
 class GF implements net.badlion.clientcommon.util.co<Boolean> {
+   public Boolean get() {
+      return this.oX();
+   }
+
    private final GE aiv;
    GF(GE var1) {
       this.aiv = var1;

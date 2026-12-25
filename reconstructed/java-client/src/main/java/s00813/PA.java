@@ -5,6 +5,13 @@ import mc.*;
 import com.google.common.base.Function;
 
 class PA implements Function<Nd, Nd> {
+   public Nd apply(Nd var1) {
+      return this.a(var1);
+   }
+   public Nd apply(Object var1) {
+      return this.a((Nd)var1);
+   }
+
    private final Pz aFK;
    PA(Pz var1) {
       this.aFK = var1;

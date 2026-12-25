@@ -6,6 +6,10 @@ import com.google.gson.InstanceCreator;
 import java.lang.reflect.Type;
 
 public class ade implements InstanceCreator<acG> {
+   public acG createInstance(Type var1) {
+      return this.a(var1);
+   }
+
    public acG a(Type var1) {
       return new acG();
    }

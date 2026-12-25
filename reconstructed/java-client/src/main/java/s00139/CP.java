@@ -3,6 +3,10 @@ import mc.*;
 
 
 class CP implements net.badlion.clientcommon.util.co<aCN> {
+   public aCN get() {
+      return this.rH();
+   }
+
    private final CO abF;
    private final Jm abE;
    CP(CO var1, Jm var2) {

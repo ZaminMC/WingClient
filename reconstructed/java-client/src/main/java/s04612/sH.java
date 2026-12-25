@@ -3,6 +3,10 @@ import mc.*;
 
 
 class sH implements net.badlion.clientcommon.util.co<aCN> {
+   public aCN get() {
+      return this.rH();
+   }
+
    private final sA NK;
    sH(sA var1) {
       this.NK = var1;

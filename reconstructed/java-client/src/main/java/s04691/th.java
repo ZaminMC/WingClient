@@ -5,6 +5,13 @@ import mc.*;
 import com.google.common.base.Function;
 
 class th implements Function<aic.a, String> {
+   public String apply(a var1) {
+      return this.b(var1);
+   }
+   public String apply(Object var1) {
+      return this.b((a)var1);
+   }
+
    private final sZ NY;
    th(sZ var1) {
       this.NY = var1;

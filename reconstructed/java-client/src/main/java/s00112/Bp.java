@@ -3,6 +3,10 @@ import mc.*;
 
 
 class Bp implements net.badlion.clientcommon.util.co<aCN> {
+   public aCN get() {
+      return this.rH();
+   }
+
    private final Bk ZI;
    Bp(Bk var1) {
       this.ZI = var1;

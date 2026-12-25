@@ -7,6 +7,10 @@ import java.io.IOException;
 import java.util.concurrent.Callable;
 
 class Ha implements Callable<BufferedImage> {
+   public BufferedImage call() {
+      return this.Fr();
+   }
+
    private final GZ aiL;
    Ha(GZ var1) {
       this.aiL = var1;

@@ -3,6 +3,10 @@ import mc.*;
 
 
 class Dk implements net.badlion.clientcommon.util.co<Boolean> {
+   public Boolean get() {
+      return this.oX();
+   }
+
    private final Dj acA;
    private final Object YG;
    Dk(Dj var1, Object var2) {

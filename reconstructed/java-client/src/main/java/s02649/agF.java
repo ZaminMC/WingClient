@@ -10,6 +10,10 @@ import java.util.Collection;
 import org.joml.Vector3d;
 
 public class agF extends ahI<Vector3d> {
+   public Vector3d x(JsonReader var1) {
+      return this.y(var1);
+   }
+
    public ahN<Vector3d> beb = new agG(this, this, true);
    public ahN<Vector3d> bec = new agH(this, this, true);
    public ahN<Vector3d> bed = new agI(this, this, true);
