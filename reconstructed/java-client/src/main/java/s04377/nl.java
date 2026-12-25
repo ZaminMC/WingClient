@@ -97,7 +97,7 @@ public class nl extends FW {
       super.cQ();
       if (this.dd != null && this.dd.Ii()) {
          db.getInstance().fu().S(this.Bp());
-         this.a(null);
+         this.a((Jc)null);
       }
    }
 }

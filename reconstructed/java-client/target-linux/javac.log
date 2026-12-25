@@ -501,11 +501,6 @@ import sun.misc.Unsafe;
                            ^
   required: array or java.lang.Iterable
   found:    Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00561/KN.java:246: error: cannot find symbol
-               var33.add(new KN.a(var27, var29, null));
-                    ^
-  symbol:   method add(a)
-  location: variable var33 of type Object
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00561/KN.java:262: error: incompatible types: Object cannot be converted to a
                for (KN.a var12 : var30) {
                                  ^
@@ -604,10 +599,6 @@ import sun.misc.Unsafe;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01524/aCX.java:174: error: incompatible types: Object cannot be converted to Entry<Object,Object>
             for (Map.Entry<Object, Object> var6 : var4.entrySet()) {
                                                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01524/aCX.java:196: error: reference to R is ambiguous
-      this.R(null);
-          ^
-  both method R(Runnable) in aCX and method R(aCU) in aCX match
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01524/aCX.java:334: error: incompatible types: Object cannot be converted to aCU
             for (aCU var6 : var3) {
                             ^
@@ -971,14 +962,6 @@ import sun.misc.Unsafe;
   required: no arguments
   found:    <null>
   reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01671/aFL.java:72: error: reference to a is ambiguous
-               db.getInstance().eY().bsE().a(null);
-                                          ^
-  both method a(aFJ) in aFL and method a(aFH) in aFL match
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01671/aFL.java:141: error: reference to a is ambiguous
-         this.a(null);
-             ^
-  both method a(aFJ) in aFL and method a(aFH) in aFL match
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01615/aEI.java:95: error: incompatible types: Object cannot be converted to aCU
             for (aCU var12 : var10) {
                              ^
@@ -1196,10 +1179,6 @@ import sun.misc.Unsafe;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01024/T.java:14: error: dW has private access in S
       this.dZ.dW.reconnect();
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04079/iE.java:260: error: reference to b is ambiguous
-      this.b(null);
-          ^
-  both method b(aCl) in iE and method b(a) in iE match
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04079/iE.java:451: error: reference to a is ambiguous
          var1.a(10, null, new Ah(LC.b("No blocked users")).bT("chat-dm-menu-chat-add-text"));
              ^
@@ -2071,10 +2050,6 @@ import sun.misc.Unsafe;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04896/xa.java:121: error: incompatible types: xa cannot be converted to a
                ((IH)new IH("skin-changer-menu-submenu", (String)null, LC.b("All")).f(new xf(this))).s(new xe(this)),
                                                                                                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04833/wQ.java:144: error: reference to e is ambiguous
-         this.e(null);
-             ^
-  both method e(wQ) in wQ and method e(WJ) in wQ match
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00409/HU.java:8: error: name clash: class HU has two methods with the same erasure, yet neither overrides the other
    public void update(MutableBoolean var1) {
                ^
@@ -8540,14 +8515,6 @@ class bC implements bg {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03706/bC.java:16: error: incomparable types: a and ImmutableSet<cq>
       return var2 == aju.a.a ? 1.0F : 0.0F;
                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03709/bF.java:127: error: reference to a is ambiguous
-         this.a(null);
-             ^
-  both method a(cj) in bF and method a(pk) in bF match
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03709/bF.java:151: error: reference to a is ambiguous
-      this.a(null);
-          ^
-  both method a(cj) in bF and method a(pk) in bF match
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03709/bF.java:348: error: incompatible types: ce cannot be converted to adm
          this.gk = new bJ(this.gi, this.P, this, this.gq);
                               ^
@@ -10461,12 +10428,6 @@ public class ne extends nc {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04375/nj.java:7: error: nj is not abstract and does not override abstract method compareTo(nt) in Comparable
 public class nj extends ns {
        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04377/nl.java:100: error: reference to a is ambiguous
-         this.a(null);
-             ^
-  both method a(Jc) in zu and method a(IR) in Ay match
-  where T is a type-variable:
-    T extends zu<?> declared in class zu
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04376/nk.java:7: error: nk is not abstract and does not override abstract method compareTo(nt) in Comparable
 public class nk extends ns {
        ^
@@ -19655,5 +19616,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-4371 errors
+4362 errors
 14 warnings

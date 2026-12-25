@@ -69,7 +69,7 @@ public class aFL {
                   db.getInstance().fC().ayk().a(var2);
                }
             } else {
-               db.getInstance().eY().bsE().a(null);
+               db.getInstance().eY().bsE().a((aFJ)null);
             }
          }
       }
@@ -138,7 +138,7 @@ public class aFL {
          return true;
       } else if (this.cyP != null) {
          this.cyS = var1;
-         this.a(null);
+         this.a((aFJ)null);
          return true;
       } else {
          return false;

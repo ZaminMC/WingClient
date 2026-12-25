@@ -124,7 +124,7 @@ public class bF extends bfr implements awC {
       if (var1 instanceof ce) {
          this.a((ce)var1);
       } else {
-         this.a(null);
+         this.a((ce)null);
       }
    }
 
@@ -148,7 +148,7 @@ public class bF extends bfr implements awC {
 
    @Override
    public void ec() {
-      this.a(null);
+      this.a((ce)null);
    }
 
    @aBP

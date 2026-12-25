@@ -141,7 +141,7 @@ public class wQ extends yM {
       boolean var4 = super.p(var1, var2, var3);
       if (!var4) {
          this.a((HT)null);
-         this.e(null);
+         this.e((WJ)null);
       }
 
       return var4;

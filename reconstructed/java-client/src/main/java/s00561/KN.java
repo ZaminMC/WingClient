@@ -243,7 +243,7 @@ public class KN {
                   var23.put(var31, var33);
                }
 
-               var33.add(new KN.a(var27, var29, null));
+               ((List)var33).add(new KN.a(var27, var29, null));
                var29.delete();
             }
          }
