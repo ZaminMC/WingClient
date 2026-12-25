@@ -12118,63 +12118,6 @@ public class aRv implements Ut {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06274/RenderEnv.java:29: error: incompatible types: List cannot be converted to bgg[][]
       this.arrayQuadsCtmMultipass = var1;
                                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:226: error: incompatible types: String[] cannot be converted to String
-         String var10 = StrUtils.removePrefixSuffix(var9, var5, var6);
-                                                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:229: error: incompatible types: String[] cannot be converted to String
-            String var12 = StrUtils.removeSuffix(var9, var6) + ".properties";
-                                                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:391: error: incompatible types: String cannot be converted to int
-            int var3 = var0.items[var2];
-                                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:437: error: incompatible types: Object cannot be converted to boq
-            boq var5 = var4.getBakedModel(var2, var3);
-                                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:462: error: incompatible types: Object cannot be converted to jy
-         return var3.textureLocation;
-                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:482: error: incompatible types: bad type in conditional expression
-            return var9 == null ? var3.textureLocation : var9;
-                                      ^
-    Object cannot be converted to jy
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:542: error: incompatible types: boolean[] cannot be converted to boolean
-         if (var0.damagePercent) {
-                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:607: error: bad operand types for binary operator '!='
-         if (var0.hand != 0) {
-                       ^
-  first type:  String
-  second type: int
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:608: error: bad operand types for binary operator '=='
-            if (var0.hand == 1 && renderOffHand) {
-                          ^
-  first type:  String
-  second type: int
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:612: error: bad operand types for binary operator '=='
-            if (var0.hand == 2 && !renderOffHand) {
-                          ^
-  first type:  String
-  second type: int
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:667: error: no suitable method found for a(Object)
-                           var6.a(var11.textureLocation);
-                               ^
-    method bmj.a(jy) is not applicable
-      (argument mismatch; Object cannot be converted to jy)
-    method bmj.a(bni) is not applicable
-      (argument mismatch; Object cannot be converted to bni)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:677: error: incompatible types: possible lossy conversion from float to int
-                           Blender.setupBlend(var11.blend, 1.0F);
-                                                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:736: error: no suitable method found for a(Object)
-                           var13.a(var18.textureLocation);
-                                ^
-    method bmj.a(jy) is not applicable
-      (argument mismatch; Object cannot be converted to jy)
-    method bmj.a(bni) is not applicable
-      (argument mismatch; Object cannot be converted to bni)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:749: error: incompatible types: possible lossy conversion from float to int
-                           Blender.setupBlend(var18.blend, 1.0F);
-                                                           ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06276/RandomEntities.java:46: error: cannot find symbol
          var2.spawnPosition = var0.c();
              ^
@@ -12241,9 +12184,6 @@ public class aRv implements Ut {
       (actual and formal argument lists differ in length)
     method ResUtils.collectFiles(Object,String,String,String[]) is not applicable
       (actual and formal argument lists differ in length)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06276/RandomEntities.java:313: error: incompatible types: String[] cannot be converted to String
-         var5 = StrUtils.removeSuffix(var5, var1);
-                                            ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06276/RandomEntities.java:314: error: method trimTrailing in class StrUtils cannot be applied to given types;
          var5 = StrUtils.trimTrailing(var5, "0123456789");
                         ^
@@ -12644,5 +12584,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-2683 errors
+2668 errors
 14 warnings

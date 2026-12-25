@@ -19,4 +19,13 @@ public class StrUtils {
       return s.startsWith(prefix) ? newPrefix + s.substring(prefix.length()) : s;
    }
    public static String trimTrailing(String s) { return s.replaceAll("\\s+$", ""); }
+   public static String removePrefixSuffix(String s, String[] prefixes, String[] suffixes) {
+      for (String prefix : prefixes) { if (prefix != null && s.startsWith(prefix)) { s = s.substring(prefix.length()); break; } }
+      for (String suffix : suffixes) { if (suffix != null && s.endsWith(suffix)) { s = s.substring(0, s.length() - suffix.length()); break; } }
+      return s;
+   }
+   public static String removeSuffix(String s, String[] suffixes) {
+      for (String suffix : suffixes) { if (suffix != null && s.endsWith(suffix)) { return s.substring(0, s.length() - suffix.length()); } }
+      return s;
+   }
 }
