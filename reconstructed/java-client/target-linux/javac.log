@@ -1305,65 +1305,10 @@ class Co implements net.badlion.clientcommon.util.cx<Integer> {
                     ^
   symbol:   method update(File)
   location: class cx
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04045/hX.java:111: error: cannot find symbol
-        this(a.WELCOME);
-              ^
-  symbol:   variable WELCOME
-  location: class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04045/hX.java:155: error: cannot find symbol
-        if (this.AK != a.FINISH) {
-                        ^
-  symbol:   variable FINISH
-  location: class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04045/hX.java:158: error: cannot find symbol
-        if (this.AK == a.FINISH) {
-                        ^
-  symbol:   variable FINISH
-  location: class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04045/hX.java:168: error: cannot find symbol
-        if (this.AK == a.WELCOME || this.AK == a.FINISH) {
-                        ^
-  symbol:   variable WELCOME
-  location: class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04045/hX.java:168: error: cannot find symbol
-        if (this.AK == a.WELCOME || this.AK == a.FINISH) {
-                                                ^
-  symbol:   variable FINISH
-  location: class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04045/hX.java:176: error: cannot find symbol
-        if (this.AK == a.WELCOME) {
-                        ^
-  symbol:   variable WELCOME
-  location: class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04045/hX.java:224: error: cannot find symbol
-                    this.AK = a.THEME;
-                               ^
-  symbol:   variable THEME
-  location: class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04045/hX.java:237: error: cannot find symbol
-                this.AK = a.LAYOUT;
-                           ^
-  symbol:   variable LAYOUT
-  location: class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04045/hX.java:246: error: cannot find symbol
-                    this.AK = a.FINISH;
-                               ^
-  symbol:   variable FINISH
-  location: class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04045/hX.java:249: error: cannot find symbol
-                this.AK = a.PROFILES;
-                           ^
-  symbol:   variable PROFILES
-  location: class a
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04045/hX.java:254: error: reference to b is ambiguous
                     db.getInstance().getModProfileManager().b(this.AJ, null);
                                                            ^
   both method b(YB,Yl) in YC and method b(YB,String) in YC match
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04045/hX.java:256: error: cannot find symbol
-                this.AK = a.FINISH;
-                           ^
-  symbol:   variable FINISH
-  location: class a
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04113/im.java:133: error: incompatible types: void cannot be converted to zV
          .d(new zu[]{this.AW = new zV().bT("friends-menu-friends-request-search-container").n(this.pq())});
                                                                                              ^
@@ -12948,5 +12893,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-2750 errors
+2739 errors
 14 warnings

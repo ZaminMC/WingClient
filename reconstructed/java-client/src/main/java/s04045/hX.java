@@ -105,13 +105,13 @@ extends yM {
     private IR AH = db.getInstance().fI().zX().HX();
     private nd AI = db.getInstance().fu().hl();
     private YB AJ = null;
-    private a AK;
+    private hX$a AK;
 
     public hX() {
-        this(a.WELCOME);
+        this(hX$a.WELCOME);
     }
 
-    public hX(a a2) {
+    public hX(hX$a a2) {
         this.aI(false);
         this.g(yQ.Aj());
         this.AK = a2;
@@ -152,10 +152,10 @@ extends yM {
             }
         }
         arrayList.add(this.pc());
-        if (this.AK != a.FINISH) {
+        if (this.AK != hX$a.FINISH) {
             arrayList.add(this.pd());
         }
-        if (this.AK == a.FINISH) {
+        if (this.AK == hX$a.FINISH) {
             zf zf2 = db.getInstance().fI().Af();
             zf2.al(3.0f);
             zf2.c(400, 30.0f);
@@ -165,7 +165,7 @@ extends yM {
 
     private zu<?> pc() {
         String string = LC.b((String)"Next", (Object[])new Object[0]);
-        if (this.AK == a.WELCOME || this.AK == a.FINISH) {
+        if (this.AK == hX$a.WELCOME || this.AK == hX$a.FINISH) {
             string = LC.b((String)"Get Started!", (Object[])new Object[0]);
         }
         return ((AO)new AO(string).f((At.a)new hY(this))).bT("tutorial-menu-button");
@@ -173,7 +173,7 @@ extends yM {
 
     private zu<?> pd() {
         String string = LC.b((String)"Skip this step", (Object[])new Object[0]);
-        if (this.AK == a.WELCOME) {
+        if (this.AK == hX$a.WELCOME) {
             string = LC.b((String)"Skip Tutorial", (Object[])new Object[0]);
         }
         return ((AO)new AO(string).f((At.a)new ie(this))).bT("tutorial-menu-button-small");
@@ -221,7 +221,7 @@ extends yM {
         switch (id.AM[this.AK.ordinal()]) {
             case 1: {
                 if (bl && !db.eX()) {
-                    this.AK = a.THEME;
+                    this.AK = hX$a.THEME;
                     break;
                 }
                 qk qk2 = new qk(LC.b((String)"Are you sure?", (Object[])new Object[0]), LC.b((String)"Are you sure you want to skip this tutorial? You will still be able to change all these settings individually through the menus.", (Object[])new Object[0]), LC.b((String)"I am sure", (Object[])new Object[0]), LC.b((String)"Cancel", (Object[])new Object[0]), (cx)new ic(this));
@@ -234,7 +234,7 @@ extends yM {
                     db.getInstance().fu().O(this.AH.getName());
                     db.getInstance().fB();
                 }
-                this.AK = a.LAYOUT;
+                this.AK = hX$a.LAYOUT;
                 break;
             }
             case 3: {
@@ -243,17 +243,17 @@ extends yM {
                     db.getInstance().fu().a(this.AI);
                 }
                 if ((list = db.getInstance().getModProfileManager().wa()).size() > 1 || !((YB)list.get(0)).getName().equals("Vanilla")) {
-                    this.AK = a.FINISH;
+                    this.AK = hX$a.FINISH;
                     break;
                 }
-                this.AK = a.PROFILES;
+                this.AK = hX$a.PROFILES;
                 break;
             }
             case 4: {
                 if (bl && this.AJ != null) {
                     db.getInstance().getModProfileManager().b(this.AJ, null);
                 }
-                this.AK = a.FINISH;
+                this.AK = hX$a.FINISH;
                 break;
             }
             case 5: {
