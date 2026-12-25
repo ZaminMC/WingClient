@@ -1,9 +1,13 @@
 package net.badlion.a;
 import mc.*;
 import mc.adg;
+import mc.adm;
 import mc.ady;
 import mc.amv;
 import mc.cj;
+import mc.amy;
+import mc.nu;
+import mc.pt;
 
 
 import java.util.List;
@@ -15,9 +19,9 @@ public class cf extends bcz implements amv {
    private final amy gT;
    private final Map<Long, ch> gU = new ConcurrentHashMap<>();
 
-   public cf(mc.adm var1) {
+   public cf(adm var1) {
       super(var1);
-      this.gi = var1;
+      this.gi = (ce)var1;
       this.gT = new cg(this, var1, 0, 0);
    }
 

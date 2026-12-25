@@ -21,7 +21,7 @@ public class ch extends amy {
    }
 
    @Override
-   public alz g(mc.cj var1) {
+   public alz g(cj var1) {
       return this.fj.p(var1);
    }
 
@@ -31,7 +31,7 @@ public class ch extends amy {
    }
 
    @Override
-   public akw a(mc.cj var1, amy.a var2) {
+   public akw a(cj var1, amy.a var2) {
       return this.fj.s(var1);
    }
 }

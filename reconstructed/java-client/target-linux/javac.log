@@ -144,21 +144,6 @@
                                   ^
   symbol:   class adm
   location: class mc
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03788/cf.java:18: error: cannot find symbol
-   public cf(mc.adm var1) {
-               ^
-  symbol:   class adm
-  location: class mc
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03790/ch.java:24: error: cannot find symbol
-   public alz g(mc.cj var1) {
-                  ^
-  symbol:   class cj
-  location: class mc
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03790/ch.java:34: error: cannot find symbol
-   public akw a(mc.cj var1, amy.a var2) {
-                  ^
-  symbol:   class cj
-  location: class mc
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03789/cg.java:8: error: cannot find symbol
    cg(cf var1, mc.adm var2, int var3, int var4) {
                  ^
@@ -5697,66 +5682,18 @@ final class cY extends AbstractIterator<cj.a> {
            ^
   symbol:   variable cqNames
   location: class mc
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03788/cf.java:46: error: a(cj) in cf cannot implement a(cj) in amv
-   public amy a(cj var1) {
-              ^
-  return type net.badlion.a.amy is not compatible with mc.amy
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03788/cf.java:30: error: d(int,int) in cf cannot implement d(int,int) in amv
-   public amy d(int var1, int var2) {
-              ^
-  return type net.badlion.a.amy is not compatible with mc.amy
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03788/cf.java:21: error: incompatible types: cg cannot be converted to amy
-      this.gT = new cg(this, var1, 0, 0);
-                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03788/cf.java:29: error: method does not override or implement a method from a supertype
-   @Override
-   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03788/cf.java:41: error: incompatible types: ch cannot be converted to amy
-         return var5;
-                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03788/cf.java:45: error: method does not override or implement a method from a supertype
-   @Override
-   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03788/cf.java:54: error: method does not override or implement a method from a supertype
-   @Override
-   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03788/cf.java:59: error: method does not override or implement a method from a supertype
-   @Override
-   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03788/cf.java:79: error: method does not override or implement a method from a supertype
-   @Override
-   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03788/cf.java:84: error: method does not override or implement a method from a supertype
-   @Override
-   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03788/cf.java:94: error: method does not override or implement a method from a supertype
-   @Override
-   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03790/ch.java:24: error: g(cj) in ch cannot override g(boolean) in amy
-   public alz g(mc.cj var1) {
-              ^
-  return type alz is not compatible with void
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03790/ch.java:23: error: method does not override or implement a method from a supertype
    @Override
    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03790/ch.java:34: error: a(cj,a) in ch cannot override a(cj,a) in amy
-   public akw a(mc.cj var1, amy.a var2) {
-              ^
-  return type net.badlion.a.akw is not compatible with mc.akw
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03790/ch.java:25: error: incompatible types: net.badlion.a.cj cannot be converted to mc.cj
+      return this.fj.p(var1);
+                       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03790/ch.java:33: error: method does not override or implement a method from a supertype
    @Override
    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04386/nu.java:7: error: nu is not abstract and does not override abstract method b(nc) in nt
-public class nu extends ns {
-       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04386/nu.java:9: error: cannot find symbol
-      return this.d(var1);
-                    ^
-  symbol:   variable var1
-  location: class nu
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04491/pt.java:5: error: pt is not abstract and does not override abstract method update(String) in cx
-class pt implements net.badlion.clientcommon.util.cx<String> {
-^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03790/ch.java:35: error: incompatible types: net.badlion.a.cj cannot be converted to mc.cj
+      return this.fj.s(var1);
+                       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03794/cl.java:8: error: cl is not abstract and does not override abstract method newObject(Handle) in Recycler
 final class cl extends Recycler<ck> {
       ^
@@ -6594,6 +6531,14 @@ public class ne extends nc {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04383/nr.java:22: error: incompatible types: void cannot be converted to zV
       return (Es<?>)var2.d(new zu[]{new zt().bT(var1).d(new zu[]{this.Ew = new zV().bT("lite-settings-center-blcs-menu-container-search").n(this.c(this.Rk))})});
                                                                                                                                            ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04386/nu.java:7: error: nu is not abstract and does not override abstract method b(nc) in nt
+public class nu extends ns {
+       ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04386/nu.java:9: error: cannot find symbol
+      return this.d(var1);
+                    ^
+  symbol:   variable var1
+  location: class nu
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04387/nv.java:7: error: nv is not abstract and does not override abstract method b(nc) in nt
 public class nv extends ns {
        ^
@@ -6663,6 +6608,9 @@ class pK implements net.badlion.clientcommon.util.cx<String> {
                           ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04490/ps.java:5: error: ps is not abstract and does not override abstract method update(String) in cx
 class ps implements net.badlion.clientcommon.util.cx<String> {
+^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04491/pt.java:5: error: pt is not abstract and does not override abstract method update(String) in cx
+class pt implements net.badlion.clientcommon.util.cx<String> {
 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04492/pu.java:5: error: name clash: update(Object) in pu and update(b) in cx have the same erasure, yet neither overrides the other
 class pu implements net.badlion.clientcommon.util.cx<VJ.b> {   public void update(Object var1) {
@@ -12082,5 +12030,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-2563 errors
+2549 errors
 14 warnings
