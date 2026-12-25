@@ -8683,109 +8683,30 @@ class e implements cx<MutableBoolean> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05538/n.java:7: error: n is not abstract and does not override abstract method update(aHf) in cx
 class n implements net.badlion.clientcommon.util.cx<aHf> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05539/o.java:19: error: name clash: class o has two methods with the same erasure, yet neither overrides the other
-   public List<zu<?>> apply(aHf var1, Float var2) {
-                      ^
-  first method:  apply(aHf,Float) in adL
-  second method: apply(Object,Object) in o
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05539/o.java:22: error: name clash: apply(Object,Object) in o and apply(aHf,Float) in adL have the same erasure, yet neither overrides the other
-   public List<zu<?>> apply(Object var1, Object var2) {
-                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05539/o.java:27: error: cannot find symbol
-      this.bZw = var1;
-          ^
-  symbol: variable bZw
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05539/o.java:47: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05539/o.java:45: error: incompatible types: MutableBoolean cannot be converted to String
                         .ck(g.b.a(var3))
-                               ^
-  symbol:   method a(b)
-  location: class b
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05539/o.java:51: error: cannot find symbol
-         if (g.b.b(var3).isFalse()) {
-                ^
-  symbol:   method b(b)
-  location: class b
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05539/o.java:58: error: cannot find symbol
-                        new Aw(new MutableBoolean(!g.b.c(var3).booleanValue()), var2x -> {
-                                                      ^
-  symbol:   method c(b)
-  location: class b
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05539/o.java:59: error: cannot find symbol
-                           g.b.c(var3).setValue(!var2x.booleanValue());
-                              ^
-  symbol:   method c(b)
-  location: class b
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05539/o.java:60: error: cannot find symbol
-                           this.bZw.refreshSettingsPage();
-                               ^
-  symbol: variable bZw
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05539/o.java:72: error: cannot find symbol
-                        new Aw(g.b.d(var3), var1x -> this.bZw.refreshSettingsPage()).bT("mod-list-options-option-sub-option-toggle-switch"),
-                                  ^
-  symbol:   method d(b)
-  location: class b
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05539/o.java:72: error: cannot find symbol
-                        new Aw(g.b.d(var3), var1x -> this.bZw.refreshSettingsPage()).bT("mod-list-options-option-sub-option-toggle-switch"),
-                                                         ^
-  symbol: variable bZw
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05539/o.java:85: error: cannot find symbol
-                     new Aw(g.b.b(var3), var1x -> this.bZw.refreshSettingsPage()).bT("mod-list-options-option-sub-option-toggle-switch"),
-                               ^
-  symbol:   method b(b)
-  location: class b
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05539/o.java:85: error: cannot find symbol
-                     new Aw(g.b.b(var3), var1x -> this.bZw.refreshSettingsPage()).bT("mod-list-options-option-sub-option-toggle-switch"),
-                                                      ^
-  symbol: variable bZw
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05539/o.java:97: error: cannot find symbol
-                     new Dz<>(g.b.e(var3), g.a.values(), new r(this, var3), new s(this)).bT("mod-list-options-option-sub-option-dropdown")
                                  ^
-  symbol:   method e(b)
-  location: class b
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05539/o.java:101: error: cannot find symbol
-         if (g.b.e(var3) == g.a.SHOW_TITLE || g.b.e(var3) == g.a.HIDE_AND_SHOW_TITLE) {
-                ^
-  symbol:   method e(b)
-  location: class b
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05539/o.java:101: error: cannot find symbol
-         if (g.b.e(var3) == g.a.SHOW_TITLE || g.b.e(var3) == g.a.HIDE_AND_SHOW_TITLE) {
-                                                 ^
-  symbol:   method e(b)
-  location: class b
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05539/o.java:112: error: cannot find symbol
-                           .ck(g.b.f(var3))
-                                  ^
-  symbol:   method f(b)
-  location: class b
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05540/p.java:5: error: p is not abstract and does not override abstract method update(String) in cx
 class p implements net.badlion.clientcommon.util.cx<String> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05540/p.java:15: error: cannot find symbol
-      if (g.b.b(this.bZz).isTrue()) {
-             ^
-  symbol:   method b(b)
-  location: class b
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05540/p.java:19: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05540/p.java:19: error: bZw has private access in o
       this.bZA.bZw.refreshSettingsPage();
               ^
-  symbol:   variable bZw
-  location: variable bZA of type o
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05541/q.java:5: error: q is not abstract and does not override abstract method update(String) in cx
 class q implements net.badlion.clientcommon.util.cx<String> {
 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05542/r.java:5: error: r is not abstract and does not override abstract method update(a) in cx
 class r implements net.badlion.clientcommon.util.cx<g.a> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05542/r.java:17: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05542/r.java:17: error: method a in class b cannot be applied to given types;
       g.b.a(this.bZz, var1);
          ^
-  symbol:   method a(b,a)
-  location: class b
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05542/r.java:18: error: cannot find symbol
+  required: b
+  found:    b,a
+  reason: actual and formal argument lists differ in length
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05542/r.java:18: error: bZw has private access in o
       this.bZA.bZw.refreshSettingsPage();
               ^
-  symbol:   variable bZw
-  location: variable bZA of type o
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05543/s.java:7: error: name clash: apply(Object) in s and apply(a) in Function have the same erasure, yet neither overrides the other
 class s implements Function<g.a, String> {   public String apply(Object var1) {
                                                            ^
@@ -8795,11 +8716,12 @@ class s implements Function<g.a, String> {   public String apply(Object var1) {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05544/t.java:5: error: t is not abstract and does not override abstract method update(String) in cx
 class t implements net.badlion.clientcommon.util.cx<String> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05544/t.java:15: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05544/t.java:15: error: method a in class b cannot be applied to given types;
       g.b.a(this.bZz, var1.trim());
          ^
-  symbol:   method a(b,String)
-  location: class b
+  required: b
+  found:    b,String
+  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05545/u.java:7: error: u is not abstract and does not override abstract method compare(c,c) in Comparator
 class u implements Comparator<g.c> {
 ^
@@ -13236,5 +13158,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-2821 errors
+2805 errors
 14 warnings
