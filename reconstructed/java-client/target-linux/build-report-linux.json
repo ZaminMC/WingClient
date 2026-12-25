@@ -4,7 +4,7 @@
   "source_files_clean": 4853,
   "classpath_entries": 55,
   "javac_exit": 1,
-  "error_lines": 2696,
+  "error_lines": 2683,
   "failed_files": {
     "s00022/AE.java": 3,
     "s00025/AH.java": 1,
@@ -1486,7 +1486,7 @@
     "s06270/aRy.java": 8,
     "s06271/aRz.java": 1,
     "s06274/RenderEnv.java": 2,
-    "s06275/CustomItems.java": 27,
+    "s06275/CustomItems.java": 14,
     "s06276/RandomEntities.java": 16,
     "s06277/GuiOtherSettingsOF.java": 6,
     "s06278/HttpPipelineReceiver.java": 2,

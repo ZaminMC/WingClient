@@ -5,23 +5,24 @@ public class CustomItemProperties {
    public String basePath = null;
    public int type = 0;
    public String[] items = null;
-   public int[] damage = null;
+   public net.optifine.config.Range damage = null;
    public boolean[] damagePercent = null;
    public int damageMask = 0;
-   public int[] stackSize = null;
-   public String[] enchantmentIds = null;
-   public int[] enchantmentLevels = null;
+   public net.optifine.config.Range stackSize = null;
+   public net.optifine.config.Range enchantmentIds = null;
+   public net.optifine.config.Range enchantmentLevels = null;
    public String[] nbtNames = null;
    public String hand = null;
    public int blend = 1;
    public int layer = 0;
    public int weight = 0;
+   public net.optifine.config.NbtTagValue[] nbtTagValues = null;
    public int layerSpeed = 0;
    public int rotation = 0;
    public int speed = 0;
    public float scale = 1.0F;
    public Object textureLocation = null;
-   public Object[] mapTextureLocations = null;
+   public java.util.Map mapTextureLocations = null;
    public Object[] models = null;
    public String[] pathsTexture = null;
    public Object customItems = null;
@@ -39,4 +40,6 @@ public class CustomItemProperties {
    public void updateModelTexture(Object iconBuffer, Object itemModelGenerator) {}
    public void updateModelsFull() {}
    public static final int TYPE_ENCHANTMENT_2 = 2;
+   public Object getBakedModel(Object variant, boolean fullModel) { return null; }
+   public float getTextureWidth(Object icon) { return 0.0F; }
 }

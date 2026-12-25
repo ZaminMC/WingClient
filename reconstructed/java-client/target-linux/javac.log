@@ -12118,39 +12118,21 @@ public class aRv implements Ut {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06274/RenderEnv.java:29: error: incompatible types: List cannot be converted to bgg[][]
       this.arrayQuadsCtmMultipass = var1;
                                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:99: error: incompatible types: Object[] cannot be converted to String[]
-         String[] var4 = var3.toArray(new String[var3.size()]);
-                                     ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:226: error: incompatible types: String[] cannot be converted to String
          String var10 = StrUtils.removePrefixSuffix(var9, var5, var6);
                                                           ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:229: error: incompatible types: String[] cannot be converted to String
             String var12 = StrUtils.removeSuffix(var9, var6) + ".properties";
                                                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:379: error: incompatible types: Object[] cannot be converted to CustomItemProperties[]
-            CustomItemProperties[] var4 = var3.toArray(new CustomItemProperties[var3.size()]);
-                                                      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:391: error: incompatible types: String cannot be converted to int
             int var3 = var0.items[var2];
                                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:404: error: cannot find symbol
-            if (var0.enchantmentIds.isInRange(var2)) {
-                                   ^
-  symbol:   method isInRange(int)
-  location: variable enchantmentIds of type String[]
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:437: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:437: error: incompatible types: Object cannot be converted to boq
             boq var5 = var4.getBakedModel(var2, var3);
-                           ^
-  symbol:   method getBakedModel(jy,boolean)
-  location: variable var4 of type CustomItemProperties
+                                         ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:462: error: incompatible types: Object cannot be converted to jy
          return var3.textureLocation;
                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:481: error: cannot find symbol
-            jy var9 = (jy)var3.mapTextureLocations.get(var8);
-                                                  ^
-  symbol:   method get(String)
-  location: variable mapTextureLocations of type Object[]
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:482: error: incompatible types: bad type in conditional expression
             return var9 == null ? var3.textureLocation : var9;
                                       ^
@@ -12158,41 +12140,6 @@ public class aRv implements Ut {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:542: error: incompatible types: boolean[] cannot be converted to boolean
          if (var0.damagePercent) {
                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:547: error: cannot find symbol
-         if (!var0.damage.isInRange(var4)) {
-                         ^
-  symbol:   method isInRange(int)
-  location: variable damage of type int[]
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:552: error: cannot find symbol
-      if (var0.stackSize != null && !var0.stackSize.isInRange(var1.b)) {
-                                                   ^
-  symbol:   method isInRange(int)
-  location: variable stackSize of type int[]
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:565: error: cannot find symbol
-               if (var0.enchantmentIds.isInRange(var6)) {
-                                      ^
-  symbol:   method isInRange(int)
-  location: variable enchantmentIds of type String[]
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:585: error: cannot find symbol
-               if (var0.enchantmentLevels.isInRange(var14)) {
-                                         ^
-  symbol:   method isInRange(int)
-  location: variable enchantmentLevels of type int[]
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:596: error: cannot find symbol
-         if (var0.nbtTagValues != null) {
-                 ^
-  symbol:   variable nbtTagValues
-  location: variable var0 of type CustomItemProperties
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:599: error: cannot find symbol
-            for (int var13 = 0; var13 < var0.nbtTagValues.length; var13++) {
-                                            ^
-  symbol:   variable nbtTagValues
-  location: variable var0 of type CustomItemProperties
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:600: error: cannot find symbol
-               NbtTagValue var9 = var0.nbtTagValues[var13];
-                                      ^
-  symbol:   variable nbtTagValues
-  location: variable var0 of type CustomItemProperties
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:607: error: bad operand types for binary operator '!='
          if (var0.hand != 0) {
                        ^
@@ -12215,11 +12162,6 @@ public class aRv implements Ut {
       (argument mismatch; Object cannot be converted to jy)
     method bmj.a(bni) is not applicable
       (argument mismatch; Object cannot be converted to bni)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:668: error: cannot find symbol
-                           float var12 = var11.getTextureWidth(var6);
-                                              ^
-  symbol:   method getTextureWidth(bmj)
-  location: variable var11 of type CustomItemProperties
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:677: error: incompatible types: possible lossy conversion from float to int
                            Blender.setupBlend(var11.blend, 1.0F);
                                                            ^
@@ -12230,11 +12172,6 @@ public class aRv implements Ut {
       (argument mismatch; Object cannot be converted to jy)
     method bmj.a(bni) is not applicable
       (argument mismatch; Object cannot be converted to bni)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:737: error: cannot find symbol
-                           float var19 = var18.getTextureWidth(var13);
-                                              ^
-  symbol:   method getTextureWidth(bmj)
-  location: variable var18 of type CustomItemProperties
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:749: error: incompatible types: possible lossy conversion from float to int
                            Blender.setupBlend(var18.blend, 1.0F);
                                                            ^
@@ -12707,5 +12644,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-2696 errors
+2683 errors
 14 warnings

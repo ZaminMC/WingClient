@@ -96,7 +96,7 @@ public class CustomItems {
       Map var2 = makeAutoImageProperties(var0);
       if (var2.size() > 0) {
          Set var3 = var2.keySet();
-         String[] var4 = var3.toArray(new String[var3.size()]);
+         String[] var4 = (String[])var3.toArray(new String[var3.size()]);
          var1 = (String[])Config.addObjectsToArray(var1, var4);
       }
 
@@ -376,7 +376,7 @@ public class CustomItems {
       for (int var2 = 0; var2 < var0.size(); var2++) {
          List var3 = (List)var0.get(var2);
          if (var3 != null) {
-            CustomItemProperties[] var4 = var3.toArray(new CustomItemProperties[var3.size()]);
+            CustomItemProperties[] var4 = (CustomItemProperties[])var3.toArray(new CustomItemProperties[var3.size()]);
             Arrays.sort(var4, new CustomItemsComparator());
             var1[var2] = var4;
          }
