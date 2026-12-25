@@ -22,7 +22,7 @@ class aax implements At.a {
       } else {
          aas.eD(true);
 
-         for (aas.b var6 : new ArrayList(var1)) {
+         for (aas.b var6 : (Iterable<b>)(new ArrayList(var1))) {
             aas.aps().remove(var6);
          }
 

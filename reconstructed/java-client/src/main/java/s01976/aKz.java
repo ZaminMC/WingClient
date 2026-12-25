@@ -88,7 +88,7 @@ public class aKz {
                   break;
                case ']':
                   if (!var7.isEmpty()) {
-                     for (char var13 : var7) {
+                     for (char var13 : (Iterable<char>)(var7)) {
                         var1.append(var13);
                      }
 

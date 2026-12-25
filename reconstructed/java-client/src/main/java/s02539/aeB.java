@@ -187,7 +187,7 @@ public class aeB {
          Vector3d var3 = new Vector3d(var2.aje(), var2.ajf(), var2.ajg());
          Vector3d var4 = new Vector3d(var2.ajh(), var2.aji(), var2.ajj());
 
-         for (Xi var6 : var1) {
+         for (Xi var6 : (Iterable<Xi>)(var1)) {
             var3.x = Math.min(var3.x(), var6.aje());
             var3.y = Math.min(var3.y(), var6.ajf());
             var3.z = Math.min(var3.z(), var6.ajj());

@@ -114,7 +114,7 @@ public class HypixelModAPI {
    public void handle(ClientboundHypixelPacket var1) {
       Collection var2 = this.handlers.get(var1.getIdentifier());
       if (var2 != null) {
-         for (HypixelModAPI.RegisteredHandlerImpl var4 : var2) {
+         for (HypixelModAPI.RegisteredHandlerImpl var4 : (Iterable<RegisteredHandlerImpl>)(var2)) {
             var4.handle(var1);
          }
       }
@@ -124,7 +124,7 @@ public class HypixelModAPI {
    public void handleError(String var1, ErrorReason var2) {
       Collection var3 = this.handlers.get(var1);
       if (var3 != null) {
-         for (HypixelModAPI.RegisteredHandlerImpl var5 : var3) {
+         for (HypixelModAPI.RegisteredHandlerImpl var5 : (Iterable<RegisteredHandlerImpl>)(var3)) {
             var5.handleError(var2);
          }
       }

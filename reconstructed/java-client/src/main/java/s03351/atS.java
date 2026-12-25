@@ -103,7 +103,7 @@ public class atS extends net.badlion.clientcommon.mods.render.bF {
                               char var9 = var8.charAt(0);
                               this.cfC.clear();
 
-                              for (VH var11 : var5) {
+                              for (VH var11 : (Iterable<VH>)(var5)) {
                                  UUID var12 = var11.getId();
                                  if (!var12.equals(db.minecraft.UP().WI())) {
                                     String var13 = var11.getName();
@@ -156,7 +156,7 @@ public class atS extends net.badlion.clientcommon.mods.render.bF {
       int var6 = 0;
       int var7 = 0;
 
-      for (atR var9 : var4) {
+      for (atR var9 : (Iterable<atR>)(var4)) {
          Optional var10 = var9.bgY();
          if (var9.ls() != null && var10.isPresent()) {
             if (this.mode == atS.b.MINIMALISTIC) {

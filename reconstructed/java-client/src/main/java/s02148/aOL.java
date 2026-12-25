@@ -165,7 +165,7 @@ public class aOL implements Vf {
 
       Object var13 = var1.get("enchantments");
       if (var13 != null && var13 instanceof Map) {
-         for (Entry var11 : ((Map)var13).entrySet()) {
+         for (Entry var11 : (Iterable<Entry>)(((Map)var13).entrySet())) {
             aci var12 = aci.b(var11.getKey().toString().toLowerCase(Locale.ROOT));
             if (var12 != null && var11.getValue() instanceof Integer) {
                var7.a(var12, (Integer)var11.getValue());

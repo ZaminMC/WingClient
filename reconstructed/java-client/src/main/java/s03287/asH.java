@@ -83,7 +83,7 @@ public class asH {
          Collections.reverse(var1);
          StringBuilder var6 = new StringBuilder();
 
-         for (String var5 : var1) {
+         for (String var5 : (Iterable<String>)(var1)) {
             var6.append(var5).append(".");
          }
 

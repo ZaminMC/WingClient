@@ -177,7 +177,7 @@ public class cH extends bF {
       StringBuilder var1 = new StringBuilder();
       List var2 = net.badlion.a.db.minecraft.UP().YD().kC().f(net.badlion.a.db.minecraft.UP().YD());
       if (var2 != null) {
-         for (Xy var4 : var2) {
+         for (Xy var4 : (Iterable<Xy>)(var2)) {
             if (var4 != null) {
                Vj var5 = net.badlion.a.db.minecraft.Ve().cV(var4.ajY());
                String var6 = net.badlion.a.db.minecraft.d(var5.getName());

@@ -55,7 +55,7 @@ public class aMT {
    private void a(Map<String, String> var1, Map<String, List<aNp>> var2, String var3) {
       List var4 = (List)var2.get(var3);
       if (var4 != null) {
-         for (aNp var6 : var4) {
+         for (aNp var6 : (Iterable<aNp>)(var4)) {
             if (var6.cSZ == aNp.a.SET_VALUE) {
                var1.put(var6.name, var6.value);
             } else if (var6.cSZ == aNp.a.COPY_PROFILE) {

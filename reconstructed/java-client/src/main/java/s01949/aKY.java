@@ -188,7 +188,7 @@ public class aKY {
                } else {
                   List var10 = var8.cMH.get();
                   if (var10 != null) {
-                     for (aMf var12 : var10) {
+                     for (aMf var12 : (Iterable<aMf>)(var10)) {
                         Object var13 = (List)var2.get(var12.cQj);
                         if (var13 == null) {
                            var2.put(var12.cQj, var13 = new ArrayList());
@@ -239,7 +239,7 @@ public class aKY {
 
          HashSet var8 = new HashSet();
 
-         for (aKW var4 : var1) {
+         for (aKW var4 : (Iterable<aKW>)(var1)) {
             aLx var5 = var4.cMF.get();
             if (var5 != null) {
                List var6 = var5.bFa();
@@ -249,14 +249,14 @@ public class aKY {
             }
          }
 
-         for (WJ var13 : var8) {
+         for (WJ var13 : (Iterable<WJ>)(var8)) {
             aKB.z(var13);
          }
 
          if (db.jW.isActive()) {
             String var12 = aLY.bGl().cPX.get();
 
-            for (WJ var15 : var8) {
+            for (WJ var15 : (Iterable<WJ>)(var8)) {
                WJ var16 = db.jd.dY(var15.toString().replace(".png", var12 + ".png"));
                if (db.minecraft.UN().o(var16) != null) {
                   db.jW.d(var15.getResourceLocation(), var16.getResourceLocation());

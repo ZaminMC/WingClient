@@ -37,7 +37,7 @@ public class axY extends axT {
                double var15 = Double.parseDouble(var8[4]);
                axS var17 = var1.computeIfAbsent(var9, var0 -> {
                   axS var1x = new axS();
-                  var1x.lc(var0);
+                  var1x.lc((String)(var0));
                   var1x.bmx().b(net.badlion.a.ayv.TYPE).setValue(false);
                   return var1x;
                });

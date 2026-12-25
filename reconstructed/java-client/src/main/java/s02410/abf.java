@@ -72,8 +72,8 @@ public class abf extends Ys {
                                        ((EI)new EI().bT("mod-list-options-option-sub-option-input-container"))
                                           .f("mod-list-options-option-sub-option-input-container-text")
                                           .z(var1xx -> {
-                                             var2x.value = var1xx;
-                                             var2x.setName(var1xx);
+                                             var2x.value = (String)(var1xx);
+                                             var2x.setName((String)(var1xx));
                                           })
                                           .ck(var2x.value)
                                     }

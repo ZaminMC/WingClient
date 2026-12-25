@@ -195,7 +195,7 @@ public class g {
       GL30.glBindVertexArray(db.iW.aeI());
       long var13 = this.size - var7;
 
-      for (g.a var12 : var6) {
+      for (g.a var12 : (Iterable<g.a>)(var6)) {
          this.atf.b(var12.MF());
       }
 

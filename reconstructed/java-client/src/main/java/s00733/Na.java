@@ -330,7 +330,7 @@ public class Na {
             ML var62 = var1.Py();
             int var63 = var1.Px().getSize();
 
-            for (MW var65 : var19) {
+            for (MW var65 : (Iterable<MW>)(var19)) {
                if (var65.a(this.customFontManager, var62, null, this.azO, var61, this.azI, this.azJ, this.azK, this.azG, this.azH, var63)) {
                   var61++;
                } else {

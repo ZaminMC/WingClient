@@ -82,7 +82,7 @@ public class ahv extends aht {
             if (var6.aBw()) {
                ArrayList var7 = new ArrayList();
                if (Double.isNaN(var6.aBx())) {
-                  for (ahD var9 : var4) {
+                  for (ahD var9 : (Iterable<ahD>)(var4)) {
                      var7.add(this.a(var9, var6));
                   }
                } else {
@@ -165,7 +165,7 @@ public class ahv extends aht {
          int var8 = 0;
          int var9 = 0;
 
-         for (ahD var11 : var4) {
+         for (ahD var11 : (Iterable<ahD>)(var4)) {
             if (var11.getTime() == var2) {
                return var11.d(var1);
             }

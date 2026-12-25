@@ -68,7 +68,7 @@ public class mh extends Ab<mh> {
          var3 = Collections2.filter(this.EV, new mj(this, var4));
       }
 
-      for (aeN var5 : var3) {
+      for (aeN var5 : (Iterable<aeN>)(var3)) {
          var2.add(this.a(var5));
       }
 

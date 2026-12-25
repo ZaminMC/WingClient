@@ -12,8 +12,8 @@ public class yI extends net.badlion.a.yv {
       short var3 = 157;
       net.badlion.clientcommon.util.cx var4 = var2x -> {
          var2x = ((String)var2x).trim();
-         if (!((List)var2x).isEmpty() && TD.matcher(var2x).matches()) {
-            var1.update(var2x);
+         if (!((List)var2x).isEmpty() && TD.matcher((CharSequence)(var2x)).matches()) {
+            var1.update((String)(var2x));
             this.close();
          } else {
             net.badlion.a.aza.bnA().a(aHH.a.ERROR, LC.b("Invalid username {0}", var2x));

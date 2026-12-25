@@ -68,7 +68,7 @@ public class mw extends yM {
       for (Entry var4 : (Iterable<Entry>) var9.entrySet()) {
          FN var5 = new FN(var8, null, (String)var4.getKey(), 1000.0F);
 
-         for (Entry var7 : ((Map)var4.getValue()).entrySet()) {
+         for (Entry var7 : (Iterable<Entry>)(((Map)var4.getValue()).entrySet())) {
             var5.a((String)var7.getValue(), (zu<?>)var7.getKey());
          }
 

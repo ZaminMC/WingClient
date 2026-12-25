@@ -211,7 +211,7 @@ public abstract class ahA extends aht {
          ahD var6 = null;
          int var7 = 0;
 
-         for (ahD var9 : var4) {
+         for (ahD var9 : (Iterable<ahD>)(var4)) {
             if (var9.getTime() == var2) {
                return var9.d(var1);
             }

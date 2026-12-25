@@ -61,7 +61,7 @@ public class xc extends wy {
             aug var3 = this.aR().b(4.0, 2.0, 4.0);
             List var4 = this.o.a(pr.class, var3);
             if (!var4.isEmpty()) {
-               for (pr var6 : var4) {
+               for (pr var6 : (Iterable<pr>)(var4)) {
                   double var7 = this.h(var6);
                   if (var7 < 16.0) {
                      double var9 = 1.0 - Math.sqrt(var7) / 4.0;
@@ -69,7 +69,7 @@ public class xc extends wy {
                         var9 = 1.0;
                      }
 
-                     for (pf var12 : var2) {
+                     for (pf var12 : (Iterable<pf>)(var2)) {
                         int var13 = var12.a();
                         if (pe.a[var13].b()) {
                            pe.a[var13].a(this, this.n(), var6, var12.c(), var9);

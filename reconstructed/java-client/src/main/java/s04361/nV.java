@@ -118,7 +118,7 @@ public class nV extends Ab<nV> {
             List var5 = this.Hw.BB().dB(false);
             ais.bhm.a(true, this.Hw.BB(), var5);
 
-            for (String var4 : var5) {
+            for (String var4 : (Iterable<String>)(var5)) {
                this.Hy.y(((Ah)new Ah(var4).bT("sim-menu-item-lore")).c(this.Hw.BB()));
             }
 

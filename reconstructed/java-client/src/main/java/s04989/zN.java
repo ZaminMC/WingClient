@@ -121,7 +121,7 @@ public class zN<T> extends zu<zN<T>> {
       Object var2 = this.Xc.get(var1);
       zu var3 = this.Xb.get(var2);
       if (var3 == null) {
-         var3 = (zu)this.Xa.apply(var2);
+         var3 = (zu)this.Xa.apply((T)(var2));
          this.Xb.put((T)var2, var3);
       }
 

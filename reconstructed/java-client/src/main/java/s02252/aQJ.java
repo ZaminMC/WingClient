@@ -28,7 +28,7 @@ public class aQJ implements Ye {
       Iterable var3 = cj.a(((aQt)var1).bJG(), ((aQt)var2).bJG());
       LinkedList var4 = new LinkedList();
 
-      for (cj var6 : var3) {
+      for (cj var6 : (Iterable<cj>)(var3)) {
          var4.add(new aQt(var6));
       }
 

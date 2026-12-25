@@ -95,7 +95,7 @@ public class ri extends yM {
       Collections.sort(var1, new rl(this));
       int var2 = 0;
 
-      for (YB var4 : var1) {
+      for (YB var4 : (Iterable<YB>)(var1)) {
          int var5 = var2++;
          if (var5 == 0) {
             this.Mb = var4;

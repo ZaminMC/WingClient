@@ -114,7 +114,7 @@ public class aME {
          var1.addAll(aMb.a("mob", true, null));
          HashMap var2 = new HashMap();
 
-         for (aMb.a var4 : var1) {
+         for (aMb.a var4 : (Iterable<a>)(var1)) {
             aMF var5 = aMb.a(var4, aMF.class);
             if (var5 != null) {
                String var6 = var4.bGp() + var4.getFileName();
@@ -145,7 +145,7 @@ public class aME {
          var17.addAll(aMb.mW("random"));
          var17.addAll(aMb.mW("mob"));
 
-         for (Pair var20 : var17) {
+         for (Pair var20 : (Iterable<Pair>)(var17)) {
             Path var23 = (Path)var20.getA();
             Path var8 = (Path)var20.getB();
             if (var8.toString().endsWith(".png")) {
@@ -159,7 +159,7 @@ public class aME {
          for (String var24 : (Iterable<String>) var16.keySet()) {
             List var26 = (List)var16.get(var24);
             if (!var26.isEmpty()) {
-               for (WJ var10 : var26) {
+               for (WJ var10 : (Iterable<WJ>)(var26)) {
                   String var11 = var10.toString();
                   int var12 = var11.indexOf("1.png");
                   if (var12 != -1 && !Character.isDigit(var11.charAt(var12 - 1))) {
@@ -214,7 +214,7 @@ public class aME {
 
             Object var9 = (List)var3.get(var7);
             if (var9 == null) {
-               var3.put(var7, var9 = new ArrayList());
+               var3.put(var7, (List<WJ>)(var9 = new ArrayList()));
             }
 
             String var10 = var2.toString().replace(File.separator, "/");
@@ -224,7 +224,7 @@ public class aME {
             if (var8) {
                var9 = (List)var3.get("paintings");
                if (var9 == null) {
-                  var3.put("paintings", var9 = new ArrayList());
+                  var3.put("paintings", (List<WJ>)(var9 = new ArrayList()));
                }
 
                ((List)var9).add(var11);

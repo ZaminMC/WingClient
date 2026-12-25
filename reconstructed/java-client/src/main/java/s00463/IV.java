@@ -40,7 +40,7 @@ class IV implements Runnable {
             }
          }
 
-         for (String var10 : var6) {
+         for (String var10 : (Iterable<String>)(var6)) {
             IS.a(this.amf.ame).remove(var10);
          }
       }

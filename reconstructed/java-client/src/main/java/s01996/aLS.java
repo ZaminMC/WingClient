@@ -115,7 +115,7 @@ public class aLS {
       if (var5 == null) {
          return var4;
       } else {
-         for (aLO var7 : var5) {
+         for (aLO var7 : (Iterable<aLO>)(var5)) {
             if (var7.a(var1, var2, var3)) {
                return var7.C(var4);
             }
@@ -130,7 +130,7 @@ public class aLS {
       if (var6 == null) {
          return var3;
       } else {
-         for (aLO var8 : var6) {
+         for (aLO var8 : (Iterable<aLO>)(var6)) {
             if (var8.a(var1, var4, var5, var2)) {
                return var8.C(var3);
             }

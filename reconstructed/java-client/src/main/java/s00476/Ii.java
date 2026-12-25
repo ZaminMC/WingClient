@@ -157,7 +157,7 @@ public class Ii extends zu<Ii> {
          this.aco.ca((String)this.akt.apply(this.page));
       }
 
-      for (zu var7 : var2) {
+      for (zu var7 : (Iterable<zu>)(var2)) {
          this.akx.y(var7);
       }
 

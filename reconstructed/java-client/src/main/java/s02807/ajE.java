@@ -65,7 +65,7 @@ public abstract class ajE extends ajb {
                      var3x.f(net.badlion.clientcommon.util.ab.b(var4x + "'s " + this.bjg + ": ", bje, 2));
                      var3x.f(net.badlion.clientcommon.util.ab.bBa());
 
-                     for (Xl var6x : var8) {
+                     for (Xl var6x : (Iterable<Xl>)(var8)) {
                         var3x.f(var6x);
                      }
 

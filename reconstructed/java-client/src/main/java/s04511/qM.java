@@ -52,7 +52,7 @@ public class qM extends qH {
       ArrayList var2 = new ArrayList<>(LG);
       Collections.shuffle(var2);
 
-      for (qM.a var4 : var2) {
+      for (qM.a var4 : (Iterable<a>)(var2)) {
          var1.add(
             ((Ab)new Ab().bT("product-popup-content-entry"))
                .d(

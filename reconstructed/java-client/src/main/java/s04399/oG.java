@@ -313,7 +313,7 @@ public class oG extends yM {
                         }
                      }
                   }).bT("sba-profile-viewer-profile-dropdown"), new EI(var2, var1xxx -> {
-                     this.Iz = var1xxx;
+                     this.Iz = (String)(var1xxx);
                      this.IA = System.currentTimeMillis();
                   }).bT("sba-profile-viewer-profile-input")}));
                   var10.k(this);
@@ -2085,7 +2085,7 @@ public class oG extends yM {
                            ((AO)new AO("Open In Storage Overlay").bT("sba-profile-viewer-storageoverlay-button"))
                               .f(() -> aqc.bNj.a(this.Iw.inventoryStats.backpacks, this.Iw.inventoryStats.inventory, this.Iw.inventoryStats.enderChest)),
                            ((EN)new EN().bT("sba-profile-viewer-inputfield")).B(var1x -> {
-                              this.ID = var1x;
+                              this.ID = (String)(var1x);
                               this.IE = System.currentTimeMillis();
                            })
                         }
@@ -3027,8 +3027,8 @@ public class oG extends yM {
       ArrayList var4 = new ArrayList();
 
       for (Entry var6 : this.Iw.thaumaturgyStats.unlockedPowers.entrySet()) {
-         WY var7 = var6.getValue() ? WY.GREEN : WY.RED;
-         Object var8 = var6.getValue() ? WY.GREEN + "✓" : WY.RED + "X";
+         WY var7 = (boolean)(var6.getValue() ? WY.GREEN : WY.RED);
+         Object var8 = (boolean)(var6.getValue() ? WY.GREEN + "✓" : WY.RED + "X");
          Object var9 = bd((String)var6.getKey());
          if (!var4.isEmpty()) {
             Pair var10 = (Pair)var4.get(var4.size() - 1);
@@ -3045,7 +3045,7 @@ public class oG extends yM {
       zu var12;
       var1.d(var11 = new zt().bT("sba-profile-viewer-text-wrapper-thaumaturgy"), var12 = new zt().bT("sba-profile-viewer-text-wrapper-thaumaturgy"));
 
-      for (Pair var15 : var4) {
+      for (Pair var15 : (Iterable<Pair>)(var4)) {
          var11.d(
             new zt()
                .bT("sba-profile-viewer-text-wrapper")
@@ -3172,7 +3172,7 @@ public class oG extends yM {
       long var17 = 0L;
 
       for (List var20 : var1.entries.values()) {
-         for (aIR.a var23 : var20) {
+         for (aIR.a var23 : (Iterable<a>)(var20)) {
             var16 += var23.totalKills;
             var17 += var23.level;
          }
@@ -3297,7 +3297,7 @@ public class oG extends yM {
 
             zu var9 = new zt().bT("sba-profile-viewer-container-sub-50-sub");
 
-            for (aIR.a var11 : var8) {
+            for (aIR.a var11 : (Iterable<a>)(var8)) {
                var9.d(
                   new zt()
                      .bT("sba-profile-viewer-text-wrapper-50")
@@ -3636,7 +3636,7 @@ public class oG extends yM {
          this.AP.Bi();
          this.AP.l(var3);
 
-         for (zu var7 : var3) {
+         for (zu var7 : (Iterable<zu>)(var3)) {
             var7.k(this);
          }
 

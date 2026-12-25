@@ -476,7 +476,7 @@ public class avQ extends net.badlion.clientcommon.mods.render.bF {
                         var43 *= 0.43F;
                   }
 
-                  for (avQ.b var50 : var38) {
+                  for (avQ.b var50 : (Iterable<b>)(var38)) {
                      float var18 = (float)(var50.x - this.cjf) * (1.0F / var43) + var27;
                      float var19 = (float)(var50.z - this.cjg) * (1.0F / var43) + var28;
                      double var20 = Math.sqrt(Math.pow(Math.abs(var18 - var27), 2.0) + Math.pow(Math.abs(var19 - var28), 2.0));

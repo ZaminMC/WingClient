@@ -97,7 +97,7 @@ public class aln<T extends net.badlion.a.aln<?>> extends Ab<T> implements zV.b {
             }
          }
 
-         for (zu var11 : var2) {
+         for (zu var11 : (Iterable<zu>)(var2)) {
             if (var11 instanceof zV.b) {
                zV.b var14 = (zV.b)var11;
                if (var3) {
@@ -113,7 +113,7 @@ public class aln<T extends net.badlion.a.aln<?>> extends Ab<T> implements zV.b {
             ((zu)var12.getRight()).rE();
          }
 
-         for (zu var13 : var2) {
+         for (zu var13 : (Iterable<zu>)(var2)) {
             this.y(var13);
          }
 

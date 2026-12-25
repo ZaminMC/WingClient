@@ -348,7 +348,7 @@ public class pJ extends yM implements pG {
 
    private Go<?> vk() {
       for (Entry var2 : this.Kz.entrySet()) {
-         for (Go var4 : (List)var2.getValue()) {
+         for (Go var4 : (Iterable<Go>)((List)var2.getValue())) {
             if (var4.isSelected()) {
                return var4;
             }
@@ -372,7 +372,7 @@ public class pJ extends yM implements pG {
             int var8 = -1;
             int var9 = -1;
 
-            for (VJ var11 : var4) {
+            for (VJ var11 : (Iterable<VJ>)(var4)) {
                var9++;
                if (var5.Vy().equals(var11.Vy()) && var5.getServerName().equals(var11.getServerName())) {
                   var7 = var9;
@@ -432,7 +432,7 @@ public class pJ extends yM implements pG {
 
    public void a(Go<?> var1) {
       for (List var3 : this.Kz.values()) {
-         for (Go var5 : var3) {
+         for (Go var5 : (Iterable<Go>)(var3)) {
             var5.cn(var5.equals(var1));
          }
       }
@@ -444,7 +444,7 @@ public class pJ extends yM implements pG {
 
    public void a(Gj var1) {
       for (List var3 : this.Kz.values()) {
-         for (Go var5 : var3) {
+         for (Go var5 : (Iterable<Go>)(var3)) {
             var5.cn(false);
          }
       }
@@ -466,7 +466,7 @@ public class pJ extends yM implements pG {
          return var3x != var4x ? Boolean.compare(var4x, var3x) : var2.vg() - var1x.vg();
       });
 
-      for (aBK var3 : var1) {
+      for (aBK var3 : (Iterable<aBK>)(var1)) {
          VJ var4 = db.jf.o(var3.getServerName(), var3.bpU()[0]);
          var4.o(-3L);
          Gi var5 = new Gi(this, var3, var4);

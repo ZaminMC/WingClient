@@ -26,7 +26,7 @@ public class aPa implements Vv {
             if (var4 != null && !var5.isEmpty()) {
                aeN var6 = null;
 
-               for (aeN var8 : var1) {
+               for (aeN var8 : (Iterable<aeN>)(var1)) {
                   if (var8.BB().l(var5)) {
                      var6 = var8;
                      break;

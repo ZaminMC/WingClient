@@ -265,7 +265,7 @@ public class ci extends bF {
                   Deque var10 = this.cdy;
                   var10.clear();
 
-                  for (Ww var12 : var20) {
+                  for (Ww var12 : (Iterable<Ww>)(var20)) {
                      if (!var12.getPlayerName().startsWith("#")) {
                         var10.add(var12);
                      }
@@ -285,7 +285,7 @@ public class ci extends bF {
                   if (var23.ajG()) {
                      return true;
                   } else {
-                     for (Ww var15 : var10) {
+                     for (Ww var15 : (Iterable<Ww>)(var10)) {
                         String var16 = var15.getPlayerName();
                         Wz var17 = var5.eq(var16);
                         Xl var18 = net.badlion.clientcommon.util.ab.mp(var15.agh());
@@ -381,7 +381,7 @@ public class ci extends bF {
                         int var16 = this.g(var15);
                         int var17 = var16;
 
-                        for (Ww var19 : var11) {
+                        for (Ww var19 : (Iterable<Ww>)(var11)) {
                            String var20 = var19.getPlayerName();
                            Wz var21 = var6.eq(var20);
                            Xl var22 = net.badlion.clientcommon.util.ab.mp(var19.agh());
@@ -445,7 +445,7 @@ public class ci extends bF {
                         afn var34 = net.badlion.a.db.getInstance().getActiveModProfile().getNickHider();
                         boolean var35 = var34.isEnabled() && var34.hideLobbyID.isTrue();
 
-                        for (Ww var37 : var11) {
+                        for (Ww var37 : (Iterable<Ww>)(var11)) {
                            var32++;
                            String var38 = var37.getPlayerName();
                            Wz var39 = var6.eq(var38);

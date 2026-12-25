@@ -24,12 +24,12 @@ public class ayl extends axT {
          String var4 = var3.area != null && !var3.area.isEmpty() ? var3.area : "Imported Waypoints";
          axS var5 = var1.computeIfAbsent(var4, var0 -> {
             axS var1x = new axS();
-            var1x.lc(var0);
+            var1x.lc((String)(var0));
             axP var2 = var1x.bmx();
             asw.b var3x = null;
 
             for (asw.b var7 : asw.b.values()) {
-               if (var7.matches(var0)) {
+               if (var7.matches((String)(var0))) {
                   var3x = var7;
                   break;
                }

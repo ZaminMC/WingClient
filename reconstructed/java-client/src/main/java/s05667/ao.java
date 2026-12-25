@@ -87,7 +87,7 @@ public class ao<T> {
                var4 = true;
             }
          } else if (this.cEW == null) {
-            this.cEW = var2.apply((Xl)this.cEU.apply(var7));
+            this.cEW = var2.apply((Xl)this.cEU.apply((T)(var7)));
             this.invalidate();
             var4 = true;
          }

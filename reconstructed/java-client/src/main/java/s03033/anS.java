@@ -70,7 +70,7 @@ public class anS {
                String var8 = null;
                String var9 = null;
 
-               for (UI var11 : var4) {
+               for (UI var11 : (Iterable<UI>)(var4)) {
                   if (var11.WL() && var11.zM()) {
                      if (var11.WM()) {
                         String var12 = WP.ey(var11.WN());

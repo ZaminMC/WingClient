@@ -31,7 +31,7 @@ public final class g {
          float var4 = 2.1474836E9F;
          float var5 = -2.1474836E9F;
 
-         for (f var7 : var1) {
+         for (f var7 : (Iterable<f>)(var1)) {
             var14 = Math.min(var14, var7.getX());
             var15 = Math.max(var15, var7.getX() + var7.getWidth());
             var4 = Math.min(var4, var7.getY());
@@ -40,7 +40,7 @@ public final class g {
 
          ArrayList var16 = new ArrayList();
 
-         for (f var8 : var1) {
+         for (f var8 : (Iterable<f>)(var1)) {
             float var9 = (var8.getX() - var14) / (var15 - var14);
             float var10 = (var8.getY() - var4) / (var5 - var4);
             float var11 = var8.getWidth() / (var15 - var14);

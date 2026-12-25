@@ -14,7 +14,7 @@ public class yJ extends net.badlion.a.yv {
             } else if (((String)var2x).trim().length() > 16) {
                net.badlion.a.aza.bnA().a(aHH.a.ERROR, LC.b("Room security pin must be under 16 characters long!"));
             } else {
-               var2.update(var2x);
+               var2.update((String)(var2x));
                this.close();
             }
          }

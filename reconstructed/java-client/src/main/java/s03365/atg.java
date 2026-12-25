@@ -370,7 +370,7 @@ public class atg extends Ys {
          Set var22 = this.a(var13, true);
 
          for (int var23 = bYC.min; var23 <= bYC.max; var23++) {
-            for (Vector3ic var26 : var22) {
+            for (Vector3ic var26 : (Iterable<Vector3ic>)(var22)) {
                aCN var17;
                if (var23 == bYC.min) {
                   var17 = this.cylBottom;

@@ -217,7 +217,7 @@ public class aKU {
             if (var14 != null) {
                boolean var15 = false;
 
-               for (aMf var17 : var14) {
+               for (aMf var17 : (Iterable<aMf>)(var14)) {
                   if (var17.a(var7)) {
                      var15 = true;
                      break;

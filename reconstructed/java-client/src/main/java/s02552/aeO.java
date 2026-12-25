@@ -71,7 +71,7 @@ public class aeO extends Ys {
       List var1 = db.minecraft.VA().acr();
       this.baE = var1;
 
-      for (aeN var3 : var1) {
+      for (aeN var3 : (Iterable<aeN>)(var1)) {
          String var4 = var3.BB().kC().aap() + "_" + var3.BB().aaI();
          this.baD.put(var4, var3);
       }

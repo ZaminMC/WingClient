@@ -96,7 +96,7 @@ public class AE<K, T extends AE<?, ?>> extends AC<T> {
 
          for (int var5 = 0; var5 < this.values.length; var5++) {
             Object var6 = this.values[var5];
-            this.Dw.a(10, new AH(this, var6), new Ah((String)this.YD.apply(var6)).bT("right-click-option-text"));
+            this.Dw.a(10, new AH(this, var6), new Ah((String)this.YD.apply((K)(var6))).bT("right-click-option-text"));
             if (var5 < this.values.length - 1) {
                this.Dw.FZ();
             }

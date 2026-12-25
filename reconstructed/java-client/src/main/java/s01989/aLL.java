@@ -133,12 +133,12 @@ public class aLL {
       var12.addAll(aMb.a("colormap/custom", true, null));
       var12.addAll(aMb.a("colormap/blocks", true, null));
 
-      for (aMb.a var15 : var12) {
+      for (aMb.a var15 : (Iterable<a>)(var12)) {
          aLD var17 = aMb.a(var15, aLD.class);
          this.c(var17);
       }
 
-      for (Pair var16 : var1) {
+      for (Pair var16 : (Iterable<Pair>)(var1)) {
          Path var18 = (Path)var16.getA();
          Path var21 = (Path)var16.getB();
          if (var21.toString().endsWith(".png")) {
@@ -311,7 +311,7 @@ public class aLL {
       int var5 = db.minecraft.getGameSettings().ahF();
       List var6 = this.cOL.get(var4.akY());
       if (var6 != null) {
-         for (aLD var8 : var6) {
+         for (aLD var8 : (Iterable<aLD>)(var6)) {
             if (var8.k(var1)) {
                net.badlion.clientcommon.util.U var9 = var8.a(var3, var2, var5);
                if (var9 != null) {
@@ -476,7 +476,7 @@ public class aLL {
          Map var3 = (var2 == 0 ? this.cOK.cOj : this.cOK.cOk).get();
          net.badlion.clientcommon.util.U var4 = (U) this.b(var3, var1);
          if (var4 == null) {
-            var4 = this.b(var3, "minecraft:" + var1);
+            var4 = (U)(this.b(var3, "minecraft:" + var1));
          }
 
          return var4;

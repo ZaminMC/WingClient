@@ -154,7 +154,7 @@ public abstract class adz {
       if (var6 == null) {
          var1.remove(var2);
       } else {
-         var1.put(var2, var6);
+         var1.put(var2, (V)(var6));
       }
    }
 
@@ -177,7 +177,7 @@ public abstract class adz {
       ArrayList var2 = new ArrayList<>(this.gameStatistics.entrySet());
       Collections.sort(var2, new adB(this));
 
-      for (Entry var4 : var2) {
+      for (Entry var4 : (Iterable<Entry>)(var2)) {
          String var5 = (String)var4.getKey();
          ady var6 = (ady)var4.getValue();
          var1.fv("command.stats").a("coins", new adC(this, var5, var6));

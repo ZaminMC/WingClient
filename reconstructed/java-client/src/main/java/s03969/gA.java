@@ -31,7 +31,7 @@ public class gA {
       Set var6 = this.kE.mV().mO();
       HashSet var7 = new HashSet();
 
-      for (gq var9 : var6) {
+      for (gq var9 : (Iterable<gq>)(var6)) {
          var7.add(var9.mz());
       }
 
@@ -228,7 +228,7 @@ public class gA {
 
       db.iW.s(0.0F, 0.0F, 100.0F);
 
-      for (h var48 : var5) {
+      for (h var48 : (Iterable<h>)(var5)) {
          if (var48.isEditable()) {
             int var51 = (int)var48.getX();
             int var13 = (int)var48.getY();
@@ -294,7 +294,7 @@ public class gA {
          int var52 = Integer.MAX_VALUE;
          int var53 = Integer.MIN_VALUE;
 
-         for (gq var57 : var6) {
+         for (gq var57 : (Iterable<gq>)(var6)) {
             f var60 = var57.mz();
             var45 = (int)Math.min((float)var45, var60.getX());
             var49 = (int)Math.max((float)var49, var60.getX() + var60.getWidth());

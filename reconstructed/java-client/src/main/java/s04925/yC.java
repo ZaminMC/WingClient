@@ -30,7 +30,7 @@ public class yC extends yu {
       short var10 = 442;
       Optional var11 = var3.stream().filter(azC::bnJ).findFirst();
       EN var12 = (EN)((EN)new EN(LC.b("Search..."), var2x -> {
-         this.KH = var2x;
+         this.KH = (String)(var2x);
          this.b(var3);
       }, true).p(637.0F, 33.0F)).bT("voice-rounded-element-style");
       var12.Eg().a(this.KH, true, false).cb(this.KH != null);

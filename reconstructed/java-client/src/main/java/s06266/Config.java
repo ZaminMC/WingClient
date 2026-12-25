@@ -817,7 +817,7 @@ public class Config {
       List var1 = var0.c();
       ArrayList var2 = new ArrayList();
 
-      for (bnm.a var4 : var1) {
+      for (bnm.a var4 : (Iterable<bnm.a>)(var1)) {
          var2.add(var4.c());
       }
 
@@ -1096,7 +1096,7 @@ public class Config {
             Set var1 = getDisplayModeDimensions(var0);
             ArrayList var2 = new ArrayList();
 
-            for (Dimension var4 : var1) {
+            for (Dimension var4 : (Iterable<Dimension>)(var1)) {
                DisplayMode[] var5 = getDisplayModes(var0, var4);
                DisplayMode var6 = getDisplayMode(var5, desktopDisplayMode);
                if (var6 != null) {

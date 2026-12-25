@@ -73,7 +73,7 @@ public class Dg<T> extends Db<T, Dg<T>> {
             var6.y(((Ae)new Ae(((Df)var5).getTexture()).bT("lite-dropdown-segment-icon")).bx(true).a(Ae.a.BOTH));
          }
 
-         var6.y(((Ah)((Ah)new Ah((String)this.YJ.apply(var5)).bT("lite-dropdown-segment-text")).b(this.nl())).aH(6));
+         var6.y(((Ah)((Ah)new Ah((String)this.YJ.apply((T)(var5))).bT("lite-dropdown-segment-text")).b(this.nl())).aH(6));
          if (var1 == this.values.length - 1) {
             var6.bT("lite-dropdown-segment-bottom");
          }

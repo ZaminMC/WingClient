@@ -247,7 +247,7 @@ public abstract class lV extends yM {
          List var2 = var1.i(aNH.INSIDER_NAMETAG_ICON);
          boolean var3 = false;
 
-         for (aCU var5 : var2) {
+         for (aCU var5 : (Iterable<aCU>)(var2)) {
             if (var5.brv() == aNH.INSIDER_NAMETAG_ICON && var5.bru() == 1
                || var5.brv() == aNH.INSIDER_NAMETAG_ICON && var5.bru() == 38
                || var5.brv() == aNH.INSIDER_NAMETAG_ICON && var5.bru() == 39) {

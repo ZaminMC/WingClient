@@ -249,7 +249,7 @@ public class np extends mx {
 
       Collections.sort(var2);
 
-      for (nj var8 : var2) {
+      for (nj var8 : (Iterable<nj>)(var2)) {
          nl var6 = new nl(true, this, var8.sy(), var8.getCategory());
          this.GC.a(new zV.a(var8.getDisplayName(), var6));
       }
@@ -357,7 +357,7 @@ public class np extends mx {
       this.Go.clear();
       String var2 = this.sg();
 
-      for (Yq var4 : var1) {
+      for (Yq var4 : (Iterable<Yq>)(var1)) {
          if (this.d(var4, var2)) {
             this.Go.add(var4);
          }

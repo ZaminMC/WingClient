@@ -42,7 +42,7 @@ public class jI extends yM {
                                     .bT("cosmetics-store-menu-header-right")
                                     .d(new zu[]{this.BY = ((EN)new EN().bT("cosmetics-store-menu-header-right-search")).B(var1x -> {
                                        if (this.BX != null) {
-                                          this.BX.aK(var1x);
+                                          this.BX.aK((String)(var1x));
                                        }
                                     }), new AB("cosmetics-store-menu-header-right").f(() -> this.close(true))})
                               }

@@ -56,7 +56,7 @@ public class a extends net.badlion.clientcommon.mods.importer.b {
                int var3 = 0;
                YB var4 = null;
 
-               for (Path var6 : var2) {
+               for (Path var6 : (Iterable<Path>)(var2)) {
                   Yl var7 = this.aSN.aoc();
                   if (var7 != null) {
                      var7.registerMods();

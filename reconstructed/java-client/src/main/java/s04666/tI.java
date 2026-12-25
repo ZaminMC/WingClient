@@ -30,7 +30,7 @@ public class tI extends tN {
       Map var2 = this.GR.getSettings(this.TW, 600.0F);
 
       for (Entry var4 : (Iterable<Entry>) var2.entrySet()) {
-         for (Entry var6 : ((Map)var4.getValue()).entrySet()) {
+         for (Entry var6 : (Iterable<Entry>)(((Map)var4.getValue()).entrySet())) {
             if (!(var6.getKey() instanceof FF) && (!(var6.getKey() instanceof FH) || !((FH)var6.getKey()).EG())) {
                var1.d((zu)var6.getKey());
             }

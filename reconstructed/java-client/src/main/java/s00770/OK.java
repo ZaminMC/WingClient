@@ -92,7 +92,7 @@ public class OK {
       List var3 = var1.hg().get(var2);
       if (var3 != null && var3.size() != 0) {
          if (!db.getInstance().fr().is1_14AndUp()) {
-            var3 = var3.stream().map(var0x -> var0x.replaceFirst("file/", "")).collect(Collectors.toList());
+            var3 = (List)(var3.stream().map(var0x -> var0x.replaceFirst("file/", "")).collect(Collectors.toList()));
          }
 
          return Lists.reverse(var3);

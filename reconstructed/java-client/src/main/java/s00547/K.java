@@ -42,7 +42,7 @@ public class K {
          aCX var1 = db.getInstance().eY();
          List var2 = var0.equals(ave.A().h) ? db.getInstance().eY().bsd() : db.getInstance().eY().H(var0.aK());
          if (var2 != null) {
-            for (aCU var4 : var2) {
+            for (aCU var4 : (Iterable<aCU>)(var2)) {
                aNM var5 = var1.a(var4.brK());
                if (var5 != null) {
                   if (var5.bHQ() || var5.bHR()) {
@@ -109,14 +109,14 @@ public class K {
                   var28.addAll(var27.b.l);
                   var28.addAll(var27.v.l);
 
-                  for (bcr var18 : var28) {
+                  for (bcr var18 : (Iterable<bcr>)(var28)) {
                      var26.add(var18.boxID);
                   }
 
                   int[] var29 = new int[var26.size()];
                   int var30 = 0;
 
-                  for (Integer var20 : var26) {
+                  for (Integer var20 : (Iterable<Integer>)(var26)) {
                      var29[var30] = var20;
                      var30++;
                   }

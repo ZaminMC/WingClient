@@ -131,7 +131,7 @@ public class qt extends yM {
          var2.addAll(var1);
 
          try {
-            for (ye var5 : var2) {
+            for (ye var5 : (Iterable<ye>)(var2)) {
                var5.aB(true);
                if (var5.getTextureKey() != null) {
                   this.Fr.cx(var5.getTextureKey().nz());

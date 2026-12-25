@@ -500,7 +500,7 @@ public class ConnectedTextures {
 
    private static bmi getConnectedTextureRandom(ConnectedProperties var0, adq var1, aly var2, cj var3, int var4) {
       if (var0.tileIcons.length == 1) {
-         return var0.tileIcons[0];
+         return (bmi)var0.tileIcons[0];
       } else {
          int var5 = var4 / var0.symmetry * var0.symmetry;
          if (var0.linked) {
@@ -536,17 +536,17 @@ public class ConnectedTextures {
             }
          }
 
-         return var0.tileIcons[var13];
+         return (bmi)var0.tileIcons[var13];
       }
    }
 
    private static bmi getConnectedTextureFixed(ConnectedProperties var0) {
-      return var0.tileIcons[0];
+      return (bmi)var0.tileIcons[0];
    }
 
    private static bmi getConnectedTextureRepeat(ConnectedProperties var0, cj var1, int var2) {
       if (var0.tileIcons.length == 1) {
-         return var0.tileIcons[0];
+         return (bmi)var0.tileIcons[0];
       } else {
          int var3 = var1.n();
          int var4 = var1.o();
@@ -590,13 +590,13 @@ public class ConnectedTextures {
          }
 
          int var8 = var7 * var0.width + var6;
-         return var0.tileIcons[var8];
+         return (bmi)var0.tileIcons[var8];
       }
    }
 
    private static bmi getConnectedTextureCtm(ConnectedProperties var0, adq var1, alz var2, cj var3, int var4, int var5, bmi var6, int var7, RenderEnv var8) {
       int var9 = getConnectedTextureCtmIndex(var0, var1, var2, var3, var4, var5, var6, var7, var8);
-      return var0.tileIcons[var9];
+      return (bmi)var0.tileIcons[var9];
    }
 
    private static synchronized bgg[] getConnectedTextureCtmCompact(
@@ -618,7 +618,7 @@ public class ConnectedTextures {
          boolean[] var11 = var8.getBorderFlags();
 
          for (int var12 = 0; var12 < 4; var12++) {
-            var11[var12] = isNeighbourOverlay(var0, var1, var2, var10[var12].offset(var3), var5, var9, var7);
+            var11[var12] = isNeighbourOverlay(var0, var1, var2, (cj)(var10[var12].offset(var3)), var5, var9, var7);
          }
 
          ListQuadsOverlay var22 = var8.getListQuadsOverlay(var0.layer);
@@ -627,25 +627,25 @@ public class ConnectedTextures {
          try {
             if (!var11[0] || !var11[1] || !var11[2] || !var11[3]) {
                if (var11[0] && var11[1] && var11[2]) {
-                  var22.addQuad(getQuadFull(var0.tileIcons[5], var6, var0.tintIndex), var0.tintBlockState);
+                  var22.addQuad(getQuadFull((bmi)var0.tileIcons[5], var6, var0.tintIndex), var0.tintBlockState);
                   var13 = null;
                   return (bgg[])var13;
                }
 
                if (var11[0] && var11[2] && var11[3]) {
-                  var22.addQuad(getQuadFull(var0.tileIcons[6], var6, var0.tintIndex), var0.tintBlockState);
+                  var22.addQuad(getQuadFull((bmi)var0.tileIcons[6], var6, var0.tintIndex), var0.tintBlockState);
                   var13 = null;
                   return (bgg[])var13;
                }
 
                if (var11[1] && var11[2] && var11[3]) {
-                  var22.addQuad(getQuadFull(var0.tileIcons[12], var6, var0.tintIndex), var0.tintBlockState);
+                  var22.addQuad(getQuadFull((bmi)var0.tileIcons[12], var6, var0.tintIndex), var0.tintBlockState);
                   var13 = null;
                   return (bgg[])var13;
                }
 
                if (var11[0] && var11[1] && var11[3]) {
-                  var22.addQuad(getQuadFull(var0.tileIcons[13], var6, var0.tintIndex), var0.tintBlockState);
+                  var22.addQuad(getQuadFull((bmi)var0.tileIcons[13], var6, var0.tintIndex), var0.tintBlockState);
                   var13 = null;
                   return (bgg[])var13;
                }
@@ -654,13 +654,13 @@ public class ConnectedTextures {
                boolean[] var15 = var8.getBorderFlags2();
 
                for (int var16 = 0; var16 < 4; var16++) {
-                  var15[var16] = isNeighbourOverlay(var0, var1, var2, var14[var16].offset(var3), var5, var9, var7);
+                  var15[var16] = isNeighbourOverlay(var0, var1, var2, (cj)(var14[var16].offset(var3)), var5, var9, var7);
                }
 
                if (var11[1] && var11[2]) {
-                  var22.addQuad(getQuadFull(var0.tileIcons[3], var6, var0.tintIndex), var0.tintBlockState);
+                  var22.addQuad(getQuadFull((bmi)var0.tileIcons[3], var6, var0.tintIndex), var0.tintBlockState);
                   if (var15[3]) {
-                     var22.addQuad(getQuadFull(var0.tileIcons[16], var6, var0.tintIndex), var0.tintBlockState);
+                     var22.addQuad(getQuadFull((bmi)var0.tileIcons[16], var6, var0.tintIndex), var0.tintBlockState);
                   }
 
                   Object var35 = null;
@@ -668,9 +668,9 @@ public class ConnectedTextures {
                }
 
                if (var11[0] && var11[2]) {
-                  var22.addQuad(getQuadFull(var0.tileIcons[4], var6, var0.tintIndex), var0.tintBlockState);
+                  var22.addQuad(getQuadFull((bmi)var0.tileIcons[4], var6, var0.tintIndex), var0.tintBlockState);
                   if (var15[2]) {
-                     var22.addQuad(getQuadFull(var0.tileIcons[14], var6, var0.tintIndex), var0.tintBlockState);
+                     var22.addQuad(getQuadFull((bmi)var0.tileIcons[14], var6, var0.tintIndex), var0.tintBlockState);
                   }
 
                   Object var34 = null;
@@ -678,9 +678,9 @@ public class ConnectedTextures {
                }
 
                if (var11[1] && var11[3]) {
-                  var22.addQuad(getQuadFull(var0.tileIcons[10], var6, var0.tintIndex), var0.tintBlockState);
+                  var22.addQuad(getQuadFull((bmi)var0.tileIcons[10], var6, var0.tintIndex), var0.tintBlockState);
                   if (var15[1]) {
-                     var22.addQuad(getQuadFull(var0.tileIcons[2], var6, var0.tintIndex), var0.tintBlockState);
+                     var22.addQuad(getQuadFull((bmi)var0.tileIcons[2], var6, var0.tintIndex), var0.tintBlockState);
                   }
 
                   Object var33 = null;
@@ -688,9 +688,9 @@ public class ConnectedTextures {
                }
 
                if (var11[0] && var11[3]) {
-                  var22.addQuad(getQuadFull(var0.tileIcons[11], var6, var0.tintIndex), var0.tintBlockState);
+                  var22.addQuad(getQuadFull((bmi)var0.tileIcons[11], var6, var0.tintIndex), var0.tintBlockState);
                   if (var15[0]) {
-                     var22.addQuad(getQuadFull(var0.tileIcons[0], var6, var0.tintIndex), var0.tintBlockState);
+                     var22.addQuad(getQuadFull((bmi)var0.tileIcons[0], var6, var0.tintIndex), var0.tintBlockState);
                   }
 
                   Object var32 = null;
@@ -700,46 +700,46 @@ public class ConnectedTextures {
                boolean[] var31 = var8.getBorderFlags3();
 
                for (int var17 = 0; var17 < 4; var17++) {
-                  var31[var17] = isNeighbourMatching(var0, var1, var2, var10[var17].offset(var3), var5, var9, var7);
+                  var31[var17] = isNeighbourMatching(var0, var1, var2, (cj)(var10[var17].offset(var3)), var5, var9, var7);
                }
 
                if (var11[0]) {
-                  var22.addQuad(getQuadFull(var0.tileIcons[9], var6, var0.tintIndex), var0.tintBlockState);
+                  var22.addQuad(getQuadFull((bmi)var0.tileIcons[9], var6, var0.tintIndex), var0.tintBlockState);
                }
 
                if (var11[1]) {
-                  var22.addQuad(getQuadFull(var0.tileIcons[7], var6, var0.tintIndex), var0.tintBlockState);
+                  var22.addQuad(getQuadFull((bmi)var0.tileIcons[7], var6, var0.tintIndex), var0.tintBlockState);
                }
 
                if (var11[2]) {
-                  var22.addQuad(getQuadFull(var0.tileIcons[1], var6, var0.tintIndex), var0.tintBlockState);
+                  var22.addQuad(getQuadFull((bmi)var0.tileIcons[1], var6, var0.tintIndex), var0.tintBlockState);
                }
 
                if (var11[3]) {
-                  var22.addQuad(getQuadFull(var0.tileIcons[15], var6, var0.tintIndex), var0.tintBlockState);
+                  var22.addQuad(getQuadFull((bmi)var0.tileIcons[15], var6, var0.tintIndex), var0.tintBlockState);
                }
 
                if (var15[0] && (var31[1] || var31[2]) && !var11[1] && !var11[2]) {
-                  var22.addQuad(getQuadFull(var0.tileIcons[0], var6, var0.tintIndex), var0.tintBlockState);
+                  var22.addQuad(getQuadFull((bmi)var0.tileIcons[0], var6, var0.tintIndex), var0.tintBlockState);
                }
 
                if (var15[1] && (var31[0] || var31[2]) && !var11[0] && !var11[2]) {
-                  var22.addQuad(getQuadFull(var0.tileIcons[2], var6, var0.tintIndex), var0.tintBlockState);
+                  var22.addQuad(getQuadFull((bmi)var0.tileIcons[2], var6, var0.tintIndex), var0.tintBlockState);
                }
 
                if (var15[2] && (var31[1] || var31[3]) && !var11[1] && !var11[3]) {
-                  var22.addQuad(getQuadFull(var0.tileIcons[14], var6, var0.tintIndex), var0.tintBlockState);
+                  var22.addQuad(getQuadFull((bmi)var0.tileIcons[14], var6, var0.tintIndex), var0.tintBlockState);
                }
 
                if (var15[3] && (var31[0] || var31[3]) && !var11[0] && !var11[3]) {
-                  var22.addQuad(getQuadFull(var0.tileIcons[16], var6, var0.tintIndex), var0.tintBlockState);
+                  var22.addQuad(getQuadFull((bmi)var0.tileIcons[16], var6, var0.tintIndex), var0.tintBlockState);
                }
 
                Object var36 = null;
                return (bgg[])var36;
             }
 
-            var22.addQuad(getQuadFull(var0.tileIcons[8], var6, var0.tintIndex), var0.tintBlockState);
+            var22.addQuad(getQuadFull((bmi)var0.tileIcons[8], var6, var0.tintIndex), var0.tintBlockState);
             var13 = null;
          } finally {
             if (var22.size() > 0) {
@@ -1436,7 +1436,7 @@ public class ConnectedTextures {
          var10 = 3;
       }
 
-      return var0.tileIcons[var10];
+      return (bmi)var0.tileIcons[var10];
    }
 
    private static bmi getConnectedTextureVertical(ConnectedProperties var0, adq var1, alz var2, cj var3, int var4, int var5, bmi var6, int var7) {
@@ -1493,7 +1493,7 @@ public class ConnectedTextures {
          var10 = 3;
       }
 
-      return var0.tileIcons[var10];
+      return (bmi)var0.tileIcons[var10];
    }
 
    private static bmi getConnectedTextureHorizontalVertical(ConnectedProperties var0, adq var1, alz var2, cj var3, int var4, int var5, bmi var6, int var7) {
@@ -1700,7 +1700,7 @@ public class ConnectedTextures {
    private static void addToTileList(ConnectedProperties var0, List var1) {
       if (var0.matchTileIcons != null) {
          for (int var2 = 0; var2 < var0.matchTileIcons.length; var2++) {
-            bmi var3 = var0.matchTileIcons[var2];
+            bmi var3 = (bmi)var0.matchTileIcons()[var2];
             if (!(var3 instanceof bmi)) {
                Config.warn("TextureAtlasSprite is not TextureAtlasSprite: " + var3 + ", name: " + var3.i());
             } else {

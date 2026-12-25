@@ -50,7 +50,7 @@ public class aPn implements VF {
       Collection var1 = this.cVf.d();
       ArrayList var2 = new ArrayList(var1.size());
 
-      for (bdc var4 : var1) {
+      for (bdc var4 : (Iterable<bdc>)(var1)) {
          var2.add(new aPp(var4));
       }
 
@@ -62,7 +62,7 @@ public class aPn implements VF {
       List var1 = awh.a.sortedCopy(this.cVf.d());
       ArrayList var2 = new ArrayList(var1.size());
 
-      for (bdc var4 : var1) {
+      for (bdc var4 : (Iterable<bdc>)(var1)) {
          var2.add(new aPp(var4));
       }
 

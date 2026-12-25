@@ -33,7 +33,7 @@ public class aec {
          var6.add(var9);
       }
 
-      for (aed var12 : var6) {
+      for (aed var12 : (Iterable<aed>)(var6)) {
          if (!var12.removed) {
             this.a(var12);
          }
@@ -42,7 +42,7 @@ public class aec {
       var6.removeIf(var0 -> var0.removed);
       ((Buffer)this.aYf).position(var2 * 10 * 4);
 
-      for (aed var13 : var6) {
+      for (aed var13 : (Iterable<aed>)(var6)) {
          this.b(var13);
       }
 
@@ -81,7 +81,7 @@ public class aec {
 
       label81:
       while (true) {
-         for (aed var5 : var2) {
+         for (aed var5 : (Iterable<aed>)(var2)) {
             boolean var6 = var1.e(var5);
             if (!var6) {
                break label81;
@@ -90,7 +90,7 @@ public class aec {
 
          ArrayList var8 = new ArrayList();
 
-         for (aed var14 : var2) {
+         for (aed var14 : (Iterable<aed>)(var2)) {
             var1.aYj = var14.aYj;
             var14.removed = true;
             if (var14.aYo != null) {
@@ -107,7 +107,7 @@ public class aec {
       }
 
       while (true) {
-         for (aed var12 : var3) {
+         for (aed var12 : (Iterable<aed>)(var3)) {
             boolean var15 = var1.e(var12);
             if (!var15) {
                return;
@@ -116,7 +116,7 @@ public class aec {
 
          ArrayList var10 = new ArrayList();
 
-         for (aed var16 : var3) {
+         for (aed var16 : (Iterable<aed>)(var3)) {
             var1.aYi = var16.aYi;
             var16.removed = true;
             if (var16.aYp != null) {

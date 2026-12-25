@@ -51,7 +51,7 @@ final class aRy implements Runnable {
                      Config.log("Scaled too small texture: " + var1.i() + ", " + var4 + " -> " + var6);
                   }
 
-                  var3[0] = TextureUtils.scaleImage(var3[0], var6);
+                  var3[0] = (BufferedImage)(TextureUtils.scaleImage(var3[0], var6));
                }
             }
 
@@ -67,7 +67,7 @@ final class aRy implements Runnable {
                   }
                }
 
-               for (int var30 : var7) {
+               for (int var30 : (Iterable<int>)(var7)) {
                   if (var30 > 0 && var30 < var3.length - 1 && var3[var30] == null) {
                      jy var10 = this.d.a(this.g, var30);
 

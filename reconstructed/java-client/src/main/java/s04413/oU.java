@@ -279,7 +279,7 @@ public class oU extends nc {
 
       Collections.sort(var2);
 
-      for (nu var8 : var2) {
+      for (nu var8 : (Iterable<nu>)(var2)) {
          Fu var6 = new Fu(true, this, var8.sy(), var8.getCategory(), "lite", false);
          this.GC.a(new zV.a(var8.getDisplayName(), var6));
       }
@@ -441,7 +441,7 @@ public class oU extends nc {
                }
             }
 
-            for (String var6 : var4) {
+            for (String var6 : (Iterable<String>)(var4)) {
                var6 = var6.toLowerCase(Locale.ROOT).replaceAll(" ", "");
                if (var6.contains(var2)) {
                   var3 = true;

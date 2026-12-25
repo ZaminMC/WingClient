@@ -84,7 +84,7 @@ public abstract class aFH {
             db.iW.adZ();
             var37.a(7, Wf.a.POSITION_TEX);
 
-            for (Xk var35 : var31) {
+            for (Xk var35 : (Iterable<Xk>)(var31)) {
                boolean var36 = this.a(var37, var35, var14, var16, var18, var20, var22, var24, var12, var13, var7, var10 % 100, var29);
                if (var36) {
                   var33 = true;

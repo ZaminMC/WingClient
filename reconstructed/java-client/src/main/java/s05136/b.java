@@ -49,7 +49,7 @@ public abstract class b {
 
          var1.sort((var0, var1x) -> {
             try {
-               return Files.getLastModifiedTime(var0).compareTo(Files.getLastModifiedTime(var1x));
+               return Files.getLastModifiedTime((Path)(var0)).compareTo(Files.getLastModifiedTime((Path)(var1x)));
             } catch (IOException var3x) {
                return -1;
             }

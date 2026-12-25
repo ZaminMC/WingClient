@@ -65,7 +65,7 @@ public class aer {
                   aen var7x = new aen();
                   var4.a(var5, var7, this.aYK.auJ(), var7x, this.aYL, 1, this.aYK::isShuttingDown);
 
-                  for (aeA var9x : var8) {
+                  for (aeA var9x : (Iterable<aeA>)(var8)) {
                      if (this.aYK.isShuttingDown()) {
                         return;
                      }

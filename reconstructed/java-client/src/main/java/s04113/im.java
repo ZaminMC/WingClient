@@ -149,7 +149,7 @@ public class im extends yM {
       List var2 = this.ko.LF();
       int var3 = 0;
 
-      for (aGf var5 : var2) {
+      for (aGf var5 : (Iterable<aGf>)(var2)) {
          if (var5.bxv()) {
             var3++;
          }

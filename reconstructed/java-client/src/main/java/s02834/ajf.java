@@ -74,7 +74,7 @@ public class ajf extends ajb {
          var3 = var5.p(var1);
       }
 
-      return var3.filter(var1x -> ((String)var1x).toLowerCase(Locale.ROOT).startsWith(var2)).collect(Collectors.toList());
+      return (List<String>)(var3.filter(var1x -> ((String)var1x).toLowerCase(Locale.ROOT).startsWith(var2)).collect(Collectors.toList()));
    }
 
    @Override

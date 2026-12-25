@@ -171,7 +171,7 @@ public class aCX {
          try (BufferedReader var2 = net.badlion.clientcommon.util.x.j(var1)) {
             Map var4 = ((aNQ)db.iR.fromJson(var2, aNQ.class)).bsD();
 
-            for (Map.Entry<Object, Object> var6 : var4.entrySet()) {
+            for (Map.Entry<Object, Object> var6 : (Iterable<Entry<Object,Object>>)(var4.entrySet())) {
                if (var6.getKey() == null) {
                   LOGGER.info("Cosmetic Key is null while loading!");
                } else {
@@ -331,7 +331,7 @@ public class aCX {
          List var3 = var1.buK();
          Map var4 = db.getInstance().fu().it();
          if (!var4.isEmpty() && !this.ctx && var2) {
-            for (aCU var6 : var3) {
+            for (aCU var6 : (Iterable<aCU>)(var3)) {
                Set var7 = (Set)var4.get(var6.brv());
                if (var7 == null || !var7.contains(var6.bru())) {
                   this.ctx = true;
@@ -605,14 +605,14 @@ public class aCX {
                      if (var1.bru() < 0) {
                         boolean var8 = var1.brv() == aNH.MASK || var1.brv() == aNH.EYES || var1.brv() == aNH.NOSE;
 
-                        for (aCU var10 : var7) {
+                        for (aCU var10 : (Iterable<aCU>)(var7)) {
                            if (var10.brv() == var1.brv() || var8 && (var10.brv() == aNH.MASK || var10.brv() == aNH.EYES || var10.brv() == aNH.NOSE)) {
                               var10.q(var1.brw());
                               db.getInstance().fH().LP().L(var10);
                            }
                         }
                      } else {
-                        for (aCU var13 : var7) {
+                        for (aCU var13 : (Iterable<aCU>)(var7)) {
                            if (var13.brv() == var1.brv() && var13.bru() == var1.bru()) {
                               var13.p(var1.brw());
                            }
@@ -835,12 +835,12 @@ public class aCX {
          double var4 = 0.0;
          afa var6 = db.getInstance().getWrapper().getActiveModProfile().getNameTags();
          if (var6.awN() && (var2 && var6.awE() || !var2)) {
-            for (aCU var8 : var3) {
+            for (aCU var8 : (Iterable<aCU>)(var3)) {
                if (var8.brv() == aNH.INSIDER_NAMETAG_MESSAGE) {
                   JsonObject var9 = var8.brw();
                   JsonElement var10 = var9.get("message");
                   if (var10 != null && !var10.isJsonNull() && !var10.getAsString().isEmpty()) {
-                     for (aCU var12 : var3) {
+                     for (aCU var12 : (Iterable<aCU>)(var3)) {
                         if (var12.brv() == aNH.HAT && var12.bru() == 45) {
                            var4 = 0.5;
                         }
@@ -1132,7 +1132,7 @@ public class aCX {
          }
 
          if (var5 != null && !var5.isEmpty()) {
-            for (aCU var7 : var5) {
+            for (aCU var7 : (Iterable<aCU>)(var5)) {
                if (!var7.Tw() && (var7.brv() == aNH.BLC_NAMETAG_ICON || var7.brv() == aNH.INSIDER_NAMETAG_ICON)) {
                   if (var7.brv() == aNH.INSIDER_NAMETAG_ICON && var7.bru() != 1) {
                      boolean var8 = this.a(aNH.INSIDER_NAMETAG_ICON, var1);
@@ -1189,7 +1189,7 @@ public class aCX {
          if (var3 != null) {
             this.ctu.d(var1.brK());
 
-            for (String var5 : var3) {
+            for (String var5 : (Iterable<String>)(var3)) {
                db.jl.mg(var5);
             }
          }
@@ -1206,7 +1206,7 @@ public class aCX {
 
       for (Entry var4 : this.csI.entrySet()) {
          if (!var2.contains(var4.getKey())) {
-            for (String var6 : (Set)var4.getValue()) {
+            for (String var6 : (Iterable<String>)((Set)var4.getValue())) {
                db.jl.mg(var6);
             }
 
@@ -1651,7 +1651,7 @@ public class aCX {
             if (var1.cuR) {
                var5.addAll(var2);
             } else {
-               for (aNH var7 : var2) {
+               for (aNH var7 : (Iterable<aNH>)(var2)) {
                   var5.remove(var7);
                }
             }

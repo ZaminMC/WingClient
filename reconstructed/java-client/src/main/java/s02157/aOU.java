@@ -17,7 +17,7 @@ public class aOU implements Vq {
       this.cUF.put(var1.getCommandName(), var1);
       List var2 = var1.abM();
       if (var2 != null) {
-         for (String var4 : var2) {
+         for (String var4 : (Iterable<String>)(var2)) {
             this.cUF.put(var4, var1);
          }
       }
@@ -28,7 +28,7 @@ public class aOU implements Vq {
       this.cUF.remove(var1.getCommandName());
       List var2 = var1.abM();
       if (var2 != null) {
-         for (String var4 : var2) {
+         for (String var4 : (Iterable<String>)(var2)) {
             this.cUF.remove(var4);
          }
       }

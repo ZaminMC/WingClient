@@ -30,7 +30,7 @@ public class yE extends yu {
       byte var7 = 68;
       short var8 = 442;
       EN var9 = (EN)((EN)((EN)((EN)new EN(LC.b("Search..."), var2x -> {
-         this.KH = var2x;
+         this.KH = (String)(var2x);
          this.b(var3);
       }, true).bT("voice-rounded-element-dark-style")).p(270.0F, 33.0F)).P(12.0F)).oc();
       var9.Eg().a(this.KH, true, false).cb(this.KH != null);
@@ -136,7 +136,7 @@ public class yE extends yu {
       ArrayList var3 = new ArrayList<>(var1.bnI());
       var3.sort(Comparator.comparing(var0 -> var0.bnE().map(net.badlion.a.aze::getUsername).orElse("")));
 
-      for (net.badlion.a.azb var5 : var3) {
+      for (net.badlion.a.azb var5 : (Iterable<azb>)(var3)) {
          Optional var6 = var5.bnE();
          if (!var6.isPresent()) {
             LOGGER.warn("No peer data for {}", var5.bnD());

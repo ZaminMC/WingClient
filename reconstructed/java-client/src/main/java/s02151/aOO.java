@@ -319,7 +319,7 @@ public class aOO implements Vg {
       ais.bhm.a(this, var1);
       ArrayList var5 = new ArrayList();
 
-      for (String var4 : var1) {
+      for (String var4 : (Iterable<String>)(var1)) {
          var5.add(net.badlion.clientcommon.util.ab.mr(var4));
       }
 

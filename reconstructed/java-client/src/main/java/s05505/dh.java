@@ -130,7 +130,7 @@ public class dh extends bF {
             int var8 = Math.max(var4 + var19 * var6.size() + 19, 64);
             net.badlion.clientcommon.util.aP.a(0.0F, 0.0F, 82.0F, var8, 2.0F, -2145575651);
 
-            for (PJ var10 : var6) {
+            for (PJ var10 : (Iterable<PJ>)(var6)) {
                int var12 = -1;
                byte var15 = 0;
                byte var16 = -2;
@@ -204,7 +204,7 @@ public class dh extends bF {
 
             net.badlion.a.db.iW.color(1.0F, 1.0F, 1.0F, 1.0F);
 
-            for (String var22 : var20) {
+            for (String var22 : (Iterable<String>)(var20)) {
                net.badlion.a.db.badlionFontRenderer.a(5.0F, var4, var22, 6.0F, net.badlion.clientcommon.util.h.a.TEXT);
                var4 += 6;
             }

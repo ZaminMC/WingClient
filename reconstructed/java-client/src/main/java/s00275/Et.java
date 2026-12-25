@@ -36,7 +36,7 @@ public class Et<T extends Et<?>> extends Es<T> {
       boolean var7 = var6 != null && var6.isTrue();
       boolean var8 = var7 && MG.dh("premium_glowing_1sttime_opened");
 
-      for (aHj var10 : var3) {
+      for (aHj var10 : (Iterable<aHj>)(var3)) {
          IH var11 = ((IH)new IH("center-igm-submenu", (String)null, var10.getName()).f(() -> {
             if (var10 == aHj.PROFILES) {
                db.getInstance().fn().a(No.CLIENT_OPEN_MENU, new Ns("Profiles").Qr());

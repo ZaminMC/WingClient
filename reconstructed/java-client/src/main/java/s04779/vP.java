@@ -122,7 +122,7 @@ public class vP extends yM {
       if (this.QA == null && !var3.isEmpty()) {
          vP.a var16 = null;
 
-         for (vP.a var20 : var3) {
+         for (vP.a var20 : (Iterable<vP.a>)(var3)) {
             if (!var20.QE && var20.file != null) {
                var16 = var20;
                break;

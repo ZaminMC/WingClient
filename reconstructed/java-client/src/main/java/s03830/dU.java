@@ -22,7 +22,7 @@ public class dU {
          if (var4.brv() == aNH.PET) {
             List var6 = var5.bHB().bId();
             if (var6 != null && !var6.isEmpty()) {
-               for (aNS var8 : var6) {
+               for (aNS var8 : (Iterable<aNS>)(var6)) {
                   this.petEmoteToKeybind.computeIfAbsent(new dT(var4.bru(), var8.getDisplayName()), var0 -> new gm());
                }
             }

@@ -86,11 +86,11 @@ public class adW {
             }
          }), var4, Math.max(1, var1 - 5), var6);
          if (var10 != null) {
-            for (adZ var12 : var10) {
+            for (adZ var12 : (Iterable<adZ>)(var10)) {
                this.a(var12, var5);
             }
 
-            var9 = var10.stream().filter(var1x -> var1x.getScale() == var1).findFirst().orElse(null);
+            var9 = (adZ)(var10.stream().filter(var1x -> var1x.getScale() == var1).findFirst().orElse(null));
          }
       }
 

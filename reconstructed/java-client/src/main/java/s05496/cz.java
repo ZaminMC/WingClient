@@ -246,7 +246,7 @@ public class cz extends bF {
                      var20 = this.at(var20);
                      var22 = this.at(var22);
 
-                     for (cz.c var25 : var39) {
+                     for (cz.c var25 : (Iterable<c>)(var39)) {
                         boolean var26 = false;
                         if (var25.cei > var20 && var25.cei < var22) {
                            var26 = true;

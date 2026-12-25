@@ -169,13 +169,13 @@ public class asI extends Ys {
          if (!var2.isEmpty()) {
             this.bXD = true;
 
-            for (String var4 : var2) {
+            for (String var4 : (Iterable<String>)(var2)) {
                String[] var5 = var4.split("\\.");
                if (var5.length >= 2) {
                   asH var6 = null;
                   String var7 = "";
                   if (var5.length == 2) {
-                     var6 = var1.computeIfAbsent("none.", var0 -> new asH(null, new ArrayList<>(), "none"));
+                     var6 = (asH)(var1.computeIfAbsent("none.", var0 -> new asH(null, new ArrayList<>(), "none")));
                      var7 = "none";
                   }
 

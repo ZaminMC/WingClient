@@ -83,7 +83,7 @@ public class yG extends net.badlion.a.yv {
          var7.p(22.0F, 22.0F).a(yx.Tr).P(8.0F).f(var4 -> {
             this.TC = var4.isTrue() ? var6 : null;
 
-            for (Au var6x : var2) {
+            for (Au var6x : (Iterable<Au>)(var2)) {
                if (var7 != var6x) {
                   var6x.L(new MutableBoolean(false));
                }

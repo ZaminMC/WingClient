@@ -100,7 +100,7 @@ public class U {
       } else {
          dF var3 = db.getInstance().getWrapper().getActiveModProfile().getBetterframesConfig();
 
-         for (aCU var5 : var2) {
+         for (aCU var5 : (Iterable<aCU>)(var2)) {
             if (!var5.Tw()) {
                switch (var5.brv()) {
                   case CAPE:

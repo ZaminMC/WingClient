@@ -121,7 +121,7 @@ public class kB extends yM {
       List var4 = this.getElements();
       this.Da.l(var4);
 
-      for (zu var3 : var4) {
+      for (zu var3 : (Iterable<zu>)(var4)) {
          var3.k(this);
       }
 

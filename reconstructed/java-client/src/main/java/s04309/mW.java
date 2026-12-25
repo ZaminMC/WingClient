@@ -221,7 +221,7 @@ public class mW extends mx {
 
       Collections.sort(var2);
 
-      for (nu var8 : var2) {
+      for (nu var8 : (Iterable<nu>)(var2)) {
          Fu var6 = new Fu(true, this, var8.sy(), var8.getCategory(), "lite", false);
          this.GC.a(new zV.a(var8.getDisplayName(), var6));
       }

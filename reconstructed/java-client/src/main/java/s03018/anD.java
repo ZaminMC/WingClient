@@ -60,7 +60,7 @@ public class anD implements anB<anC> {
 
       var2.writeInt(var6.size());
 
-      for (Pair var9 : var6) {
+      for (Pair var9 : (Iterable<Pair>)(var6)) {
          ((anC)var9.getA()).a(var2);
          ((anC)var9.getB()).a(var2);
       }

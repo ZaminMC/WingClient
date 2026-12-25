@@ -92,7 +92,7 @@ public class aEI {
 
          List var10 = var3.equals(db.minecraft.UP()) ? db.getInstance().eY().bsd() : db.getInstance().eY().H(var3.WI());
          if (var10 != null) {
-            for (aCU var12 : var10) {
+            for (aCU var12 : (Iterable<aCU>)(var10)) {
                if (var12.brv() == aNH.HAT && var12.bru() == 45) {
                   var4 += 0.2;
                   break;

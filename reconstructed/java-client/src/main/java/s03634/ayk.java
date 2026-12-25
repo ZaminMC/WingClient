@@ -38,12 +38,12 @@ public class ayk extends axT {
             String var12 = var10.isEmpty() ? "Imported Waypoints" : var10;
             axS var13 = var4.computeIfAbsent(var12, var0 -> {
                axS var1x = new axS();
-               var1x.lc(var0);
+               var1x.lc((String)(var0));
                axP var2x = var1x.bmx();
                asw.b var3x = null;
 
                for (asw.b var7x : asw.b.values()) {
-                  if (var7x.matches(var0)) {
+                  if (var7x.matches((String)(var0))) {
                      var3x = var7x;
                      break;
                   }

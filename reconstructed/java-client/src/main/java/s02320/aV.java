@@ -218,7 +218,7 @@ public class aV extends atT {
 
                      var53.aC(var57);
 
-                     for (atT.a var60 : var57) {
+                     for (atT.a var60 : (Iterable<a>)(var57)) {
                         if (var50.equalsIgnoreCase("RED")) {
                            boolean var62 = false;
 

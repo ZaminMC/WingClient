@@ -24,7 +24,7 @@ public class aPl implements VC {
 
       ArrayList var6 = new ArrayList();
 
-      for (bgg var8 : var5) {
+      for (bgg var8 : (Iterable<bgg>)(var5)) {
          var6.add(new aPm(var8));
       }
 

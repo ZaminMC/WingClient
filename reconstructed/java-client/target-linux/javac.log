@@ -327,11 +327,6 @@ import sun.misc.Unsafe;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06081/biu.java:297: error: 'void' type not allowed here
          var15.a("Location", c.a(var2, var4, var6));
                                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05667/ao.java:90: error: incompatible types: Object cannot be converted to T
-            this.cEW = var2.apply((Xl)this.cEU.apply(var7));
-                                                     ^
-  where T is a type-variable:
-    T extends Object declared in class ao
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06198/gz.java:11: error: non-static variable a cannot be referenced from a static context
       return a.a;
              ^
@@ -462,9 +457,6 @@ import sun.misc.Unsafe;
   required: afh,Map<amo,Comparable>
   found:    afh,Map,<null>
   reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05858/ama.java:43: error: incompatible types: Object cannot be converted to a
-      for (ama.a var10 : var4) {
-                         ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05858/ama.java:55: error: incompatible types: List<mc.amo> cannot be converted to List<net.badlion.a.amo>
       return cG.c(this.properties);
                       ^
@@ -501,66 +493,24 @@ import sun.misc.Unsafe;
                            ^
   required: array or java.lang.Iterable
   found:    Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00561/KN.java:262: error: incompatible types: Object cannot be converted to a
-               for (KN.a var12 : var30) {
-                                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01996/aLS.java:118: error: incompatible types: Object cannot be converted to aLO
-         for (aLO var7 : var5) {
-                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01996/aLS.java:133: error: incompatible types: Object cannot be converted to aLO
-         for (aLO var8 : var6) {
-                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02035/aME.java:117: error: incompatible types: Object cannot be converted to a
-         for (aMb.a var4 : var1) {
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02035/aME.java:117: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.aMb.a
+         for (aMb.a var4 : (Iterable<a>)(var1)) {
                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02035/aME.java:148: error: incompatible types: Object cannot be converted to Pair
-         for (Pair var20 : var17) {
-                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02035/aME.java:162: error: incompatible types: Object cannot be converted to WJ
-               for (WJ var10 : var26) {
-                               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02035/aME.java:217: error: incompatible types: Object cannot be converted to List<WJ>
-               var3.put(var7, var9 = new ArrayList());
-                                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02035/aME.java:227: error: incompatible types: Object cannot be converted to List<WJ>
-                  var3.put("paintings", var9 = new ArrayList());
-                                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01989/aLL.java:136: error: incompatible types: Object cannot be converted to a
-      for (aMb.a var15 : var12) {
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01989/aLL.java:136: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.aMb.a
+      for (aMb.a var15 : (Iterable<a>)(var12)) {
                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01989/aLL.java:141: error: incompatible types: Object cannot be converted to Pair
-      for (Pair var16 : var1) {
-                        ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01989/aLL.java:172: error: incompatible types: Object[] cannot be converted to Integer[]
       Integer[] var2 = var1.keySet().toArray(new Integer[0]);
                                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01989/aLL.java:314: error: incompatible types: Object cannot be converted to aLD
-         for (aLD var8 : var6) {
-                         ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01989/aLL.java:477: error: incompatible types: net.badlion.a.U cannot be converted to net.badlion.clientcommon.util.U
          net.badlion.clientcommon.util.U var4 = (U) this.b(var3, var1);
                                                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01989/aLL.java:479: error: incompatible types: Object cannot be converted to U
-            var4 = this.b(var3, "minecraft:" + var1);
-                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01941/aKQ.java:131: error: incompatible types: Object cannot be converted to String
-                           for (String var12 : var9) {
-                                               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01941/aKQ.java:164: error: incompatible types: Object cannot be converted to aKP
-         for (aKP var4 : var2) {
-                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01941/aKQ.java:244: error: incompatible types: Object cannot be converted to aKP
-            for (aKP var6 : var4) {
-                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01941/aKQ.java:253: error: incompatible types: Object cannot be converted to aKP
-            for (aKP var9 : var4) {
-                            ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01989/aLL.java:479: error: incompatible types: net.badlion.a.U cannot be converted to net.badlion.clientcommon.util.U
+            var4 = (U)(this.b(var3, "minecraft:" + var1));
+                   ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01949/aKY.java:171: error: incompatible types: Object[] cannot be converted to String[]
       String[] var4 = var3.stream().map(Object::toString).toArray(String[]::new);
                                                                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01949/aKY.java:191: error: incompatible types: Object cannot be converted to aMf
-                     for (aMf var12 : var10) {
-                                      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01949/aKY.java:206: error: cannot find symbol
          Integer var2x = var0.cLR.get();
                              ^
@@ -587,21 +537,6 @@ import sun.misc.Unsafe;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01949/aKY.java:220: error: incompatible types: Object[] cannot be converted to aKW[]
          this.cNk.put(var18, var20.toArray(new aKW[0]));
                                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01949/aKY.java:242: error: incompatible types: Object cannot be converted to aKW
-         for (aKW var4 : var1) {
-                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01949/aKY.java:252: error: incompatible types: Object cannot be converted to WJ
-         for (WJ var13 : var8) {
-                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01949/aKY.java:259: error: incompatible types: Object cannot be converted to WJ
-            for (WJ var15 : var8) {
-                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01524/aCX.java:174: error: incompatible types: Object cannot be converted to Entry<Object,Object>
-            for (Map.Entry<Object, Object> var6 : var4.entrySet()) {
-                                                               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01524/aCX.java:334: error: incompatible types: Object cannot be converted to aCU
-            for (aCU var6 : var3) {
-                            ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01524/aCX.java:344: error: cannot find symbol
          var3.forEach(var1xx -> var4.computeIfAbsent(var1xx.brv(), var0x -> new HashSet()).add(var1xx.bru()));
                                                            ^
@@ -616,24 +551,6 @@ import sun.misc.Unsafe;
       this.a(var1, null);
           ^
   both method a(aCU,cx<Boolean>) in aCX and method a(aCU,aDl) in aCX match
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01524/aCX.java:608: error: incompatible types: Object cannot be converted to aCU
-                        for (aCU var10 : var7) {
-                                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01524/aCX.java:615: error: incompatible types: Object cannot be converted to aCU
-                        for (aCU var13 : var7) {
-                                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01524/aCX.java:838: error: incompatible types: Object cannot be converted to aCU
-            for (aCU var8 : var3) {
-                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01524/aCX.java:843: error: incompatible types: Object cannot be converted to aCU
-                     for (aCU var12 : var3) {
-                                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01524/aCX.java:1135: error: incompatible types: Object cannot be converted to aCU
-            for (aCU var7 : var5) {
-                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01524/aCX.java:1192: error: incompatible types: Object cannot be converted to String
-            for (String var5 : var3) {
-                               ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01524/aCX.java:1205: error: incompatible types: invalid method reference
       Set var2 = ((List)var1).stream().map(aCU::brK).collect(Collectors.toSet());
                                            ^
@@ -641,21 +558,9 @@ import sun.misc.Unsafe;
       required: no arguments
       found:    Object
       reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01524/aCX.java:1209: error: incompatible types: Object cannot be converted to String
-            for (String var6 : (Set)var4.getValue()) {
-                               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01524/aCX.java:1654: error: incompatible types: Object cannot be converted to aNH
-               for (aNH var7 : var2) {
-                               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03899/ek.java:97: error: incompatible types: Object cannot be converted to a
-            for (eF.a var86 : var10) {
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03899/ek.java:97: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.eF.a
+            for (eF.a var86 : (Iterable<a>)(var10)) {
                               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03899/ek.java:122: error: incompatible types: Object cannot be converted to Integer
-               for (Integer var102 : var18) {
-                                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01430/aAj.java:219: error: incompatible types: Object cannot be converted to aCU
-         for (aCU var4 : var2) {
-                         ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05133/c.java:53: error: cannot find symbol
          var4.forEach(var0 -> var0.steps.forEach(var0x -> var0x.resource_type = var0x.resourceType.ordinal()));
                                   ^
@@ -787,32 +692,17 @@ import sun.misc.Unsafe;
   required: no arguments
   found:    <null>
   reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01667/aFH.java:87: error: incompatible types: Object cannot be converted to Xk
-            for (Xk var35 : var31) {
-                            ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02362/aak.java:13: error: non-static variable this cannot be referenced from a static context
       return this.enableAllGlints;
              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02362/aak.java:17: error: non-static variable this cannot be referenced from a static context
       return this.glintSettings;
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02359/aah.java:262: error: incompatible types: Object cannot be converted to List<a>
-            this.modelToProcessedLinesCache.put(var13, var15);
-                                                       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02359/aah.java:265: error: for-each not applicable to expression type
          for (aah.a var19 : var15) {
                             ^
   required: array or java.lang.Iterable
   found:    Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02359/aah.java:285: error: incompatible types: Object cannot be converted to VD
-         for (VD var37 : var35) {
-                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02359/aah.java:607: error: incompatible types: Object cannot be converted to a
-         for (aah.a var16 : var14) {
-                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02359/aah.java:660: error: incompatible types: Object cannot be converted to VD
-         for (VD var37 : var12) {
-                         ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02359/aah.java:765: error: for-each not applicable to expression type
          for (VD var14 : var4) {
                          ^
@@ -868,25 +758,11 @@ import sun.misc.Unsafe;
                       ^
   symbol:   method values()
   location: class EC
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00225/Dw.java:37: error: incompatible types: Object cannot be converted to T
-                  (zu)((Ah)new Ah((String)this.YJ.apply(var4)).bT("dropdown-segment-text")).b(this.nl()).aH(6),
-                                                        ^
-  where T is a type-variable:
-    T extends Object declared in class Dw
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00225/Dw.java:37: error: cannot find symbol
-                  (zu)((Ah)new Ah((String)this.YJ.apply(var4)).bT("dropdown-segment-text")).b(this.nl()).aH(6),
-                                                                                                        ^
+                  (zu)((Ah)new Ah((String)this.YJ.apply((T)(var4))).bT("dropdown-segment-text")).b(this.nl()).aH(6),
+                                                                                                             ^
   symbol:   method aH(int)
   location: class gM
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03969/gA.java:34: error: incompatible types: Object cannot be converted to gq
-      for (gq var9 : var6) {
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03969/gA.java:231: error: incompatible types: Object cannot be converted to h
-      for (h var48 : var5) {
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03969/gA.java:297: error: incompatible types: Object cannot be converted to gq
-         for (gq var57 : var6) {
-                         ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04014/gt.java:40: error: incompatible types: inference variable T has incompatible bounds
             lC var4 = db.getInstance().fI().r(lB.qS());
                                              ^
@@ -910,9 +786,6 @@ import sun.misc.Unsafe;
       required: no arguments
       found:    Object
       reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04014/gt.java:362: error: incompatible types: Object cannot be converted to gq
-         for (gq var10 : var3) {
-                         ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04014/gt.java:418: error: incompatible types: inference variable T has incompatible bounds
          lC var2 = db.getInstance().fI().r(lB.qS());
                                           ^
@@ -951,47 +824,18 @@ import sun.misc.Unsafe;
                             ^
   required: array or java.lang.Iterable
   found:    Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04989/zN.java:124: error: incompatible types: Object cannot be converted to T
-         var3 = (zu)this.Xa.apply(var2);
-                                  ^
-  where T is a type-variable:
-    T extends Object declared in class zN
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01474/aBa.java:39: error: constructor a in class a cannot be applied to given types;
             ? new net.badlion.clientcommon.manager.buffer.c("skin-overlay", new aBa.a(null))
                                                                             ^
   required: no arguments
   found:    <null>
   reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01615/aEI.java:95: error: incompatible types: Object cannot be converted to aCU
-            for (aCU var12 : var10) {
-                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01614/aEH.java:141: error: incompatible types: Object cannot be converted to aCU
-                     for (aCU var9 : var11) {
-                                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01584/aDe.java:49: error: incompatible types: Object cannot be converted to Entry
-            for (Entry var5 : ((Map)var2.getValue()).entrySet()) {
-                                                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01591/aDl.java:44: error: incompatible types: Object cannot be converted to aNZ
-         for (aNZ var5 : var10) {
-                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01496/aBw.java:66: error: incompatible types: Object cannot be converted to UUID
-                  for (UUID var8 : var2) {
-                                   ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01498/aBy.java:35: error: constructor a in class a cannot be applied to given types;
                aBy.a var5 = new aBy.a(null);
                             ^
   required: no arguments
   found:    <null>
   reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01945/aKU.java:220: error: incompatible types: Object cannot be converted to aMf
-               for (aMf var17 : var14) {
-                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01940/aKP.java:161: error: incompatible types: Object cannot be converted to String
-                     for (String var12 : var15) {
-                                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01940/aKP.java:194: error: incompatible types: Object cannot be converted to aMx
-                  for (aMx var13 : var17) {
-                                   ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01987/aLJ.java:70: error: incompatible types: aLK cannot be converted to aMo<Map<K,V>>
       return new aLK(this, var1, var2);
              ^
@@ -1022,12 +866,6 @@ import sun.misc.Unsafe;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00669/MP.java:379: error: b is not abstract and does not override abstract method compareTo(b) in Comparable
    private static class b implements Comparable<MP.b> {
                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00733/Na.java:333: error: incompatible types: Object cannot be converted to MW
-            for (MW var65 : var19) {
-                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00674/MU.java:578: error: incompatible types: Object cannot be converted to MW
-               for (MW var193 : var35) {
-                                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00823/PK.java:8: error: name clash: class PK has two methods with the same erasure, yet neither overrides the other
    public int compare(PJ var1, PJ var2) {
               ^
@@ -1138,23 +976,9 @@ import sun.misc.Unsafe;
       (argument mismatch; String cannot be converted to gN)
   where K is a type-variable:
     K extends Object declared in class AE
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00022/AE.java:99: error: incompatible types: Object cannot be converted to K
-            this.Dw.a(10, new AH(this, var6), new Ah((String)this.YD.apply(var6)).bT("right-click-option-text"));
-                                                                           ^
-  where K is a type-variable:
-    K extends Object declared in class AE
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00022/AE.java:40: error: recursive constructor invocation
       this("", var1, (K[])var2, var3, var4);
       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00547/K.java:45: error: incompatible types: Object cannot be converted to aCU
-            for (aCU var4 : var2) {
-                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00547/K.java:112: error: incompatible types: Object cannot be converted to bcr
-                  for (bcr var18 : var28) {
-                                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00547/K.java:119: error: incompatible types: Object cannot be converted to Integer
-                  for (Integer var20 : var26) {
-                                       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00547/K.java:190: error: incompatible types: biv<pk> cannot be converted to bkm
                   bkm var38 = (bkm)var15.a(var35);
                                           ^
@@ -1193,9 +1017,6 @@ import sun.misc.Unsafe;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00043/AZ.java:249: error: int cannot be dereferenced
          db.ja.a(4, Wf.a.POSITION);
                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00278/Ew.java:40: error: incompatible types: Object cannot be converted to aHj
-         for (aHj var10 : var8) {
-                          ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00228/Dz.java:15: error: incompatible types: DA cannot be converted to Function<T,String>
       this((T)var1, (T[])var2, var3, new DA());
                                      ^
@@ -1204,11 +1025,6 @@ import sun.misc.Unsafe;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00228/Dz.java:43: error: cannot infer type arguments for DE<>
          DE var6 = new DE<>(var5, new DB(this)).s(this.nk().Ky(), this.nl().Ky());
                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00228/Dz.java:48: error: incompatible types: Object cannot be converted to T
-         var6.y(((Ah)((Ah)new Ah((String)this.YJ.apply(var5)).bT("dropdown-segment-text")).b(this.nl())).aH(6));
-                                                       ^
-  where T is a type-variable:
-    T extends Object declared in class Dz
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00052/Ai.java:6: error: name clash: class Ai has two methods with the same erasure, yet neither overrides the other
    public float f(String var1) {
                 ^
@@ -1444,15 +1260,6 @@ import sun.misc.Unsafe;
             required: no arguments
             found:    Object
             reason: actual and formal argument lists differ in length)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05377/aq.java:556: error: incompatible types: Object cannot be converted to b
-            this.selected = b2;
-                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05377/aq.java:558: error: incompatible types: Object cannot be converted to a
-            this.dotType = a2;
-                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05377/aq.java:592: error: incompatible types: Object cannot be converted to a
-            this.dotType = a2;
-                           ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05377/aq.java:752: error: array required, but Object found
                 aF.glOrtho((float)0.0f, (float)((float)object[0]), (float)((float)object[1]), (float)0.0f, (float)1000.0f, (float)3000.0f);
                                                              ^
@@ -1490,9 +1297,6 @@ import sun.misc.Unsafe;
                             ^
   where T is a type-variable:
     T extends gH<?> declared in class gH
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00129/CF.java:21: error: incompatible types: Object cannot be converted to Preset
-      for (Preset var8 : var6) {
-                         ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00130/CG.java:10: error: name clash: class CG has two methods with the same erasure, yet neither overrides the other
    public int compare(Preset var1, Preset var2) {
               ^
@@ -1682,9 +1486,6 @@ import sun.misc.Unsafe;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04113/im.java:133: error: incompatible types: void cannot be converted to zV
          .d(new zu[]{this.AW = new zV().bT("friends-menu-friends-request-search-container").n(this.pq())});
                                                                                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04113/im.java:152: error: incompatible types: Object cannot be converted to aGf
-      for (aGf var5 : var2) {
-                      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04113/im.java:212: error: reference to a is ambiguous
          this.AZ = new HJ(250, 400, () -> this.a(null, 0, 0)).a(new Ku(var2), new Ku(var3 + 10)).bT("right-click-right-margin");
                                               ^
@@ -1707,11 +1508,6 @@ import sun.misc.Unsafe;
   where T#1,T#2 are type-variables:
     T#1 extends Object declared in class DC
     T#2 extends Object declared in class Dg
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00209/Dg.java:76: error: incompatible types: Object cannot be converted to T
-         var6.y(((Ah)((Ah)new Ah((String)this.YJ.apply(var5)).bT("lite-dropdown-segment-text")).b(this.nl())).aH(6));
-                                                       ^
-  where T is a type-variable:
-    T extends Object declared in class Dg
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00212/Dj.java:26: error: cannot infer type arguments for DD<>
       return (De<T, ?>)new DD<>(var1, new Dl(this)).l(new Dk(this, var1)).s(this.nk().Ky(), this.nl().Ky());
                        ^
@@ -1810,9 +1606,6 @@ import sun.misc.Unsafe;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00262/Eg.java:11: error: name clash: update(Object) in Eg and update(String) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00275/Et.java:39: error: incompatible types: Object cannot be converted to aHj
-      for (aHj var10 : var3) {
-                       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00285/FC.java:95: error: incompatible types: Pair<zt,Ab> cannot be converted to Pair<zt,? extends Ab<?>>
                this.agn = Pair.of(var11, var6);
                                  ^
@@ -1988,18 +1781,6 @@ import sun.misc.Unsafe;
                          ^
   first type:  acv
   second type: Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04455/pJ.java:351: error: incompatible types: Object cannot be converted to Go
-         for (Go var4 : (List)var2.getValue()) {
-                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04455/pJ.java:375: error: incompatible types: Object cannot be converted to VJ
-            for (VJ var11 : var4) {
-                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04455/pJ.java:435: error: incompatible types: Object cannot be converted to Go
-         for (Go var5 : var3) {
-                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04455/pJ.java:447: error: incompatible types: Object cannot be converted to Go
-         for (Go var5 : var3) {
-                        ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04455/pJ.java:464: error: cannot find symbol
          boolean var3x = this.badlionSettings.K(var1x.getServerName());
                                                      ^
@@ -2020,9 +1801,6 @@ import sun.misc.Unsafe;
                                                                                   ^
   symbol:   method vg()
   location: variable var1x of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04455/pJ.java:469: error: incompatible types: Object cannot be converted to aBK
-      for (aBK var3 : var1) {
-                      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00380/Gs.java:9: error: incompatible types: net.badlion.clientcommon.util.cx<Float> cannot be converted to net.badlion.a.cx
       return var0.aic;
                  ^
@@ -2044,9 +1822,6 @@ import sun.misc.Unsafe;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00396/HH.java:12: error: name clash: update(Object) in HH and update(String) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04779/vP.java:125: error: incompatible types: Object cannot be converted to vP.a
-         for (vP.a var20 : var3) {
-                           ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04896/xa.java:121: error: incompatible types: xa cannot be converted to a
                ((IH)new IH("skin-changer-menu-submenu", (String)null, LC.b("All")).f(new xf(this))).s(new xe(this)),
                                                                                                              ^
@@ -2151,12 +1926,6 @@ public class He extends Hp<He> {
                db.minecraft.k(null);
                            ^
   both method k(File) in Us and method k(WJ) in Us match
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02779/aid.java:104: error: incompatible types: Object cannot be converted to File
-      for (File var6 : var2) {
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02779/aid.java:155: error: incompatible types: Object cannot be converted to String
-            for (String var8 : var2) {
-                               ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00431/Hq.java:8: error: Hq is not abstract and does not override abstract method b(a) in Iu
 public class Hq extends Hp<Hq> {
        ^
@@ -2177,9 +1946,6 @@ public class Hr extends Hp<Hr> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00463/IV.java:38: error: ame has private access in IU
                   this.amf.ame.cE("Dark");
                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00463/IV.java:43: error: incompatible types: Object cannot be converted to String
-         for (String var10 : var6) {
-                             ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00463/IV.java:44: error: ame has private access in IU
             IS.a(this.amf.ame).remove(var10);
                          ^
@@ -2205,9 +1971,6 @@ public class Hr extends Hp<Hr> {
       (actual and formal argument lists differ in length)
     constructor Ii.b.Ii.b(gN,int) is not applicable
       (actual and formal argument lists differ in length)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00476/Ii.java:160: error: incompatible types: Object cannot be converted to zu
-      for (zu var7 : var2) {
-                     ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00478/Ik.java:18: error: incompatible types: net.badlion.clientcommon.util.cx<Integer> cannot be converted to net.badlion.a.cx
       return var0.aiu;
                  ^
@@ -2329,8 +2092,8 @@ public class KI extends Kx<KI> implements KB {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00566/KS.java:17: error: aqz has private access in KR
       this.aqE.aqz.clearCache();
               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00600/L.java:32: error: incompatible types: Object cannot be converted to a
-         for (pz.a var3 : var1) {
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00600/L.java:32: error: incompatible types: net.badlion.a.a cannot be converted to mc.pz.a
+         for (pz.a var3 : (Iterable<a>)(var1)) {
                           ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00601/LA.java:16: error: cannot find symbol
          Ly.a.a(var1, Ly.a.a(var1).call());
@@ -2354,20 +2117,11 @@ public class KI extends Kx<KI> implements KB {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00609/LI.java:20: error: a has private access in LH
          asE[LH.a.LEFT.ordinal()] = 3;
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00684/Me.java:252: error: incompatible types: Object cannot be converted to Vector3i
-                              for (Vector3i var24 : var7) {
-                                                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05128/g.java:198: error: incompatible types: Object cannot be converted to g.a
-      for (g.a var12 : var6) {
-                       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05127/f.java:92: error: f.a is not abstract and does not override abstract method next() in Iterator
    class a implements Iterator<f.b<E>> {
    ^
   where E is a type-variable:
     E extends Object declared in class f
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00686/Mg.java:34: error: incompatible types: Object cannot be converted to Vector3i
-         for (Vector3i var7 : var3) {
-                              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00627/La.java:8: error: name clash: class La has two methods with the same erasure, yet neither overrides the other
    public int compare(aGa var1, aGa var2) {
               ^
@@ -2432,12 +2186,6 @@ public class KI extends Kx<KI> implements KB {
                       ^
   symbol:   method run()
   location: variable var1 of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00693/Mn.java:286: error: incompatible types: Object cannot be converted to Integer
-                     for (Integer var21 : var8) {
-                                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00693/Mn.java:450: error: incompatible types: Object cannot be converted to d
-         for (Mn.d var12 : var10) {
-                           ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00691/Ml.java:144: error: cannot find symbol
             Vector3f var2x = var1x.NR();
                                   ^
@@ -2448,21 +2196,6 @@ public class KI extends Kx<KI> implements KB {
                  ^
   symbol:   variable awm
   location: variable var1x of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00691/Ml.java:160: error: incompatible types: Object cannot be converted to Mq
-         for (Mq var69 : var64) {
-                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00691/Ml.java:171: error: incompatible types: Object cannot be converted to Mq
-      for (Mq var75 : var64) {
-                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00691/Ml.java:233: error: incompatible types: Object cannot be converted to Vector4f
-         for (Vector4f var85 : var4) {
-                               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00691/Ml.java:244: error: incompatible types: Object cannot be converted to Vector4i
-         for (Vector4i var89 : var5) {
-                               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00691/Ml.java:280: error: incompatible types: Object cannot be converted to List<Mq>
-      return var3.collect(Collectors.toList());
-                         ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00698/Ms.java:9: error: Ms is not abstract and does not override abstract method iterator() in Iterable
 public class Ms<T> implements Iterable<T> {
        ^
@@ -2539,13 +2272,10 @@ public class Ms<T> implements Iterable<T> {
     method OK.a(Vy,OJ,int,int,List<WK>,Set<String>,Phaser) is not applicable
       (actual and formal argument lists differ in length)
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00770/OK.java:95: error: cannot find symbol
-            var3 = var3.stream().map(var0x -> var0x.replaceFirst("file/", "")).collect(Collectors.toList());
-                                                   ^
+            var3 = (List)(var3.stream().map(var0x -> var0x.replaceFirst("file/", "")).collect(Collectors.toList()));
+                                                          ^
   symbol:   method replaceFirst(String,String)
   location: variable var0x of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00770/OK.java:95: error: incompatible types: Object cannot be converted to List
-            var3 = var3.stream().map(var0x -> var0x.replaceFirst("file/", "")).collect(Collectors.toList());
-                                                                                      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00856/Pr.java:10: error: Pr is not abstract and does not override abstract method d(int,Matrix4f) in Pk
 public class Pr extends Pk<Matrix4f> {
        ^
@@ -3787,14 +3517,6 @@ final class RY implements Ui<RC.a> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00993/SV.java:11: error: name clash: format(Object) in SV and format(Float) in Um have the same erasure, yet neither overrides the other
    public String format(Object var1) {
                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00997/SZ.java:141: error: incompatible types: Object cannot be converted to aNs
-         for (aNs var9 : var6) {
-                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00997/SZ.java:236: error: incompatible types: Object cannot be converted to O
-         if (var4.a(new Qa(var13, var14).Tz().TC(), var1, var18)) {
-                                                          ^
-  where O is a type-variable:
-    O extends Object declared in method <O>a(net.badlion.a.PP.a,Collection<O>,int,net.badlion.a.SZ.a<O>)
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00998/Sa.java:8: error: name clash: class Sa has two methods with the same erasure, yet neither overrides the other
    public void onChange(Float var1) {
                ^
@@ -4194,9 +3916,6 @@ final class TM implements Um<Tr.a> {   public String format(a var1) {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01065/To.java:11: error: name clash: onChange(Object) in To and onChange(String) in Ui have the same erasure, yet neither overrides the other
    public void onChange(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02050/aMT.java:58: error: incompatible types: Object cannot be converted to aNp
-         for (aNp var6 : var4) {
-                         ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01069/Ts.java:8: error: name clash: class Ts has two methods with the same erasure, yet neither overrides the other
    public String format(Integer var1) {
                  ^
@@ -4257,9 +3976,6 @@ final class Tt implements Ui<Tr.a> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01076/Tz.java:11: error: name clash: onChange(Object) in Tz and onChange(String) in Ui have the same erasure, yet neither overrides the other
    public void onChange(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01077/U.java:103: error: incompatible types: Object cannot be converted to aCU
-         for (aCU var5 : var2) {
-                         ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01077/U.java:167: error: incompatible types: mc.zw cannot be converted to net.badlion.a.zw
             if (var13 != null && (var17 = var13.b()) != null && var17 == zy.bX) {
                                                  ^
@@ -4719,17 +4435,11 @@ class Xr implements Iterator<Xl.a> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01484/aBk.java:11: error: name clash: apply(Object) in aBk and apply(ye) in Predicate have the same erasure, yet neither overrides the other
    public boolean apply(Object var1) {
                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01491/aBr.java:140: error: incompatible types: Object cannot be converted to Vector4f
-            for (Vector4f var14 : a(var11, var1, var2)) {
-                                   ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01491/aBr.java:155: error: cannot find symbol
                var18.forEach((var1x, var2x) -> var33.computeIfAbsent(var1x, var0xx -> new HashSet()).addAll(var2x));
                                                                                                     ^
   symbol:   method addAll(Object)
   location: class Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01491/aBr.java:161: error: incompatible types: Object cannot be converted to Vector2i
-               for (Vector2i var19 : (Set)var37.getValue()) {
-                                     ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05583/c.java:32: error: cannot find symbol
          var1.forEach(var0 -> var0.setActive(true));
                                   ^
@@ -4972,9 +4682,11 @@ public class aJO extends aKd<aJO.a, aJQ> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01942/aKR.java:11: error: name clash: compare(Object,Object) in aKR and compare(aKP,aKP) in Comparator have the same erasure, yet neither overrides the other
    public int compare(Object var1, Object var2) {
               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01976/aKz.java:91: error: incompatible types: Object cannot be converted to char
-                     for (char var13 : var7) {
-                                       ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01976/aKz.java:91: error: unexpected type
+                     for (char var13 : (Iterable<char>)(var7)) {
+                                                 ^
+  required: reference
+  found:    char
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01982/aLE.java:5: error: aLE is not abstract and does not override abstract method get() in co
 class aLE implements net.badlion.clientcommon.util.co<aLD.a> {
 ^
@@ -5063,9 +4775,6 @@ final class aLW implements aMo<aLV.a> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02030/aM.java:9: error: aM is not abstract and does not override abstract method channelRead0(ChannelHandlerContext,ff) in SimpleChannelInboundHandler
 public class aM extends SimpleChannelInboundHandler<ff> {
        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02037/aMG.java:16: error: incompatible types: Object cannot be converted to String
-         for (String var7 : var4) {
-                            ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02041/aMK.java:8: error: name clash: class aMK has two methods with the same erasure, yet neither overrides the other
    public int compare(aMQ var1, aMQ var2) {
               ^
@@ -5074,9 +4783,6 @@ public class aM extends SimpleChannelInboundHandler<ff> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02041/aMK.java:11: error: name clash: compare(Object,Object) in aMK and compare(aMQ,aMQ) in Comparator have the same erasure, yet neither overrides the other
    public int compare(Object var1, Object var2) {
               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02046/aMP.java:111: error: incompatible types: Object cannot be converted to boolean
-            return var2[0] ? var2[1] : var2[2];
-                       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02055/aMY.java:161: error: incompatible types: Object[] cannot be converted to String[]
                var23 = var34.toArray(new String[0]);
                                     ^
@@ -5098,11 +4804,6 @@ public class aM extends SimpleChannelInboundHandler<ff> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02070/aMn.java:9: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.aMb.a
       return this.n(var1, var2);
                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02072/aMp.java:106: error: incompatible types: Object cannot be converted to V
-         return (V)var1.apply(var4);
-                              ^
-  where V is a type-variable:
-    V extends Object declared in method <V>a(aMo<V>,Function<V,V>)
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02073/aMq.java:9: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.aMb.a
       return this.x(var1, var2);
                           ^
@@ -5162,9 +4863,6 @@ public class aM extends SimpleChannelInboundHandler<ff> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02140/aOD.java:13: error: name clash: apply(Object) in aOD and apply(zx) in Function have the same erasure, yet neither overrides the other
    public Vg apply(Object var1) {
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02151/aOO.java:322: error: incompatible types: Object cannot be converted to String
-      for (String var4 : var1) {
-                         ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03468/avd.java:11: error: name clash: class avd has two methods with the same erasure, yet neither overrides the other
    public List<zu<?>> apply(aHf var1, Float var2) {
                       ^
@@ -5198,9 +4896,6 @@ public class aM extends SimpleChannelInboundHandler<ff> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02146/aOJ.java:13: error: name clash: apply(Object) in aOJ and apply(pf) in Function have the same erasure, yet neither overrides the other
    public Xy apply(Object var1) {
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02148/aOL.java:168: error: incompatible types: Object cannot be converted to Entry
-         for (Entry var11 : ((Map)var13).entrySet()) {
-                                                 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02150/aON.java:10: error: name clash: class aON has two methods with the same erasure, yet neither overrides the other
    public Ve apply(zw var1) {
              ^
@@ -5234,12 +4929,6 @@ public class aM extends SimpleChannelInboundHandler<ff> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02154/aOR.java:14: error: name clash: apply(Object) in aOR and apply(zx) in Function have the same erasure, yet neither overrides the other
    public Vg apply(Object var1) {
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02157/aOU.java:20: error: incompatible types: Object cannot be converted to String
-         for (String var4 : var2) {
-                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02157/aOU.java:31: error: incompatible types: Object cannot be converted to String
-         for (String var4 : var2) {
-                            ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02174/aOl.java:249: error: reference to a is ambiguous
          this.minecraft.a(null);
                        ^
@@ -5277,12 +4966,6 @@ public class aPH implements Wd {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02197/aPH.java:87: error: float cannot be dereferenced
       var7.f().a(bgr.b.e);
                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02229/aPn.java:53: error: incompatible types: Object cannot be converted to bdc
-      for (bdc var4 : var1) {
-                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02229/aPn.java:65: error: incompatible types: Object cannot be converted to bdc
-      for (bdc var4 : var1) {
-                      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02175/aOm.java:21: error: reference to k is ambiguous
       this.cTT.k(null);
               ^
@@ -5310,12 +4993,6 @@ public class aPH implements Wd {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02185/aOw.java:31: error: cannot assign a value to static final variable cUi
       cUi = new int[UF.values().length];
       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06239/xc.java:64: error: incompatible types: Object cannot be converted to pr
-               for (pr var6 : var4) {
-                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06239/xc.java:72: error: incompatible types: Object cannot be converted to pf
-                     for (pf var12 : var2) {
-                                     ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02198/aPI.java:10: error: incompatible types: net.badlion.a.adm cannot be converted to mc.adm
       super(var1, var2);
             ^
@@ -5327,15 +5004,6 @@ public class aPH implements Wd {
     K extends Object declared in method <K,V>a(Map<K,V>,K,V,adL<? super V,? super V,? extends V>)
   where CAP#1 is a fresh type-variable:
     CAP#1 extends Object super: V from capture of ? super V
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02536/adz.java:157: error: incompatible types: Object cannot be converted to V
-         var1.put(var2, var6);
-                        ^
-  where V,K are type-variables:
-    V extends Object declared in method <K,V>a(Map<K,V>,K,V,adL<? super V,? super V,? extends V>)
-    K extends Object declared in method <K,V>a(Map<K,V>,K,V,adL<? super V,? super V,? extends V>)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02536/adz.java:180: error: incompatible types: Object cannot be converted to Entry
-      for (Entry var4 : var2) {
-                        ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02501/adQ.java:9: error: incompatible types: String cannot be converted to int
       return this.get();
                      ^
@@ -5356,9 +5024,6 @@ public class aPT extends aPQ implements Ws {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02215/aPZ.java:12: error: name clash: apply(Object) in aPZ and apply(aum) in Function have the same erasure, yet neither overrides the other
    public Ww apply(Object var1) {
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02216/aPa.java:29: error: incompatible types: Object cannot be converted to aeN
-               for (aeN var8 : var1) {
-                               ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02216/aPa.java:41: error: incompatible types: Object[] cannot be converted to zx[]
                   var17 = var18.toArray(new zx[9]);
                                        ^
@@ -5405,9 +5070,6 @@ class aPj implements bnp.a {
                                      ^
   symbol:   method b()
   location: variable var4 of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02227/aPl.java:27: error: incompatible types: Object cannot be converted to bgg
-      for (bgg var8 : var5) {
-                      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02234/aPs.java:229: error: cannot find symbol
             var6.a(bdeANames.valueOf(var4.name()));
                    ^
@@ -5437,9 +5099,6 @@ class aPj implements bnp.a {
       return var1 != null && !var1.equals(this) && var1 instanceof bet ? ((bet)var1).i() : super.i();
                                                                                                   ^
     mc.jy cannot be converted to net.badlion.a.jy
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04367/nb.java:109: error: incompatible types: Object cannot be converted to nw
-      for (nw var8 : var2) {
-                     ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04367/nb.java:168: error: incompatible types: invalid method reference
       }, Yv::getName).d(new zu[]{this.Gw = new zt().bT("smm-mods-container")});
          ^
@@ -5513,12 +5172,6 @@ class aPj implements bnp.a {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02250/aQH.java:13: error: name clash: apply(Object) in aQH and apply(pk) in Function have the same erasure, yet neither overrides the other
    public UI apply(Object var1) {
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02251/aQI.java:21: error: incompatible types: Object cannot be converted to ats
-         for (ats var6 : var2) {
-                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02252/aQJ.java:31: error: incompatible types: Object cannot be converted to cj
-      for (cj var6 : var3) {
-                     ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02252/aQJ.java:43: error: incompatible types: aQK cannot be converted to atp
          this.cXE = new aQG(new aQM(this, new aQK(this), var2, new aQL(this), new nt(), false));
                                           ^
@@ -5677,9 +5330,6 @@ public class aQu extends Xl {
   both method <V>a(Callable<V>) in ave and method a(Runnable) in ave match
   where V is a type-variable:
     V extends Object declared in method <V>a(Callable<V>)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02320/aV.java:221: error: incompatible types: Object cannot be converted to a
-                     for (atT.a var60 : var57) {
-                                        ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02320/aV.java:284: error: reference to k is ambiguous
                      db.minecraft.k(null);
                                  ^
@@ -5812,12 +5462,6 @@ class aaE implements Function<aaz.b, String> {   public String apply(Object var1
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02335/aaJ.java:9: error: name clash: update(Object) in aaJ and update(String) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02337/aaL.java:145: error: incompatible types: Object cannot be converted to String
-                                          var3x.setMessage(var1xx);
-                                                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02337/aaL.java:146: error: incompatible types: Object cannot be converted to String
-                                          var3x.setName(var1xx);
-                                                        ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02338/aaM.java:7: error: b has private access in aaL
    static final int[] aTu = new int[aaL.b.values().length];
                                        ^
@@ -5907,11 +5551,11 @@ class aaZ implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.m
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02351/aaZ.java:21: error: incompatible types: net.badlion.clientcommon.mods.render.crosshair.b cannot be converted to net.badlion.a.aaW.b
       aaW.c(this.aUA).setValue(aaW.a(this.aUA, var1));
                                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02354/aac.java:41: error: incompatible types: Object cannot be converted to aO
-      for (net.badlion.clientcommon.mods.render.aO var16 : var4) {
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02354/aac.java:41: error: incompatible types: net.badlion.a.aO cannot be converted to net.badlion.clientcommon.mods.render.aO
+      for (net.badlion.clientcommon.mods.render.aO var16 : (Iterable<aO>)(var4)) {
                                                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02354/aac.java:69: error: incompatible types: Object cannot be converted to bF
-      for (net.badlion.clientcommon.mods.render.bF var20 : var5) {
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02354/aac.java:69: error: incompatible types: net.badlion.a.bF cannot be converted to net.badlion.clientcommon.mods.render.bF
+      for (net.badlion.clientcommon.mods.render.bF var20 : (Iterable<bF>)(var5)) {
                                                            ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02363/aal.java:8: error: name clash: class aal has two methods with the same erasure, yet neither overrides the other
    public void update(MutableBoolean var1) {
@@ -6001,8 +5645,8 @@ class aaZ implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.m
             ^
   symbol:   method eD(boolean)
   location: class aas
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02375/aax.java:25: error: incompatible types: Object cannot be converted to b
-         for (aas.b var6 : new ArrayList(var1)) {
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02375/aax.java:25: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.a.aas.b
+         for (aas.b var6 : (Iterable<b>)(new ArrayList(var1))) {
                            ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02375/aax.java:29: error: cannot find symbol
          aas.eD(false);
@@ -6131,8 +5775,8 @@ class abK implements Function<abF.a, String> {   public String apply(Object var1
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02391/abM.java:11: error: name clash: update(Object) in abM and update(MutableBoolean) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02394/abP.java:271: error: incompatible types: Object cannot be converted to b
-            for (net.badlion.clientcommon.util.bm.b var6 : var3) {
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02394/abP.java:271: error: incompatible types: abP.b cannot be converted to net.badlion.clientcommon.util.bm.b
+            for (net.badlion.clientcommon.util.bm.b var6 : (Iterable<b>)(var3)) {
                                                            ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02395/abQ.java:8: error: name clash: class abQ has two methods with the same erasure, yet neither overrides the other
    public Float apply(aHF var1) {
@@ -6241,12 +5885,6 @@ class abd implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.m
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02408/abd.java:21: error: incompatible types: net.badlion.clientcommon.mods.render.crosshair.b cannot be converted to net.badlion.a.aaW.b
       aaW.g(this.aUA).setValue(aaW.a(this.aUA, var1));
                                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02410/abf.java:75: error: incompatible types: Object cannot be converted to String
-                                             var2x.value = var1xx;
-                                                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02410/abf.java:76: error: incompatible types: Object cannot be converted to String
-                                             var2x.setName(var1xx);
-                                                           ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02412/abh.java:256: error: incompatible types: invalid method reference
                return var3.map(abh.a::aqu).orElseGet(this::aqu);
                                ^
@@ -6402,9 +6040,6 @@ public class acZ extends acY<Date> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02484/ad.java:58: error: incompatible types: net.badlion.a.zw cannot be converted to mc.zw
       db.jp.l(new am(var0, var1, var2));
                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06117/bmf.java:72: error: incompatible types: Object cannot be converted to b
-      for (bmf.b var4 : var1) {
-                        ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06117/bmf.java:162: error: a is not abstract and does not override abstract method compareTo(a) in Comparable
    public static class a implements Comparable<bmf.a> {
                  ^
@@ -6480,9 +6115,6 @@ class adE implements adM<acx.a> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02489/adE.java:12: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.acx.a
       this.b((a)var1);
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02540/aeC.java:95: error: incompatible types: Object cannot be converted to adV
-      for (adV var20 : var3) {
-                       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02543/aeF.java:87: error: cannot find symbol
       var2.sort(Comparator.comparingDouble(var1x -> var1x.c(var1)));
                                                          ^
@@ -6498,28 +6130,16 @@ class adE implements adM<acx.a> {
                                                                             ^
   symbol:   method avx()
   location: variable var1x of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02581/aer.java:68: error: incompatible types: Object cannot be converted to aeA
-                  for (aeA var9x : var8) {
-                                   ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02581/aer.java:105: error: cannot find symbol
       var2.sort(Comparator.comparingDouble(var1x -> var1x.c(var1)));
                                                          ^
   symbol:   method c(Vector3dc)
   location: variable var1x of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02507/adW.java:89: error: incompatible types: Object cannot be converted to adZ
-            for (adZ var12 : var10) {
-                             ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02507/adW.java:93: error: cannot find symbol
-            var9 = var10.stream().filter(var1x -> var1x.getScale() == var1).findFirst().orElse(null);
-                                                       ^
+            var9 = (adZ)(var10.stream().filter(var1x -> var1x.getScale() == var1).findFirst().orElse(null));
+                                                             ^
   symbol:   method getScale()
   location: variable var1x of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02507/adW.java:93: error: incompatible types: Object cannot be converted to adZ
-            var9 = var10.stream().filter(var1x -> var1x.getScale() == var1).findFirst().orElse(null);
-                                                                                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02539/aeB.java:190: error: incompatible types: Object cannot be converted to Xi
-         for (Xi var6 : var1) {
-                        ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02511/ada.java:10: error: name clash: class ada has two methods with the same erasure, yet neither overrides the other
    public JsonElement serialize(Locale var1) {
                       ^
@@ -6631,9 +6251,11 @@ public class adc extends acY<acf> {   public acf serialize(Object var1) {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02534/adx.java:9: error: name clash: accept(Object,Object) in adx and accept(adF,adk) in adK have the same erasure, yet neither overrides the other
    public void accept(Object var1, Object var2) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02537/ae.java:48: error: incompatible types: Object cannot be converted to int
-            for (int var29 : var7) {
-                             ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02537/ae.java:48: error: unexpected type
+            for (int var29 : (Iterable<int>)(var7)) {
+                                       ^
+  required: reference
+  found:    int
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02537/ae.java:55: error: cannot find symbol
                      ad.access$000().error("Unable to load miplevel {} from: {}", new Object[]{var29, var10, var21});
                        ^
@@ -6657,9 +6279,6 @@ public class adc extends acY<acf> {   public acf serialize(Object var1) {
            ^
   symbol:   method access$000()
   location: class ad
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02552/aeO.java:74: error: incompatible types: Object cannot be converted to aeN
-      for (aeN var3 : var1) {
-                      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02552/aeO.java:133: error: reference to k is ambiguous
                   db.minecraft.k(null);
                               ^
@@ -6680,29 +6299,11 @@ public class adc extends acY<acf> {   public acf serialize(Object var1) {
       this.baQ.nameHistory.a(var1, this.baP[0]);
                                        ^
   symbol: variable baP
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02566/aec.java:36: error: incompatible types: Object cannot be converted to aed
-      for (aed var12 : var6) {
-                       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02566/aec.java:42: error: cannot find symbol
       var6.removeIf(var0 -> var0.removed);
                                 ^
   symbol:   variable removed
   location: variable var0 of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02566/aec.java:45: error: incompatible types: Object cannot be converted to aed
-      for (aed var13 : var6) {
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02566/aec.java:84: error: incompatible types: Object cannot be converted to aed
-         for (aed var5 : var2) {
-                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02566/aec.java:93: error: incompatible types: Object cannot be converted to aed
-         for (aed var14 : var2) {
-                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02566/aec.java:110: error: incompatible types: Object cannot be converted to aed
-         for (aed var12 : var3) {
-                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02566/aec.java:119: error: incompatible types: Object cannot be converted to aed
-         for (aed var16 : var3) {
-                          ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02580/aeq.java:83: error: cannot find symbol
                      int var2x = var1x.getX() & (1 << 4 + adT.aXg) - 1;
                                       ^
@@ -6879,12 +6480,6 @@ class afu implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.u
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02637/afu.java:15: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.clientcommon.util.t.a
       this.a((a)var1);
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02642/afz.java:54: error: incompatible types: Object cannot be converted to UP
-         for (UP var8 : var3) {
-                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02642/afz.java:197: error: incompatible types: Object cannot be converted to VH
-            for (VH var5 : var3) {
-                           ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02643/ag.java:28: error: cannot find symbol
             ad.access$000().warn("Unable to load variant: " + this.ew.c() + " from " + this.ew, var10);
               ^
@@ -6968,8 +6563,8 @@ class afu implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.u
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02657/agN.java:9: error: name clash: E(Object) in agN and E(agu) in ahN have the same erasure, yet neither overrides the other
    public double E(Object var1) {
                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02675/agf.java:348: error: incompatible types: Object cannot be converted to co
-            for (net.badlion.clientcommon.util.co var6 : var4) {
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02675/agf.java:348: error: incompatible types: net.badlion.a.co cannot be converted to net.badlion.clientcommon.util.co
+            for (net.badlion.clientcommon.util.co var6 : (Iterable<co>)(var4)) {
                                                          ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02676/agg.java:8: error: name clash: class agg has two methods with the same erasure, yet neither overrides the other
    public Boolean apply(Boolean var1) {
@@ -7078,9 +6673,6 @@ class afu implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.u
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02697/ahA.java:74: error: incompatible types: Object cannot be converted to List<ahD>
          var1.put(var2, var4 = new ArrayList());
                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02697/ahA.java:214: error: incompatible types: Object cannot be converted to ahD
-         for (ahD var9 : var4) {
-                         ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02711/ahO.java:9: error: a is not abstract and does not override abstract method E(cv<Double,Double,Double>) in ahN
    public static class a extends ahK<net.badlion.clientcommon.util.cv<Double, Double, Double>> {
                  ^
@@ -7090,9 +6682,6 @@ class afu implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.u
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02711/ahO.java:97: error: c is not abstract and does not override abstract method E(Integer) in ahN
    public static class c extends ahK<Integer> {
                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02725/ahc.java:209: error: incompatible types: Object cannot be converted to String
-                        for (String var31 : var11) {
-                                            ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02743/ahu.java:8: error: name clash: class ahu has two methods with the same erasure, yet neither overrides the other
    public int compare(ahG var1, ahG var2) {
               ^
@@ -7101,20 +6690,11 @@ class afu implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.u
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02743/ahu.java:11: error: name clash: compare(Object,Object) in ahu and compare(ahG,ahG) in Comparator have the same erasure, yet neither overrides the other
    public int compare(Object var1, Object var2) {
               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02744/ahv.java:85: error: incompatible types: Object cannot be converted to ahD
-                  for (ahD var9 : var4) {
-                                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02744/ahv.java:168: error: incompatible types: Object cannot be converted to ahD
-         for (ahD var11 : var4) {
-                          ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02748/ahz.java:19: error: cannot find symbol
       ((List)var3).add(var2);
         ^
   symbol:   class List
   location: class ahz
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02748/ahz.java:64: error: incompatible types: Object cannot be converted to ahD
-         for (ahD var8 : var4) {
-                         ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02749/ai.java:35: error: cannot find symbol
                ad.access$000().warn("Missing model for: " + var1);
                  ^
@@ -7149,9 +6729,6 @@ class afu implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.u
            ^
   symbol:   method access$000()
   location: class ad
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02807/ajE.java:68: error: incompatible types: Object cannot be converted to Xl
-                     for (Xl var6x : var8) {
-                                     ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02813/ajK.java:17: error: bpY has private access in ajJ
       ajI.a(this.bqa.bpY, this.bpZ);
                     ^
@@ -7163,12 +6740,6 @@ class afu implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.u
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02814/ajL.java:13: error: name clash: accept(Object) in ajL and accept(JsonObject) in adM have the same erasure, yet neither overrides the other
    public void accept(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02829/aja.java:62: error: incompatible types: Object cannot be converted to aRg
-            for (aRg var10 : var7) {
-                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02829/aja.java:78: error: incompatible types: Object cannot be converted to aRg
-            for (aRg var20 : var7) {
-                             ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02829/aja.java:83: error: cannot find symbol
                var21.sort((var0, var1x) -> Double.compare(var1x.cZh, var0.cZh));
                                                                ^
@@ -7179,8 +6750,8 @@ class afu implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.u
                                                                          ^
   symbol:   variable cZh
   location: variable var0 of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02829/aja.java:86: error: incompatible types: Object cannot be converted to a
-               for (aRh.a var23 : var21) {
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02829/aja.java:86: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.aRh.a
+               for (aRh.a var23 : (Iterable<a>)(var21)) {
                                   ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02832/ajd.java:6: error: name clash: class ajd has two methods with the same erasure, yet neither overrides the other
    public void update(String[] var1) {
@@ -7190,11 +6761,8 @@ class afu implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.u
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02832/ajd.java:9: error: name clash: update(Object) in ajd and update(String[]) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02834/ajf.java:77: error: incompatible types: Object cannot be converted to List<String>
-      return var3.filter(var1x -> ((String)var1x).toLowerCase(Locale.ROOT).startsWith(var2)).collect(Collectors.toList());
-                                                                                                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02848/ajt.java:199: error: incompatible types: Object cannot be converted to a
-            for (amq.a var36 : var6) {
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02848/ajt.java:199: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.amq.a
+            for (amq.a var36 : (Iterable<a>)(var6)) {
                                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02854/ajz.java:7: error: a has private access in ajy
    static final int[] bjc = new int[ajy.a.values().length];
@@ -7255,9 +6823,6 @@ class afu implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.u
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02871/akP.java:20: error: cannot assign a value to static final variable btH
       btH = new int[alJ.values().length];
       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02884/akc.java:71: error: incompatible types: Object cannot be converted to String
-            for (String var10 : var6) {
-                                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02935/ala.java:88: error: reference to a is ambiguous
       this.bsC.a(null);
               ^
@@ -7289,12 +6854,6 @@ class afu implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.u
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02947/alm.java:129: error: cannot assign a value to static final variable buH
       buH = new int[alu.values().length];
       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02948/aln.java:100: error: incompatible types: Object cannot be converted to zu
-         for (zu var11 : var2) {
-                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02948/aln.java:116: error: incompatible types: Object cannot be converted to zu
-         for (zu var13 : var2) {
-                         ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02961/am.java:30: error: cannot find symbol
                   ad.access$000().warn("Unable to load item model: '" + var3 + "' for item: '" + zw.e.c(this.eB) + "'", var8);
                     ^
@@ -7338,15 +6897,6 @@ class afu implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.u
   return type void is not compatible with double
   where Point is a type-variable:
     Point extends anA<Point> declared in interface anA
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03018/anD.java:63: error: incompatible types: Object cannot be converted to Pair
-      for (Pair var9 : var6) {
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03033/anS.java:73: error: incompatible types: Object cannot be converted to UI
-               for (UI var11 : var4) {
-                               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03050/anj.java:62: error: incompatible types: Object cannot be converted to ank
-         for (ank var9 : var2) {
-                         ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03064/anx.java:53: error: incompatible types: anA cannot be converted to Point
          var0 = (anA)var1.get(var0);
                 ^
@@ -7421,12 +6971,6 @@ class afu implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.u
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03085/aoR.java:12: error: name clash: apply(Object) in aoR and apply(List<String>) in Function have the same erasure, yet neither overrides the other
    public Boolean apply(Object var1) {
                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03120/ap.java:122: error: incompatible types: Object cannot be converted to aCU
-               for (aCU var7 : var2) {
-                               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03120/ap.java:182: error: incompatible types: Object cannot be converted to aCU
-            for (aCU var5 : var2) {
-                            ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03138/apR.java:20: error: cannot find symbol
          apQ.fU(false);
             ^
@@ -7528,26 +7072,11 @@ class afu implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.u
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03283/asD.java:36: error: incompatible types: Object[] cannot be converted to String[]
          return var5.toArray(new String[0]);
                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03288/asI.java:172: error: incompatible types: Object cannot be converted to String
-            for (String var4 : var2) {
-                               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03288/asI.java:178: error: incompatible types: Object cannot be converted to asH
-                     var6 = var1.computeIfAbsent("none.", var0 -> new asH(null, new ArrayList<>(), "none"));
-                                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03287/asH.java:86: error: incompatible types: Object cannot be converted to String
-         for (String var5 : var1) {
-                            ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03300/asU.java:63: error: cannot find symbol
          if (!((List)var3).isEmpty() && !db.getInstance().fD().isOpen()) {
                 ^
   symbol:   class List
   location: class asU
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03300/asU.java:64: error: incompatible types: Object cannot be converted to Entry
-            for (Entry var14 : ((Map)var3).entrySet()) {
-                                                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04320/mh.java:71: error: incompatible types: Object cannot be converted to aeN
-      for (aeN var5 : var3) {
-                      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05651/aY.java:25: error: incompatible types: aZ cannot be converted to aY<T>
       return new aZ(var0);
              ^
@@ -7720,12 +7249,6 @@ class atK implements net.badlion.clientcommon.util.cx<atE.a> {
       required: no arguments
       found:    Object
       reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03351/atS.java:106: error: incompatible types: Object cannot be converted to VH
-                              for (VH var11 : var5) {
-                                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03351/atS.java:159: error: incompatible types: Object cannot be converted to atR
-      for (atR var9 : var4) {
-                      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03359/ata.java:8: error: name clash: class ata has two methods with the same erasure, yet neither overrides the other
    public aeN apply(Ve var1) {
               ^
@@ -7761,9 +7284,6 @@ class atK implements net.badlion.clientcommon.util.cx<atE.a> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03363/ate.java:26: error: bYs has private access in atd
             this.bYw.bYs.gP(var2);
                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03365/atg.java:373: error: incompatible types: Object cannot be converted to Vector3ic
-            for (Vector3ic var26 : var22) {
-                                   ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03365/atg.java:441: error: bad operand types for binary operator '=='
          this.a((atg.c)var7.getValue(), var7.getKey() == 0 ? this.polyhedronFirstMarker : this.polyhedronSecondaryMarker);
                                                       ^
@@ -8017,12 +7537,6 @@ class atK implements net.badlion.clientcommon.util.cx<atE.a> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03452/avN.java:11: error: name clash: apply(Object) in avN and apply(Boolean) in Function have the same erasure, yet neither overrides the other
    public Boolean apply(Object var1) {
                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03455/avQ.java:479: error: incompatible types: Object cannot be converted to b
-                  for (avQ.b var50 : var38) {
-                                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05496/cz.java:249: error: incompatible types: Object cannot be converted to c
-                     for (cz.c var25 : var39) {
-                                       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03525/awh.java:45: error: constructor b in class b cannot be applied to given types;
       net.badlion.a.awh.b var4 = new net.badlion.a.awh.b(var1, null);
                                  ^
@@ -8214,9 +7728,6 @@ class avl implements net.badlion.clientcommon.util.cx<net.badlion.a.ava.a> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03544/ax.java:9: error: name clash: accept(Object) in ax and accept(Qf) in ac have the same erasure, yet neither overrides the other
    public void accept(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03569/axY.java:40: error: incompatible types: Object cannot be converted to String
-                  var1x.lc(var0);
-                           ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03569/axY.java:38: error: incompatible types: Object cannot be converted to axS
                axS var17 = var1.computeIfAbsent(var9, var0 -> {
                                                ^
@@ -8248,9 +7759,6 @@ class avl implements net.badlion.clientcommon.util.cx<net.badlion.a.ava.a> {
                   this.waypoint.a(null);
                                ^
   both method a(axQ) in axR and method a(axP) in axR match
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03604/ayG.java:174: error: incompatible types: Object cannot be converted to Entry
-         for (Entry var12 : ((Map)var21.getValue()).entrySet()) {
-                                                            ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03606/ayI.java:88: error: no suitable method found for z(var6::accept)
       var8.z(var6::accept);
           ^
@@ -8309,50 +7817,20 @@ class avl implements net.badlion.clientcommon.util.cx<net.badlion.a.ava.a> {
                                                                          ^
   symbol:   method getDeviceName()
   location: variable var1x of type AudioDevice
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03625/ayb.java:24: error: incompatible types: Object cannot be converted to ayf
-      for (net.badlion.a.ayf var5 : var2) {
-                                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03625/ayb.java:28: error: incompatible types: Object cannot be converted to String
-            var1x.lg(var0);
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03625/ayb.java:29: error: incompatible types: Object cannot be converted to String
-            var1x.setName(var0);
-                          ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03625/ayb.java:26: error: incompatible types: Object cannot be converted to ayg
          ayg var7 = var3.computeIfAbsent(var6, var0 -> {
                                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03635/ayl.java:27: error: incompatible types: Object cannot be converted to String
-            var1x.lc(var0);
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03635/ayl.java:32: error: incompatible types: Object cannot be converted to String
-               if (var7.matches(var0)) {
-                                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03635/ayl.java:25: error: incompatible types: Object cannot be converted to axS
          axS var5 = var1.computeIfAbsent(var4, var0 -> {
                                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03634/ayk.java:41: error: incompatible types: Object cannot be converted to String
-               var1x.lc(var0);
-                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03634/ayk.java:46: error: incompatible types: Object cannot be converted to String
-                  if (var7x.matches(var0)) {
-                                    ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03634/ayk.java:39: error: incompatible types: Object cannot be converted to axS
             axS var13 = var4.computeIfAbsent(var12, var0 -> {
                                             ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03648/ayy.java:24: error: cannot find symbol
-      this.Fu = var9.stream().filter(var1x -> var1x != null && var1x.getName().equals(var8.lastSelectedGroupName)).findFirst().orElse(null);
-                                                                    ^
+      this.Fu = (axS)(var9.stream().filter(var1x -> var1x != null && var1x.getName().equals(var8.lastSelectedGroupName)).findFirst().orElse(null));
+                                                                          ^
   symbol:   method getName()
   location: variable var1x of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03648/ayy.java:24: error: incompatible types: Object cannot be converted to axS
-      this.Fu = var9.stream().filter(var1x -> var1x != null && var1x.getName().equals(var8.lastSelectedGroupName)).findFirst().orElse(null);
-                                                                                                                                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03648/ayy.java:38: error: incompatible types: Object cannot be converted to String
-         this.Fu.lc(var2);
-                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03648/ayy.java:44: error: incompatible types: Object cannot be converted to String
-         .z(var1x -> var8.expiryDurationMS = var8.expireSetting.getTimeMS(var1x))
-                                                                          ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03648/ayy.java:63: error: no suitable method found for z(var7::setName)
                         ((EI)new EI().bT("popup-menu-input-field")).f("lite-popup-menu-input-field-inner").z(var7::setName).ck(var7.getName())
                                                                                                           ^
@@ -8361,18 +7839,6 @@ class avl implements net.badlion.clientcommon.util.cx<net.badlion.a.ava.a> {
     method EI.z(cx) is not applicable
       (argument mismatch; invalid method reference
           incompatible types: Object cannot be converted to String)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03648/ayy.java:73: error: incompatible types: Object cannot be converted to String
-                              var7.B(Double.parseDouble(var1x));
-                                                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03648/ayy.java:79: error: incompatible types: Object cannot be converted to String
-                              var7.C(Double.parseDouble(var1x));
-                                                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03648/ayy.java:85: error: incompatible types: Object cannot be converted to String
-                              var7.D(Double.parseDouble(var1x));
-                                                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03648/ayy.java:100: error: incompatible types: Object cannot be converted to axS
-                        this.Fu = var4;
-                                  ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03648/ayy.java:106: error: cannot find symbol
                   }, var0 -> var0 == null ? LC.b("+ New Group") : var0.getName()).bT("popup-menu-input-field").K(0.4F), var11, var10}),
                                                                       ^
@@ -8596,9 +8062,6 @@ class bH implements bR {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03725/bV.java:39: error: incompatible types: net.badlion.a.adm cannot be converted to mc.adm
       return new bI(var1, var2, var3, var4);
                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03727/bX.java:76: error: incompatible types: Object cannot be converted to awO
-         for (awO var17 : var4) {
-                          ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03729/bZ.java:19: error: incompatible types: ce cannot be converted to adm
          zw var5 = var3.c((adm)var1, var2);
                                ^
@@ -9139,9 +8602,6 @@ final class cl extends Recycler<ck> {
   both method <V>a(Callable<V>) in ave and method a(Runnable) in ave match
   where V is a type-variable:
     V extends Object declared in method <V>a(Callable<V>)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03807/cy.java:217: error: incompatible types: Object cannot be converted to bnh
-               for (bnh var6 : var14) {
-                               ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03807/cy.java:225: error: cannot find symbol
                   var3.set(var7, var8);
                       ^
@@ -9192,9 +8652,6 @@ final class cl extends Recycler<ck> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03827/dR.java:11: error: name clash: apply(Object) in dR and apply(Boolean) in Function have the same erasure, yet neither overrides the other
    public Boolean apply(Object var1) {
                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03830/dU.java:25: error: incompatible types: Object cannot be converted to aNS
-               for (aNS var8 : var6) {
-                               ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03834/dY.java:8: error: name clash: class dY has two methods with the same erasure, yet neither overrides the other
    public Boolean apply(Boolean var1) {
                   ^
@@ -9332,18 +8789,6 @@ class dv implements Comparator<dt.b> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03910/ev.java:14: error: name clash: write(JsonWriter,Object) in ev and write(JsonWriter,ey) in TypeAdapter have the same erasure, yet neither overrides the other
    public void write(JsonWriter var1, Object var2) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03968/g.java:34: error: incompatible types: Object cannot be converted to f
-         for (f var7 : var1) {
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03968/g.java:43: error: incompatible types: Object cannot be converted to f
-         for (f var8 : var1) {
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03985/gQ.java:78: error: incompatible types: Object cannot be converted to WD
-         for (WD var6 : (ArrayList)var4.getValue()) {
-                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03985/gQ.java:125: error: incompatible types: Object cannot be converted to gn
-         for (gn var15 : (ArrayList)var12.getValue()) {
-                         ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03987/gS.java:8: error: name clash: class gS has two methods with the same erasure, yet neither overrides the other
    public String apply(Boolean var1) {
                  ^
@@ -9392,9 +8837,6 @@ class dv implements Comparator<dt.b> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03994/gZ.java:9: error: name clash: update(Object) in gZ and update(Boolean) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04019/gy.java:85: error: incompatible types: Object cannot be converted to b
-      for (net.badlion.a.b var4 : var2) {
-                                  ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04033/hL.java:92: error: reference to k is ambiguous
       db.minecraft.k(null);
                   ^
@@ -9670,9 +9112,6 @@ class _if
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04135/jH.java:11: error: name clash: accept(Object) in jH and accept(aCU) in adM have the same erasure, yet neither overrides the other
    public void accept(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04136/jI.java:45: error: incompatible types: Object cannot be converted to String
-                                          this.BX.aK(var1x);
-                                                     ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04136/jI.java:68: error: incompatible types: void cannot be converted to zV
                                  this.BX = new zV().bT("cosmetics-store-menu-content-container-cosmetic-search").n(this.qh()),
                                                                                                                   ^
@@ -9694,9 +9133,6 @@ class _if
          return var1.stream().filter(var1x -> var1x.brv().getCategory().equals(this.category)).map(this::e).collect(Collectors.toList());
                                                                                                    ^
     incompatible types: Object cannot be converted to aCU
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04137/jJ.java:42: error: incompatible types: Object cannot be converted to String
-                                          this.Ca.aK(var1x);
-                                                     ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04137/jJ.java:91: error: no suitable method found for a(zN<CAP#1>,boolean)
                                           this.Ca = new zN<zN<?>>(30, 4, var2, var1x -> this.a(var1x, false))
                                                                                             ^
@@ -9877,9 +9313,6 @@ class _if
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04176/jw.java:11: error: name clash: update(Object) in jw and update(Boolean) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04182/kB.java:124: error: incompatible types: Object cannot be converted to zu
-      for (zu var3 : var4) {
-                     ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04184/kD.java:6: error: name clash: class kD has two methods with the same erasure, yet neither overrides the other
    public void update(String var1) {
                ^
@@ -10076,9 +9509,6 @@ class _if
          db.minecraft.k(null);
                      ^
   both method k(File) in Us and method k(WJ) in Us match
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04238/lE.java:17: error: incompatible types: Object cannot be converted to gq
-         for (gq var5 : var3) {
-                        ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04245/lL.java:8: error: name clash: class lL has two methods with the same erasure, yet neither overrides the other
    public void update(Boolean var1) {
                ^
@@ -10087,9 +9517,6 @@ class _if
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04245/lL.java:11: error: name clash: update(Object) in lL and update(Boolean) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04245/lL.java:32: error: incompatible types: Object cannot be converted to Yq
-         for (Yq var6 : var2) {
-                        ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04251/lR.java:6: error: name clash: class lR has two methods with the same erasure, yet neither overrides the other
    public void update(String var1) {
                ^
@@ -10107,15 +9534,6 @@ class _if
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04254/lU.java:23: error: c has private access in lQ
       for (lQ.c var2 : this.Ee) {
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04255/lV.java:250: error: incompatible types: Object cannot be converted to aCU
-         for (aCU var5 : var2) {
-                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04256/lW.java:70: error: incompatible types: Object cannot be converted to aCU
-      for (aCU var4 : var1) {
-                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04256/lW.java:78: error: incompatible types: Object cannot be converted to aCU
-      for (aCU var5 : var2) {
-                      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04257/lX.java:9: error: incompatible types: void cannot be converted to zV
          .d(new zu[]{new zt().bT("center-insider-menu-container").d(new zu[]{this.Ew = new zV().bT("center-insider-menu-container-search").n(this.qW())})});
                                                                                                                                             ^
@@ -10151,9 +9569,6 @@ class _if
                      ^
   symbol:   method values()
   location: class dH
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04279/lt.java:17: error: incompatible types: Object cannot be converted to gq
-         for (gq var5 : var3) {
-                        ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04284/ly.java:8: error: name clash: class ly has two methods with the same erasure, yet neither overrides the other
    public void update(Boolean var1) {
                ^
@@ -10162,9 +9577,6 @@ class _if
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04284/ly.java:11: error: name clash: update(Object) in ly and update(Boolean) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04284/ly.java:32: error: incompatible types: Object cannot be converted to Yq
-         for (Yq var6 : var2) {
-                        ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04301/mO.java:6: error: name clash: class mO has two methods with the same erasure, yet neither overrides the other
    public void update(Boolean var1) {
                ^
@@ -10206,9 +9618,6 @@ class _if
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04308/mV.java:9: error: name clash: update(Object) in mV and update(String) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04309/mW.java:224: error: incompatible types: Object cannot be converted to nu
-      for (nu var8 : var2) {
-                     ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04319/mg.java:9: error: incompatible types: void cannot be converted to zV
          .d(new zu[]{new zt().bT("sidebar-insider-menu-container").y(this.Ew = new zV().bT("sidebar-insider-menu-container-search").n(this.qW()))});
                                                                                                                                      ^
@@ -10231,9 +9640,6 @@ class _if
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04325/mm.java:88: error: incompatible types: Object[] cannot be converted to zu<?>[]
       return var1.toArray(new zu[0]);
                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04326/mn.java:29: error: incompatible types: Object cannot be converted to String
-               var4 = ((EI)new EI().bT("popup-menu-input-field")).f("lite-popup-menu-input-field-inner").z(var1x -> this.Fu.lc(var1x)).ck(this.Fu.getName())
-                                                                                                                               ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04326/mn.java:46: error: no suitable method found for z(var1::setName)
                         ((EI)new EI().bT("popup-menu-input-field")).f("lite-popup-menu-input-field-inner").z(var1::setName).ck(var1.getName())
                                                                                                           ^
@@ -10242,15 +9648,6 @@ class _if
     method EI.z(cx) is not applicable
       (argument mismatch; invalid method reference
           incompatible types: Object cannot be converted to String)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04326/mn.java:56: error: incompatible types: Object cannot be converted to String
-                              var1.B(Double.parseDouble(var1x));
-                                                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04326/mn.java:63: error: incompatible types: Object cannot be converted to String
-                              var1.C(Double.parseDouble(var1x));
-                                                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04326/mn.java:70: error: incompatible types: Object cannot be converted to String
-                              var1.D(Double.parseDouble(var1x));
-                                                        ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04326/mn.java:89: error: cannot find symbol
                   }, var0 -> var0 == null ? LC.b("New Group") : var0.getName()).bT("popup-menu-dropdown")}),
                                                                     ^
@@ -10264,9 +9661,6 @@ class _if
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04329/mq.java:12: error: name clash: accept(Object) in mq and accept(Vector2ic) in ac have the same erasure, yet neither overrides the other
    public void accept(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04335/mw.java:71: error: incompatible types: Object cannot be converted to Entry
-         for (Entry var7 : ((Map)var4.getValue()).entrySet()) {
-                                                          ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04340/nA.java:6: error: name clash: class nA has two methods with the same erasure, yet neither overrides the other
    public void update(String var1) {
                ^
@@ -10375,9 +9769,6 @@ class _if
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04358/nS.java:11: error: name clash: apply(Object) in nS and apply(aoH) in Predicate have the same erasure, yet neither overrides the other
    public boolean apply(Object var1) {
                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04361/nV.java:121: error: incompatible types: Object cannot be converted to String
-            for (String var4 : var5) {
-                               ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04362/nW.java:39: error: incompatible types: invalid method reference
       this.AP.y(((Ab)new Ab().bT("sim-search-container")).y(this.BI = ((EN)new EN().bT("sim-search")).B(this::aK)));
                                                                                                         ^
@@ -10416,15 +9807,9 @@ class _if
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04370/ne.java:7: error: ne is not abstract and does not override abstract method rK() in nc
 public class ne extends nc {
        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04373/nh.java:38: error: incompatible types: Object cannot be converted to aHj
-      for (aHj var10 : var5) {
-                       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04820/wD.java:69: error: incompatible types: void cannot be converted to zV
                      this.Ew = new zV().bT("lite-settings-center-blcs-menu-container-search").n(this.c(this.Rk))
                                                                                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04820/wD.java:156: error: incompatible types: Object cannot be converted to String
-            for (String var12 : var9) {
-                                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04375/nj.java:7: error: nj is not abstract and does not override abstract method compareTo(nt) in Comparable
 public class nj extends ns {
        ^
@@ -10434,12 +9819,6 @@ public class nk extends ns {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04376/nk.java:12: error: incompatible types: Fo cannot be converted to nm
       return this.c(var1);
                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04381/np.java:252: error: incompatible types: Object cannot be converted to nj
-      for (nj var8 : var2) {
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04381/np.java:360: error: incompatible types: Object cannot be converted to Yq
-      for (Yq var4 : var1) {
-                     ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04383/nr.java:22: error: incompatible types: void cannot be converted to zV
       return (Es<?>)var2.d(new zu[]{new zt().bT(var1).d(new zu[]{this.Ew = new zV().bT("lite-settings-center-blcs-menu-container-search").n(this.c(this.Rk))})});
                                                                                                                                            ^
@@ -10613,9 +9992,6 @@ public class nx extends ns {
                                                                               ^
   symbol:   variable UP
   location: class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04399/oG.java:316: error: incompatible types: Object cannot be converted to String
-                     this.Iz = var1xxx;
-                               ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04399/oG.java:321: error: reference to b is ambiguous
                   this.Iq.b(var6x);
                          ^
@@ -10645,9 +10021,6 @@ public class nx extends ns {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04399/oG.java:1597: error: incompatible types: List<Ab> cannot be converted to List<? extends zu<?>>
       return Arrays.asList(
                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04399/oG.java:2088: error: incompatible types: Object cannot be converted to String
-                              this.ID = var1x;
-                                        ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04399/oG.java:2208: error: cannot find symbol
             var13 = new Ii(Ii.a.BELOW, null, var3, "-inventory").bT("sba-profile-viewer-page-inventory");
                              ^
@@ -10758,11 +10131,17 @@ public class nx extends ns {
   symbol:   variable a
   location: variable Ii of type String[]
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04399/oG.java:3030: error: incompatible types: Object cannot be converted to boolean
-         WY var7 = var6.getValue() ? WY.GREEN : WY.RED;
-                                ^
+         WY var7 = (boolean)(var6.getValue() ? WY.GREEN : WY.RED);
+                                          ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04399/oG.java:3030: error: incompatible types: WY cannot be converted to boolean
+         WY var7 = (boolean)(var6.getValue() ? WY.GREEN : WY.RED);
+                            ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04399/oG.java:3031: error: incompatible types: Object cannot be converted to boolean
-         Object var8 = var6.getValue() ? WY.GREEN + "✓" : WY.RED + "X";
-                                    ^
+         Object var8 = (boolean)(var6.getValue() ? WY.GREEN + "✓" : WY.RED + "X");
+                                              ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04399/oG.java:3031: error: incompatible types: String cannot be converted to boolean
+         Object var8 = (boolean)(var6.getValue() ? WY.GREEN + "✓" : WY.RED + "X");
+                                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04399/oG.java:3036: error: bad operand types for binary operator '+'
                var10.setB(var7 + var9 + "  " + var8);
                                ^
@@ -10778,11 +10157,8 @@ public class nx extends ns {
                                                     ^
   first type:  WY
   second type: Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04399/oG.java:3048: error: incompatible types: Object cannot be converted to Pair
-      for (Pair var15 : var4) {
-                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04399/oG.java:3175: error: incompatible types: Object cannot be converted to a
-         for (aIR.a var23 : var20) {
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04399/oG.java:3175: error: incompatible types: net.badlion.a.oG.a cannot be converted to net.badlion.a.aIR.a
+         for (aIR.a var23 : (Iterable<a>)(var20)) {
                             ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04399/oG.java:3249: error: bad operand types for binary operator '+'
                      .d(new zu[]{new zt().bT("sba-profile-viewer-title-wrapper").d(new zu[]{new Ah(WY.AQUA + var14).bT("sba-profile-viewer-title")})}),
@@ -10797,8 +10173,8 @@ public class nx extends ns {
                                                                                           ^
   first type:  WY
   second type: Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04399/oG.java:3300: error: incompatible types: Object cannot be converted to a
-            for (aIR.a var11 : var8) {
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04399/oG.java:3300: error: incompatible types: net.badlion.a.oG.a cannot be converted to net.badlion.a.aIR.a
+            for (aIR.a var11 : (Iterable<a>)(var8)) {
                                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04399/oG.java:3317: error: incompatible types: Pair<String,zu> cannot be converted to Pair<String,? extends zu<?>>
          return new Pair<>(var5, var3);
@@ -10824,9 +10200,6 @@ public class nx extends ns {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04399/oG.java:3442: error: incompatible types: Pair<String,zu> cannot be converted to Pair<String,? extends zu<?>>
          return new Pair<>("(" + var1 + "/" + var7 + ")", var3);
                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04399/oG.java:3639: error: incompatible types: Object cannot be converted to zu
-         for (zu var7 : var3) {
-                        ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04399/oG.java:3660: error: reference to b is ambiguous
                this.Iq.b(new String[0]);
                       ^
@@ -10905,18 +10278,9 @@ class oO implements net.badlion.clientcommon.util.cx<Map<amQ, aIR.t>> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04408/oP.java:31: error: Jq has private access in oO
       oL.b(this.Ju.Jq).Bl();
                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04410/oR.java:19: error: incompatible types: Object cannot be converted to aHj
-      for (aHj var6 : var3) {
-                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04413/oU.java:282: error: incompatible types: Object cannot be converted to nu
-      for (nu var8 : var2) {
-                     ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04413/oU.java:334: error: incompatible types: Ay cannot be converted to IH
       this.FJ.st().y(var2 = new IH("center-igm-filter-tab", (String)null, var1.getName()).s(() -> var1 == Jy).f(() -> {
                                                                                                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04413/oU.java:444: error: incompatible types: Object cannot be converted to String
-            for (String var6 : var4) {
-                               ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04419/oa.java:8: error: name clash: class oa has two methods with the same erasure, yet neither overrides the other
    public int compare(aoH var1, aoH var2) {
               ^
@@ -11042,9 +10406,6 @@ class pv implements Function<VJ.b, String> {   public String apply(Object var1) 
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04497/pz.java:9: error: name clash: update(Object) in pz and update(String) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04544/qt.java:134: error: incompatible types: Object cannot be converted to ye
-            for (ye var5 : var2) {
-                           ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04510/qL.java:6: error: name clash: class qL has two methods with the same erasure, yet neither overrides the other
    public void update(Boolean var1) {
                ^
@@ -11053,9 +10414,6 @@ class pv implements Function<VJ.b, String> {   public String apply(Object var1) 
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04510/qL.java:9: error: name clash: update(Object) in qL and update(Boolean) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04511/qM.java:55: error: incompatible types: Object cannot be converted to a
-      for (qM.a var4 : var2) {
-                       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04516/qR.java:8: error: name clash: class qR has two methods with the same erasure, yet neither overrides the other
    public Boolean apply(Boolean var1) {
                   ^
@@ -11108,9 +10466,6 @@ class qd implements net.badlion.clientcommon.util.cx<Pair<String, String>> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04530/qf.java:9: error: name clash: update(Object) in qf and update(String) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04532/qh.java:78: error: incompatible types: Object cannot be converted to ye
-         for (ye var5 : var2) {
-                        ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04533/qi.java:6: error: name clash: class qi has two methods with the same erasure, yet neither overrides the other
    public void update(Float var1) {
                ^
@@ -11135,9 +10490,6 @@ class qd implements net.badlion.clientcommon.util.cx<Pair<String, String>> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04552/rA.java:11: error: name clash: compare(Object,Object) in rA and compare(YB,YB) in Comparator have the same erasure, yet neither overrides the other
    public int compare(Object var1, Object var2) {
               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04602/ry.java:47: error: incompatible types: Object cannot be converted to YB
-      for (YB var4 : var2) {
-                     ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04602/ry.java:55: error: reference to b is ambiguous
       db.getInstance().getModProfileManager().b(var1, null);
                                              ^
@@ -11213,9 +10565,6 @@ class qd implements net.badlion.clientcommon.util.cx<Pair<String, String>> {
       db.minecraft.k(null);
                   ^
   both method k(File) in Us and method k(WJ) in Us match
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04568/rQ.java:169: error: incompatible types: Object cannot be converted to a
-            for (rQ.a var12 : var7) {
-                              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04576/rY.java:10: error: name clash: class rY has two methods with the same erasure, yet neither overrides the other
    public void update(String var1) {
                ^
@@ -11300,9 +10649,6 @@ class qd implements net.badlion.clientcommon.util.cx<Pair<String, String>> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04586/ri.java:39: error: incompatible types: ImmutableMap<Object,Object> cannot be converted to Map<String,gN>
       .build();
             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04586/ri.java:98: error: incompatible types: Object cannot be converted to YB
-      for (YB var4 : var1) {
-                     ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04589/rl.java:8: error: name clash: class rl has two methods with the same erasure, yet neither overrides the other
    public int compare(YB var1, YB var2) {
               ^
@@ -11328,9 +10674,6 @@ class qd implements net.badlion.clientcommon.util.cx<Pair<String, String>> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04601/rx.java:21: error: Mm has private access in rw
       rq.f(this.Mp.Mm).Ft().cb(var1);
                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04605/sA.java:258: error: incompatible types: Object cannot be converted to ahC
-               for (ahC var11 : (List)var28.getValue()) {
-                                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04605/sA.java:386: error: cannot find symbol
       return new agw(var2.x(), var2.y(), var2.z(), var3, var4, ahU.aBC());
                          ^
@@ -11394,9 +10737,6 @@ class qd implements net.badlion.clientcommon.util.cx<Pair<String, String>> {
       db.minecraft.k(null);
                   ^
   both method k(File) in Us and method k(WJ) in Us match
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04630/sZ.java:248: error: incompatible types: Object cannot be converted to aCU
-                  for (aCU var16 : var13) {
-                                   ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04631/sa.java:6: error: name clash: class sa has two methods with the same erasure, yet neither overrides the other
    public void update(Boolean var1) {
                ^
@@ -11603,9 +10943,6 @@ class sf implements Comparator<rQ.a> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04664/tG.java:11: error: name clash: update(Object) in tG and update(MutableBoolean) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04666/tI.java:33: error: incompatible types: Object cannot be converted to Entry
-         for (Entry var6 : ((Map)var4.getValue()).entrySet()) {
-                                                          ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04678/tU.java:51: error: reference to k is ambiguous
       db.minecraft.k(null);
                   ^
@@ -12168,12 +11505,6 @@ class vi implements Function<uT.a, String> {   public String apply(Object var1) 
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04845/wc.java:20: error: QJ has private access in wb
          vY.a(this.QK.QJ, var1);
                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04846/wd.java:24: error: incompatible types: Object cannot be converted to awO
-         for (awO var5 : var1) {
-                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04846/wd.java:35: error: incompatible types: Object cannot be converted to awO
-         for (awO var10 : var1) {
-                          ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04854/wl.java:6: error: name clash: class wl has two methods with the same erasure, yet neither overrides the other
    public void update(Xe var1) {
                ^
@@ -12409,23 +11740,11 @@ class wq implements Function<wf.a, String> {   public String apply(Object var1) 
                    ^
   symbol:   method update(boolean)
   location: class cx
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04925/yC.java:33: error: incompatible types: Object cannot be converted to String
-         this.KH = var2x;
-                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04926/yD.java:21: error: incompatible types: Object cannot be converted to String
-         this.KH = var2x;
-                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04927/yE.java:33: error: incompatible types: Object cannot be converted to String
-         this.KH = var2x;
-                   ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04927/yE.java:137: error: cannot find symbol
       var3.sort(Comparator.comparing(var0 -> var0.bnE().map(net.badlion.a.aze::getUsername).orElse("")));
                                                  ^
   symbol:   method bnE()
   location: variable var0 of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04927/yE.java:139: error: incompatible types: Object cannot be converted to azb
-      for (net.badlion.a.azb var5 : var3) {
-                                    ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04928/yF.java:62: error: reference to b is ambiguous
                                  (zu)((AC)((AC)((AC)((AC)((AC)new AC(gP.wN).b(null)).a(aCN.csq)).oq()).f(() -> {
                                                                            ^
@@ -12474,23 +11793,11 @@ class wq implements Function<wf.a, String> {   public String apply(Object var1) 
       (argument mismatch; Object cannot be converted to ayW)
     method aza.a(ayY) is not applicable
       (argument mismatch; Object cannot be converted to ayY)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04929/yG.java:86: error: incompatible types: Object cannot be converted to Au
-            for (Au var6x : var2) {
-                            ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04931/yI.java:15: error: cannot find symbol
-         if (!((List)var2x).isEmpty() && TD.matcher(var2x).matches()) {
+         if (!((List)var2x).isEmpty() && TD.matcher((CharSequence)(var2x)).matches()) {
                 ^
   symbol:   class List
   location: class yI
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04931/yI.java:15: error: incompatible types: Object cannot be converted to CharSequence
-         if (!((List)var2x).isEmpty() && TD.matcher(var2x).matches()) {
-                                                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04931/yI.java:16: error: incompatible types: Object cannot be converted to String
-            var1.update(var2x);
-                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04932/yJ.java:17: error: incompatible types: Object cannot be converted to String
-               var2.update(var2x);
-                           ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04940/yR.java:8: error: name clash: class yR has two methods with the same erasure, yet neither overrides the other
    public Boolean apply(Boolean var1) {
                   ^
@@ -12635,9 +11942,6 @@ class wq implements Function<wf.a, String> {   public String apply(Object var1) 
              ^
   symbol:   method setAppHandler(d)
   location: variable var1 of type CefAppBuilder
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05049/b.java:82: error: incompatible types: Object cannot be converted to CefApp
-         this.mZ = var1.build();
-                             ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05049/b.java:85: warning: FwDispatcher is internal proprietary API and may be removed in a future release
          Method var17 = EventQueue.class.getDeclaredMethod("setFwDispatcher", FwDispatcher.class);
                                                                               ^
@@ -12682,15 +11986,6 @@ class e implements FwDispatcher {
                                                             ^
   symbol:   method brv()
   location: variable var0x of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05106/b.java:31: error: incompatible types: Object cannot be converted to Xk
-         for (Xk var15 : (List)var8.get(0)) {
-                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05106/b.java:36: error: incompatible types: Object cannot be converted to Xk
-         for (Xk var27 : (List)var8.get(1)) {
-                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05106/b.java:47: error: incompatible types: Object cannot be converted to Xk
-      for (Xk var30 : var25) {
-                      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05117/m.java:444: error: reference to a is ambiguous
          var0.a(null);
              ^
@@ -12707,21 +12002,6 @@ class e implements FwDispatcher {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05120/Launch.java:258: warning: Unsafe is internal proprietary API and may be removed in a future release
          Unsafe var1 = (Unsafe)var0.get(null);
                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05120/Launch.java:280: error: incompatible types: Object cannot be converted to String
-               for (String var19 : (List)var14.getValue()) {
-                                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05120/Launch.java:299: error: incompatible types: Object cannot be converted to String
-               for (String var29 : (List)var24.getValue()) {
-                                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05136/b.java:52: error: incompatible types: Object cannot be converted to Path
-               return Files.getLastModifiedTime(var0).compareTo(Files.getLastModifiedTime(var1x));
-                                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05136/b.java:52: error: incompatible types: Object cannot be converted to Path
-               return Files.getLastModifiedTime(var0).compareTo(Files.getLastModifiedTime(var1x));
-                                                                                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05135/a.java:59: error: incompatible types: Object cannot be converted to Path
-               for (Path var6 : var2) {
-                                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05137/c.java:13: error: name clash: class c has two methods with the same erasure, yet neither overrides the other
    public FileVisitResult preVisitDirectory(Path var1, BasicFileAttributes var2) {
                           ^
@@ -12896,29 +12176,17 @@ class B implements Function<Boolean, Boolean> {
                                                   ^
   symbol:   method replaceAll(String,String)
   location: variable var1xx of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05316/I.java:420: error: incompatible types: Object cannot be converted to String
-                                          var4x.alias = var1xx;
-                                                        ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05316/I.java:440: error: cannot find symbol
                                        if (!var1xx.replaceAll("/+", "").trim().isEmpty()) {
                                                   ^
   symbol:   method replaceAll(String,String)
   location: variable var1xx of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05316/I.java:441: error: incompatible types: Object cannot be converted to String
-                                          var4x.command = var1xx;
-                                                          ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05316/I.java:384: error: constructor d in class d cannot be applied to given types;
                I.d var1x = new I.d(null);
                            ^
   required: no arguments
   found:    <null>
   reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05316/I.java:556: error: incompatible types: Object cannot be converted to String
-            for (String var18 : var9) {
-                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05316/I.java:562: error: incompatible types: Object cannot be converted to String
-            for (String var19 : var12) {
-                                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05316/I.java:861: error: bad operand types for binary operator '+'
          var1 = var1 + WY.BOLD;
                      ^
@@ -12934,9 +12202,6 @@ class B implements Function<Boolean, Boolean> {
                      ^
   first type:  Object
   second type: WY
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05316/I.java:931: error: incompatible types: Object cannot be converted to String
-                  for (String var11 : var4) {
-                                      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05316/I.java:962: error: incompatible types: Object[] cannot be converted to String[]
          return var5.toArray(new String[0]);
                             ^
@@ -13436,12 +12701,6 @@ class ae implements net.badlion.clientcommon.util.cx<net.badlion.a.aui> {   publ
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05388/bA.java:11: error: name clash: update(Object) in bA and update(MutableBoolean) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05432/bs.java:500: error: incompatible types: Object cannot be converted to Xy
-               for (Xy var29 : var8) {
-                               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05432/bs.java:524: error: incompatible types: Object cannot be converted to Xy
-                  for (Xy var36 : var8) {
-                                  ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05432/bs.java:614: error: no suitable method found for a(boolean,boolean,Object[])
             this.a(this.ccN, true, var17.toArray(new gp[0]));
                 ^
@@ -13626,12 +12885,6 @@ class ae implements net.badlion.clientcommon.util.cx<net.badlion.a.aui> {   publ
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05410/bW.java:25: error: cannot assign a value to static final variable VR
       VR = new int[aY.values().length];
       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05412/bY.java:336: error: incompatible types: Object cannot be converted to Pair
-      for (Pair var23 : var6) {
-                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05412/bY.java:477: error: incompatible types: Object cannot be converted to String
-         for (String var7 : var4) {
-                            ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05414/ba.java:8: error: name clash: class ba has two methods with the same erasure, yet neither overrides the other
    public void update(MutableBoolean var1) {
                ^
@@ -13767,9 +13020,6 @@ class cA implements net.badlion.clientcommon.util.cx<cz.b> {   public void updat
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05446/cF.java:11: error: name clash: update(Object) in cF and update(MutableBoolean) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05448/cH.java:180: error: incompatible types: Object cannot be converted to Xy
-         for (Xy var4 : var2) {
-                        ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05452/cL.java:9: error: a has private access in cJ
    static final int[] cew = new int[cJ.a.ICON.values().length];
                                       ^
@@ -13923,18 +13173,6 @@ class ch implements Function<bY.a, String> {   public String apply(Object var1) 
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05474/ch.java:11: error: incompatible types: net.badlion.clientcommon.mods.render.a cannot be converted to net.badlion.clientcommon.mods.render.bY.a
       return this.b(var1);
                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05475/ci.java:268: error: incompatible types: Object cannot be converted to Ww
-                  for (Ww var12 : var20) {
-                                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05475/ci.java:288: error: incompatible types: Object cannot be converted to Ww
-                     for (Ww var15 : var10) {
-                                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05475/ci.java:384: error: incompatible types: Object cannot be converted to Ww
-                        for (Ww var19 : var11) {
-                                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05475/ci.java:448: error: incompatible types: Object cannot be converted to Ww
-                        for (Ww var37 : var11) {
-                                        ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05476/cj.java:8: error: name clash: class cj has two methods with the same erasure, yet neither overrides the other
    public void update(MutableBoolean var1) {
                ^
@@ -13995,12 +13233,6 @@ class cv implements net.badlion.clientcommon.util.cx<cr.a> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05502/de.java:11: error: name clash: update(Object) in de and update(String) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05505/dh.java:133: error: incompatible types: Object cannot be converted to PJ
-            for (PJ var10 : var6) {
-                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05505/dh.java:207: error: incompatible types: Object cannot be converted to String
-            for (String var22 : var20) {
-                                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05506/di.java:9: error: name clash: class di has two methods with the same erasure, yet neither overrides the other
    public Boolean apply(Boolean var1) {
                   ^
@@ -14009,9 +13241,11 @@ class cv implements net.badlion.clientcommon.util.cx<cr.a> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05506/di.java:12: error: name clash: apply(Object) in di and apply(Boolean) in Function have the same erasure, yet neither overrides the other
    public Boolean apply(Object var1) {
                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05507/dj.java:238: error: incompatible types: Object cannot be converted to long
-            for (long var35 : var27) {
-                              ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05507/dj.java:238: error: unexpected type
+            for (long var35 : (Iterable<long>)(var27)) {
+                                        ^
+  required: reference
+  found:    long
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05508/dk.java:8: error: name clash: class dk has two methods with the same erasure, yet neither overrides the other
    public void update(MutableBoolean var1) {
                ^
@@ -14034,12 +13268,6 @@ class _do
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05512/_do.java:31: error: name clash: update(Object) in _do and update(a) in cx have the same erasure, yet neither overrides the other
     public /* synthetic */ void update(Object object) {
                                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05517/g.java:144: error: incompatible types: Object cannot be converted to c
-               for (g.c var13 : var3) {
-                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05517/g.java:433: error: incompatible types: Object cannot be converted to d
-            for (g.d var4 : var1) {
-                            ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05519/i.java:8: error: name clash: class i has two methods with the same erasure, yet neither overrides the other
    public void update(aHf var1) {
                ^
@@ -14716,15 +13944,6 @@ final class y extends aY<CloseableHttpClient> {
                                             ^
   symbol:   method bAy()
   location: class x
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05794/HypixelModAPI.java:117: error: incompatible types: Object cannot be converted to RegisteredHandlerImpl
-         for (HypixelModAPI.RegisteredHandlerImpl var4 : var2) {
-                                                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05794/HypixelModAPI.java:127: error: incompatible types: Object cannot be converted to RegisteredHandlerImpl
-         for (HypixelModAPI.RegisteredHandlerImpl var5 : var3) {
-                                                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05808/ClientboundPartyInfoPacket.java:73: error: incompatible types: Object cannot be converted to UUID
-            for (UUID var5 : var7) {
-                             ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05822/aab.java:49: error: incompatible types: atg.a cannot be converted to mc.zw.a
          a var10 = var3.a((wn)var2);
                          ^
@@ -14821,9 +14040,6 @@ final class y extends aY<CloseableHttpClient> {
     T#1 extends Comparable<T#1> declared in method <T#1,V>a(amo<T#1>,V)
     V extends T#1 declared in method <T#1,V>a(amo<T#1>,V)
     T#2 extends Comparable<T#2> declared in method <T#2>a(amo<T#2>)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05824/abw.java:41: error: incompatible types: Object cannot be converted to zx
-               for (zx var9 : var3) {
-                              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05826/adm$1.java:4: error: adm$1 is not abstract and does not override abstract method call() in Callable
 class adm$1 implements Callable<String> {
 ^
@@ -15277,12 +14493,6 @@ class ayf$c$1 implements Comparator<mu> {
                         var15.b().a(null);
                                  ^
   both method a(String) in ez and method a(ez) in ez match
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05948/ayr.java:91: error: incompatible types: Object cannot be converted to String
-               for (String var9 : var5) {
-                                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05948/ayr.java:112: error: incompatible types: Object cannot be converted to String
-               for (String var10 : var5) {
-                                   ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05948/ayr.java:231: error: cannot find symbol
                   if (var11.q().startsWith(a.k + "Enchant Item")) {
                                             ^
@@ -15426,9 +14636,6 @@ class ayf$c$1 implements Comparator<mu> {
       (actual and formal argument lists differ in length)
     method azk.a() is not applicable
       (actual and formal argument lists differ in length)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05965/azo.java:40: error: incompatible types: Object cannot be converted to bnm.a
-         for (bnm.a var4 : var2) {
-                           ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05965/azo.java:88: error: cannot find symbol
             if (g.a() == g.a.d) {
                  ^
@@ -15449,9 +14656,6 @@ class ayf$c$1 implements Comparator<mu> {
                                  ^
   symbol:   variable a
   location: variable g of type List<azp>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05965/azo.java:137: error: incompatible types: Object cannot be converted to bnm.a
-               for (bnm.a var15 : var10) {
-                                  ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05968/b$1.java:5: error: b$1 is not abstract and does not override abstract method call() in Callable
 class b$1 implements Callable<String> {
 ^
@@ -15470,9 +14674,6 @@ class b$5 implements Callable<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05973/b$6.java:7: error: b$6 is not abstract and does not override abstract method call() in Callable
 class b$6 implements Callable<String> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05973/b$6.java:19: error: incompatible types: Object cannot be converted to String
-      for (String var6 : var2) {
-                         ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05974/b$7.java:4: error: b$7 is not abstract and does not override abstract method call() in Callable
 class b$7 implements Callable<String> {
 ^
@@ -17984,9 +17185,6 @@ class ll$6 implements Callable<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06216/lx.java:214: error: incompatible types: String cannot be converted to md
          md var5 = (md)this.k.b(var2);
                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06216/lx.java:252: error: incompatible types: Object cannot be converted to lf
-      for (lf var6 : var3) {
-                     ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06217/ne$1.java:16: error: incompatible types: ne cannot be converted to Class
       List var1 = (List)ne.a(this.this$0).get(this.this$0.b(this.val$localvar_getByClass_0));
                                  ^
@@ -18179,9 +17377,6 @@ final class zw$9 implements Function<zx, String> {
                                                              ^
   symbol:   variable aoLevel
   location: class Shaders
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06266/Config.java:820: error: incompatible types: Object cannot be converted to bnm.a
-      for (bnm.a var4 : var1) {
-                        ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06266/Config.java:828: error: incompatible types: Object[] cannot be converted to bnk[]
       return var2.toArray(new bnk[var2.size()]);
                          ^
@@ -18196,9 +17391,6 @@ final class zw$9 implements Function<zx, String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06266/Config.java:1085: error: incompatible types: Object[] cannot be converted to String[]
       return var3.toArray(new String[var3.size()]);
                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06266/Config.java:1099: error: incompatible types: Object cannot be converted to Dimension
-            for (Dimension var4 : var1) {
-                                  ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06266/Config.java:1107: error: incompatible types: Object[] cannot be converted to DisplayMode[]
             DisplayMode[] var8 = var2.toArray(new DisplayMode[var2.size()]);
                                              ^
@@ -18312,12 +17504,11 @@ public class aRv implements Ut {
                                                                                               ^
   symbol:   method scaleToMin(int,int)
   location: class TextureUtils
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06270/aRy.java:54: error: incompatible types: Object cannot be converted to BufferedImage
-                  var3[0] = TextureUtils.scaleImage(var3[0], var6);
-                                                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06270/aRy.java:70: error: incompatible types: Object cannot be converted to int
-               for (int var30 : var7) {
-                                ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06270/aRy.java:70: error: unexpected type
+               for (int var30 : (Iterable<int>)(var7)) {
+                                          ^
+  required: reference
+  found:    int
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06270/aRy.java:77: error: no suitable method found for a(no arguments)
                         aRx.a().error("Unable to load miplevel {} from: {}", new Object[]{var30, var10, var21});
                            ^
@@ -18466,9 +17657,6 @@ public class aRv implements Ut {
                         ^
   symbol:   variable nbtName
   location: variable var0 of type ConnectedProperties
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:503: error: incompatible types: Object cannot be converted to bmi
-         return var0.tileIcons[0];
-                              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:520: error: bad operand types for binary operator '<'
          for (int var12 = 0; var12 < var0.randomLoops; var12++) {
                                    ^
@@ -18477,21 +17665,6 @@ public class aRv implements Ut {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:529: error: incompatible types: int cannot be converted to int[]
             int[] var9 = var0.sumWeights;
                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:539: error: incompatible types: Object cannot be converted to bmi
-         return var0.tileIcons[var13];
-                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:544: error: incompatible types: Object cannot be converted to bmi
-      return var0.tileIcons[0];
-                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:549: error: incompatible types: Object cannot be converted to bmi
-         return var0.tileIcons[0];
-                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:593: error: incompatible types: Object cannot be converted to bmi
-         return var0.tileIcons[var8];
-                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:599: error: incompatible types: Object cannot be converted to bmi
-      return var0.tileIcons[var9];
-                           ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:607: error: cannot find symbol
       return ConnectedTexturesCompact.getConnectedTextureCtmCompact(var10, var0, var5, var6, var8);
              ^
@@ -18502,93 +17675,147 @@ public class aRv implements Ut {
                                ^
   symbol:   method getBorderFlags()
   location: variable var8 of type RenderEnv
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:621: error: incompatible types: Object cannot be converted to cj
-            var11[var12] = isNeighbourOverlay(var0, var1, var2, var10[var12].offset(var3), var5, var9, var7);
-                                                                                   ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:624: error: cannot find symbol
          ListQuadsOverlay var22 = var8.getListQuadsOverlay(var0.layer);
                                       ^
   symbol:   method getListQuadsOverlay(int)
   location: variable var8 of type RenderEnv
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:630: error: incompatible types: Object cannot be converted to bmi
-                  var22.addQuad(getQuadFull(var0.tileIcons[5], var6, var0.tintIndex), var0.tintBlockState);
-                                                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:636: error: incompatible types: Object cannot be converted to bmi
-                  var22.addQuad(getQuadFull(var0.tileIcons[6], var6, var0.tintIndex), var0.tintBlockState);
-                                                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:642: error: incompatible types: Object cannot be converted to bmi
-                  var22.addQuad(getQuadFull(var0.tileIcons[12], var6, var0.tintIndex), var0.tintBlockState);
-                                                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:648: error: incompatible types: Object cannot be converted to bmi
-                  var22.addQuad(getQuadFull(var0.tileIcons[13], var6, var0.tintIndex), var0.tintBlockState);
-                                                          ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:630: error: method addQuad in class ListQuadsOverlay cannot be applied to given types;
+                  var22.addQuad(getQuadFull((bmi)var0.tileIcons[5], var6, var0.tintIndex), var0.tintBlockState);
+                       ^
+  required: Object
+  found:    bgg,Object
+  reason: actual and formal argument lists differ in length
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:636: error: method addQuad in class ListQuadsOverlay cannot be applied to given types;
+                  var22.addQuad(getQuadFull((bmi)var0.tileIcons[6], var6, var0.tintIndex), var0.tintBlockState);
+                       ^
+  required: Object
+  found:    bgg,Object
+  reason: actual and formal argument lists differ in length
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:642: error: method addQuad in class ListQuadsOverlay cannot be applied to given types;
+                  var22.addQuad(getQuadFull((bmi)var0.tileIcons[12], var6, var0.tintIndex), var0.tintBlockState);
+                       ^
+  required: Object
+  found:    bgg,Object
+  reason: actual and formal argument lists differ in length
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:648: error: method addQuad in class ListQuadsOverlay cannot be applied to given types;
+                  var22.addQuad(getQuadFull((bmi)var0.tileIcons[13], var6, var0.tintIndex), var0.tintBlockState);
+                       ^
+  required: Object
+  found:    bgg,Object
+  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:654: error: cannot find symbol
                boolean[] var15 = var8.getBorderFlags2();
                                      ^
   symbol:   method getBorderFlags2()
   location: variable var8 of type RenderEnv
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:657: error: incompatible types: Object cannot be converted to cj
-                  var15[var16] = isNeighbourOverlay(var0, var1, var2, var14[var16].offset(var3), var5, var9, var7);
-                                                                                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:661: error: incompatible types: Object cannot be converted to bmi
-                  var22.addQuad(getQuadFull(var0.tileIcons[3], var6, var0.tintIndex), var0.tintBlockState);
-                                                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:663: error: incompatible types: Object cannot be converted to bmi
-                     var22.addQuad(getQuadFull(var0.tileIcons[16], var6, var0.tintIndex), var0.tintBlockState);
-                                                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:671: error: incompatible types: Object cannot be converted to bmi
-                  var22.addQuad(getQuadFull(var0.tileIcons[4], var6, var0.tintIndex), var0.tintBlockState);
-                                                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:673: error: incompatible types: Object cannot be converted to bmi
-                     var22.addQuad(getQuadFull(var0.tileIcons[14], var6, var0.tintIndex), var0.tintBlockState);
-                                                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:681: error: incompatible types: Object cannot be converted to bmi
-                  var22.addQuad(getQuadFull(var0.tileIcons[10], var6, var0.tintIndex), var0.tintBlockState);
-                                                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:683: error: incompatible types: Object cannot be converted to bmi
-                     var22.addQuad(getQuadFull(var0.tileIcons[2], var6, var0.tintIndex), var0.tintBlockState);
-                                                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:691: error: incompatible types: Object cannot be converted to bmi
-                  var22.addQuad(getQuadFull(var0.tileIcons[11], var6, var0.tintIndex), var0.tintBlockState);
-                                                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:693: error: incompatible types: Object cannot be converted to bmi
-                     var22.addQuad(getQuadFull(var0.tileIcons[0], var6, var0.tintIndex), var0.tintBlockState);
-                                                             ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:661: error: method addQuad in class ListQuadsOverlay cannot be applied to given types;
+                  var22.addQuad(getQuadFull((bmi)var0.tileIcons[3], var6, var0.tintIndex), var0.tintBlockState);
+                       ^
+  required: Object
+  found:    bgg,Object
+  reason: actual and formal argument lists differ in length
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:663: error: method addQuad in class ListQuadsOverlay cannot be applied to given types;
+                     var22.addQuad(getQuadFull((bmi)var0.tileIcons[16], var6, var0.tintIndex), var0.tintBlockState);
+                          ^
+  required: Object
+  found:    bgg,Object
+  reason: actual and formal argument lists differ in length
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:671: error: method addQuad in class ListQuadsOverlay cannot be applied to given types;
+                  var22.addQuad(getQuadFull((bmi)var0.tileIcons[4], var6, var0.tintIndex), var0.tintBlockState);
+                       ^
+  required: Object
+  found:    bgg,Object
+  reason: actual and formal argument lists differ in length
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:673: error: method addQuad in class ListQuadsOverlay cannot be applied to given types;
+                     var22.addQuad(getQuadFull((bmi)var0.tileIcons[14], var6, var0.tintIndex), var0.tintBlockState);
+                          ^
+  required: Object
+  found:    bgg,Object
+  reason: actual and formal argument lists differ in length
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:681: error: method addQuad in class ListQuadsOverlay cannot be applied to given types;
+                  var22.addQuad(getQuadFull((bmi)var0.tileIcons[10], var6, var0.tintIndex), var0.tintBlockState);
+                       ^
+  required: Object
+  found:    bgg,Object
+  reason: actual and formal argument lists differ in length
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:683: error: method addQuad in class ListQuadsOverlay cannot be applied to given types;
+                     var22.addQuad(getQuadFull((bmi)var0.tileIcons[2], var6, var0.tintIndex), var0.tintBlockState);
+                          ^
+  required: Object
+  found:    bgg,Object
+  reason: actual and formal argument lists differ in length
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:691: error: method addQuad in class ListQuadsOverlay cannot be applied to given types;
+                  var22.addQuad(getQuadFull((bmi)var0.tileIcons[11], var6, var0.tintIndex), var0.tintBlockState);
+                       ^
+  required: Object
+  found:    bgg,Object
+  reason: actual and formal argument lists differ in length
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:693: error: method addQuad in class ListQuadsOverlay cannot be applied to given types;
+                     var22.addQuad(getQuadFull((bmi)var0.tileIcons[0], var6, var0.tintIndex), var0.tintBlockState);
+                          ^
+  required: Object
+  found:    bgg,Object
+  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:700: error: cannot find symbol
                boolean[] var31 = var8.getBorderFlags3();
                                      ^
   symbol:   method getBorderFlags3()
   location: variable var8 of type RenderEnv
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:703: error: incompatible types: Object cannot be converted to cj
-                  var31[var17] = isNeighbourMatching(var0, var1, var2, var10[var17].offset(var3), var5, var9, var7);
-                                                                                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:707: error: incompatible types: Object cannot be converted to bmi
-                  var22.addQuad(getQuadFull(var0.tileIcons[9], var6, var0.tintIndex), var0.tintBlockState);
-                                                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:711: error: incompatible types: Object cannot be converted to bmi
-                  var22.addQuad(getQuadFull(var0.tileIcons[7], var6, var0.tintIndex), var0.tintBlockState);
-                                                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:715: error: incompatible types: Object cannot be converted to bmi
-                  var22.addQuad(getQuadFull(var0.tileIcons[1], var6, var0.tintIndex), var0.tintBlockState);
-                                                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:719: error: incompatible types: Object cannot be converted to bmi
-                  var22.addQuad(getQuadFull(var0.tileIcons[15], var6, var0.tintIndex), var0.tintBlockState);
-                                                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:723: error: incompatible types: Object cannot be converted to bmi
-                  var22.addQuad(getQuadFull(var0.tileIcons[0], var6, var0.tintIndex), var0.tintBlockState);
-                                                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:727: error: incompatible types: Object cannot be converted to bmi
-                  var22.addQuad(getQuadFull(var0.tileIcons[2], var6, var0.tintIndex), var0.tintBlockState);
-                                                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:731: error: incompatible types: Object cannot be converted to bmi
-                  var22.addQuad(getQuadFull(var0.tileIcons[14], var6, var0.tintIndex), var0.tintBlockState);
-                                                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:735: error: incompatible types: Object cannot be converted to bmi
-                  var22.addQuad(getQuadFull(var0.tileIcons[16], var6, var0.tintIndex), var0.tintBlockState);
-                                                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:742: error: incompatible types: Object cannot be converted to bmi
-            var22.addQuad(getQuadFull(var0.tileIcons[8], var6, var0.tintIndex), var0.tintBlockState);
-                                                    ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:707: error: method addQuad in class ListQuadsOverlay cannot be applied to given types;
+                  var22.addQuad(getQuadFull((bmi)var0.tileIcons[9], var6, var0.tintIndex), var0.tintBlockState);
+                       ^
+  required: Object
+  found:    bgg,Object
+  reason: actual and formal argument lists differ in length
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:711: error: method addQuad in class ListQuadsOverlay cannot be applied to given types;
+                  var22.addQuad(getQuadFull((bmi)var0.tileIcons[7], var6, var0.tintIndex), var0.tintBlockState);
+                       ^
+  required: Object
+  found:    bgg,Object
+  reason: actual and formal argument lists differ in length
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:715: error: method addQuad in class ListQuadsOverlay cannot be applied to given types;
+                  var22.addQuad(getQuadFull((bmi)var0.tileIcons[1], var6, var0.tintIndex), var0.tintBlockState);
+                       ^
+  required: Object
+  found:    bgg,Object
+  reason: actual and formal argument lists differ in length
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:719: error: method addQuad in class ListQuadsOverlay cannot be applied to given types;
+                  var22.addQuad(getQuadFull((bmi)var0.tileIcons[15], var6, var0.tintIndex), var0.tintBlockState);
+                       ^
+  required: Object
+  found:    bgg,Object
+  reason: actual and formal argument lists differ in length
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:723: error: method addQuad in class ListQuadsOverlay cannot be applied to given types;
+                  var22.addQuad(getQuadFull((bmi)var0.tileIcons[0], var6, var0.tintIndex), var0.tintBlockState);
+                       ^
+  required: Object
+  found:    bgg,Object
+  reason: actual and formal argument lists differ in length
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:727: error: method addQuad in class ListQuadsOverlay cannot be applied to given types;
+                  var22.addQuad(getQuadFull((bmi)var0.tileIcons[2], var6, var0.tintIndex), var0.tintBlockState);
+                       ^
+  required: Object
+  found:    bgg,Object
+  reason: actual and formal argument lists differ in length
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:731: error: method addQuad in class ListQuadsOverlay cannot be applied to given types;
+                  var22.addQuad(getQuadFull((bmi)var0.tileIcons[14], var6, var0.tintIndex), var0.tintBlockState);
+                       ^
+  required: Object
+  found:    bgg,Object
+  reason: actual and formal argument lists differ in length
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:735: error: method addQuad in class ListQuadsOverlay cannot be applied to given types;
+                  var22.addQuad(getQuadFull((bmi)var0.tileIcons[16], var6, var0.tintIndex), var0.tintBlockState);
+                       ^
+  required: Object
+  found:    bgg,Object
+  reason: actual and formal argument lists differ in length
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:742: error: method addQuad in class ListQuadsOverlay cannot be applied to given types;
+            var22.addQuad(getQuadFull((bmi)var0.tileIcons[8], var6, var0.tintIndex), var0.tintBlockState);
+                 ^
+  required: Object
+  found:    bgg,Object
+  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:745: error: cannot find symbol
             if (var22.size() > 0) {
                      ^
@@ -18704,12 +17931,6 @@ public class aRv implements Ut {
                       ^
   symbol:   variable BetterGrass
   location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:1439: error: incompatible types: Object cannot be converted to bmi
-      return var0.tileIcons[var10];
-                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:1496: error: incompatible types: Object cannot be converted to bmi
-      return var0.tileIcons[var10];
-                           ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:1500: error: incompatible types: Object[] cannot be converted to bmi[]
       bmi[] var8 = var0.tileIcons;
                        ^
@@ -18747,9 +17968,11 @@ public class aRv implements Ut {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:1692: error: incompatible types: Object[] cannot be converted to ConnectedProperties[]
             ConnectedProperties[] var4 = var3.toArray(new ConnectedProperties[var3.size()]);
                                                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:1703: error: incompatible types: Object cannot be converted to bmi
-            bmi var3 = var0.matchTileIcons[var2];
-                                          ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:1703: error: cannot find symbol
+            bmi var3 = (bmi)var0.matchTileIcons()[var2];
+                                ^
+  symbol:   method matchTileIcons()
+  location: variable var0 of type ConnectedProperties
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:1707: error: cannot find symbol
                int var4 = var3.getIndexInMap();
                               ^
@@ -19294,34 +18517,41 @@ public class aRv implements Ut {
          ^
   symbol:   method glBufferData(int,long,int)
   location: class bqs
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:44: error: incompatible types: Object cannot be converted to Node<VboRange>
-            this.rangeList.remove(var2.getNode());
-                                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:53: error: incompatible types: Object cannot be converted to Node<VboRange>
-               this.rangeList.remove(var2.getNode());
-                                                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:56: error: incompatible types: Object cannot be converted to Node<VboRange>
-            this.rangeList.addLast(var2.getNode());
-                                               ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:44: error: cannot find symbol
+            this.rangeList.remove((Node<VboRange>)(var2.getNode()));
+                                   ^
+  symbol:   class Node
+  location: class VboRegion
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:53: error: cannot find symbol
+               this.rangeList.remove((Node<VboRange>)(var2.getNode()));
+                                      ^
+  symbol:   class Node
+  location: class VboRegion
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:56: error: cannot find symbol
+            this.rangeList.addLast((Node<VboRange>)(var2.getNode()));
+                                    ^
+  symbol:   class Node
+  location: class VboRegion
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:64: error: cannot find symbol
          bqs.glBufferSubData(bqs.R, var6, var1);
             ^
   symbol:   method glBufferSubData(int,long,ByteBuffer)
   location: class bqs
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:75: error: incompatible types: Object cannot be converted to VboRange
-         if (var2 == null || !this.rangeList.contains(var2.getNode())) {
-                                                                  ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:80: error: cannot find symbol
          VboRange var4 = var2.getPrev();
                              ^
   symbol:   method getPrev()
   location: variable var2 of type VboRange
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:107: error: incompatible types: Object cannot be converted to Node<VboRange>
-                  this.rangeList.remove(var2.getNode());
-                                                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:108: error: incompatible types: Object cannot be converted to Node<VboRange>
-                  this.rangeList.addLast(var2.getNode());
-                                                     ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:107: error: cannot find symbol
+                  this.rangeList.remove((Node<VboRange>)(var2.getNode()));
+                                         ^
+  symbol:   class Node
+  location: class VboRegion
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:108: error: cannot find symbol
+                  this.rangeList.addLast((Node<VboRange>)(var2.getNode()));
+                                          ^
+  symbol:   class Node
+  location: class VboRegion
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:133: error: cannot find symbol
          VboRange var4 = var3.getPrev();
                              ^
@@ -19616,5 +18846,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-4362 errors
+4084 errors
 14 warnings

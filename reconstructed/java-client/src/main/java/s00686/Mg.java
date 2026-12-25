@@ -31,7 +31,7 @@ public class Mg implements LU {
             }
          }
 
-         for (Vector3i var7 : var3) {
+         for (Vector3i var7 : (Iterable<Vector3i>)(var3)) {
             this.a(new Vector3i(var7.x << 4, var7.y << 4, var7.z << 4), -1);
          }
       }

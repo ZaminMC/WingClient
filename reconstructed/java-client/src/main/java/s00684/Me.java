@@ -249,7 +249,7 @@ public class Me {
                               var17.auF.delete();
                               var14.remove();
                            } else {
-                              for (Vector3i var24 : var7) {
+                              for (Vector3i var24 : (Iterable<Vector3i>)(var7)) {
                                  Me.b var25 = var18.s(var24.x, var24.y, var24.z);
                                  if (var17.auG != null) {
                                     var17.auG.a(var25.auE);

@@ -14,7 +14,7 @@ class lt implements net.badlion.a.zq.a {
    public void a(net.badlion.clientcommon.mods.render.aY var1, net.badlion.clientcommon.mods.render.dq var2) {
       Set var3 = db.getInstance().fD().mV().mN();
       if (var3 != null && var3.size() != 0) {
-         for (gq var5 : var3) {
+         for (gq var5 : (Iterable<gq>)(var3)) {
             for (Yq var7 : db.getInstance().getWrapper().getActiveModProfile().getAllMods()) {
                if (var7 != null && var7.isEnabled() && var7 instanceof net.badlion.clientcommon.mods.render.bF) {
                   net.badlion.clientcommon.mods.render.bF var8 = (net.badlion.clientcommon.mods.render.bF)var7;

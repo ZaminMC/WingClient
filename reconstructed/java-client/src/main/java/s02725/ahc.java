@@ -206,7 +206,7 @@ public class ahc {
                            throw new IOException("Missing interpolator type");
                         }
 
-                        for (String var31 : var11) {
+                        for (String var31 : (Iterable<String>)(var11)) {
                            ahL var14 = var4.gl(var31);
                            if (var14 == null) {
                               throw new IOException("Timeline does not know property '" + var31 + "'");

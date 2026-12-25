@@ -69,7 +69,7 @@ public class bmf {
 
       ArrayList var7 = Lists.newArrayList();
 
-      for (bmf.b var4 : var1) {
+      for (bmf.b var4 : (Iterable<b>)(var1)) {
          bmf.a var5 = var4.a();
          bmi var6 = var5.a();
          var6.a(this.d, this.e, var4.b(), var4.c(), var5.e());

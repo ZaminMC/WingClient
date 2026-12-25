@@ -16,7 +16,7 @@ class b$6 implements Callable<String> {
       int var3 = 0;
       StringBuilder var4 = new StringBuilder();
 
-      for (String var6 : var2) {
+      for (String var6 : (Iterable<String>)(var2)) {
          if (var6.startsWith("-X")) {
             if (var3++ > 0) {
                var4.append(" ");

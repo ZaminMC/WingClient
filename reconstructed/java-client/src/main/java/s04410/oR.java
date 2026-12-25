@@ -16,7 +16,7 @@ public class oR<T extends oR<?>> extends Es<T> {
       zR var4;
       this.bT("lite-center-igm-container").d(new zu[]{var4 = new zR(true, "skyblock", null), var2 = new Ab().bT("center-igm-submenu-container")});
 
-      for (aHj var6 : var3) {
+      for (aHj var6 : (Iterable<aHj>)(var3)) {
          IH var7 = ((IH)new IH("skyblock-center-igm-submenu", (String)null, var6.getName()).f(() -> {
             if (var6 == aHj.PROFILES) {
                db.getInstance().fn().a(No.CLIENT_OPEN_MENU, new Ns("Profiles").Qr());

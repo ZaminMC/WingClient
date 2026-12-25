@@ -21,7 +21,7 @@ public class ayy extends qH {
       axJ var8 = db.getInstance().getActiveModProfile().getWaypoints();
       ArrayList var9 = new ArrayList<>(var8.blH());
       var9.add(null);
-      this.Fu = var9.stream().filter(var1x -> var1x != null && var1x.getName().equals(var8.lastSelectedGroupName)).findFirst().orElse(null);
+      this.Fu = (axS)(var9.stream().filter(var1x -> var1x != null && var1x.getName().equals(var8.lastSelectedGroupName)).findFirst().orElse(null));
       if (this.Fu == null) {
          var8.lastSelectedGroupName = null;
          this.Fu = (axS)var9.get(0);
@@ -35,13 +35,13 @@ public class ayy extends qH {
       }
 
       EI var10 = (EI)((EI)new EI().bT("popup-menu-input-field")).f("lite-popup-menu-input-field-inner").z(var2 -> {
-         this.Fu.lc(var2);
+         this.Fu.lc((String)(var2));
          var8.lastSelectedGroupName = this.Fu.getName();
       }).ck(this.Fu.getName()).bj(!this.Fv);
       Ah var11 = (Ah)((Ah)new Ah("<->").bT("lite-popup-menu-label")).bj(!this.Fv);
       EI var12 = (EI)((EI)new EI().bT("popup-menu-input-field"))
          .f("lite-popup-menu-input-field-inner")
-         .z(var1x -> var8.expiryDurationMS = var8.expireSetting.getTimeMS(var1x))
+         .z(var1x -> var8.expiryDurationMS = var8.expireSetting.getTimeMS((String)(var1x)))
          .ck(var8.expireSetting.formatTime(var8.expiryDurationMS))
          .c(cnM)
          .bj(var8.expireSetting == axJ.e.NEVER);
@@ -70,19 +70,19 @@ public class ayy extends qH {
                         (zu)((Ah)new Ah(LC.b("XYZ  ")).bT("lite-popup-menu-label")).P(8.0F),
                         ((EI)new EI().bT("popup-menu-input-field")).f("lite-popup-menu-input-field-inner").z(var1x -> {
                            try {
-                              var7.B(Double.parseDouble(var1x));
+                              var7.B(Double.parseDouble((String)(var1x)));
                            } catch (Exception var3x) {
                            }
                         }).ck(String.valueOf(var7.getX())).c(cnN),
                         ((EI)new EI().bT("popup-menu-input-field")).f("lite-popup-menu-input-field-inner").z(var1x -> {
                            try {
-                              var7.C(Double.parseDouble(var1x));
+                              var7.C(Double.parseDouble((String)(var1x)));
                            } catch (Exception var3x) {
                            }
                         }).ck(String.valueOf(var7.getY())).c(cnN),
                         ((EI)new EI().bT("popup-menu-input-field")).f("lite-popup-menu-input-field-inner").z(var1x -> {
                            try {
-                              var7.D(Double.parseDouble(var1x));
+                              var7.D(Double.parseDouble((String)(var1x)));
                            } catch (Exception var3x) {
                            }
                         }).ck(String.valueOf(var7.lg())).c(cnN)
@@ -97,7 +97,7 @@ public class ayy extends qH {
                         var10.ck(this.Fu.getName());
                      } else {
                         this.Fv = false;
-                        this.Fu = var4;
+                        this.Fu = (axS)(var4);
                      }
 
                      var8.lastSelectedGroupName = this.Fu.getName();

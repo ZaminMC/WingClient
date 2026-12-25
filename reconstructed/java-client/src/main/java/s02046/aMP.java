@@ -108,7 +108,7 @@ public class aMP implements aJV {
          case "lerp":
             return (Float)var2[1] + (Float)var2[0] * ((Float)var2[2] - (Float)var2[1]);
          case "if":
-            return var2[0] ? var2[1] : var2[2];
+            return (boolean)var2[0] ? (boolean)var2[1] : (boolean)var2[2];
          case "smooth":
             throw new aJU("'smooth' is not implemented");
          case "between":

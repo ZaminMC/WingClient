@@ -245,7 +245,7 @@ public class sZ extends qH {
                List var13 = var9.H(var12.WI());
                aCZ var14 = var12.Zr();
                if (var13 != null) {
-                  for (aCU var16 : var13) {
+                  for (aCU var16 : (Iterable<aCU>)(var13)) {
                      if (var16 == null) {
                         LOGGER.error("Cosmetic info is null it shouldn't be? {} {}", var16, var12.WI());
                      }

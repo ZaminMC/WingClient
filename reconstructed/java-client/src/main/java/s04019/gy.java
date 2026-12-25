@@ -82,7 +82,7 @@ public final class gy {
       var1.unregisterBox(var0);
       var1.removeBox(var0);
 
-      for (net.badlion.a.b var4 : var2) {
+      for (net.badlion.a.b var4 : (Iterable<b>)(var2)) {
          var1.registerBox(var4);
          Yq var5 = var1.getModFromBox(var4);
          if (var5 instanceof net.badlion.clientcommon.mods.render.bF) {

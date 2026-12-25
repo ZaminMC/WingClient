@@ -44,7 +44,7 @@ public class ry extends rD {
       List var2 = db.getInstance().getModProfileManager().aop();
       Collections.sort(var2, new rA(this));
 
-      for (YB var4 : var2) {
+      for (YB var4 : (Iterable<YB>)(var2)) {
          var1.add(new Hd(var4).j(new rC(this, var4)).f(new rB(this, var4)));
       }
 

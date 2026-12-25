@@ -59,7 +59,7 @@ public class anj implements Iterator<ani> {
       for (ank var6 : ank.values()) {
          ani var7 = new ani(var1, 0, 0, var6);
 
-         for (ank var9 : var2) {
+         for (ank var9 : (Iterable<ank>)(var2)) {
             ani var10 = new ani(var1, 0, 0, var9);
             if (var7.equals(var10)) {
                continue label23;

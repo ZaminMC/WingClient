@@ -575,7 +575,7 @@ public class MU {
                ML var77 = var1.Py();
                int var81 = var1.Px().getSize();
 
-               for (MW var193 : var35) {
+               for (MW var193 : (Iterable<MW>)(var35)) {
                   if (var193.a(this.customFontManager, var77, this.amy, this.azO, var38, this.azI, this.azJ, this.azK, this.azG, this.azH, var81)) {
                      var38++;
                   } else {

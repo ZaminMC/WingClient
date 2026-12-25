@@ -13,7 +13,7 @@ final class aMG implements Function<Map<Integer, Set<String>>, Map<Integer, Set<
          Set var4 = (Set)var1.get(var3);
          HashSet var5 = new HashSet();
 
-         for (String var7 : var4) {
+         for (String var7 : (Iterable<String>)(var4)) {
             StringBuilder var8 = new StringBuilder();
 
             for (char var12 : var7.toCharArray()) {

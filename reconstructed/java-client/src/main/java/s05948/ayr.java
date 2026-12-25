@@ -88,7 +88,7 @@ public class ayr extends ayl {
                StringBuilder var6 = new StringBuilder();
                int var7 = 1;
 
-               for (String var9 : var5) {
+               for (String var9 : (Iterable<String>)(var5)) {
                   var6.append(var9);
                   if (var7 < var5.size()) {
                      var6.append(",");
@@ -109,7 +109,7 @@ public class ayr extends ayl {
                var6 = new StringBuilder();
                var7 = 1;
 
-               for (String var10 : var5) {
+               for (String var10 : (Iterable<String>)(var5)) {
                   var6.append(var10);
                   if (var7 < var5.size()) {
                      var6.append(",");

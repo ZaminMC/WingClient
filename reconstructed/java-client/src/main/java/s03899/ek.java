@@ -94,7 +94,7 @@ public class ek {
             eF.a(var8, Collections.singletonList(var80));
             eF.a(var9, Collections.singletonList(var80));
 
-            for (eF.a var86 : var10) {
+            for (eF.a var86 : (Iterable<a>)(var10)) {
                var79.qa.putAll(var86.qa);
             }
 
@@ -119,7 +119,7 @@ public class ek {
                   }
                }
 
-               for (Integer var102 : var18) {
+               for (Integer var102 : (Iterable<Integer>)(var18)) {
                   var22.oZ.add(var22.oZ.get(var102));
                }
 

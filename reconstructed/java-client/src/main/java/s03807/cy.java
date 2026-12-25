@@ -214,7 +214,7 @@ public class cy {
                List var14 = var0.b(i(var1));
                var3 = Lists.newArrayList();
 
-               for (bnh var6 : var14) {
+               for (bnh var6 : (Iterable<bnh>)(var14)) {
                   int var7 = var6.getResourcePackPosition();
 
                   while (((List)var3).size() <= var7) {

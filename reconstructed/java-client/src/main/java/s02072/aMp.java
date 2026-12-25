@@ -103,7 +103,7 @@ public class aMp {
    public static <V> aMo<V> a(aMo<V> var0, Function<V, V> var1) {
       return (var2, var3) -> {
          Object var4 = var0.parse(var2, var3);
-         return (V)var1.apply(var4);
+         return (V)var1.apply((V)(var4));
       };
    }
 }

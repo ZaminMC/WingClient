@@ -268,7 +268,7 @@ public class abP extends Ys implements Yt {
          synchronized (aUZ) {
             aUZ.clear();
 
-            for (net.badlion.clientcommon.util.bm.b var6 : var3) {
+            for (net.badlion.clientcommon.util.bm.b var6 : (Iterable<b>)(var3)) {
                aUZ.put(var6.getUuid(), new abP.b(var6.getUuid(), var6.getX(), var6.getY(), var6.lg(), new net.badlion.clientcommon.util.U(var6.getColor())));
                aVa.put(var6.getUuid(), System.currentTimeMillis());
             }

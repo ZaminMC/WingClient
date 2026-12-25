@@ -26,7 +26,7 @@ public class mn extends qH {
          .d(
             new zu[]{
                new Ah(LC.b("Name")).bT("lite-popup-menu-label"),
-               var4 = ((EI)new EI().bT("popup-menu-input-field")).f("lite-popup-menu-input-field-inner").z(var1x -> this.Fu.lc(var1x)).ck(this.Fu.getName())
+               var4 = ((EI)new EI().bT("popup-menu-input-field")).f("lite-popup-menu-input-field-inner").z(var1x -> this.Fu.lc((String)(var1x))).ck(this.Fu.getName())
             }
          );
       if (!this.Fv) {
@@ -53,21 +53,21 @@ public class mn extends qH {
                         new Ah(LC.b("X:")).bT("lite-popup-menu-label"),
                         ((EI)new EI().bT("popup-menu-input-field")).f("lite-popup-menu-input-field-inner").z(var1x -> {
                            try {
-                              var1.B(Double.parseDouble(var1x));
+                              var1.B(Double.parseDouble((String)(var1x)));
                            } catch (Exception var3x) {
                            }
                         }).ck("" + var1.getX()),
                         new Ah(LC.b("Y:")).bT("lite-popup-menu-label"),
                         ((EI)new EI().bT("popup-menu-input-field")).f("lite-popup-menu-input-field-inner").z(var1x -> {
                            try {
-                              var1.C(Double.parseDouble(var1x));
+                              var1.C(Double.parseDouble((String)(var1x)));
                            } catch (Exception var3x) {
                            }
                         }).ck("" + var1.getY()),
                         new Ah(LC.b("Z:")).bT("lite-popup-menu-label"),
                         ((EI)new EI().bT("popup-menu-input-field")).f("lite-popup-menu-input-field-inner").z(var1x -> {
                            try {
-                              var1.D(Double.parseDouble(var1x));
+                              var1.D(Double.parseDouble((String)(var1x)));
                            } catch (Exception var3x) {
                            }
                         }).ck("" + var1.lg())

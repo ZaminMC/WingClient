@@ -158,7 +158,7 @@ public class aKP extends aMd {
                if (var15 != null) {
                   boolean var10 = false;
                   if (var9 != null) {
-                     for (String var12 : var15) {
+                     for (String var12 : (Iterable<String>)(var15)) {
                         if (var9.containsKey(var12)) {
                            var10 = true;
                            break;
@@ -191,7 +191,7 @@ public class aKP extends aMd {
                if (var17 != null) {
                   boolean var19 = false;
 
-                  for (aMx var13 : var17) {
+                  for (aMx var13 : (Iterable<aMx>)(var17)) {
                      if (var13.az(var2)) {
                         var19 = true;
                         break;

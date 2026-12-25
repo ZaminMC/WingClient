@@ -138,7 +138,7 @@ public class aEH {
                   if (var11 != null && !var11.isEmpty()) {
                      aCU var12 = null;
 
-                     for (aCU var9 : var11) {
+                     for (aCU var9 : (Iterable<aCU>)(var11)) {
                         aNH var10 = var9.brv();
                         if ((var10 == aNH.INSIDER_NAMETAG_ICON || var10 == aNH.BLC_NAMETAG_ICON || var10 == aNH.SUPPORTER_PASS_ICON)
                            && (var12 == null || var12.brv() == aNH.BLC_NAMETAG_ICON)) {

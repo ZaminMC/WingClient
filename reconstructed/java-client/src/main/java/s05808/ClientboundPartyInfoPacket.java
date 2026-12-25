@@ -70,7 +70,7 @@ public class ClientboundPartyInfoPacket extends ClientboundVersionedPacket {
             Set var7 = this.getMembers();
             var1.writeVarInt(var7.size());
 
-            for (UUID var5 : var7) {
+            for (UUID var5 : (Iterable<UUID>)(var7)) {
                var1.writeUuid(var5);
             }
          }

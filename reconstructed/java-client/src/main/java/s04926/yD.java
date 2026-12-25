@@ -18,7 +18,7 @@ public class yD extends yu {
       byte var6 = 45;
       short var7 = 510;
       EN var8 = (EN)((EN)((EN)((EN)new EN(LC.b("Search..."), var2x -> {
-         this.KH = var2x;
+         this.KH = (String)(var2x);
          this.b(var3);
       }, true).bT("voice-rounded-element-dark-style")).p(270.0F, 33.0F)).P(12.0F)).oc();
       var8.Eg().a(this.KH, true, false).cb(this.KH != null);

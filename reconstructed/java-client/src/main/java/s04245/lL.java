@@ -29,7 +29,7 @@ class lL implements net.badlion.clientcommon.util.cx<Boolean> {
             }
          }
 
-         for (Yq var6 : var2) {
+         for (Yq var6 : (Iterable<Yq>)(var2)) {
             var6.reset();
          }
       }

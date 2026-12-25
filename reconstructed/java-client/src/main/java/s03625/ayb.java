@@ -21,12 +21,12 @@ public class ayb extends axT {
       List var2 = (List)db.iR.fromJson(var1, new ayc(this).getType());
       HashMap var3 = new HashMap();
 
-      for (net.badlion.a.ayf var5 : var2) {
+      for (net.badlion.a.ayf var5 : (Iterable<ayf>)(var2)) {
          String var6 = var5.bmI() == null ? "Imported Waypoints" : var5.bmI();
          ayg var7 = var3.computeIfAbsent(var6, var0 -> {
             ayg var1x = new ayg();
-            var1x.lg(var0);
-            var1x.setName(var0);
+            var1x.lg((String)(var0));
+            var1x.setName((String)(var0));
             return var1x;
          });
          var7.a(var5);

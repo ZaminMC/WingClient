@@ -553,9 +553,9 @@ extends Ys {
         }
         YQ yQ3 = yO.a(YJ.ADVANCED);
         yQ2.a(new YN[]{bl2 ? null : new Zh(LC.b((String)"Gui Mod Crosshair Scale", (Object[])new Object[0]), this.useGuiModScale), bl2 ? null : new Zh(LC.b((String)"Crosshair Dot Outline", (Object[])new Object[0]), (MutableBoolean)this.dotOutline), new Ze(LC.b((String)"Crosshair Type", (Object[])new Object[0]), (Object)this.selected, (Object[])b.values(), b2 -> {
-            this.selected = b2;
+            this.selected = (b)(b2);
         }), bl2 ? null : new Ze(LC.b((String)"Dot Type", (Object[])new Object[0]), (Object)this.dotType, (Object[])a.values(), a2 -> {
-            this.dotType = a2;
+            this.dotType = (a)(a2);
         }), new Zl(LC.b((String)"Width", (Object[])new Object[0]), (iq, f) -> {
             this.width = f;
             this.widthS.setValue((double)f);
@@ -589,7 +589,7 @@ extends Ys {
             yQ2.K((zu)fr);
         }
         yQ3.a(new YN[]{!bl2 ? null : new Ze(LC.b((String)"Dot Type", (Object[])new Object[0]), (Object)this.dotType, (Object[])a.values(), a2 -> {
-            this.dotType = a2;
+            this.dotType = (a)(a2);
         }), !bl2 ? null : new Zh(LC.b((String)"Gui Mod Crosshair Scale", (Object[])new Object[0]), this.useGuiModScale), !bl2 ? null : new Zh(LC.b((String)"Crosshair Dot Outline", (Object[])new Object[0]), (MutableBoolean)this.dotOutline), new Zh(LC.b((String)"Show in Third Person", (Object[])new Object[0]), (MutableBoolean)this.visibleThirdPerson, mutableBoolean -> db.getInstance().getActiveModProfile().getBetterframesConfig().getCrosshairInF5().setValue(mutableBoolean.getValue())), new Zh(LC.b((String)"Highlight Hostile Mobs", (Object[])new Object[0]), (MutableBoolean)this.highlightHostile), new Zh(LC.b((String)"Highlight Passive Mobs", (Object[])new Object[0]), (MutableBoolean)this.highlightPassive), new Zh(LC.b((String)"Highlight Players", (Object[])new Object[0]), (MutableBoolean)this.highlightPlayer), new Zh(LC.b((String)"Visible in Debug Screen", (Object[])new Object[0]), (MutableBoolean)this.visibleDebugScreen), new Zh(LC.b((String)"Visible in Spectator Mode", (Object[])new Object[0]), (MutableBoolean)this.visibleSpectatorMode), new Zh(LC.b((String)"Visible in Hide GUI", (Object[])new Object[0]), (MutableBoolean)this.visibleHideGui), new Zh(LC.b((String)"Dynamic Bow Animation", (Object[])new Object[0]), (MutableBoolean)this.dynamicBow), new Zh(LC.b((String)"Dynamic Attack Animation", (Object[])new Object[0]), (MutableBoolean)this.dynamicAttack), bl2 ? null : new Zh(LC.b((String)"Vanilla Blending", (Object[])new Object[0]), LC.b((String)"Makes the crosshair color change depending on what you are looking at.", (Object[])new Object[0]), (MutableBoolean)this.vanillaBlendering), new Zs(LC.b((String)"Health Color Shift", (Object[])new Object[0]), this.shiftColor).aoK(), new Zj(LC.b((String)"Player Color", (Object[])new Object[0]), this.playerColor).aoK(), new Zj(LC.b((String)"Hostile Color", (Object[])new Object[0]), this.hostileColor).aoK(), new Zj(LC.b((String)"Passive Color", (Object[])new Object[0]), this.passiveColor).aoK(), bl2 ? null : new Zl(LC.b((String)"Outline Thickness", (Object[])new Object[0]), this.outlineThickness, 1.0f, 10.0f, 1.0f), new Zl(LC.b((String)"Size Multiplier", (Object[])new Object[0]), this.multiplier, 1.0f, 4.0f, 1.0f), new Zl(LC.b((String)"Health Color Shift Threshold", (Object[])new Object[0]), this.shiftThreshold, 0.5f, 9.5f, 1.0f)});
         this.crosshairColor.init();
         this.playerColor.init();

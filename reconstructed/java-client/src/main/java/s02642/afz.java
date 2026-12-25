@@ -51,7 +51,7 @@ public class afz {
          double var4 = -1.0;
          UP var6 = null;
 
-         for (UP var8 : var3) {
+         for (UP var8 : (Iterable<UP>)(var3)) {
             double var9 = var2.f(var8);
             if (var9 <= 30.0 && (var4 == -1.0 || var9 < var4)) {
                var4 = var9;
@@ -194,7 +194,7 @@ public class afz {
          if (var3 == null) {
             return "";
          } else {
-            for (VH var5 : var3) {
+            for (VH var5 : (Iterable<VH>)(var3)) {
                if (var5.getId() != null && db.minecraft.lT().getPlayerUUID().equals(var5.getId())) {
                   return var5.getName();
                }

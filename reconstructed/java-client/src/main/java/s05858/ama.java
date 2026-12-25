@@ -40,7 +40,7 @@ public class ama {
          var4.add(var8);
       }
 
-      for (ama.a var10 : var4) {
+      for (ama.a var10 : (Iterable<a>)(var4)) {
          var10.a(var3);
       }
 

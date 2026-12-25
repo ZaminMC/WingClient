@@ -166,7 +166,7 @@ public class rQ extends yM {
 
             Collections.sort(var7, new sf(this));
 
-            for (rQ.a var12 : var7) {
+            for (rQ.a var12 : (Iterable<a>)(var7)) {
                Ay var13 = ((AM)new AM("replay-keyframe-menu-keyframe").bT("replay-keyframe-menu-keyframe")).j(new rT(this, var12)).f(new rS(this, var12));
                var13.d(new zu[]{new Ah(var12.name.isEmpty() ? LC.b("Default") : var12.name).bT("transparent-text-button-text")});
                var1.add(var13);

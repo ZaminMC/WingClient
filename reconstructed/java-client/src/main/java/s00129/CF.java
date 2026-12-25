@@ -18,7 +18,7 @@ public class CF extends zt {
       ArrayList var6 = new ArrayList(var4);
       Collections.sort(var6, new CG(this, var1, var3));
 
-      for (Preset var8 : var6) {
+      for (Preset var8 : (Iterable<Preset>)(var6)) {
          CA var9 = new CA(var8, var1, var5);
          var9.p(new CH(this, var3));
          if (var1.bed().equals(var8)) {

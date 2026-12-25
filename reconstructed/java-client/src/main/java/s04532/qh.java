@@ -75,7 +75,7 @@ public class qh extends yM {
 
          var2.addAll(var1);
 
-         for (ye var5 : var2) {
+         for (ye var5 : (Iterable<ye>)(var2)) {
             gN var6 = var5.getTextureKey();
             if (var6 != null) {
                this.Lh.a(var6.nz(), new qj(this, var5));

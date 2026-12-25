@@ -359,7 +359,7 @@ public class gt {
          int var7 = Integer.MIN_VALUE;
          ArrayList var8 = new ArrayList();
 
-         for (gq var10 : var3) {
+         for (gq var10 : (Iterable<gq>)(var3)) {
             f var11 = var10.mz();
             var4 = (int)Math.min((float)var4, var11.getX());
             var5 = (int)Math.max((float)var5, var11.getX() + var11.getWidth());

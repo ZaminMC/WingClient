@@ -61,7 +61,7 @@ public class ahz extends aht {
          ahD var5 = null;
          ahD var6 = null;
 
-         for (ahD var8 : var4) {
+         for (ahD var8 : (Iterable<ahD>)(var4)) {
             if (var8.getTime() == var2) {
                return var8.d(var1);
             }

@@ -417,7 +417,7 @@ public class I extends Ys {
                                     .z(var1xx -> {
                                        var1xx = ((String)var1xx).trim();
                                        if (!var1xx.replaceAll("/+", "").trim().isEmpty()) {
-                                          var4x.alias = var1xx;
+                                          var4x.alias = (String)(var1xx);
                                        }
                                     })
                                     .A(var1xx -> this.refreshSettingsPage())
@@ -438,7 +438,7 @@ public class I extends Ys {
                                     .z(var1xx -> {
                                        var1xx = ((String)var1xx).trim();
                                        if (!var1xx.replaceAll("/+", "").trim().isEmpty()) {
-                                          var4x.command = var1xx;
+                                          var4x.command = (String)(var1xx);
                                        }
                                     })
                                     .A(var1xx -> this.refreshSettingsPage())
@@ -553,13 +553,13 @@ public class I extends Ys {
             Set var9 = this.cas.keySet();
             ArrayList var12 = new ArrayList();
 
-            for (String var18 : var9) {
+            for (String var18 : (Iterable<String>)(var9)) {
                if (this.cas.get(var18).aEk()) {
                   var12.add(var18);
                }
             }
 
-            for (String var19 : var12) {
+            for (String var19 : (Iterable<String>)(var12)) {
                this.cas.remove(var19);
             }
          }
@@ -928,7 +928,7 @@ public class I extends Ys {
                if (var1 == null) {
                   var0.addAll(var4);
                } else {
-                  for (String var11 : var4) {
+                  for (String var11 : (Iterable<String>)(var4)) {
                      if (var11.toLowerCase(Locale.ROOT).startsWith(var1)) {
                         var0.add(var11);
                      }

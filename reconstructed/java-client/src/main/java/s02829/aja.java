@@ -59,7 +59,7 @@ public class aja implements Vq.a {
             ArrayList var7 = new ArrayList<>(var4.cZe.keySet());
             EnumMap var8 = new EnumMap<>(aRg.class);
 
-            for (aRg var10 : var7) {
+            for (aRg var10 : (Iterable<aRg>)(var7)) {
                double var11 = 0.0;
 
                for (aRh.a var14 : var4.cZe.get(var10)) {
@@ -75,7 +75,7 @@ public class aja implements Vq.a {
                return Double.compare(var5x, var3x);
             });
 
-            for (aRg var20 : var7) {
+            for (aRg var20 : (Iterable<aRg>)(var7)) {
                var5 = net.badlion.clientcommon.util.ab.a(
                   WY.LIGHT_PURPLE + asA.kg(var20.name()) + WY.GRAY + ": $" + WY.GOLD + String.format(Locale.ROOT, "%,.0f", var8.get(var20)), WY.WHITE
                );
@@ -83,7 +83,7 @@ public class aja implements Vq.a {
                var21.sort((var0, var1x) -> Double.compare(var1x.cZh, var0.cZh));
                StringBuilder var12 = new StringBuilder();
 
-               for (aRh.a var23 : var21) {
+               for (aRh.a var23 : (Iterable<a>)(var21)) {
                   if (var12.length() > 0) {
                      var12.append("\n");
                   }

@@ -141,7 +141,7 @@ public class g extends Ys {
                   }
                }
 
-               for (g.c var13 : var3) {
+               for (g.c var13 : (Iterable<c>)(var3)) {
                   if (var13.isEnabled()
                      && var13.toggleKeybind != null
                      && var13.toggleKeybind.matches()
@@ -430,7 +430,7 @@ public class g extends Ys {
          if (var1 != null) {
             boolean var2 = false;
 
-            for (g.d var4 : var1) {
+            for (g.d var4 : (Iterable<d>)(var1)) {
                if (var4.matches(this.command)) {
                   var2 = true;
                   break;

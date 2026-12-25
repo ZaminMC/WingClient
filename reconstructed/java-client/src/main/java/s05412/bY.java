@@ -333,7 +333,7 @@ public class bY extends bF {
       aCN var20 = var5 ? this.titleFullReplaceColor : this.descriptionFullReplaceColor;
       int var21 = 0;
 
-      for (Pair var23 : var6) {
+      for (Pair var23 : (Iterable<Pair>)(var6)) {
          String var25 = (String)var23.getA();
          String var27 = var25 + "-" + var5;
          MutableInt var17 = this.cdq.get(var27);
@@ -474,7 +474,7 @@ public class bY extends bF {
          List var4 = this.e(var1);
          int var5 = 0;
 
-         for (String var7 : var4) {
+         for (String var7 : (Iterable<String>)(var4)) {
             int var8;
             if (this.bfN()) {
                var8 = (int)((int)net.badlion.a.db.customFontManager.a(MT.OPEN_SANS_SEMIBOLD, 11.0F, var7) * 1.5);

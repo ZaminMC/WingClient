@@ -142,8 +142,8 @@ public class aaL extends Ys {
                                     ((EI)new EI().bT("mod-list-options-option-sub-option-input-container"))
                                        .f("mod-list-options-option-sub-option-input-container-text")
                                        .z(var1xx -> {
-                                          var3x.setMessage(var1xx);
-                                          var3x.setName(var1xx);
+                                          var3x.setMessage((String)(var1xx));
+                                          var3x.setName((String)(var1xx));
                                        })
                                        .A(this.refreshSettingsPageCallback())
                                        .ck(var3x.getMessage())

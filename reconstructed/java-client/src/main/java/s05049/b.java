@@ -79,7 +79,7 @@ public class b {
          }
 
          LOGGER.info("Building cef app");
-         this.mZ = var1.build();
+         this.mZ = (CefApp)(var1.build());
          LOGGER.info("Finished building cef app");
          EventQueue var16 = Toolkit.getDefaultToolkit().getSystemEventQueue();
          Method var17 = EventQueue.class.getDeclaredMethod("setFwDispatcher", FwDispatcher.class);

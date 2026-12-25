@@ -153,7 +153,7 @@ public class wD extends wz {
             var10.append(LC.b("Conflicts"));
             var10.append(":\n");
 
-            for (String var12 : var9) {
+            for (String var12 : (Iterable<String>)(var9)) {
                var10.append(var12);
                var10.append("\n");
             }

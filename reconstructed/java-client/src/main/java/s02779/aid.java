@@ -101,7 +101,7 @@ public class aid {
       int var3 = 0;
       boolean var4 = false;
 
-      for (File var6 : var2) {
+      for (File var6 : (Iterable<File>)(var2)) {
          String[] var7 = var6.getName().split("\\.");
          String var8 = var7[var7.length - 1];
          String var9 = var1 + "." + var8;
@@ -152,7 +152,7 @@ public class aid {
             var4.redirectOutput(new File(var5, var1.bgv + ".log"));
             StringBuilder var6 = new StringBuilder();
 
-            for (String var8 : var2) {
+            for (String var8 : (Iterable<String>)(var2)) {
                var6.append(var8).append(" ");
             }
 

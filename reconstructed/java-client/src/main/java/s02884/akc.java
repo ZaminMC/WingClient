@@ -68,7 +68,7 @@ public class akc {
          if (var5 != null) {
             var3 = a(var8, var5, var4);
          } else if (var6 != null) {
-            for (String var10 : var6) {
+            for (String var10 : (Iterable<String>)(var6)) {
                var3 = a(var8, var10, var4);
                if (var3) {
                   break;

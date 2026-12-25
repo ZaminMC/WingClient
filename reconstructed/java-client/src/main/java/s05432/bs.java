@@ -497,7 +497,7 @@ public class bs extends bF {
 
                this.ccy.clear();
 
-               for (Xy var29 : var8) {
+               for (Xy var29 : (Iterable<Xy>)(var8)) {
                   boolean var11 = false;
 
                   for (br var13 : this.ccu) {
@@ -521,7 +521,7 @@ public class bs extends bF {
                   br var30 = (br)var26.next();
                   boolean var33 = false;
 
-                  for (Xy var36 : var8) {
+                  for (Xy var36 : (Iterable<Xy>)(var8)) {
                      if (var30.bfg().ajY() == var36.ajY()) {
                         var33 = true;
                         break;

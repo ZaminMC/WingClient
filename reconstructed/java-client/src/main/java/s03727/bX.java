@@ -73,7 +73,7 @@ public class bX {
             }
          }
 
-         for (awO var17 : var4) {
+         for (awO var17 : (Iterable<awO>)(var4)) {
             if (var1.bA.d) {
                var17.clh = -1;
             } else {

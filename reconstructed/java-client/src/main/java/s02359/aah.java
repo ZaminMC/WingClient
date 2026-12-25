@@ -259,7 +259,7 @@ public class aah extends Ys {
          db.jb.m(1, true);
          if (!var14 && var12) {
             var15 = this.calculateLines(var1, (List<aah.a>)var15, var35);
-            this.modelToProcessedLinesCache.put(var13, var15);
+            this.modelToProcessedLinesCache.put(var13, (List<a>)(var15));
          }
 
          for (aah.a var19 : var15) {
@@ -282,7 +282,7 @@ public class aah extends Ys {
       } else {
          var17.a(7, Wf.a.POSITION_COLOR);
 
-         for (VD var37 : var35) {
+         for (VD var37 : (Iterable<VD>)(var35)) {
             int[] var39 = var37.acO();
             int var41 = var39.length / 4;
             int var43 = 0;
@@ -604,7 +604,7 @@ public class aah extends Ys {
             var14 = this.cubeLines;
          }
 
-         for (aah.a var16 : var14) {
+         for (aah.a var16 : (Iterable<a>)(var14)) {
             float var17 = var16.x1;
             float var18 = var16.x2;
             float var19 = var16.y1;
@@ -657,7 +657,7 @@ public class aah extends Ys {
       } else {
          db.ja.a(7, Wf.a.POSITION_COLOR);
 
-         for (VD var37 : var12) {
+         for (VD var37 : (Iterable<VD>)(var12)) {
             int[] var38 = var37.acO();
             Xe var41 = var37.acP();
             int var44 = var38.length / 4;

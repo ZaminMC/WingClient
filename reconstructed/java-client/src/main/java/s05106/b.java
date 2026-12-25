@@ -28,12 +28,12 @@ public class b {
       ais var12 = db.getInstance().getWrapper().getActiveModProfile().getSkyblockAddons();
       aCN var13 = var12.jungleAxeAOEIndicatorColor;
       if (var8 != null) {
-         for (Xk var15 : (List)var8.get(0)) {
+         for (Xk var15 : (Iterable<Xk>)((List)var8.get(0))) {
             Uw var11 = new Uw(var15).u(0.002F, 0.002F, 0.002F).v(-var2, -var4, -var6);
             a(var9, var11, var13, true);
          }
 
-         for (Xk var27 : (List)var8.get(1)) {
+         for (Xk var27 : (Iterable<Xk>)((List)var8.get(1))) {
             aCN var16 = var12.jungleAxeAOEIndicatorColor.brk();
             var16.dL(var13.getAlpha());
             Uw var19 = new Uw(var27).u(0.002F, 0.002F, 0.002F).v(-var2, -var4, -var6);
@@ -44,7 +44,7 @@ public class b {
       List var25 = ais.bhn.a(var1, var9);
       var13 = var12.showBuildersWandOverlayColor;
 
-      for (Xk var30 : var25) {
+      for (Xk var30 : (Iterable<Xk>)(var25)) {
          Uw var20 = new Uw(var30).u(0.002F, 0.002F, 0.002F).v(-var2, -var4, -var6);
          a(var9, var20, var13, false);
       }

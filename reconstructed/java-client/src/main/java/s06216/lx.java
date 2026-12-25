@@ -249,7 +249,7 @@ public abstract class lx {
          var3.add(var7);
       }
 
-      for (lf var6 : var3) {
+      for (lf var6 : (Iterable<lf>)(var3)) {
          var6.a.c("You logged in from another location");
       }
 

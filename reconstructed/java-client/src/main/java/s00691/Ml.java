@@ -157,7 +157,7 @@ public class Ml implements Runnable {
             return var3x;
          }));
 
-         for (Mq var69 : var64) {
+         for (Mq var69 : (Iterable<Mq>)(var64)) {
             var66[var69.awm]++;
          }
       }
@@ -168,7 +168,7 @@ public class Ml implements Runnable {
       this.avo.lock();
       long var72 = this.avo.avw++;
 
-      for (Mq var75 : var64) {
+      for (Mq var75 : (Iterable<Mq>)(var64)) {
          if (var75 instanceof Mq.a) {
             Mq.a var79 = (Mq.a)var75;
             Vector3f var84 = var79.NR();
@@ -230,7 +230,7 @@ public class Ml implements Runnable {
          var74 = this.createFloatBuffer(var4.size() * 4);
          byte var76 = 0;
 
-         for (Vector4f var85 : var4) {
+         for (Vector4f var85 : (Iterable<Vector4f>)(var4)) {
             var85.get(var76, var74);
             var76 += 4;
          }
@@ -241,7 +241,7 @@ public class Ml implements Runnable {
          var77 = this.createIntBuffer(var5.size() * 4);
          byte var81 = 0;
 
-         for (Vector4i var89 : var5) {
+         for (Vector4i var89 : (Iterable<Vector4i>)(var5)) {
             var89.get(var81, var77);
             var81 += 4;
          }
@@ -277,7 +277,7 @@ public class Ml implements Runnable {
          var2 = var2.avf;
       } while (var2 != null);
 
-      return var3.collect(Collectors.toList());
+      return (List<Mq>)(var3.collect(Collectors.toList()));
    }
 
    private ByteBuffer createByteBuffer(int var1) {

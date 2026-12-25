@@ -138,7 +138,7 @@ public class SZ {
 
          HashSet var11 = new HashSet();
 
-         for (aNs var9 : var6) {
+         for (aNs var9 : (Iterable<aNs>)(var6)) {
             if (var9.cTc == aNs.a.OPTION) {
                var11.add(var9.name);
             }
@@ -233,7 +233,7 @@ public class SZ {
       int var16 = 0;
 
       for (Object var18 : var2) {
-         if (var4.a(new Qa(var13, var14).Tz().TC(), var1, var18)) {
+         if (var4.a(new Qa(var13, var14).Tz().TC(), var1, (O)(var18))) {
             var13 += var1.width + 1;
             var15++;
             var16 = Math.max(var16, var14);

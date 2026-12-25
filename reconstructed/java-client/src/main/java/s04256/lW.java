@@ -67,7 +67,7 @@ public abstract class lW extends yM {
       List var1 = db.getInstance().eY().bsc().buK();
       ArrayList var2 = new ArrayList();
 
-      for (aCU var4 : var1) {
+      for (aCU var4 : (Iterable<aCU>)(var1)) {
          if (var4.brv() != aNH.EMOTE && var4.brM()) {
             var2.add(var4);
          }
@@ -75,7 +75,7 @@ public abstract class lW extends yM {
 
       ArrayList var6 = new ArrayList();
 
-      for (aCU var5 : var2) {
+      for (aCU var5 : (Iterable<aCU>)(var2)) {
          var6.add(
             ((AM)((AM)((AM)new AM().f(() -> {
                   this.BO.o(Collections.singletonList(var5));

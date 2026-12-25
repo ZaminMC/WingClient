@@ -92,7 +92,7 @@ public class aeC {
          }
       }
 
-      for (adV var20 : var3) {
+      for (adV var20 : (Iterable<adV>)(var3)) {
          this.aZT.remove(var20);
          aeA var6 = this.aZU.remove(var20);
          adV var7 = var20.es(8);

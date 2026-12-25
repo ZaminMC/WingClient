@@ -128,7 +128,7 @@ public class aKQ {
 
                            ArrayList var28 = new ArrayList();
 
-                           for (String var12 : var9) {
+                           for (String var12 : (Iterable<String>)(var9)) {
                               HashMap var13 = new HashMap();
                               var13.put("Potion", "minecraft:" + var12);
                               var28.add(new aMx(var13));
@@ -161,7 +161,7 @@ public class aKQ {
 
    private void clearCaches() {
       for (List var2 : this.properties.values()) {
-         for (aKP var4 : var2) {
+         for (aKP var4 : (Iterable<aKP>)(var2)) {
             var4.bEK();
          }
       }
@@ -241,7 +241,7 @@ public class aKQ {
       if (this.isActive() && this.cLS) {
          List var4 = this.properties.get(var2.aaF());
          if (var4 != null) {
-            for (aKP var6 : var4) {
+            for (aKP var6 : (Iterable<aKP>)(var4)) {
                if (var6.a(var1, var2, var3)) {
                   return var6;
                }
@@ -250,7 +250,7 @@ public class aKQ {
 
          var4 = this.properties.get(null);
          if (var4 != null) {
-            for (aKP var9 : var4) {
+            for (aKP var9 : (Iterable<aKP>)(var4)) {
                if (var9.a(var1, var2, var3)) {
                   return var9;
                }

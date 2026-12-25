@@ -283,7 +283,7 @@ public class Mn implements LX {
                      var11.remove();
                      var15.free();
                   } else {
-                     for (Integer var21 : var8) {
+                     for (Integer var21 : (Iterable<Integer>)(var8)) {
                         net.badlion.clientcommon.manager.buffer.g.a var19 = var15.bI(var21);
                         this.avB.a(var19);
                      }
@@ -447,7 +447,7 @@ public class Mn implements LX {
          GL15.glBindBuffer(36671, this.avC[var1.ordinal()]);
          GL30.glBindVertexArray(this.avB.MC());
 
-         for (Mn.d var12 : var10) {
+         for (Mn.d var12 : (Iterable<d>)(var10)) {
             Mn.b var13 = var12.avo;
             GL45.glBindTextureUnit(1, var13.avV.NT());
             GL45.glBindTextureUnit(3, var13.avU.NT());

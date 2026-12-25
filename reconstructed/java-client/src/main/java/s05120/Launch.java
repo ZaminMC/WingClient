@@ -277,7 +277,7 @@ public class Launch {
             if (var16.isPresent()) {
                Object var17 = var16.get();
 
-               for (String var19 : (List)var14.getValue()) {
+               for (String var19 : (Iterable<String>)((List)var14.getValue())) {
                   Object var20 = (Object)var8.invoke((Object)var17);
                   Set var21 = (Set)var9.invoke((Object)var20);
                   if (!var21.contains(var19)) {
@@ -296,7 +296,7 @@ public class Launch {
             if (var26.isPresent()) {
                Object var27 = var26.get();
 
-               for (String var29 : (List)var24.getValue()) {
+               for (String var29 : (Iterable<String>)((List)var24.getValue())) {
                   Object var30 = (Object)var8.invoke((Object)var27);
                   Set var31 = (Set)var9.invoke((Object)var30);
                   if (!var31.contains(var29)) {

@@ -119,7 +119,7 @@ public class ap {
                aCU var4 = null;
                boolean var5 = db.getInstance().eY().a(aNH.INSIDER_NAMETAG_ICON, var0.aK());
 
-               for (aCU var7 : var2) {
+               for (aCU var7 : (Iterable<aCU>)(var2)) {
                   if (!var7.Tw()) {
                      switch (var7.brv()) {
                         case INSIDER_NAMETAG_ICON:
@@ -179,7 +179,7 @@ public class ap {
 
       if (!var0.ax() && !(var0.h((pk)var3) > 4096.0)) {
          if (var2 != null && !var2.isEmpty()) {
-            for (aCU var5 : var2) {
+            for (aCU var5 : (Iterable<aCU>)(var2)) {
                if (!var5.Tw() && var5.brv() == aNH.INSIDER_NAMETAG_MESSAGE) {
                   db.getInstance()
                      .eY()

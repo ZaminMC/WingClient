@@ -259,7 +259,7 @@ public class KN {
                KN.a var35 = null;
                KN.a var10 = null;
 
-               for (KN.a var12 : var30) {
+               for (KN.a var12 : (Iterable<a>)(var30)) {
                   if (var32 == null && !var12.aqF && !var12.aqG) {
                      var32 = var12;
                   }

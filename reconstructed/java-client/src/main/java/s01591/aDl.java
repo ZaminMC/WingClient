@@ -41,7 +41,7 @@ public class aDl {
       if (var10 != null) {
          this.subModels = new ArrayList<>();
 
-         for (aNZ var5 : var10) {
+         for (aNZ var5 : (Iterable<aNZ>)(var10)) {
             aDl var6 = new aDl(var5);
             var6.lz(this.cuL != null ? this.cuL : var9);
             var6.e(var1);

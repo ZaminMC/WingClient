@@ -63,7 +63,7 @@ public class aBw extends Thread {
                   List var5 = ((aBw.b)db.iR.fromJson(var4, aBw.b.class)).bpR();
                   int var6 = 0;
 
-                  for (UUID var8 : var2) {
+                  for (UUID var8 : (Iterable<UUID>)(var2)) {
                      if (var5.get(var6) != null) {
                         List var9 = ((net.badlion.clientcommon.type.cosmetics.response.c)var5.get(var6)).bwT();
                         Iterator var10 = var9.iterator();

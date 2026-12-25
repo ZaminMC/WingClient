@@ -21,7 +21,7 @@ class wd implements At.a {
          int var2 = 0;
          int var3 = 0;
 
-         for (awO var5 : var1) {
+         for (awO var5 : (Iterable<awO>)(var1)) {
             var2 = Math.max(var2, var5.bkO().length());
             var3 = Math.max(var2, var5.total);
          }
@@ -32,7 +32,7 @@ class wd implements At.a {
          StringBuilder var7 = new StringBuilder((var2 + 1 + var24) * var1.size());
          Formatter var8 = new Formatter(var7);
 
-         for (awO var10 : var1) {
+         for (awO var10 : (Iterable<awO>)(var1)) {
             var8.format(var25, var10.bkO());
             var7.append(" ");
             var8.format(var6, var10.total);

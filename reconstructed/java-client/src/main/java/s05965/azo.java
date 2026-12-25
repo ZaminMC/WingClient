@@ -37,7 +37,7 @@ public class azo extends axu {
          ArrayList var2 = Lists.newArrayList(var1.b());
          var2.removeAll(var1.c());
 
-         for (bnm.a var4 : var2) {
+         for (bnm.a var4 : (Iterable<bnm.a>)(var2)) {
             this.g.add(new azr(this, var4));
          }
 
@@ -134,7 +134,7 @@ public class azo extends axu {
                this.j.t.k.clear();
                this.j.t.l.clear();
 
-               for (bnm.a var15 : var10) {
+               for (bnm.a var15 : (Iterable<bnm.a>)(var10)) {
                   this.j.t.k.add(var15.d());
                   if (var15.f() != 1) {
                      this.j.t.l.add(var15.d());

@@ -37,7 +37,7 @@ public class Ew<T extends Ew<?>> extends zO<T> {
          zu var7;
          this.d(new zu[]{var7 = new Ab().bT("left-igm-submenu-container")});
 
-         for (aHj var10 : var8) {
+         for (aHj var10 : (Iterable<aHj>)(var8)) {
             var7.y(((IH)new IH("left-igm-submenu", (String)null, var10.getName()).f(new Ex(this, var10))).s(this.b(var10)));
          }
       }

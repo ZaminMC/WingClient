@@ -216,7 +216,7 @@ public class aAj {
    public WJ G(UUID var1) {
       List var2 = db.minecraft.lT().getPlayerUUID().equals(var1) ? db.getInstance().eY().bsd() : db.getInstance().eY().H(var1);
       if (var2 != null) {
-         for (aCU var4 : var2) {
+         for (aCU var4 : (Iterable<aCU>)(var2)) {
             if (var4.brv() == aNH.HD_SKIN) {
                WJ var5 = (WJ)this.cpZ.getIfPresent(var4.bru());
                if (var5 == null && !this.cqa.contains(var4.bru())) {

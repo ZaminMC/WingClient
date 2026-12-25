@@ -38,7 +38,7 @@ public class abw implements abs {
             if (var6 != null) {
                boolean var7 = false;
 
-               for (zx var9 : var3) {
+               for (zx var9 : (Iterable<zx>)(var3)) {
                   if (var6.b() == var9.b() && (var9.i() == 32767 || var6.i() == var9.i())) {
                      var7 = true;
                      var3.remove(var9);
