@@ -5,12 +5,6 @@ import mc.*;
 class adC implements adM<acx.a> {
 
 
-   public void accept(net.badlion.a.acx.a var1) {
-      this.b(var1);
-   }
-   public void accept(Object var1) {
-      this.b((net.badlion.a.acx.a)var1);
-   }
 
    private final adz aWM;
    private final String aWN;

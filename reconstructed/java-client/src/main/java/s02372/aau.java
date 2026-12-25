@@ -3,12 +3,6 @@ import mc.*;
 
 
 class aau implements net.badlion.clientcommon.util.cx<aHf> {
-   public void update(aHf var1) {
-      this.c(var1);
-   }
-   public void update(Object var1) {
-      this.c((aHf)var1);
-   }
 
    private final aas aTf;
    aau(aas var1) {

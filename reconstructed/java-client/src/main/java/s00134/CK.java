@@ -3,12 +3,6 @@ import mc.*;
 
 
 class CK implements adM<Void> {
-   public void accept(Void var1) {
-      this.b(var1);
-   }
-   public void accept(Object var1) {
-      this.b((Void)var1);
-   }
 
    private final CJ abt;
    private final String abs;

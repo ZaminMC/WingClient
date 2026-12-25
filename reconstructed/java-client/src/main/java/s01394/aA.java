@@ -4,12 +4,6 @@ import mc.avs;
 
 
 class aA implements net.badlion.clientcommon.util.ac<Qd> {
-   public void accept(Qd var1) {
-      this.a(var1);
-   }
-   public void accept(Object var1) {
-      this.a((Qd)var1);
-   }
 
    private final av eQ;
    aA(av var1) {

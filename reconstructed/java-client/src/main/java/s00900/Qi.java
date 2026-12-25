@@ -3,12 +3,6 @@ import mc.*;
 
 
 public class Qi extends Qg<Float> {
-   public void u(Float var1) {
-      this.c(var1);
-   }
-   public void u(Object var1) {
-      this.c((Float)var1);
-   }
 
    public Float TP() {
       return this.TT();

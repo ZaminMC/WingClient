@@ -6,12 +6,6 @@ import com.google.common.base.Function;
 import net.badlion.a.pm;
 
 class di implements Function<Boolean, Boolean> {
-   public Boolean apply(Boolean var1) {
-      return this.d(var1);
-   }
-   public Boolean apply(Object var1) {
-      return this.d((Boolean)var1);
-   }
 
    private final dh cff;
    di(dh var1) {

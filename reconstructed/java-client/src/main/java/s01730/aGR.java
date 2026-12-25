@@ -11,12 +11,6 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class aGR extends TypeAdapter<MutableBoolean> {
-   public void write(JsonWriter var1, MutableBoolean var2) {
-      this.a(var1, var2);
-   }
-   public void write(JsonWriter var1, Object var2) {
-      this.a(var1, (MutableBoolean)var2);
-   }
 
    public MutableBoolean read(JsonReader var1) {
       return this.G(var1);

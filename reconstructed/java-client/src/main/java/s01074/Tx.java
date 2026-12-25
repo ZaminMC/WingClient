@@ -6,12 +6,6 @@ import java.io.File;
 import org.jetbrains.annotations.Nullable;
 
 class Tx implements Ui<String> {
-   public void onChange(String var1) {
-      this.dx(var1);
-   }
-   public void onChange(Object var1) {
-      this.dx((String)var1);
-   }
 
    private final Tr aKk;
    Tx(Tr var1) {

@@ -5,12 +5,6 @@ import mc.*;
 import net.badlion.a.aCN;
 
 class aS implements net.badlion.clientcommon.util.cx<aCN> {
-   public void update(aCN var1) {
-      this.f(var1);
-   }
-   public void update(Object var1) {
-      this.f((aCN)var1);
-   }
 
    private final aQ cbP;
    aS(aQ var1) {

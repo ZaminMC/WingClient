@@ -10,12 +10,6 @@ import java.util.List;
 import org.apache.commons.lang3.Validate;
 
 public class cp extends TypeAdapter<bph> {
-   public void write(JsonWriter var1, bph var2) {
-      this.a(var1, var2);
-   }
-   public void write(JsonWriter var1, Object var2) {
-      this.a(var1, (bph)var2);
-   }
 
    public bph read(JsonReader var1) {
       return this.s(var1);

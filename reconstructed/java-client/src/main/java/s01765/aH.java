@@ -12,12 +12,6 @@ import java.util.Collections;
 import java.util.List;
 
 public class aH extends TypeAdapter<bgm> {
-   public void write(JsonWriter var1, bgm var2) {
-      this.a(var1, var2);
-   }
-   public void write(JsonWriter var1, Object var2) {
-      this.a(var1, (bgm)var2);
-   }
 
    public bgm read(JsonReader var1) {
       return this.o(var1);

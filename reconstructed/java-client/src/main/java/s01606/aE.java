@@ -9,12 +9,6 @@ import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 
 public class aE extends TypeAdapter<bgi> {
-   public void write(JsonWriter var1, bgi var2) {
-      this.a(var1, var2);
-   }
-   public void write(JsonWriter var1, Object var2) {
-      this.a(var1, (bgi)var2);
-   }
 
    public bgi read(JsonReader var1) {
       return this.h(var1);

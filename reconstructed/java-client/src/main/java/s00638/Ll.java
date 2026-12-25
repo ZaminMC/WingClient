@@ -5,12 +5,6 @@ import mc.*;
 import com.google.common.base.Function;
 
 class Ll implements Function<Nd, Nd> {
-   public Nd apply(Nd var1) {
-      return this.a(var1);
-   }
-   public Nd apply(Object var1) {
-      return this.a((Nd)var1);
-   }
 
    private final Lk arp;
    Ll(Lk var1) {

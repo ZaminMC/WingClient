@@ -5,12 +5,6 @@ import mc.*;
 import org.jetbrains.annotations.Nullable;
 
 class RX implements Um<Integer> {
-   public String format(Integer var1) {
-      return this.i(var1);
-   }
-   public String format(Object var1) {
-      return this.i((Integer)var1);
-   }
 
    private final RC aIN;
    private final String aIO;

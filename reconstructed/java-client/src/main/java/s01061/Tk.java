@@ -6,12 +6,6 @@ import java.util.Map.Entry;
 import org.jetbrains.annotations.Nullable;
 
 class Tk implements Ui<String> {
-   public void onChange(String var1) {
-      this.dx(var1);
-   }
-   public void onChange(Object var1) {
-      this.dx((String)var1);
-   }
 
    private final Tj aJS;
    private final Entry aJR;

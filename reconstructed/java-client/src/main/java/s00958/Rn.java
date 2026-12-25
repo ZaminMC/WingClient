@@ -5,12 +5,6 @@ import mc.*;
 import org.jetbrains.annotations.Nullable;
 
 class Rn implements Ui<String> {
-   public void onChange(String var1) {
-      this.dx(var1);
-   }
-   public void onChange(Object var1) {
-      this.dx((String)var1);
-   }
 
    private final QX aIh;
    private final String aHN;

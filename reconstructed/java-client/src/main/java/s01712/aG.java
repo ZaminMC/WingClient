@@ -9,12 +9,6 @@ import com.google.gson.stream.JsonWriter;
 import org.lwjgl.util.vector.Vector3f;
 
 public class aG extends TypeAdapter<bgq> {
-   public void write(JsonWriter var1, bgq var2) {
-      this.a(var1, var2);
-   }
-   public void write(JsonWriter var1, Object var2) {
-      this.a(var1, (bgq)var2);
-   }
 
    public bgq read(JsonReader var1) {
       return this.l(var1);

@@ -16,13 +16,6 @@ class as extends TypeAdapter<T> {
       this.cFa = var2;
    }
 
-   public void write(JsonWriter var1, Object var2) {
-      if (var2 == null) {
-         var1.nullValue();
-      } else {
-         var1.value(ar.a(this.cFb, var2));
-      }
-   }
 
    public T read(JsonReader var1) {
       if (var1.peek() == JsonToken.NULL) {

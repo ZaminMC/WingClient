@@ -10,12 +10,6 @@ import java.util.Collection;
 import org.joml.Vector3d;
 
 public class agF extends ahI<Vector3d> {
-   public void b(Vector3d var1, Object var2) {
-      this.a(var1, var2);
-   }
-   public void b(Object var1, Object var2) {
-      this.a((Vector3d)var1, var2);
-   }
 
    public Vector3d x(JsonReader var1) {
       return this.y(var1);

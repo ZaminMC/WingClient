@@ -5,12 +5,6 @@ import mc.*;
 import com.google.common.base.Predicate;
 
 class aBk implements Predicate<ye> {
-   public boolean apply(ye var1) {
-      return this.c(var1);
-   }
-   public boolean apply(Object var1) {
-      return this.c((ye)var1);
-   }
 
    private final aBj crt;
    aBk(aBj var1) {

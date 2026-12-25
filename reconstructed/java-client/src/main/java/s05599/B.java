@@ -10,9 +10,6 @@ import net.badlion.a.db;
 final class B implements cx<t.a> {
 
 
-   public void update(net.badlion.clientcommon.util.t.a var1) {
-      this.a(var1);
-   }
    public void update(Object var1) {
       this.a((net.badlion.clientcommon.util.t.a)var1);
    }

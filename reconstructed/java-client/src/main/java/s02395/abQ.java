@@ -5,12 +5,6 @@ import mc.*;
 import com.google.common.base.Function;
 
 class abQ implements Function<aHF, Float> {
-   public Float apply(aHF var1) {
-      return this.a(var1);
-   }
-   public Float apply(Object var1) {
-      return this.a((aHF)var1);
-   }
 
    private final abP aVf;
    abQ(abP var1) {

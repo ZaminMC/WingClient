@@ -5,12 +5,6 @@ import mc.*;
 import java.util.Comparator;
 
 class TX implements Comparator<TQ> {
-   public int compare(TQ var1, TQ var2) {
-      return this.a(var1, var2);
-   }
-   public int compare(Object var1, Object var2) {
-      return this.a((TQ)var1, (TQ)var2);
-   }
 
    private final TW aKF;
    TX(TW var1) {

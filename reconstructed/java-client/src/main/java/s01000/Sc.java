@@ -7,12 +7,6 @@ import java.util.Arrays;
 import org.jetbrains.annotations.Nullable;
 
 final class Sc implements Ui<Float> {
-   public void onChange(Float var1) {
-      this.d(var1);
-   }
-   public void onChange(Object var1) {
-      this.d((Float)var1);
-   }
 
    public void d(@Nullable Float var1) {
       ArrayList var2 = new ArrayList<>(Arrays.asList(0.0F, 2.0F, 4.0F, 6.0F, 8.0F, 12.0F, 16.0F));

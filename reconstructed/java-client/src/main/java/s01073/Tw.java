@@ -5,12 +5,6 @@ import mc.*;
 import org.jetbrains.annotations.Nullable;
 
 class Tw implements Ui<Ql> {
-   public void onChange(Ql var1) {
-      this.d(var1);
-   }
-   public void onChange(Object var1) {
-      this.d((Ql)var1);
-   }
 
    private final Tr aKk;
    private final Qd aKm;

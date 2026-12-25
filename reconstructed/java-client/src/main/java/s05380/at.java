@@ -5,12 +5,6 @@ import mc.*;
 import java.util.List;
 
 class at implements net.badlion.clientcommon.util.cx<String> {
-   public void update(String var1) {
-      this.av(var1);
-   }
-   public void update(Object var1) {
-      this.av((String)var1);
-   }
 
    private final as cbn;
    at(as var1) {

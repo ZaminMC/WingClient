@@ -3,12 +3,6 @@ import mc.*;
 
 
 class ay implements net.badlion.clientcommon.util.ac<Qe> {
-   public void accept(Qe var1) {
-      this.a(var1);
-   }
-   public void accept(Object var1) {
-      this.a((Qe)var1);
-   }
 
    private final av eQ;
    ay(av var1) {

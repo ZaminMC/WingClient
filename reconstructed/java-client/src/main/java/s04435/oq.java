@@ -3,12 +3,6 @@ import mc.*;
 
 
 class oq implements net.badlion.clientcommon.util.cx<gm> {
-   public void update(gm var1) {
-      this.d(var1);
-   }
-   public void update(Object var1) {
-      this.d((gm)var1);
-   }
 
    private final on HP;
    private final Ay HO;

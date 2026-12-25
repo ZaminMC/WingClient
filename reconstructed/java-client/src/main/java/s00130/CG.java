@@ -7,12 +7,6 @@ import java.util.Set;
 import net.badlion.clientcommon.mods.render.crosshair.Preset;
 
 class CG implements Comparator<Preset> {
-   public int compare(Preset var1, Preset var2) {
-      return this.a(var1, var2);
-   }
-   public int compare(Object var1, Object var2) {
-      return this.a((Preset)var1, (Preset)var2);
-   }
 
    private final CF abp;
    private final net.badlion.clientcommon.mods.render.aq abn;

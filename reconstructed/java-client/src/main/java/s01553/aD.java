@@ -13,12 +13,6 @@ import java.util.EnumMap;
 import org.lwjgl.util.vector.Vector3f;
 
 public class aD extends TypeAdapter<bgh> {
-   public void write(JsonWriter var1, bgh var2) {
-      this.a(var1, var2);
-   }
-   public void write(JsonWriter var1, Object var2) {
-      this.a(var1, (bgh)var2);
-   }
 
    public bgh read(JsonReader var1) {
       return this.e(var1);

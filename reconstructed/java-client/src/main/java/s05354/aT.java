@@ -7,12 +7,6 @@ import java.util.Map;
 class aT implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.util.t.a> {
 
 
-   public void update(net.badlion.clientcommon.util.t.a var1) {
-      this.a(var1);
-   }
-   public void update(Object var1) {
-      this.a((net.badlion.clientcommon.util.t.a)var1);
-   }
 
    private final aQ cbP;
    aT(aQ var1) {
