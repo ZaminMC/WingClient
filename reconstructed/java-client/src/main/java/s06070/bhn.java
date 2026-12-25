@@ -13,7 +13,7 @@ public class bhn {
    private final bhn.b d;
    private bfg e;
    private bhq f;
-   private bhn.a g = bhn.a.a;
+   private bhn.a g = bhnANames.a;
    private boolean h;
 
    public bhn(bht var1, bhn.b var2) {
@@ -59,7 +59,7 @@ public class bhn {
       this.b.lock();
 
       try {
-         if (this.d == bhn.b.a && this.g != bhn.a.d) {
+         if (this.d == bhnBNames.a && this.g != bhnANames.d) {
             if (agf.aAa()) {
                this.a.o = false;
             } else {
@@ -68,7 +68,7 @@ public class bhn {
          }
 
          this.h = true;
-         this.g = bhn.a.d;
+         this.g = bhnANames.d;
 
          for (Runnable var2 : this.c) {
             var2.run();

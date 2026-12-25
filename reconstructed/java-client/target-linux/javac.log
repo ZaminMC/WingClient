@@ -449,32 +449,16 @@ import sun.misc.Unsafe;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05909/avw.java:298: error: int cannot be dereferenced
                if (f.a(var1)) {
                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06070/bhn.java:16: error: non-static variable a cannot be referenced from a static context
-   private bhn.a g = bhn.a.a;
-                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06070/bhn.java:16: error: incompatible types: int cannot be converted to a
-   private bhn.a g = bhn.a.a;
-                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06070/bhn.java:62: error: non-static variable b cannot be referenced from a static context
-         if (this.d == bhn.b.a && this.g != bhn.a.d) {
-                          ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06070/bhn.java:62: error: cannot find symbol
-         if (this.d == bhn.b.a && this.g != bhn.a.d) {
-                            ^
-  symbol:   variable a
-  location: variable b of type ReentrantLock
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06070/bhn.java:62: error: non-static variable a cannot be referenced from a static context
-         if (this.d == bhn.b.a && this.g != bhn.a.d) {
-                                               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06070/bhn.java:62: error: incomparable types: a and adm
-         if (this.d == bhn.b.a && this.g != bhn.a.d) {
-                                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06070/bhn.java:71: error: non-static variable a cannot be referenced from a static context
-         this.g = bhn.a.d;
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06070/bhn.java:71: error: incompatible types: adm cannot be converted to a
-         this.g = bhn.a.d;
-                       ^
+         if (this.d == bhnBNames.a && this.g != bhnANames.d) {
+                                                         ^
+  symbol:   variable d
+  location: class bhnANames
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06070/bhn.java:71: error: cannot find symbol
+         this.g = bhnANames.d;
+                           ^
+  symbol:   variable d
+  location: class bhnANames
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05858/ama.java:38: error: constructor a in class a cannot be applied to given types;
          ama.a var8 = new ama.a(var1, var7, null);
                       ^
@@ -5540,9 +5524,11 @@ class aPj implements bnp.a {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02227/aPl.java:27: error: incompatible types: Object cannot be converted to bgg
       for (bgg var8 : var5) {
                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02234/aPs.java:229: error: non-static variable a cannot be referenced from a static context
-            var6.a(bde.a.valueOf(var4.name()));
-                      ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02234/aPs.java:229: error: cannot find symbol
+            var6.a(bdeANames.valueOf(var4.name()));
+                   ^
+  symbol:   variable bdeANames
+  location: class aPs
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02242/aQ.java:21: error: incompatible types: net.badlion.a.nb cannot be converted to mc.nb
       super(var1, var2, var3, var4);
                               ^
@@ -5706,18 +5692,16 @@ class aQM extends adm {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02270/aQb.java:19: error: incompatible types: pk cannot be converted to mc.pk
          pk var3 = var2.a(var1);
                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02271/aQc.java:105: error: non-static variable a cannot be referenced from a static context
-      this.cWq.a(avh.a.i, (float)var1);
-                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02271/aQc.java:105: error: float cannot be dereferenced
-      this.cWq.a(avh.a.i, (float)var1);
-                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02271/aQc.java:863: error: non-static variable a cannot be referenced from a static context
-      return this.cWq.b(avh.a.E);
-                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02271/aQc.java:863: error: float cannot be dereferenced
-      return this.cWq.b(avh.a.E);
-                             ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02271/aQc.java:105: error: cannot find symbol
+      this.cWq.a(avhANames.i, (float)var1);
+                 ^
+  symbol:   variable avhANames
+  location: class aQc
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02271/aQc.java:863: error: cannot find symbol
+      return this.cWq.b(avhANames.E);
+                        ^
+  symbol:   variable avhANames
+  location: class aQc
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02272/aQd.java:7: error: name clash: class aQd has two methods with the same erasure, yet neither overrides the other
    public void update(Boolean var1) {
                ^
@@ -15455,132 +15439,23 @@ class ave$6 implements Callable<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05887/ave$7.java:4: error: ave$7 is not abstract and does not override abstract method call() in Callable
 class ave$7 implements Callable<String> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05893/avh$2.java:4: error: non-static variable a cannot be referenced from a static context
-   static final int[] $SwitchMap$net$minecraft$client$settings$GameSettings$Options = new int[avh.a.values().length];
-                                                                                                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05893/avh$2.java:4: error: float cannot be dereferenced
-   static final int[] $SwitchMap$net$minecraft$client$settings$GameSettings$Options = new int[avh.a.values().length];
-                                                                                                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05893/avh$2.java:7: error: non-static variable a cannot be referenced from a static context
-         $SwitchMap$net$minecraft$client$settings$GameSettings$Options[avh.a.a.ordinal()] = 1;
-                                                                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05893/avh$2.java:7: error: float cannot be dereferenced
-         $SwitchMap$net$minecraft$client$settings$GameSettings$Options[avh.a.a.ordinal()] = 1;
-                                                                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05893/avh$2.java:12: error: non-static variable a cannot be referenced from a static context
-         $SwitchMap$net$minecraft$client$settings$GameSettings$Options[avh.a.g.ordinal()] = 2;
-                                                                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05893/avh$2.java:12: error: float cannot be dereferenced
-         $SwitchMap$net$minecraft$client$settings$GameSettings$Options[avh.a.g.ordinal()] = 2;
-                                                                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05893/avh$2.java:17: error: non-static variable a cannot be referenced from a static context
-         $SwitchMap$net$minecraft$client$settings$GameSettings$Options[avh.a.h.ordinal()] = 3;
-                                                                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05893/avh$2.java:17: error: float cannot be dereferenced
-         $SwitchMap$net$minecraft$client$settings$GameSettings$Options[avh.a.h.ordinal()] = 3;
-                                                                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05893/avh$2.java:22: error: non-static variable a cannot be referenced from a static context
-         $SwitchMap$net$minecraft$client$settings$GameSettings$Options[avh.a.j.ordinal()] = 4;
-                                                                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05893/avh$2.java:22: error: float cannot be dereferenced
-         $SwitchMap$net$minecraft$client$settings$GameSettings$Options[avh.a.j.ordinal()] = 4;
-                                                                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05893/avh$2.java:27: error: non-static variable a cannot be referenced from a static context
-         $SwitchMap$net$minecraft$client$settings$GameSettings$Options[avh.a.q.ordinal()] = 5;
-                                                                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05893/avh$2.java:27: error: float cannot be dereferenced
-         $SwitchMap$net$minecraft$client$settings$GameSettings$Options[avh.a.q.ordinal()] = 5;
-                                                                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05893/avh$2.java:32: error: non-static variable a cannot be referenced from a static context
-         $SwitchMap$net$minecraft$client$settings$GameSettings$Options[avh.a.r.ordinal()] = 6;
-                                                                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05893/avh$2.java:32: error: float cannot be dereferenced
-         $SwitchMap$net$minecraft$client$settings$GameSettings$Options[avh.a.r.ordinal()] = 6;
-                                                                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05893/avh$2.java:37: error: non-static variable a cannot be referenced from a static context
-         $SwitchMap$net$minecraft$client$settings$GameSettings$Options[avh.a.t.ordinal()] = 7;
-                                                                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05893/avh$2.java:37: error: float cannot be dereferenced
-         $SwitchMap$net$minecraft$client$settings$GameSettings$Options[avh.a.t.ordinal()] = 7;
-                                                                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05893/avh$2.java:42: error: non-static variable a cannot be referenced from a static context
-         $SwitchMap$net$minecraft$client$settings$GameSettings$Options[avh.a.u.ordinal()] = 8;
-                                                                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05893/avh$2.java:42: error: float cannot be dereferenced
-         $SwitchMap$net$minecraft$client$settings$GameSettings$Options[avh.a.u.ordinal()] = 8;
-                                                                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05893/avh$2.java:47: error: non-static variable a cannot be referenced from a static context
-         $SwitchMap$net$minecraft$client$settings$GameSettings$Options[avh.a.v.ordinal()] = 9;
-                                                                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05893/avh$2.java:47: error: float cannot be dereferenced
-         $SwitchMap$net$minecraft$client$settings$GameSettings$Options[avh.a.v.ordinal()] = 9;
-                                                                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05893/avh$2.java:52: error: non-static variable a cannot be referenced from a static context
-         $SwitchMap$net$minecraft$client$settings$GameSettings$Options[avh.a.w.ordinal()] = 10;
-                                                                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05893/avh$2.java:52: error: float cannot be dereferenced
-         $SwitchMap$net$minecraft$client$settings$GameSettings$Options[avh.a.w.ordinal()] = 10;
-                                                                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05893/avh$2.java:57: error: non-static variable a cannot be referenced from a static context
-         $SwitchMap$net$minecraft$client$settings$GameSettings$Options[avh.a.x.ordinal()] = 11;
-                                                                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05893/avh$2.java:57: error: float cannot be dereferenced
-         $SwitchMap$net$minecraft$client$settings$GameSettings$Options[avh.a.x.ordinal()] = 11;
-                                                                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05893/avh$2.java:62: error: non-static variable a cannot be referenced from a static context
-         $SwitchMap$net$minecraft$client$settings$GameSettings$Options[avh.a.y.ordinal()] = 12;
-                                                                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05893/avh$2.java:62: error: float cannot be dereferenced
-         $SwitchMap$net$minecraft$client$settings$GameSettings$Options[avh.a.y.ordinal()] = 12;
-                                                                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05893/avh$2.java:67: error: non-static variable a cannot be referenced from a static context
-         $SwitchMap$net$minecraft$client$settings$GameSettings$Options[avh.a.L.ordinal()] = 13;
-                                                                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05893/avh$2.java:67: error: float cannot be dereferenced
-         $SwitchMap$net$minecraft$client$settings$GameSettings$Options[avh.a.L.ordinal()] = 13;
-                                                                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05893/avh$2.java:72: error: non-static variable a cannot be referenced from a static context
-         $SwitchMap$net$minecraft$client$settings$GameSettings$Options[avh.a.E.ordinal()] = 14;
-                                                                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05893/avh$2.java:72: error: float cannot be dereferenced
-         $SwitchMap$net$minecraft$client$settings$GameSettings$Options[avh.a.E.ordinal()] = 14;
-                                                                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05893/avh$2.java:77: error: non-static variable a cannot be referenced from a static context
-         $SwitchMap$net$minecraft$client$settings$GameSettings$Options[avh.a.P.ordinal()] = 15;
-                                                                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05893/avh$2.java:77: error: float cannot be dereferenced
-         $SwitchMap$net$minecraft$client$settings$GameSettings$Options[avh.a.P.ordinal()] = 15;
-                                                                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05893/avh$2.java:82: error: non-static variable a cannot be referenced from a static context
-         $SwitchMap$net$minecraft$client$settings$GameSettings$Options[avh.a.Q.ordinal()] = 16;
-                                                                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05893/avh$2.java:82: error: float cannot be dereferenced
-         $SwitchMap$net$minecraft$client$settings$GameSettings$Options[avh.a.Q.ordinal()] = 16;
-                                                                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05893/avh$2.java:87: error: non-static variable a cannot be referenced from a static context
-         $SwitchMap$net$minecraft$client$settings$GameSettings$Options[avh.a.R.ordinal()] = 17;
-                                                                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05893/avh$2.java:87: error: float cannot be dereferenced
-         $SwitchMap$net$minecraft$client$settings$GameSettings$Options[avh.a.R.ordinal()] = 17;
-                                                                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05893/avh$2.java:92: error: non-static variable a cannot be referenced from a static context
-         $SwitchMap$net$minecraft$client$settings$GameSettings$Options[avh.a.S.ordinal()] = 18;
-                                                                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05893/avh$2.java:92: error: float cannot be dereferenced
-         $SwitchMap$net$minecraft$client$settings$GameSettings$Options[avh.a.S.ordinal()] = 18;
-                                                                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05911/awf.java:76: error: non-static variable a cannot be referenced from a static context
-               this.b.j = this.a.t.c(avh.a.a(this.b.k));
-                                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05911/awf.java:76: error: float cannot be dereferenced
-               this.b.j = this.a.t.c(avh.a.a(this.b.k));
-                                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05911/awf.java:83: error: non-static variable a cannot be referenced from a static context
-               this.c.j = this.a.t.c(avh.a.a(this.c.k));
-                                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05911/awf.java:83: error: float cannot be dereferenced
-               this.c.j = this.a.t.c(avh.a.a(this.c.k));
-                                          ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05911/awf.java:17: error: incompatible types: avhANames cannot be converted to a
+         avh.a var9 = var7[var8];
+                          ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05911/awf.java:18: error: incompatible types: bad type in conditional expression
+         avh.a var10 = var8 < var7.length - 1 ? var7[var8 + 1] : null;
+                                                    ^
+    avhANames cannot be converted to a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05911/awf.java:76: error: cannot find symbol
+               this.b.j = this.a.t.c(avhANames.a(this.b.k));
+                                              ^
+  symbol:   method a(int)
+  location: class avhANames
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05911/awf.java:83: error: cannot find symbol
+               this.c.j = this.a.t.c(avhANames.a(this.c.k));
+                                              ^
+  symbol:   method a(int)
+  location: class avhANames
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05915/awv.java:201: error: no suitable method found for a(Object[])
             this.a(var3.toArray(new String[0]));
                 ^
@@ -15658,190 +15533,23 @@ class axd$1 implements Predicate<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05924/axi$1.java:5: error: axi$1 is not abstract and does not override abstract method apply(String) in Predicate
 class axi$1 implements Predicate<String> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05925/axi.java:51: error: non-static variable a cannot be referenced from a static context
-            this.f.a(bde.a.values()[(this.f.b().ordinal() + 1) % bde.a.values().length]);
-                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05925/axi.java:51: error: cannot find symbol
-            this.f.a(bde.a.values()[(this.f.b().ordinal() + 1) % bde.a.values().length]);
-                          ^
-  symbol:   method values()
-  location: variable a of type String
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05925/axi.java:51: error: non-static variable a cannot be referenced from a static context
-            this.f.a(bde.a.values()[(this.f.b().ordinal() + 1) % bde.a.values().length]);
-                                                                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05925/axi.java:51: error: cannot find symbol
-            this.f.a(bde.a.values()[(this.f.b().ordinal() + 1) % bde.a.values().length]);
-                                                                      ^
-  symbol:   method values()
-  location: variable a of type String
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05927/axl.java:24: error: non-static variable a cannot be referenced from a static context
-      this.n.add(this.i = new awe(100, this.l / 2 - 155, this.m - 38, avh.a.E, this.g.c(avh.a.E)));
-                                                                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05927/axl.java:24: error: float cannot be dereferenced
-      this.n.add(this.i = new awe(100, this.l / 2 - 155, this.m - 38, avh.a.E, this.g.c(avh.a.E)));
-                                                                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05927/axl.java:24: error: non-static variable a cannot be referenced from a static context
-      this.n.add(this.i = new awe(100, this.l / 2 - 155, this.m - 38, avh.a.E, this.g.c(avh.a.E)));
-                                                                                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05927/axl.java:24: error: float cannot be dereferenced
-      this.n.add(this.i = new awe(100, this.l / 2 - 155, this.m - 38, avh.a.E, this.g.c(avh.a.E)));
-                                                                                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05927/axl.java:48: error: non-static variable a cannot be referenced from a static context
-                  var1.j = this.g.c(avh.a.E);
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05929/axn.java:95: error: cannot find symbol
+            var1.j = this.h.c(avhANames.a(var1.k));
                                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05927/axl.java:48: error: float cannot be dereferenced
-                  var1.j = this.g.c(avh.a.E);
-                                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05927/axl.java:96: error: non-static variable a cannot be referenced from a static context
-         axl.this.i.j = axl.this.g.c(avh.a.E);
-                                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05927/axl.java:96: error: float cannot be dereferenced
-         axl.this.i.j = axl.this.g.c(avh.a.E);
-                                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05929/axn.java:10: error: non-static variable a cannot be referenced from a static context
-   private static final avh.a[] f = new avh.a[]{avh.a.c};
-                                                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05929/axn.java:10: error: float cannot be dereferenced
-   private static final avh.a[] f = new avh.a[]{avh.a.c};
-                                                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05929/axn.java:53: error: non-static variable a cannot be referenced from a static context
-         awe var8 = new awe(avh.a.S.c(), this.l / 2 - 155 + var1 % 2 * 160, this.m / 6 - 12 + 24 * (var1 >> 1), avh.a.S, this.h.c(avh.a.S));
-                                                                                                                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05929/axn.java:53: error: float cannot be dereferenced
-         awe var8 = new awe(avh.a.S.c(), this.l / 2 - 155 + var1 % 2 * 160, this.m / 6 - 12 + 24 * (var1 >> 1), avh.a.S, this.h.c(avh.a.S));
-                                                                                                                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05929/axn.java:53: error: non-static variable a cannot be referenced from a static context
-         awe var8 = new awe(avh.a.S.c(), this.l / 2 - 155 + var1 % 2 * 160, this.m / 6 - 12 + 24 * (var1 >> 1), avh.a.S, this.h.c(avh.a.S));
-                               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05929/axn.java:53: error: float cannot be dereferenced
-         awe var8 = new awe(avh.a.S.c(), this.l / 2 - 155 + var1 % 2 * 160, this.m / 6 - 12 + 24 * (var1 >> 1), avh.a.S, this.h.c(avh.a.S));
-                                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05929/axn.java:53: error: non-static variable a cannot be referenced from a static context
-         awe var8 = new awe(avh.a.S.c(), this.l / 2 - 155 + var1 % 2 * 160, this.m / 6 - 12 + 24 * (var1 >> 1), avh.a.S, this.h.c(avh.a.S));
-                                                                                                                                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05929/axn.java:53: error: float cannot be dereferenced
-         awe var8 = new awe(avh.a.S.c(), this.l / 2 - 155 + var1 % 2 * 160, this.m / 6 - 12 + 24 * (var1 >> 1), avh.a.S, this.h.c(avh.a.S));
-                                                                                                                                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05929/axn.java:95: error: non-static variable a cannot be referenced from a static context
-            var1.j = this.h.c(avh.a.a(var1.k));
-                                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05929/axn.java:95: error: float cannot be dereferenced
-            var1.j = this.h.c(avh.a.a(var1.k));
-                                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05935/ayb.java:11: error: non-static variable a cannot be referenced from a static context
-      avh.a.l, avh.a.f, avh.a.m, avh.a.i, avh.a.h, avh.a.g, avh.a.n, avh.a.d, avh.a.k, avh.a.o, avh.a.v, avh.a.w, avh.a.D, avh.a.P, avh.a.x, avh.a.R
-         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05935/ayb.java:11: error: float cannot be dereferenced
-      avh.a.l, avh.a.f, avh.a.m, avh.a.i, avh.a.h, avh.a.g, avh.a.n, avh.a.d, avh.a.k, avh.a.o, avh.a.v, avh.a.w, avh.a.D, avh.a.P, avh.a.x, avh.a.R
-           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05935/ayb.java:11: error: non-static variable a cannot be referenced from a static context
-      avh.a.l, avh.a.f, avh.a.m, avh.a.i, avh.a.h, avh.a.g, avh.a.n, avh.a.d, avh.a.k, avh.a.o, avh.a.v, avh.a.w, avh.a.D, avh.a.P, avh.a.x, avh.a.R
+  symbol:   method a(int)
+  location: class avhANames
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05935/ayb.java:39: error: constructor awf in class awf cannot be applied to given types;
+         this.h = new awf(this.j, this.l, this.m, 32, this.m - 32, 25, var1);
                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05935/ayb.java:11: error: float cannot be dereferenced
-      avh.a.l, avh.a.f, avh.a.m, avh.a.i, avh.a.h, avh.a.g, avh.a.n, avh.a.d, avh.a.k, avh.a.o, avh.a.v, avh.a.w, avh.a.D, avh.a.P, avh.a.x, avh.a.R
-                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05935/ayb.java:11: error: non-static variable a cannot be referenced from a static context
-      avh.a.l, avh.a.f, avh.a.m, avh.a.i, avh.a.h, avh.a.g, avh.a.n, avh.a.d, avh.a.k, avh.a.o, avh.a.v, avh.a.w, avh.a.D, avh.a.P, avh.a.x, avh.a.R
-                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05935/ayb.java:11: error: float cannot be dereferenced
-      avh.a.l, avh.a.f, avh.a.m, avh.a.i, avh.a.h, avh.a.g, avh.a.n, avh.a.d, avh.a.k, avh.a.o, avh.a.v, avh.a.w, avh.a.D, avh.a.P, avh.a.x, avh.a.R
-                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05935/ayb.java:11: error: non-static variable a cannot be referenced from a static context
-      avh.a.l, avh.a.f, avh.a.m, avh.a.i, avh.a.h, avh.a.g, avh.a.n, avh.a.d, avh.a.k, avh.a.o, avh.a.v, avh.a.w, avh.a.D, avh.a.P, avh.a.x, avh.a.R
-                                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05935/ayb.java:11: error: float cannot be dereferenced
-      avh.a.l, avh.a.f, avh.a.m, avh.a.i, avh.a.h, avh.a.g, avh.a.n, avh.a.d, avh.a.k, avh.a.o, avh.a.v, avh.a.w, avh.a.D, avh.a.P, avh.a.x, avh.a.R
-                                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05935/ayb.java:11: error: non-static variable a cannot be referenced from a static context
-      avh.a.l, avh.a.f, avh.a.m, avh.a.i, avh.a.h, avh.a.g, avh.a.n, avh.a.d, avh.a.k, avh.a.o, avh.a.v, avh.a.w, avh.a.D, avh.a.P, avh.a.x, avh.a.R
-                                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05935/ayb.java:11: error: float cannot be dereferenced
-      avh.a.l, avh.a.f, avh.a.m, avh.a.i, avh.a.h, avh.a.g, avh.a.n, avh.a.d, avh.a.k, avh.a.o, avh.a.v, avh.a.w, avh.a.D, avh.a.P, avh.a.x, avh.a.R
-                                               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05935/ayb.java:11: error: non-static variable a cannot be referenced from a static context
-      avh.a.l, avh.a.f, avh.a.m, avh.a.i, avh.a.h, avh.a.g, avh.a.n, avh.a.d, avh.a.k, avh.a.o, avh.a.v, avh.a.w, avh.a.D, avh.a.P, avh.a.x, avh.a.R
-                                                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05935/ayb.java:11: error: float cannot be dereferenced
-      avh.a.l, avh.a.f, avh.a.m, avh.a.i, avh.a.h, avh.a.g, avh.a.n, avh.a.d, avh.a.k, avh.a.o, avh.a.v, avh.a.w, avh.a.D, avh.a.P, avh.a.x, avh.a.R
-                                                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05935/ayb.java:11: error: non-static variable a cannot be referenced from a static context
-      avh.a.l, avh.a.f, avh.a.m, avh.a.i, avh.a.h, avh.a.g, avh.a.n, avh.a.d, avh.a.k, avh.a.o, avh.a.v, avh.a.w, avh.a.D, avh.a.P, avh.a.x, avh.a.R
-                                                               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05935/ayb.java:11: error: float cannot be dereferenced
-      avh.a.l, avh.a.f, avh.a.m, avh.a.i, avh.a.h, avh.a.g, avh.a.n, avh.a.d, avh.a.k, avh.a.o, avh.a.v, avh.a.w, avh.a.D, avh.a.P, avh.a.x, avh.a.R
-                                                                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05935/ayb.java:11: error: non-static variable a cannot be referenced from a static context
-      avh.a.l, avh.a.f, avh.a.m, avh.a.i, avh.a.h, avh.a.g, avh.a.n, avh.a.d, avh.a.k, avh.a.o, avh.a.v, avh.a.w, avh.a.D, avh.a.P, avh.a.x, avh.a.R
-                                                                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05935/ayb.java:11: error: float cannot be dereferenced
-      avh.a.l, avh.a.f, avh.a.m, avh.a.i, avh.a.h, avh.a.g, avh.a.n, avh.a.d, avh.a.k, avh.a.o, avh.a.v, avh.a.w, avh.a.D, avh.a.P, avh.a.x, avh.a.R
-                                                                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05935/ayb.java:11: error: non-static variable a cannot be referenced from a static context
-      avh.a.l, avh.a.f, avh.a.m, avh.a.i, avh.a.h, avh.a.g, avh.a.n, avh.a.d, avh.a.k, avh.a.o, avh.a.v, avh.a.w, avh.a.D, avh.a.P, avh.a.x, avh.a.R
-                                                                                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05935/ayb.java:11: error: float cannot be dereferenced
-      avh.a.l, avh.a.f, avh.a.m, avh.a.i, avh.a.h, avh.a.g, avh.a.n, avh.a.d, avh.a.k, avh.a.o, avh.a.v, avh.a.w, avh.a.D, avh.a.P, avh.a.x, avh.a.R
-                                                                                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05935/ayb.java:11: error: non-static variable a cannot be referenced from a static context
-      avh.a.l, avh.a.f, avh.a.m, avh.a.i, avh.a.h, avh.a.g, avh.a.n, avh.a.d, avh.a.k, avh.a.o, avh.a.v, avh.a.w, avh.a.D, avh.a.P, avh.a.x, avh.a.R
-                                                                                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05935/ayb.java:11: error: float cannot be dereferenced
-      avh.a.l, avh.a.f, avh.a.m, avh.a.i, avh.a.h, avh.a.g, avh.a.n, avh.a.d, avh.a.k, avh.a.o, avh.a.v, avh.a.w, avh.a.D, avh.a.P, avh.a.x, avh.a.R
-                                                                                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05935/ayb.java:11: error: non-static variable a cannot be referenced from a static context
-      avh.a.l, avh.a.f, avh.a.m, avh.a.i, avh.a.h, avh.a.g, avh.a.n, avh.a.d, avh.a.k, avh.a.o, avh.a.v, avh.a.w, avh.a.D, avh.a.P, avh.a.x, avh.a.R
-                                                                                                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05935/ayb.java:11: error: float cannot be dereferenced
-      avh.a.l, avh.a.f, avh.a.m, avh.a.i, avh.a.h, avh.a.g, avh.a.n, avh.a.d, avh.a.k, avh.a.o, avh.a.v, avh.a.w, avh.a.D, avh.a.P, avh.a.x, avh.a.R
-                                                                                                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05935/ayb.java:11: error: non-static variable a cannot be referenced from a static context
-      avh.a.l, avh.a.f, avh.a.m, avh.a.i, avh.a.h, avh.a.g, avh.a.n, avh.a.d, avh.a.k, avh.a.o, avh.a.v, avh.a.w, avh.a.D, avh.a.P, avh.a.x, avh.a.R
-                                                                                                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05935/ayb.java:11: error: float cannot be dereferenced
-      avh.a.l, avh.a.f, avh.a.m, avh.a.i, avh.a.h, avh.a.g, avh.a.n, avh.a.d, avh.a.k, avh.a.o, avh.a.v, avh.a.w, avh.a.D, avh.a.P, avh.a.x, avh.a.R
-                                                                                                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05935/ayb.java:11: error: non-static variable a cannot be referenced from a static context
-      avh.a.l, avh.a.f, avh.a.m, avh.a.i, avh.a.h, avh.a.g, avh.a.n, avh.a.d, avh.a.k, avh.a.o, avh.a.v, avh.a.w, avh.a.D, avh.a.P, avh.a.x, avh.a.R
-                                                                                                                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05935/ayb.java:11: error: float cannot be dereferenced
-      avh.a.l, avh.a.f, avh.a.m, avh.a.i, avh.a.h, avh.a.g, avh.a.n, avh.a.d, avh.a.k, avh.a.o, avh.a.v, avh.a.w, avh.a.D, avh.a.P, avh.a.x, avh.a.R
-                                                                                                                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05935/ayb.java:11: error: non-static variable a cannot be referenced from a static context
-      avh.a.l, avh.a.f, avh.a.m, avh.a.i, avh.a.h, avh.a.g, avh.a.n, avh.a.d, avh.a.k, avh.a.o, avh.a.v, avh.a.w, avh.a.D, avh.a.P, avh.a.x, avh.a.R
-                                                                                                                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05935/ayb.java:11: error: float cannot be dereferenced
-      avh.a.l, avh.a.f, avh.a.m, avh.a.i, avh.a.h, avh.a.g, avh.a.n, avh.a.d, avh.a.k, avh.a.o, avh.a.v, avh.a.w, avh.a.D, avh.a.P, avh.a.x, avh.a.R
-                                                                                                                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05935/ayb.java:11: error: non-static variable a cannot be referenced from a static context
-      avh.a.l, avh.a.f, avh.a.m, avh.a.i, avh.a.h, avh.a.g, avh.a.n, avh.a.d, avh.a.k, avh.a.o, avh.a.v, avh.a.w, avh.a.D, avh.a.P, avh.a.x, avh.a.R
-                                                                                                                                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05935/ayb.java:11: error: float cannot be dereferenced
-      avh.a.l, avh.a.f, avh.a.m, avh.a.i, avh.a.h, avh.a.g, avh.a.n, avh.a.d, avh.a.k, avh.a.o, avh.a.v, avh.a.w, avh.a.D, avh.a.P, avh.a.x, avh.a.R
-                                                                                                                                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05935/ayb.java:11: error: non-static variable a cannot be referenced from a static context
-      avh.a.l, avh.a.f, avh.a.m, avh.a.i, avh.a.h, avh.a.g, avh.a.n, avh.a.d, avh.a.k, avh.a.o, avh.a.v, avh.a.w, avh.a.D, avh.a.P, avh.a.x, avh.a.R
-                                                                                                                                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05935/ayb.java:11: error: float cannot be dereferenced
-      avh.a.l, avh.a.f, avh.a.m, avh.a.i, avh.a.h, avh.a.g, avh.a.n, avh.a.d, avh.a.k, avh.a.o, avh.a.v, avh.a.w, avh.a.D, avh.a.P, avh.a.x, avh.a.R
-                                                                                                                                                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05935/ayb.java:31: error: non-static variable a cannot be referenced from a static context
-            if (var6 == avh.a.x) {
-                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05935/ayb.java:31: error: float cannot be dereferenced
-            if (var6 == avh.a.x) {
-                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05935/ayb.java:47: error: non-static variable a cannot be referenced from a static context
-            if (var8.b instanceof awe && ((awe)var8.b).c() == avh.a.v) {
-                                                                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05935/ayb.java:47: error: float cannot be dereferenced
-            if (var8.b instanceof awe && ((awe)var8.b).c() == avh.a.v) {
-                                                                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05935/ayb.java:50: error: non-static variable a cannot be referenced from a static context
-            } else if (var8.c instanceof awe && ((awe)var8.c).c() == avh.a.v) {
-                                                                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05935/ayb.java:50: error: float cannot be dereferenced
-            } else if (var8.c instanceof awe && ((awe)var8.c).c() == avh.a.v) {
-                                                                          ^
+  required: ave,int,int,int,int,int,avhANames[]
+  found:    ave,int,int,int,int,int,a[]
+  reason: varargs mismatch; a[] cannot be converted to avhANames
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05935/ayb.java:41: error: constructor awf in class awf cannot be applied to given types;
+         this.h = new awf(this.j, this.l, this.m, 32, this.m - 32, 25, i);
+                  ^
+  required: ave,int,int,int,int,int,avhANames[]
+  found:    ave,int,int,int,int,int,a[]
+  reason: varargs mismatch; a[] cannot be converted to avhANames
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05937/ayf$a$1.java:4: error: ayf$a$1 is not abstract and does not override abstract method compare(mu,mu) in Comparator
 class ayf$a$1 implements Comparator<mu> {
 ^
@@ -15883,30 +15591,11 @@ class ayf$c$1 implements Comparator<mu> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05941/ayi.java:55: error: incompatible types: Object[] cannot be converted to a[]
       this.w = var5.toArray(new awd.a[0]);
                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05942/ayj.java:5: error: non-static variable a cannot be referenced from a static context
-   private static final avh.a[] h = new avh.a[]{avh.a.a, avh.a.b, avh.a.y};
-                                                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05942/ayj.java:5: error: float cannot be dereferenced
-   private static final avh.a[] h = new avh.a[]{avh.a.a, avh.a.b, avh.a.y};
-                                                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05942/ayj.java:5: error: non-static variable a cannot be referenced from a static context
-   private static final avh.a[] h = new avh.a[]{avh.a.a, avh.a.b, avh.a.y};
-                                                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05942/ayj.java:5: error: float cannot be dereferenced
-   private static final avh.a[] h = new avh.a[]{avh.a.a, avh.a.b, avh.a.y};
-                                                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05942/ayj.java:5: error: non-static variable a cannot be referenced from a static context
-   private static final avh.a[] h = new avh.a[]{avh.a.a, avh.a.b, avh.a.y};
-                                                                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05942/ayj.java:5: error: float cannot be dereferenced
-   private static final avh.a[] h = new avh.a[]{avh.a.a, avh.a.b, avh.a.y};
-                                                                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05942/ayj.java:52: error: non-static variable a cannot be referenced from a static context
-         var1.j = this.r.c(avh.a.a(var1.k));
-                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05942/ayj.java:52: error: float cannot be dereferenced
-         var1.j = this.r.c(avh.a.a(var1.k));
-                                ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05942/ayj.java:52: error: cannot find symbol
+         var1.j = this.r.c(avhANames.a(var1.k));
+                                    ^
+  symbol:   method a(int)
+  location: class avhANames
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05943/ayl.java:123: error: reference to a is ambiguous
             ais.bhk.a(null);
                    ^
@@ -17262,19 +16951,11 @@ class b$7 implements Callable<String> {
   required: no arguments
   found:    bcy
   reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05989/bcy$3$1.java:15: error: non-static variable a cannot be referenced from a static context
-            bcy.b(this.this$1.this$0).D().a(bde.a.a);
-                                               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05989/bcy$3$1.java:15: error: cannot find symbol
-            bcy.b(this.this$1.this$0).D().a(bde.a.a);
-                                                 ^
-  symbol:   variable a
-  location: variable a of type String
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05989/bcy$3$1.java:15: error: this$0 has private access in bcy$3
-            bcy.b(this.this$1.this$0).D().a(bde.a.a);
+            bcy.b(this.this$1.this$0).D().a(bdeANames.a);
                              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05989/bcy$3$1.java:15: error: method b in class bcy cannot be applied to given types;
-            bcy.b(this.this$1.this$0).D().a(bde.a.a);
+            bcy.b(this.this$1.this$0).D().a(bdeANames.a);
                ^
   required: no arguments
   found:    bcy
@@ -17462,19 +17143,11 @@ class b$7 implements Callable<String> {
   required: no arguments
   found:    bcy
   reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05989/bcy$3$1.java:22: error: non-static variable a cannot be referenced from a static context
-            bcy.b(this.this$1.this$0).D().a(bde.a.b);
-                                               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05989/bcy$3$1.java:22: error: cannot find symbol
-            bcy.b(this.this$1.this$0).D().a(bde.a.b);
-                                                 ^
-  symbol:   variable b
-  location: variable a of type String
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05989/bcy$3$1.java:22: error: this$0 has private access in bcy$3
-            bcy.b(this.this$1.this$0).D().a(bde.a.b);
+            bcy.b(this.this$1.this$0).D().a(bdeANames.b);
                              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05989/bcy$3$1.java:22: error: method b in class bcy cannot be applied to given types;
-            bcy.b(this.this$1.this$0).D().a(bde.a.b);
+            bcy.b(this.this$1.this$0).D().a(bdeANames.b);
                ^
   required: no arguments
   found:    bcy
@@ -17665,21 +17338,6 @@ class b$7 implements Callable<String> {
   required: no arguments
   found:    bcy
   reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05991/bcy$4.java:6: error: non-static variable a cannot be referenced from a static context
-   static final int[] $SwitchMap$net$minecraft$network$play$server$S38PacketPlayerListItem$Action = new int[gz.a.values().length];
-                                                                                                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05991/bcy$4.java:9: error: non-static variable a cannot be referenced from a static context
-         $SwitchMap$net$minecraft$network$play$server$S38PacketPlayerListItem$Action[gz.a.a.ordinal()] = 1;
-                                                                                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05991/bcy$4.java:14: error: non-static variable a cannot be referenced from a static context
-         $SwitchMap$net$minecraft$network$play$server$S38PacketPlayerListItem$Action[gz.a.b.ordinal()] = 2;
-                                                                                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05991/bcy$4.java:19: error: non-static variable a cannot be referenced from a static context
-         $SwitchMap$net$minecraft$network$play$server$S38PacketPlayerListItem$Action[gz.a.c.ordinal()] = 3;
-                                                                                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05991/bcy$4.java:24: error: non-static variable a cannot be referenced from a static context
-         $SwitchMap$net$minecraft$network$play$server$S38PacketPlayerListItem$Action[gz.a.d.ordinal()] = 4;
-                                                                                       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05991/bcy$4.java:28: error: cannot find symbol
       $SwitchMap$net$minecraft$network$play$server$S45PacketTitle$Type = new int[a.values().length];
       ^
@@ -18415,12 +18073,6 @@ class bot$1 implements Comparator<bov> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06162/bpz$2.java:4: error: bpz$2 is not abstract and does not override abstract method g() in bqb
 class bpz$2 implements bqb<bpw> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06166/bqs.java:239: error: non-static variable a cannot be referenced from a static context
-            avh.a.f.a(16.0F);
-               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06166/bqs.java:239: error: float cannot be dereferenced
-            avh.a.f.a(16.0F);
-                 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06168/cm.java:16: error: cannot infer type arguments for b<>
       return new cm.b<>(var0, b(Iterable.class, var1), null);
              ^
@@ -18543,24 +18195,11 @@ final class ek$3 extends no<LocalEventLoopGroup> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06186/eo.java:17: error: eo is not abstract and does not override abstract method encode(ChannelHandlerContext,ff,ByteBuf) in MessageToByteEncoder
 public class eo extends MessageToByteEncoder<ff> {
        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06197/gz$1.java:4: error: non-static variable a cannot be referenced from a static context
-   static final int[] $SwitchMap$net$minecraft$network$play$server$S38PacketPlayerListItem$Action = new int[gz.a.values().length];
-                                                                                                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06197/gz$1.java:7: error: non-static variable a cannot be referenced from a static context
-         $SwitchMap$net$minecraft$network$play$server$S38PacketPlayerListItem$Action[gz.a.a.ordinal()] = 1;
-                                                                                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06197/gz$1.java:12: error: non-static variable a cannot be referenced from a static context
-         $SwitchMap$net$minecraft$network$play$server$S38PacketPlayerListItem$Action[gz.a.b.ordinal()] = 2;
-                                                                                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06197/gz$1.java:17: error: non-static variable a cannot be referenced from a static context
-         $SwitchMap$net$minecraft$network$play$server$S38PacketPlayerListItem$Action[gz.a.c.ordinal()] = 3;
-                                                                                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06197/gz$1.java:22: error: non-static variable a cannot be referenced from a static context
-         $SwitchMap$net$minecraft$network$play$server$S38PacketPlayerListItem$Action[gz.a.d.ordinal()] = 4;
-                                                                                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06197/gz$1.java:27: error: non-static variable a cannot be referenced from a static context
-         $SwitchMap$net$minecraft$network$play$server$S38PacketPlayerListItem$Action[gz.a.e.ordinal()] = 5;
-                                                                                       ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06197/gz$1.java:27: error: cannot find symbol
+         $SwitchMap$net$minecraft$network$play$server$S38PacketPlayerListItem$Action[gzANames.e.ordinal()] = 5;
+                                                                                             ^
+  symbol:   variable e
+  location: class gzANames
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06202/le$1.java:4: error: le$1 is not abstract and does not override abstract method apply(pr) in Predicate
 class le$1 implements Predicate<pr> {
 ^
@@ -18702,24 +18341,17 @@ class ll$6 implements Callable<String> {
                    ^
   symbol:   variable o
   location: variable a of type File
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06216/lx.java:175: error: non-static variable a cannot be referenced from a static context
-      this.a(new gz(gz.a.a, var1));
-                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06216/lx.java:182: error: non-static variable a cannot be referenced from a static context
-         var1.a.a(new gz(gz.a.a, var4));
-                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06216/lx.java:209: error: non-static variable a cannot be referenced from a static context
-      this.a(new gz(gz.a.e, var1));
-                      ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06216/lx.java:209: error: cannot find symbol
+      this.a(new gz(gzANames.e, var1));
+                            ^
+  symbol:   variable e
+  location: class gzANames
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06216/lx.java:214: error: incompatible types: String cannot be converted to md
          md var5 = (md)this.k.b(var2);
                                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06216/lx.java:252: error: incompatible types: Object cannot be converted to lf
       for (lf var6 : var3) {
                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06216/lx.java:397: error: non-static variable a cannot be referenced from a static context
-         this.a(new gz(gz.a.c, this.i));
-                         ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06217/ne$1.java:16: error: incompatible types: ne cannot be converted to Class
       List var1 = (List)ne.a(this.this$0).get(this.this$0.b(this.val$localvar_getByClass_0));
                                  ^
@@ -19021,12 +18653,11 @@ final class zw$9 implements Function<zx, String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06267/aRv.java:11: error: aRv is not abstract and does not override abstract method Wg() in Ut
 public class aRv implements Ut {
        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06267/aRv.java:15: error: non-static variable a cannot be referenced from a static context
-      ave.A().t.a(avh.a.FAST_RENDER, 0);
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06267/aRv.java:15: error: float cannot be dereferenced
-      ave.A().t.a(avh.a.FAST_RENDER, 0);
-                       ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06267/aRv.java:15: error: cannot find symbol
+      ave.A().t.a(avhANames.FAST_RENDER, 0);
+                  ^
+  symbol:   variable avhANames
+  location: class aRv
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06267/aRv.java:19: error: cannot find symbol
       return Shaders.isShadowPass;
                     ^
@@ -19770,78 +19401,66 @@ public class aRv implements Ut {
   required: String
   found:    String,String
   reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:13: error: non-static variable a cannot be referenced from a static context
-      avh.a.LAGOMETER,
-         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:13: error: float cannot be dereferenced
-      avh.a.LAGOMETER,
-           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:14: error: non-static variable a cannot be referenced from a static context
-      avh.a.PROFILER,
-         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:14: error: float cannot be dereferenced
-      avh.a.PROFILER,
-           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:15: error: non-static variable a cannot be referenced from a static context
-      avh.a.SHOW_FPS,
-         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:15: error: float cannot be dereferenced
-      avh.a.SHOW_FPS,
-           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:16: error: non-static variable a cannot be referenced from a static context
-      avh.a.ADVANCED_TOOLTIPS,
-         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:16: error: float cannot be dereferenced
-      avh.a.ADVANCED_TOOLTIPS,
-           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:17: error: non-static variable a cannot be referenced from a static context
-      avh.a.WEATHER,
-         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:17: error: float cannot be dereferenced
-      avh.a.WEATHER,
-           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:18: error: non-static variable a cannot be referenced from a static context
-      avh.a.TIME,
-         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:18: error: float cannot be dereferenced
-      avh.a.TIME,
-           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:19: error: non-static variable a cannot be referenced from a static context
-      avh.a.v,
-         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:19: error: float cannot be dereferenced
-      avh.a.v,
-           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:20: error: non-static variable a cannot be referenced from a static context
-      avh.a.FULLSCREEN_MODE,
-         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:20: error: float cannot be dereferenced
-      avh.a.FULLSCREEN_MODE,
-           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:21: error: non-static variable a cannot be referenced from a static context
-      avh.a.h,
-         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:21: error: float cannot be dereferenced
-      avh.a.h,
-           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:22: error: non-static variable a cannot be referenced from a static context
-      avh.a.AUTOSAVE_TICKS,
-         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:22: error: float cannot be dereferenced
-      avh.a.AUTOSAVE_TICKS,
-           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:23: error: non-static variable a cannot be referenced from a static context
-      avh.a.SCREENSHOT_SIZE,
-         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:23: error: float cannot be dereferenced
-      avh.a.SCREENSHOT_SIZE,
-           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:24: error: non-static variable a cannot be referenced from a static context
-      avh.a.SHOW_GL_ERRORS
-         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:24: error: float cannot be dereferenced
-      avh.a.SHOW_GL_ERRORS
-           ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:13: error: cannot find symbol
+      avhANames.LAGOMETER,
+      ^
+  symbol:   variable avhANames
+  location: class GuiOtherSettingsOF
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:14: error: cannot find symbol
+      avhANames.PROFILER,
+      ^
+  symbol:   variable avhANames
+  location: class GuiOtherSettingsOF
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:15: error: cannot find symbol
+      avhANames.SHOW_FPS,
+      ^
+  symbol:   variable avhANames
+  location: class GuiOtherSettingsOF
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:16: error: cannot find symbol
+      avhANames.ADVANCED_TOOLTIPS,
+      ^
+  symbol:   variable avhANames
+  location: class GuiOtherSettingsOF
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:17: error: cannot find symbol
+      avhANames.WEATHER,
+      ^
+  symbol:   variable avhANames
+  location: class GuiOtherSettingsOF
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:18: error: cannot find symbol
+      avhANames.TIME,
+      ^
+  symbol:   variable avhANames
+  location: class GuiOtherSettingsOF
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:19: error: cannot find symbol
+      avhANames.v,
+      ^
+  symbol:   variable avhANames
+  location: class GuiOtherSettingsOF
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:20: error: cannot find symbol
+      avhANames.FULLSCREEN_MODE,
+      ^
+  symbol:   variable avhANames
+  location: class GuiOtherSettingsOF
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:21: error: cannot find symbol
+      avhANames.h,
+      ^
+  symbol:   variable avhANames
+  location: class GuiOtherSettingsOF
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:22: error: cannot find symbol
+      avhANames.AUTOSAVE_TICKS,
+      ^
+  symbol:   variable avhANames
+  location: class GuiOtherSettingsOF
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:23: error: cannot find symbol
+      avhANames.SCREENSHOT_SIZE,
+      ^
+  symbol:   variable avhANames
+  location: class GuiOtherSettingsOF
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:24: error: cannot find symbol
+      avhANames.SHOW_GL_ERRORS
+      ^
+  symbol:   variable avhANames
+  location: class GuiOtherSettingsOF
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:26: error: cannot find symbol
    private TooltipManager tooltipManager = new TooltipManager(this, new TooltipProviderOptions());
                                                                         ^
@@ -19857,23 +19476,21 @@ public class aRv implements Ut {
                                          ^
   symbol:   class GuiOptionButtonOF
   location: class GuiOtherSettingsOF
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:45: error: non-static variable a cannot be referenced from a static context
-            if (var2 == avh.a.v && ave.a) {
-                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:45: error: float cannot be dereferenced
-            if (var2 == avh.a.v && ave.a) {
-                             ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:45: error: cannot find symbol
+            if (var2 == avhANames.v && ave.a) {
+                        ^
+  symbol:   variable avhANames
+  location: class GuiOtherSettingsOF
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:52: error: cannot find symbol
             this.n.add(new GuiOptionSliderOF(var2.c(), var3, var4, var2));
                            ^
   symbol:   class GuiOptionSliderOF
   location: class GuiOtherSettingsOF
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:64: error: non-static variable a cannot be referenced from a static context
-            var1.j = this.settings.c(avh.a.a(var1.k));
-                                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:64: error: float cannot be dereferenced
-            var1.j = this.settings.c(avh.a.a(var1.k));
-                                          ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:64: error: cannot find symbol
+            var1.j = this.settings.c(avhANames.a(var1.k));
+                                     ^
+  symbol:   variable avhANames
+  location: class GuiOtherSettingsOF
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:82: error: cannot find symbol
          this.j.t.resetSettings();
                  ^
@@ -20311,86 +19928,8 @@ public class aRv implements Ut {
               ^
   symbol:   variable v
   location: class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9996/AvhNames.java:10: error: incompatible types: boolean cannot be converted to int
-      return a.a.a();
-                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9996/AvhNames.java:14: error: incompatible types: boolean cannot be converted to int
-      return a.b.a();
-                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9996/AvhNames.java:18: error: incompatible types: boolean cannot be converted to int
-      return a.c.a();
-                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9996/AvhNames.java:22: error: incompatible types: boolean cannot be converted to int
-      return a.d.a();
-                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9996/AvhNames.java:26: error: incompatible types: boolean cannot be converted to int
-      return a.e.a();
-                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9996/AvhNames.java:30: error: incompatible types: boolean cannot be converted to int
-      return a.f.a();
-                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9996/AvhNames.java:34: error: incompatible types: boolean cannot be converted to int
-      return a.g.a();
-                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9996/AvhNames.java:38: error: incompatible types: boolean cannot be converted to int
-      return a.h.a();
-                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9996/AvhNames.java:42: error: incompatible types: boolean cannot be converted to int
-      return a.i.a();
-                  ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9996/AvhNames.java:46: error: incompatible types: possible lossy conversion from float to int
       return a.i.f();
-                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9996/AvhNames.java:50: error: incompatible types: boolean cannot be converted to int
-      return a.j.a();
-                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9996/AvhNames.java:54: error: incompatible types: boolean cannot be converted to int
-      return a.k.a();
-                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9996/AvhNames.java:58: error: incompatible types: boolean cannot be converted to int
-      return a.l.a();
-                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9996/AvhNames.java:62: error: incompatible types: boolean cannot be converted to int
-      return a.m.a();
-                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9996/AvhNames.java:66: error: incompatible types: boolean cannot be converted to int
-      return a.n.a();
-                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9996/AvhNames.java:70: error: incompatible types: boolean cannot be converted to int
-      return a.o.a();
-                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9996/AvhNames.java:74: error: incompatible types: boolean cannot be converted to int
-      return a.p.a();
-                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9996/AvhNames.java:78: error: incompatible types: boolean cannot be converted to int
-      return a.q.a();
-                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9996/AvhNames.java:82: error: incompatible types: boolean cannot be converted to int
-      return a.r.a();
-                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9996/AvhNames.java:86: error: incompatible types: boolean cannot be converted to int
-      return a.s.a();
-                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9996/AvhNames.java:90: error: incompatible types: boolean cannot be converted to int
-      return a.t.a();
-                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9996/AvhNames.java:94: error: incompatible types: boolean cannot be converted to int
-      return a.u.a();
-                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9996/AvhNames.java:98: error: incompatible types: boolean cannot be converted to int
-      return a.v.a();
-                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9996/AvhNames.java:102: error: incompatible types: boolean cannot be converted to int
-      return a.w.a();
-                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9996/AvhNames.java:106: error: incompatible types: boolean cannot be converted to int
-      return a.x.a();
-                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9996/AvhNames.java:110: error: incompatible types: boolean cannot be converted to int
-      return a.y.a();
-                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9996/AvhNames.java:114: error: incompatible types: boolean cannot be converted to int
-      return a.z.a();
                   ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9997/AmyNames.java:10: error: cannot find symbol
       return a.a.a();
@@ -20442,5 +19981,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-4599 errors
+4429 errors
 14 warnings

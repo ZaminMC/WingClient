@@ -3,25 +3,25 @@ import mc.hv.a;
 
 // $VF: synthetic class
 class bcy$4 {
-   static final int[] $SwitchMap$net$minecraft$network$play$server$S38PacketPlayerListItem$Action = new int[gz.a.values().length];
+   static final int[] $SwitchMap$net$minecraft$network$play$server$S38PacketPlayerListItem$Action = new int[gzANames.values().length];
    static {
       try {
-         $SwitchMap$net$minecraft$network$play$server$S38PacketPlayerListItem$Action[gz.a.a.ordinal()] = 1;
+         $SwitchMap$net$minecraft$network$play$server$S38PacketPlayerListItem$Action[gzANames.a.ordinal()] = 1;
       } catch (NoSuchFieldError var7) {
       }
 
       try {
-         $SwitchMap$net$minecraft$network$play$server$S38PacketPlayerListItem$Action[gz.a.b.ordinal()] = 2;
+         $SwitchMap$net$minecraft$network$play$server$S38PacketPlayerListItem$Action[gzANames.b.ordinal()] = 2;
       } catch (NoSuchFieldError var6) {
       }
 
       try {
-         $SwitchMap$net$minecraft$network$play$server$S38PacketPlayerListItem$Action[gz.a.c.ordinal()] = 3;
+         $SwitchMap$net$minecraft$network$play$server$S38PacketPlayerListItem$Action[gzANames.c.ordinal()] = 3;
       } catch (NoSuchFieldError var5) {
       }
 
       try {
-         $SwitchMap$net$minecraft$network$play$server$S38PacketPlayerListItem$Action[gz.a.d.ordinal()] = 4;
+         $SwitchMap$net$minecraft$network$play$server$S38PacketPlayerListItem$Action[gzANames.d.ordinal()] = 4;
       } catch (NoSuchFieldError var4) {
       }
 

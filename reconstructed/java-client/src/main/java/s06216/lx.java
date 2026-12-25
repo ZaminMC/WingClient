@@ -172,14 +172,14 @@ public abstract class lx {
    public void c(lf var1) {
       this.i.add(var1);
       this.j.put(var1.aK(), var1);
-      this.a(new gz(gz.a.a, var1));
+      this.a(new gz(gzANames.a, var1));
       le var2 = this.h.a(var1.am);
       var2.d(var1);
       this.a(var1, (le)null);
 
       for (int var3 = 0; var3 < this.i.size(); var3++) {
          lf var4 = this.i.get(var3);
-         var1.a.a(new gz(gz.a.a, var4));
+         var1.a.a(new gz(gzANames.a, var4));
       }
    }
 
@@ -206,7 +206,7 @@ public abstract class lx {
          this.o.remove(var3);
       }
 
-      this.a(new gz(gz.a.e, var1));
+      this.a(new gz(gzANames.e, var1));
    }
 
    public String a(SocketAddress var1, GameProfile var2) {
@@ -394,7 +394,7 @@ public abstract class lx {
 
    public void e() {
       if (++this.u > 600) {
-         this.a(new gz(gz.a.c, this.i));
+         this.a(new gz(gzANames.c, this.i));
          this.u = 0;
       }
    }

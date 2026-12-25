@@ -6,39 +6,39 @@ final class AvhNames {
    private AvhNames() {
    }
 
-   static int ca() {
+   static boolean ca() {
       return a.a.a();
    }
 
-   static int cb() {
+   static boolean cb() {
       return a.b.a();
    }
 
-   static int cc() {
+   static boolean cc() {
       return a.c.a();
    }
 
-   static int cd() {
+   static boolean cd() {
       return a.d.a();
    }
 
-   static int ce() {
+   static boolean ce() {
       return a.e.a();
    }
 
-   static int cf() {
+   static boolean cf() {
       return a.f.a();
    }
 
-   static int cg() {
+   static boolean cg() {
       return a.g.a();
    }
 
-   static int ch() {
+   static boolean ch() {
       return a.h.a();
    }
 
-   static int ci() {
+   static boolean ci() {
       return a.i.a();
    }
 
@@ -46,71 +46,71 @@ final class AvhNames {
       return a.i.f();
    }
 
-   static int cj() {
+   static boolean cj() {
       return a.j.a();
    }
 
-   static int ck() {
+   static boolean ck() {
       return a.k.a();
    }
 
-   static int cl() {
+   static boolean cl() {
       return a.l.a();
    }
 
-   static int cm() {
+   static boolean cm() {
       return a.m.a();
    }
 
-   static int cn() {
+   static boolean cn() {
       return a.n.a();
    }
 
-   static int co() {
+   static boolean co() {
       return a.o.a();
    }
 
-   static int cp() {
+   static boolean cp() {
       return a.p.a();
    }
 
-   static int cq() {
+   static boolean cq() {
       return a.q.a();
    }
 
-   static int cr() {
+   static boolean cr() {
       return a.r.a();
    }
 
-   static int cs() {
+   static boolean cs() {
       return a.s.a();
    }
 
-   static int ct() {
+   static boolean ct() {
       return a.t.a();
    }
 
-   static int cu() {
+   static boolean cu() {
       return a.u.a();
    }
 
-   static int cv() {
+   static boolean cv() {
       return a.v.a();
    }
 
-   static int cw() {
+   static boolean cw() {
       return a.w.a();
    }
 
-   static int cx() {
+   static boolean cx() {
       return a.x.a();
    }
 
-   static int cy() {
+   static boolean cy() {
       return a.y.a();
    }
 
-   static int cz() {
+   static boolean cz() {
       return a.z.a();
    }
 

@@ -10,18 +10,18 @@ public class GuiOtherSettingsOF extends axu implements awx {
    protected String title;
    private avh settings;
    private static avh.a[] enumOptions = new avh.a[]{
-      avh.a.LAGOMETER,
-      avh.a.PROFILER,
-      avh.a.SHOW_FPS,
-      avh.a.ADVANCED_TOOLTIPS,
-      avh.a.WEATHER,
-      avh.a.TIME,
-      avh.a.v,
-      avh.a.FULLSCREEN_MODE,
-      avh.a.h,
-      avh.a.AUTOSAVE_TICKS,
-      avh.a.SCREENSHOT_SIZE,
-      avh.a.SHOW_GL_ERRORS
+      avhANames.LAGOMETER,
+      avhANames.PROFILER,
+      avhANames.SHOW_FPS,
+      avhANames.ADVANCED_TOOLTIPS,
+      avhANames.WEATHER,
+      avhANames.TIME,
+      avhANames.v,
+      avhANames.FULLSCREEN_MODE,
+      avhANames.h,
+      avhANames.AUTOSAVE_TICKS,
+      avhANames.SCREENSHOT_SIZE,
+      avhANames.SHOW_GL_ERRORS
    };
    private TooltipManager tooltipManager = new TooltipManager(this, new TooltipProviderOptions());
    private avs fullscreenButton = null;
@@ -42,7 +42,7 @@ public class GuiOtherSettingsOF extends axu implements awx {
          int var4 = this.m / 6 + 21 * (var1 / 2) - 12;
          if (!var2.a()) {
             GuiOptionButtonOF var5 = new GuiOptionButtonOF(var2.c(), var3, var4, var2, this.settings.c(var2));
-            if (var2 == avh.a.v && ave.a) {
+            if (var2 == avhANames.v && ave.a) {
                var5.l = false;
                this.fullscreenButton = var5;
             }
@@ -61,7 +61,7 @@ public class GuiOtherSettingsOF extends axu implements awx {
       if (var1.l) {
          if (var1.k < 200 && var1 instanceof awe) {
             this.settings.a(((awe)var1).c(), 1);
-            var1.j = this.settings.c(avh.a.a(var1.k));
+            var1.j = this.settings.c(avhANames.a(var1.k));
          }
 
          if (var1.k == 200) {

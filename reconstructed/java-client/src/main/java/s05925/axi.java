@@ -48,7 +48,7 @@ public class axi extends axu {
    protected void a(avs var1) {
       if (var1.l) {
          if (var1.k == 2) {
-            this.f.a(bde.a.values()[(this.f.b().ordinal() + 1) % bde.a.values().length]);
+            this.f.a(bdeANames.values()[(this.f.b().ordinal() + 1) % bdeANames.values().length]);
             this.i.j = bnq.a("addServer.resourcePack", new Object[0]) + ": " + this.f.b().a().d();
          } else if (var1.k == 1) {
             this.a.a(false, 0);
