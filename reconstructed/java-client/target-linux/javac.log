@@ -100,9 +100,6 @@
                 ^
   symbol:   class xi
   location: class mc
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02197/aPH.java:26: error: method a(Vg,int,int) is already defined in class aPH
-   public void a(@NotNull Vg var1, int var2, int var3) {
-               ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02198/aPI.java:9: error: cannot find symbol
    aPI(mc.adm var1, GameProfile var2) {
          ^
@@ -268,11 +265,6 @@ import sun.misc.Unsafe;
       (argument mismatch; bdb cannot be converted to int)
     method bda.a(zx,int) is not applicable
       (argument mismatch; bdb cannot be converted to zx)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:348: error: cannot find symbol
-         if (var2.b != 1 || var5 != null || aPH.cVK) {
-                                               ^
-  symbol:   variable cVK
-  location: class aPH
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06263/zx.java:478: error: incompatible types: Multimap<String,qd> cannot be converted to Multimap<String,String>
       Multimap<String, String> var18 = this.B();
                                              ^
@@ -3535,12 +3527,6 @@ final class aOR implements Function<zx, Vg> {
   both method <V>a(Callable<V>) in ave and method a(Runnable) in ave match
   where V is a type-variable:
     V extends Object declared in method <V>a(Callable<V>)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02174/aOl.java:278: error: constructor aPH in class aPH cannot be applied to given types;
-         this.cTx = new aPH(this.minecraft.ag());
-                    ^
-  required: no arguments
-  found:    bjh
-  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02174/aOl.java:295: error: incompatible types: mc.ave cannot be converted to net.badlion.a.ave
          this.cTz = new aOG(this.minecraft);
                                 ^
@@ -3559,62 +3545,9 @@ final class aOR implements Function<zx, Vg> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02197/aPH.java:15: error: aPH is not abstract and does not override abstract method a(Vg,int,String) in Wd
 public class aPH implements Wd {
        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02197/aPH.java:16: error: a(Vg,int,String) in aPH cannot implement a(Vg,int,String) in Wd
-   public void a(Vg var1, int var2, String var3) {
-               ^
-  return type void is not compatible with WJ
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02197/aPH.java:17: error: incompatible types: String cannot be converted to int
-      this.a(var1, var2, (int)var3);
-                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02197/aPH.java:27: error: no suitable method found for a(Vg,int,int,boolean,boolean)
-      this.a(var1, var2, var3, true, true);
-          ^
-    method aPH.a(Vg,int,String) is not applicable
-      (actual and formal argument lists differ in length)
-    method aPH.a(Vg,int,int) is not applicable
-      (actual and formal argument lists differ in length)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02197/aPH.java:28: error: cannot find symbol
-      this.cVM.a(((aOW)var1).bJk(), ((aOO)var2).bJi(), var3, var4, var5);
-                                                             ^
-  symbol:   variable var4
-  location: class aPH
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02197/aPH.java:28: error: cannot find symbol
-      this.cVM.a(((aOW)var1).bJk(), ((aOO)var2).bJi(), var3, var4, var5);
-                                                                   ^
-  symbol:   variable var5
-  location: class aPH
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02197/aPH.java:28: error: cannot find symbol
-      this.cVM.a(((aOW)var1).bJk(), ((aOO)var2).bJi(), var3, var4, var5);
-          ^
-  symbol: variable cVM
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02197/aPH.java:28: error: incompatible types: int cannot be converted to aOO
-      this.cVM.a(((aOW)var1).bJk(), ((aOO)var2).bJi(), var3, var4, var5);
-                                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02197/aPH.java:29: error: variable var3 is already defined in method a(Vg,int,int)
-      zx var3 = ((aOO)var1).bJi();
-         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02197/aPH.java:30: error: cannot find symbol
-      cVL.c(3, var3);
-      ^
-  symbol:   variable cVL
-  location: class aPH
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02197/aPH.java:31: error: cannot find symbol
-      new bks(((aPG)var2).bJt()).a(cVL, 0.0F, 0.0F, 0.0F, 0.0F, 0.0F, 0.0F, 0.0F);
-                                   ^
-  symbol:   variable cVL
-  location: class aPH
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02197/aPH.java:31: error: incompatible types: int cannot be converted to aPG
-      new bks(((aPG)var2).bJt()).a(cVL, 0.0F, 0.0F, 0.0F, 0.0F, 0.0F, 0.0F, 0.0F);
-                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02197/aPH.java:32: error: cannot find symbol
-      cVL.c(3, null);
-      ^
-  symbol:   variable cVL
-  location: class aPH
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02197/aPH.java:36: error: cannot find symbol
-      for (blb var5 : this.cVN.getLayerRenderers()) {
-                          ^
-  symbol: variable cVN
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02197/aPH.java:61: error: float cannot be dereferenced
+      var7.f().a(bgr.b.e);
+                      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02175/aOm.java:21: error: reference to k is ambiguous
       this.cTT.k(null);
               ^
@@ -9628,16 +9561,6 @@ class ayf$c$1 implements Comparator<mu> {
             ais.bhk.a(null);
                    ^
   both method a(Vk) in r and method a(ais) in r match
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05943/ayl.java:152: error: cannot find symbol
-                  aPH.cVK = true;
-                     ^
-  symbol:   variable cVK
-  location: class aPH
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05943/ayl.java:160: error: cannot find symbol
-            aPH.cVK = false;
-               ^
-  symbol:   variable cVK
-  location: class aPH
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05943/ayl.java:231: error: cannot find symbol
                   var34 = "" + a.o + "0";
                                 ^
@@ -13313,5 +13236,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-2838 errors
+2821 errors
 14 warnings
