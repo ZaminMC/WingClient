@@ -6,6 +6,7 @@ import net.badlion.a.asw;
 
 // $VF: synthetic class
 class g {
+   static final int[] bHW = new int[asw.values().length];
    static {
       try {
          bHW[asw.JUNGLE_TEMPLE.ordinal()] = 1;

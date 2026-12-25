@@ -3,6 +3,7 @@ import mc.va.a;
 
 // $VF: synthetic class
 class ave$10 {
+   static final int[] $SwitchMap$net$minecraft$entity$item$EntityMinecart$EnumMinecartType = new int[a.values().length];
    static {
       try {
          $SwitchMap$net$minecraft$entity$item$EntityMinecart$EnumMinecartType[a.c.ordinal()] = 1;
@@ -29,7 +30,7 @@ class ave$10 {
       } catch (NoSuchFieldError var4) {
       }
 
-      $SwitchMap$net$minecraft$util$MovingObjectPosition$MovingObjectType = new int[auh.a.values().length];
+      $SwitchMap$net$minecraft$util$MovingObjectPosition$MovingObjectType = new int[auh.values().length];
 
       try {
          $SwitchMap$net$minecraft$util$MovingObjectPosition$MovingObjectType[auh.a.c.ordinal()] = 1;

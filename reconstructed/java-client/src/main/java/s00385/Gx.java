@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class Gx {
+   static final int[] aih = new int[Gw.a.values().length];
    static {
       try {
          aih[Gw.a.FORWARD.ordinal()] = 1;

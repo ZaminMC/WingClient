@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class aLT {
+   static final int[] cPH = new int[Wk.values().length];
    static {
       try {
          cPH[Wk.ANVIL.ordinal()] = 1;

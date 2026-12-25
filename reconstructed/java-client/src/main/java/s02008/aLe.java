@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class aLe {
+   static final int[] aNC = new int[Xe.values().length];
    static {
       try {
          aNC[Xe.DOWN.ordinal()] = 1;

@@ -6,6 +6,7 @@ import net.badlion.a.aNH;
 
 // $VF: synthetic class
 class b {
+   static final int[] ea = new int[aNH.values().length];
    static {
       try {
          ea[aNH.BOW.ordinal()] = 1;

@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class aoY {
+   static final int[] bEO = new int[gb.values().length];
    static {
       try {
          bEO[gb.TEXT.ordinal()] = 1;

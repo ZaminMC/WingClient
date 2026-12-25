@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class arR {
+   static final int[] bUV = new int[arP.a.values().length];
    static {
       try {
          bUV[arP.a.CHRONOMATRON.ordinal()] = 1;

@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class Iy {
+   static final int[] alg = new int[Iq.b.values().length];
    static {
       try {
          alg[Iq.b.ROUNDED.ordinal()] = 1;

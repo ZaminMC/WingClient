@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class Te {
+   static final int[] aJP = new int[aNs.a.values().length];
    static {
       try {
          aJP[aNs.a.OPTION.ordinal()] = 1;

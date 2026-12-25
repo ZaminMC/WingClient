@@ -3,6 +3,7 @@ import mc.bph.a.a;
 
 // $VF: synthetic class
 class bpz$3 {
+   static final int[] $SwitchMap$net$minecraft$client$audio$SoundList$SoundEntry$Type = new int[a.values().length];
    static {
       try {
          $SwitchMap$net$minecraft$client$audio$SoundList$SoundEntry$Type[a.a.ordinal()] = 1;

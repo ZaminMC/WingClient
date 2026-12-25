@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class Ne {
+   static final int[] aAn = new int[Nc.b.values().length];
    static {
       try {
          aAn[Nc.b.TEXTURE.ordinal()] = 1;

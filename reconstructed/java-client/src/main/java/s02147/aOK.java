@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class aOK {
+   static final int[] cUv = new int[Vn.values().length];
    static {
       try {
          cUv[Vn.ENDER_CHEST.ordinal()] = 1;

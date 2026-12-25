@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class ConnectedTextures$1 {
+   static final int[] $SwitchMap$net$minecraft$util$EnumFacing = new int[cq.values().length];
    static {
       try {
          $SwitchMap$net$minecraft$util$EnumFacing[cq.a.ordinal()] = 1;

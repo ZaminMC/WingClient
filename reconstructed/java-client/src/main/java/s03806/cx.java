@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class cx {
+   static final int[] hO = new int[Ly.b.values().length];
    static {
       try {
          hO[Ly.b.SKIN_IMAGE.ordinal()] = 1;

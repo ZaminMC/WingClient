@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class auF {
+   static final int[] chZ = new int[auE.a.values().length];
    static {
       try {
          chZ[auE.a.SOLO_NORMAL.ordinal()] = 1;

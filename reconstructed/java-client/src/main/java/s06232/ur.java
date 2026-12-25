@@ -528,7 +528,7 @@ public class ur extends pk {
    public void J() {
       super.J();
       if (this.isThePlayerAngler()) {
-         ais.bhK.E(null);
+         ais.bhK.E((Runnable)null);
       }
 
       if (this.b != null) {

@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class nT {
+   static final int[] Hs = new int[nK.values().length];
    static {
       try {
          Hs[nK.REFORGES.ordinal()] = 1;

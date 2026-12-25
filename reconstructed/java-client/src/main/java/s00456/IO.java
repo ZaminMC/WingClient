@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class IO {
+   static final int[] DB = new int[Xv.a.values().length];
    static {
       try {
          DB[Xv.a.KEY_NUMPAD0.ordinal()] = 1;

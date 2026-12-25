@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class MI {
+   static final int[] ayL = new int[XR.a.values().length];
    static {
       try {
          ayL[XR.a.OSX.ordinal()] = 1;

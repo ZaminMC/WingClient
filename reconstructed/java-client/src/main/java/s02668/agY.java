@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class agY {
+   static final int[] beL = new int[aha.a.values().length];
    static {
       try {
          beL[aha.a.NOTHING.ordinal()] = 1;

@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class aEm {
+   static final int[] cwn = new int[Wg.values().length];
    static {
       try {
          cwn[Wg.HEAD.ordinal()] = 1;

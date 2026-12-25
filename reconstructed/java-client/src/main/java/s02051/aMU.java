@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class aMU {
+   static final int[] cRN = new int[aNp.a.values().length];
    static {
       try {
          cRN[aNp.a.SET_VALUE.ordinal()] = 1;

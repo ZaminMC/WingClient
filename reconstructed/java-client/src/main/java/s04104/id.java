@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class id {
+   static final int[] AM = new int[hX.a.values().length];
    static {
       try {
          AM[hX.a.WELCOME.ordinal()] = 1;

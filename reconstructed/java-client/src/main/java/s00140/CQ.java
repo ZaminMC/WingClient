@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class CQ {
+   static final int[] abG = new int[UD.a.values().length];
    static {
       try {
          abG[UD.a.MC_FUNCTION.ordinal()] = 1;

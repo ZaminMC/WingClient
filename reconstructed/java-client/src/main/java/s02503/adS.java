@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class adS {
+   static final int[] aXc = new int[adR.a.values().length];
    static {
       try {
          aXc[adR.a.OPTIONAL.ordinal()] = 1;

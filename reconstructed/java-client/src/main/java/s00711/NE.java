@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class NE {
+   static final int[] aCc = new int[NB.a.values().length];
    static {
       try {
          aCc[NB.a.STRIKE_THROUGH.ordinal()] = 1;

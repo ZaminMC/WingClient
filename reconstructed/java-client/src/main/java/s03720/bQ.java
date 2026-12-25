@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class bQ {
+   static final int[] $SwitchMap$net$minecraft$client$renderer$vertex$VertexFormatElement$EnumUsage = new int[bmv.b.values().length];
    static {
       try {
          $SwitchMap$net$minecraft$client$renderer$vertex$VertexFormatElement$EnumUsage[bmv.b.a.ordinal()] = 1;

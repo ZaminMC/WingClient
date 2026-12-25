@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class jm {
+   static final int[] ea = new int[aNH.values().length];
    static {
       try {
          ea[aNH.INSIDER_NAMETAG_BORDER.ordinal()] = 1;

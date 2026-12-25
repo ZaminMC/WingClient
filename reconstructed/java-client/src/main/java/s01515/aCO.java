@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class aCO {
+   static final int[] cns = new int[aCN.a.values().length];
    static {
       try {
          cns[aCN.a.RAINBOW.ordinal()] = 1;
@@ -20,7 +21,7 @@ class aCO {
       } catch (NoSuchFieldError var5) {
       }
 
-      csv = new int[aCN.b.values().length];
+      csv = new int[aCN.values().length];
 
       try {
          csv[aCN.b.TOP_LEFT.ordinal()] = 1;

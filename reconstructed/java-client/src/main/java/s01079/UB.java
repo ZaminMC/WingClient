@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class UB {
+   static final int[] aLe = new int[UA.values().length];
    static {
       try {
          aLe[UA.SOUTH.ordinal()] = 1;

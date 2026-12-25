@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class LQ {
+   static final int[] atw = new int[aCm.a.values().length];
    static {
       try {
          atw[aCm.a.CHAT.ordinal()] = 1;

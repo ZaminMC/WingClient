@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class asn {
+   static final int[] bWH = new int[asm.e.values().length];
    static {
       try {
          bWH[asm.e.OPERATION.ordinal()] = 1;

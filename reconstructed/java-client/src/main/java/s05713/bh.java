@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class bh {
+   static final int[] cGK = new int[bg.a.values().length];
    static {
       try {
          cGK[bg.a.VERTEX.ordinal()] = 1;

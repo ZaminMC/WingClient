@@ -58,7 +58,7 @@ public class ek extends SimpleChannelInboundHandler<ff> {
       this.h = var1;
    }
 
-   public void channelActive(ChannelHandlerContext var1) {
+   public void channelActive(ChannelHandlerContext var1) throws Exception {
       super.channelActive(var1);
       this.k = var1.channel();
       this.l = this.k.remoteAddress();

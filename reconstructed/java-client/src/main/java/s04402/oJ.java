@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class oJ {
+   static final int[] IZ = new int[UX.values().length];
    static {
       try {
          Ja[oG.b.WEAPONS.ordinal()] = 1;

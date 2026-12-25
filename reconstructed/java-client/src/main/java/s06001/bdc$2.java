@@ -3,6 +3,7 @@ import com.mojang.authlib.minecraft.MinecraftProfileTexture.Type;
 
 // $VF: synthetic class
 class bdc$2 {
+   static final int[] $SwitchMap$com$mojang$authlib$minecraft$MinecraftProfileTexture$Type = new int[Type.values().length];
    static {
       try {
          $SwitchMap$com$mojang$authlib$minecraft$MinecraftProfileTexture$Type[Type.SKIN.ordinal()] = 1;

@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class aru {
+   static final int[] bTo = new int[art.b.values().length];
    static {
       try {
          bTo[art.b.BOMB.ordinal()] = 1;

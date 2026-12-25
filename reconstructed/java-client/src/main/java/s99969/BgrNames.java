@@ -2,22 +2,22 @@ package mc;
 
 import mc.bgr.b;
 
-final class BgrNames {
+public final class BgrNames {
    private BgrNames() {
    }
 
-   static b e() {
+   public static b e() {
       return b.e;
    }
 
-   static b c() {
+   public static b c() {
       return b.c;
    }
 
-   static b rd() {
+   public static b rd() {
       return b.d;
    }
-   static b rb() {
+   public static b rb() {
       return b.b;
    }
 }

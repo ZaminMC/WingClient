@@ -6,6 +6,7 @@ import net.badlion.a.Xe;
 
 // $VF: synthetic class
 class C {
+   static final int[] aNC = new int[Xe.values().length];
    static {
       try {
          aNC[Xe.EAST.ordinal()] = 1;

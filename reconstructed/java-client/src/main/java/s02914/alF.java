@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class alF {
+   static final int[] buJ = new int[alE.values().length];
    static {
       try {
          buJ[alE.FAILED.ordinal()] = 1;

@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class ayp {
+   static final int[] cns = new int[aCN.a.values().length];
    static {
       try {
          cns[aCN.a.BREATHING.ordinal()] = 1;

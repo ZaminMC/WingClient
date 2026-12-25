@@ -1,6 +1,7 @@
 package mc;
 // $VF: synthetic class
 class avh$2 {
+   static final int[] $SwitchMap$net$minecraft$client$settings$GameSettings$Options = new int[avh.a.values().length];
    static {
       try {
          $SwitchMap$net$minecraft$client$settings$GameSettings$Options[avh.a.a.ordinal()] = 1;

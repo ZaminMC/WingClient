@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class PH {
+   static final int[] aGk = new int[aJk.values().length];
    static {
       try {
          aGk[aJk.TALKING.ordinal()] = 1;

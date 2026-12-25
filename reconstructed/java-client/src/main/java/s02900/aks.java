@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class aks {
+   static final int[] brv = new int[akr.a.values().length];
    static {
       try {
          brv[akr.a.WOOD.ordinal()] = 1;

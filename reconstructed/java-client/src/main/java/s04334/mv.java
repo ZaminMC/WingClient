@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class mv {
+   static final int[] FH = new int[XT.values().length];
    static {
       try {
          FH[XT.OVERWORLD.ordinal()] = 1;

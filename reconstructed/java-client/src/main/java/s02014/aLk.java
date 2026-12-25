@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class aLk {
+   static final int[] cNv = new int[aLz.values().length];
    static {
       try {
          cNv[aLz.OVERLAY_CTM.ordinal()] = 1;

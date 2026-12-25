@@ -344,7 +344,7 @@ public class ave implements od, os {
       }
    }
 
-   private void am() {
+   private void am() throws IOException, LWJGLException {
       aBh.lt("start-game");
       db.vanillaSettings.e(new File(this.v, "options.txt"));
       aBh.lt("vanilla-settings");
@@ -618,7 +618,7 @@ public class ave implements od, os {
       this.aE = new bqo(new bL("Twitch streams are no longer supported"));
    }
 
-   private void ap() {
+   private void ap() throws LWJGLException {
       Display.setResizable(true);
 
       try {
@@ -639,7 +639,7 @@ public class ave implements od, os {
       }
    }
 
-   private void aq() {
+   private void aq() throws LWJGLException {
       if (this.T && !SystemUtils.IS_OS_MAC_OSX) {
          Display.setFullscreen(true);
          DisplayMode var1 = Display.getDisplayMode();
@@ -654,9 +654,9 @@ public class ave implements od, os {
       return this.Y;
    }
 
-   private void ar() {
+   private void ar() throws IOException {
       g.a var1 = GNames.currentA();
-      if (var1 != g.a.d) {
+      if (var1 != GNames.dConst()) {
          InputStream var2 = null;
          InputStream var3 = null;
 
@@ -768,7 +768,7 @@ public class ave implements od, os {
       net.badlion.clientcommon.hooks.n.Lc();
    }
 
-   private ByteBuffer a(InputStream var1) {
+   private ByteBuffer a(InputStream var1) throws IOException {
       BufferedImage var2 = ImageIO.read(var1);
       int[] var3 = var2.getRGB(0, 0, var2.getWidth(), var2.getHeight(), (int[])null, 0, var2.getWidth());
       ByteBuffer var4 = ByteBuffer.allocate(4 * var3.length);
@@ -781,7 +781,7 @@ public class ave implements od, os {
       return var4;
    }
 
-   private void au() {
+   private void au() throws LWJGLException {
       HashSet<DisplayMode> var1 = Sets.<DisplayMode>newHashSet();
       Collections.addAll(var1, Display.getAvailableDisplayModes());
       DisplayMode var2 = Display.getDesktopDisplayMode();
@@ -1063,7 +1063,7 @@ public class ave implements od, os {
          dt.w("process");
 
          while (!this.aM.isEmpty()) {
-            g.a(this.aM.poll(), K);
+            GNames.runTask(this.aM.poll(), K);
          }
 
          dt.x("process");
@@ -1443,7 +1443,7 @@ public class ave implements od, os {
          }
 
          boolean var1 = db.eX() && db.getInstance().getWrapper().getActiveModProfile().getBetterframesConfig().getLiteShowVanillaEscapeMenu().booleanValue();
-         Class<hL> var2 = var1 ? hL.class : hm.class;
+         Class<? extends yM> var2 = var1 ? hL.class : hm.class;
          db.getInstance().fI().k(var2);
          if (this.F() && !this.aj.b()) {
             this.aH.a();
@@ -1615,11 +1615,7 @@ public class ave implements od, os {
          K.error("Couldn't toggle fullscreen", var3);
       }
 
-      try {
-         Wrapper.getInstance().handleFullScreen();
-      } catch (LWJGLException var2) {
-         var2.printStackTrace();
-      }
+      Wrapper.getInstance().handleFullScreen();
    }
 
    public void frameResize(int var1, int var2) {

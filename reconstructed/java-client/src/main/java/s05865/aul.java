@@ -99,15 +99,19 @@ public class aul extends auq {
       this.a.b(this);
    }
 
-   public a i() {
+   public auq.a i() {
       return this.i;
    }
 
-   public a j() {
+   public auq.a j() {
       return this.j;
    }
 
-   public void b(a var1) {
+   public void a(auq.a var1) {
+      this.i = var1;
+   }
+
+   public void b(auq.a var1) {
       this.j = var1;
       this.a.b(this);
    }

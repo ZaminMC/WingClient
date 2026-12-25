@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class bY {
+   static final int[] cIV = new int[bd.values().length];
    static {
       try {
          cIV[bd.STRIKE_THROUGH.ordinal()] = 1;

@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class arO {
+   static final int[] aNC = new int[Xe.values().length];
    static {
       try {
          bUx[arN.a.UP.ordinal()] = 1;

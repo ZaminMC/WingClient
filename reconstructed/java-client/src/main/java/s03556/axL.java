@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class axL {
+   static final int[] cmW = new int[axJ.e.values().length];
    static {
       try {
          cmW[axJ.e.SECONDS.ordinal()] = 1;

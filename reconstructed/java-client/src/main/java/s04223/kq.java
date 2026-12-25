@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class kq {
+   static final int[] ea = new int[aNH.values().length];
    static {
       try {
          ea[aNH.EMOTE.ordinal()] = 1;

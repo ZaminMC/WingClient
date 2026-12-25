@@ -3,6 +3,7 @@ import mc.yj.a;
 
 // $VF: synthetic class
 class bkn$1 {
+   static final int[] $SwitchMap$net$minecraft$item$ItemArmor$ArmorMaterial = new int[a.values().length];
    static {
       try {
          $SwitchMap$net$minecraft$item$ItemArmor$ArmorMaterial[a.a.ordinal()] = 1;

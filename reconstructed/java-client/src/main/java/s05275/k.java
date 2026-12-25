@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class k {
+   static final int[] bRC = new int[DwarvenMinesScoreboard.a.values().length];
    static {
       try {
          bRC[DwarvenMinesScoreboard.a.COMMISSIONS.ordinal()] = 1;

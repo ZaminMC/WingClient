@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class tg {
+   static final int[] NZ = new int[aic.a.values().length];
    static {
       try {
          NZ[aic.a.MP4_CUSTOM_BITRATE.ordinal()] = 1;

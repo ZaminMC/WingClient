@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class apj {
+   static final int[] bFp = new int[abF.b.values().length];
    static {
       try {
          bFp[abF.b.BEFORE_HEAD.ordinal()] = 1;

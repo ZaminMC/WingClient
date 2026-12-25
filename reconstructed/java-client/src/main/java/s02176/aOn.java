@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class aOn {
+   static final int[] cTU = new int[net.badlion.clientcommon.util.ck.values().length];
    static {
       try {
          cTU[net.badlion.clientcommon.util.ck.BASS.ordinal()] = 1;

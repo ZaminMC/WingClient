@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class arZ {
+   static final int[] IZ = new int[UX.values().length];
    static {
       try {
          IZ[UX.PURPLE_WOOL.ordinal()] = 1;

@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class auz {
+   static final int[] chW = new int[auy.a.values().length];
    static {
       try {
          chW[auy.a.FACEOFF.ordinal()] = 1;

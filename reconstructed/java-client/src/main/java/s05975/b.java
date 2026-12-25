@@ -76,7 +76,7 @@ public class b {
    public String d() {
       StringWriter var1 = null;
       PrintWriter var2 = null;
-      Object var3 = this.c;
+      Throwable var3 = this.c;
       if (var3.getMessage() == null) {
          if (var3 instanceof NullPointerException) {
             var3 = new NullPointerException(this.b);

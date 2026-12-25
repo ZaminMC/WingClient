@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class aDI {
+   static final int[] cvT = new int[dF.c.values().length];
    static {
       try {
          cvT[dF.c.RECTANGLE.ordinal()] = 1;

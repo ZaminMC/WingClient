@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class akP {
+   static final int[] btI = new int[alK.values().length];
    static {
       try {
          btI[alK.ONE_BY_ONE.ordinal()] = 1;

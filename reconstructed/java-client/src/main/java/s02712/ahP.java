@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class ahP {
+   static final int[] bfP = new int[ahO.d.values().length];
    static {
       try {
          bfP[ahO.d.LEFT.ordinal()] = 1;

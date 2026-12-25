@@ -43,7 +43,11 @@ public abstract class biv<T extends pk> {
       this.a((T)var1, var2, var4, var6);
    }
 
-   protected void a(T var1, double var2, double var4, double var6) {
+   protected boolean b(T var1) {
+      return var1.aO() && var1.l_();
+   }
+
+protected void a(T var1, double var2, double var4, double var6) {
       if (this.b((T)var1)) {
          this.a((T)var1, var1.getCachedFormattedName(), var2, var4, var6, 64);
       }

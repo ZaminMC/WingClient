@@ -1,6 +1,7 @@
 package mc;
 // $VF: synthetic class
 class bfl$1 {
+   static final int[] $SwitchMap$net$minecraft$client$renderer$GlStateManager$TexGen = new int[bfl.o.values().length];
    static {
       try {
          $SwitchMap$net$minecraft$client$renderer$GlStateManager$TexGen[bfl.o.a.ordinal()] = 1;

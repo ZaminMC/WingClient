@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class aaK {
+   static final int[] aTr = new int[aaz.b.values().length];
    static {
       try {
          aTr[aaz.b.RANDOM.ordinal()] = 1;

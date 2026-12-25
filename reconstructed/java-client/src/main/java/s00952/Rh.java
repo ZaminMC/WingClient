@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class Rh {
+   static final int[] aIl = new int[QX.a.values().length];
    static {
       try {
          aIl[QX.a.FULLSCREEN_RESOLUTION.ordinal()] = 1;

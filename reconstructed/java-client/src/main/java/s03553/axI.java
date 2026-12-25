@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class axI {
+   static final int[] cmL = new int[net.badlion.a.ayu.values().length];
    static {
       try {
          cmL[net.badlion.a.ayu.FEET.ordinal()] = 1;

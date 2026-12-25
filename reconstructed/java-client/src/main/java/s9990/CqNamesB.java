@@ -20,4 +20,9 @@ final class CqNamesB {
    static b rb() {
       return b.b;
    }
+
+
+   static b caConst() {
+      return b.a;
+   }
 }

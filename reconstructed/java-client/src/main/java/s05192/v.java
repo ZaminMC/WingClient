@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class v {
+   static final int[] bmr = new int[u.b.values().length];
    static {
       try {
          bmr[u.b.MINION_STOP_WARNING.ordinal()] = 1;
@@ -125,7 +126,7 @@ class v {
       } catch (NoSuchFieldError var23) {
       }
 
-      bmq = new int[u.a.values().length];
+      bmq = new int[u.values().length];
 
       try {
          bmq[u.a.FULL_INVENTORY_WARNING.ordinal()] = 1;

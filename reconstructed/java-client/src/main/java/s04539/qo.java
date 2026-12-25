@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class qo {
+   static final int[] Lq = new int[qk.a.values().length];
    static {
       try {
          Lq[qk.a.CONFIRM.ordinal()] = 1;

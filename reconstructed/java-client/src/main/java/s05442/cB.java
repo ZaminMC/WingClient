@@ -7,6 +7,7 @@ import net.badlion.a.gb;
 
 // $VF: synthetic class
 class cB {
+   static final int[] bEO = new int[gb.values().length];
    static {
       try {
          bEO[gb.TEXT.ordinal()] = 1;
@@ -35,7 +36,7 @@ class cB {
       } catch (NoSuchFieldError var14) {
       }
 
-      ceg = new int[cz.a.values().length];
+      ceg = new int[cz.values().length];
 
       try {
          ceg[cz.a.NW.ordinal()] = 1;
@@ -77,7 +78,7 @@ class cB {
       } catch (NoSuchFieldError var6) {
       }
 
-      cef = new int[cz.b.values().length];
+      cef = new int[cz.values().length];
 
       try {
          cef[cz.b.COMPASS.ordinal()] = 1;

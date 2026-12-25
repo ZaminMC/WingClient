@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class bW {
+   static final int[] VS = new int[dq.values().length];
    static {
       try {
          VS[dq.TOP.ordinal()] = 1;

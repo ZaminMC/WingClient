@@ -185,7 +185,7 @@ public class aip extends ahj {
       if (!var4.d()) {
          return new amd.b(var2, cq.c, cq.b, var5, 1, 1, 1);
       } else {
-         int[] var6 = new int[cq.b.values().length];
+         int[] var6 = new int[cq.values().length];
          cq var7 = var4.c.f();
          cj var8 = var4.f.b(var4.a() - 1);
 

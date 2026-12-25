@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class atk {
+   static final int[] bYH = new int[atg.f.values().length];
    static {
       try {
          bYH[atg.f.CUBOID.ordinal()] = 1;

@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class Qv {
+   static final int[] aHK = new int[Qm.a.values().length];
    static {
       try {
          aHK[Qm.a.ANIMATED_LAVA.ordinal()] = 1;

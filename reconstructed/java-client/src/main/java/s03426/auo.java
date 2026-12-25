@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class auo {
+   static final int[] cho = new int[aun.b.values().length];
    static {
       try {
          cho[aun.b.BOW.ordinal()] = 1;

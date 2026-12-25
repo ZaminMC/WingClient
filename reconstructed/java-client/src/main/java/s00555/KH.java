@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class KH {
+   static final int[] apK = new int[KG.a.values().length];
    static {
       try {
          apK[KG.a.START.ordinal()] = 1;

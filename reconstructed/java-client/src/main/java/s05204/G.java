@@ -6,6 +6,7 @@ import net.badlion.a.asl;
 
 // $VF: synthetic class
 class G {
+   static final int[] bHN = new int[asl.values().length];
    static {
       try {
          bHN[asl.WITHER.ordinal()] = 1;

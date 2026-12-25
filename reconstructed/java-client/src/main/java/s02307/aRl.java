@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class aRl {
+   static final int[] cZj = new int[aRk.values().length];
    static {
       try {
          cZj[aRk.COMMON.ordinal()] = 1;

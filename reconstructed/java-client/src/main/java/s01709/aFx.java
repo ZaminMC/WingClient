@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class aFx {
+   static final int[] ea = new int[aNH.values().length];
    static {
       try {
          ea[aNH.CAPE.ordinal()] = 1;

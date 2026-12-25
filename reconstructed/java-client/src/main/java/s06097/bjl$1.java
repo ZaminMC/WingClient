@@ -3,6 +3,7 @@ import mc.auq.a;
 
 // $VF: synthetic class
 class bjl$1 {
+   static final int[] $SwitchMap$net$minecraft$scoreboard$Team$EnumVisible = new int[a.values().length];
    static {
       try {
          $SwitchMap$net$minecraft$scoreboard$Team$EnumVisible[a.a.ordinal()] = 1;

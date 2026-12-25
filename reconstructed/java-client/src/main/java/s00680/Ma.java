@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class Ma {
+   static final int[] atV = new int[LZ.values().length];
    static {
       try {
          atV[LZ.SOLID.ordinal()] = 1;

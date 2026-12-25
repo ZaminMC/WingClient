@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class ayX {
+   static final int[] cov = new int[ayW.values().length];
    static {
       try {
          cov[ayW.PUSH_TO_TALK.ordinal()] = 1;

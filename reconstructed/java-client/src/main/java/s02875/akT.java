@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class akT {
+   static final int[] btH = new int[alJ.values().length];
    static {
       try {
          btH[alJ.NORTH_WEST.ordinal()] = 1;

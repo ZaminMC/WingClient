@@ -369,7 +369,7 @@ public abstract class adm implements adq {
             b var5 = McNames.profStart(var7, "Exception while updating neighbours");
             c var6 = var5.a("Block being updated");
             var6.a("Source block type", new adm$2(this, var2));
-            c.a(var6, var1, var3);
+            McNames.pos3(var6, var1, var3);
             throw new e(var5);
          }
       }
@@ -2207,8 +2207,8 @@ public abstract class adm implements adq {
       ArrayList var3 = Lists.newArrayList();
 
       for (pk var5 : this.f) {
-         if (var1.isAssignableFrom(var5.getClass()) && var2.apply(var5)) {
-            var3.add(var5);
+         if (var1.isAssignableFrom(var5.getClass()) && var2.apply((T)var5)) {
+            var3.add((T)var5);
          }
       }
 
@@ -2219,8 +2219,8 @@ public abstract class adm implements adq {
       ArrayList var3 = Lists.newArrayList();
 
       for (pk var5 : this.j) {
-         if (var1.isAssignableFrom(var5.getClass()) && var2.apply(var5)) {
-            var3.add(var5);
+         if (var1.isAssignableFrom(var5.getClass()) && var2.apply((T)var5)) {
+            var3.add((T)var5);
          }
       }
 
@@ -2623,7 +2623,7 @@ public abstract class adm implements adq {
       } catch (Throwable var8) {
          b var6 = McNames.profStart(var8, "Playing level event");
          c var7 = var6.a("Level event being played");
-         var7.a("Block coordinates", c.a(var3));
+         var7.a("Block coordinates", McNames.xyz(var3));
          var7.a("Event source", var1);
          var7.a("Event type", var2);
          var7.a("Event data", var4);

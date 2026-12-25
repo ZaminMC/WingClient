@@ -6,6 +6,7 @@ import net.badlion.a.gb;
 
 // $VF: synthetic class
 class bm {
+   static final int[] bEO = new int[gb.values().length];
    static {
       try {
          bEO[gb.TEXT.ordinal()] = 1;
@@ -17,7 +18,7 @@ class bm {
       } catch (NoSuchFieldError var3) {
       }
 
-      ccb = new int[bh.a.values().length];
+      ccb = new int[bh.values().length];
 
       try {
          ccb[bh.a.PERCENT.ordinal()] = 1;

@@ -1,6 +1,7 @@
 package mc;
 // $VF: synthetic class
 class gz$1 {
+   static final int[] $SwitchMap$net$minecraft$network$play$server$S38PacketPlayerListItem$Action = new int[gz.a.values().length];
    static {
       try {
          $SwitchMap$net$minecraft$network$play$server$S38PacketPlayerListItem$Action[gz.a.a.ordinal()] = 1;

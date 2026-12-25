@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class atP {
+   static final int[] cfA = new int[auj.values().length];
    static {
       try {
          cfA[auj.TOP.ordinal()] = 1;
@@ -25,7 +26,7 @@ class atP {
       } catch (NoSuchFieldError var7) {
       }
 
-      cfz = new int[atE.b.values().length];
+      cfz = new int[atE.values().length];
 
       try {
          cfz[atE.b.OFFHAND.ordinal()] = 1;

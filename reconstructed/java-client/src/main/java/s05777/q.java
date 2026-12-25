@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class q {
+   static final int[] cDj = new int[p.a.values().length];
    static {
       try {
          cDj[p.a.LINEAR.ordinal()] = 1;

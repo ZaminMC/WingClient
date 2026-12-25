@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class Os {
+   static final int[] ea = new int[aNH.values().length];
    static {
       try {
          ea[aNH.SHIELD.ordinal()] = 1;

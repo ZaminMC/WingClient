@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class arw {
+   static final int[] IY = new int[Vl.values().length];
    static {
       try {
          IY[Vl.DIAMOND_HELMET.ordinal()] = 1;

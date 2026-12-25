@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class anL {
+   static final int[] bCd = new int[ajX.values().length];
    static {
       try {
          bCd[ajX.ALCHEMY.ordinal()] = 1;

@@ -1,6 +1,7 @@
 package mc;
 // $VF: synthetic class
 class bfr$2 {
+   static final int[] $SwitchMap$net$minecraft$client$renderer$vertex$VertexFormatElement$EnumUsage = new int[bmv.b.values().length];
    static {
       try {
          $SwitchMap$net$minecraft$client$renderer$vertex$VertexFormatElement$EnumUsage[bmv.b.a.ordinal()] = 1;

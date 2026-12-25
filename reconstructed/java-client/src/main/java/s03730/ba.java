@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class ba {
+   static final int[] fv = new int[awQ.values().length];
    static {
       try {
          fv[awQ.ALL.ordinal()] = 1;

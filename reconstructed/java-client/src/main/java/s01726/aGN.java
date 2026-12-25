@@ -6,6 +6,7 @@ import com.google.gson.stream.JsonToken;
 
 // $VF: synthetic class
 class aGN {
+   static final int[] czM = new int[JsonToken.values().length];
    static {
       try {
          czM[JsonToken.BEGIN_OBJECT.ordinal()] = 1;

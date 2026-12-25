@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class IK {
+   static final int[] alv = new int[IJ.a.values().length];
    static {
       try {
          alv[IJ.a.UP.ordinal()] = 1;

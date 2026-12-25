@@ -6,6 +6,7 @@ import net.badlion.a.dF;
 
 // $VF: synthetic class
 class cA {
+   static final int[] cJA = new int[dF.h.values().length];
    static {
       try {
          cJA[dF.h.ABOVE_INVENTORY.ordinal()] = 1;

@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class MQ {
+   static final int[] azk = new int[MO.values().length];
    static {
       try {
          azk[MO.ASCENT.ordinal()] = 1;

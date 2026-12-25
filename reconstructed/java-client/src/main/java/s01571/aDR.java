@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class aDR {
+   static final int[] cwv = new int[aDQ.a.values().length];
    static {
       try {
          cwv[aDQ.a.SINGLE.ordinal()] = 1;

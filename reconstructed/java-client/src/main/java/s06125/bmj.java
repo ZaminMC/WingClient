@@ -28,7 +28,7 @@ public class bmj implements bmm, bnj {
          this.a(var1, (bmk)var2);
       }
 
-      bml.b(var2.b());
+      bml.b(((bmk)var2).b());
    }
 
    public boolean a(jy var1, bmn var2) {

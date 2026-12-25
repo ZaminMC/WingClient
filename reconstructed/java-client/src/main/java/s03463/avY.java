@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class avY {
+   static final int[] cju = new int[awa.values().length];
    static {
       try {
          cju[awa.CROSS.ordinal()] = 1;
@@ -32,7 +33,7 @@ class avY {
       } catch (NoSuchFieldError var3) {
       }
 
-      cjt = new int[avQ.a.values().length];
+      cjt = new int[avQ.values().length];
 
       try {
          cjt[avQ.a.ROUND.ordinal()] = 1;

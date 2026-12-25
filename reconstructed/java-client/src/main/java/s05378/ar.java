@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class ar {
+   static final int[] aba = new int[net.badlion.clientcommon.mods.render.crosshair.b.values().length];
    static {
       try {
          aba[net.badlion.clientcommon.mods.render.crosshair.b.AUTO.ordinal()] = 1;
@@ -25,7 +26,7 @@ class ar {
       } catch (NoSuchFieldError var12) {
       }
 
-      cbm = new int[aq.b.values().length];
+      cbm = new int[aq.values().length];
 
       try {
          cbm[aq.b.CIRCLE.ordinal()] = 1;
@@ -67,7 +68,7 @@ class ar {
       } catch (NoSuchFieldError var4) {
       }
 
-      cbl = new int[net.badlion.clientcommon.mods.render.crosshair.a.values().length];
+      cbl = new int[net.badlion.clientcommon.mods.render.crosshair.values().length];
 
       try {
          cbl[net.badlion.clientcommon.mods.render.crosshair.a.CUSTOM.ordinal()] = 1;

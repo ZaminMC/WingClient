@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class NR {
+   static final int[] aCS = new int[aOk.values().length];
    static {
       try {
          aCS[aOk.SMOKE.ordinal()] = 1;

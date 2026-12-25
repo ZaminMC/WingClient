@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class wy {
+   static final int[] Rn = new int[MT.values().length];
    static {
       try {
          Rn[MT.ROBOTO_REGULAR.ordinal()] = 1;

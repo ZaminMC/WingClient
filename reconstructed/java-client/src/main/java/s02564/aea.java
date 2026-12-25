@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class aea {
+   static final int[] aLe = new int[UA.values().length];
    static {
       try {
          aLe[UA.UP.ordinal()] = 1;

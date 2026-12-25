@@ -775,8 +775,8 @@ public class amy {
 
       for (int var7 = var5; var7 <= var6; var7++) {
          for (pk var9 : this.m[var7].c(var1)) {
-            if (var9.aR().b(var2) && (var4 == null || var4.apply(var9))) {
-               var3.add(var9);
+            if (var9.aR().b(var2) && (var4 == null || var4.apply((T)var9))) {
+               var3.add((T)var9);
             }
          }
       }
@@ -1085,7 +1085,7 @@ public class amy {
 
             if (this.o) {
                for (cq var6 : CqNamesC.ra()) {
-                  int var4 = var6.c() == CqNamesB.ca() ? 16 : 1;
+                  int var4 = var6.c() == CqNamesB.caConst() ? 16 : 1;
                   this.i.f(var1.a(var6, var4)).a(var6.d());
                }
 

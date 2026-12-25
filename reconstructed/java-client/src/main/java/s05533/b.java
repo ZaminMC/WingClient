@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class b {
+   static final int[] ckL = new int[MouseStrokes.DotType.values().length];
    static {
       try {
          ckL[MouseStrokes.DotType.DOT.ordinal()] = 1;

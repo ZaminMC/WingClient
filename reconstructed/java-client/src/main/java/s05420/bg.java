@@ -6,6 +6,7 @@ import net.badlion.a.gb;
 
 // $VF: synthetic class
 class bg {
+   static final int[] bEO = new int[gb.values().length];
    static {
       try {
          bEO[gb.TEXT.ordinal()] = 1;

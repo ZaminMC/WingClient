@@ -5,6 +5,8 @@ import mc.cq;
 
 // $VF: synthetic class
 class aOw {
+   static final int[] $SwitchMap$net$minecraft$util$EnumFacing = new int[cq.values().length];
+   static final int[] cUi = new int[UF.values().length];
    static {
       try {
          $SwitchMap$net$minecraft$util$EnumFacing[cq.d.ordinal()] = 1;

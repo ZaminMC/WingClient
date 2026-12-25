@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class J {
+   static final int[] cat = new int[I.b.values().length];
    static {
       try {
          cat[I.b.UNLOADED.ordinal()] = 1;

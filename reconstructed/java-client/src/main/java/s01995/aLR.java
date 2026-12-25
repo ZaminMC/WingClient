@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class aLR {
+   static final int[] cPB = new int[aLS.a.values().length];
    static {
       try {
          cPB[aLS.a.ANVIL.ordinal()] = 1;

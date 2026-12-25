@@ -20,4 +20,17 @@ final class McNames {
    static c section(b var0, String var1) {
       return var0.a(var1);
    }
+
+
+   static void bewA(bew var0, bez var1) {
+      var0.a((og)var1);
+   }
+
+   static void pos3(c var0, cj var1, alz var2) {
+      c.a(var0, var1, var2);
+   }
+
+   static String xyz(cj var0) {
+      return c.a(var0);
+   }
 }

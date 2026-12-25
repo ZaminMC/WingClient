@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class Xc {
+   static final int[] aNA = new int[WY.values().length];
    static {
       try {
          aNA[WY.STRIKETHROUGH.ordinal()] = 1;

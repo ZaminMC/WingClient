@@ -1,4 +1,6 @@
 package mc;
+
+import java.util.ArrayList;
 import com.google.common.base.Charsets;
 import com.google.common.collect.Lists;
 import com.mojang.authlib.GameProfile;
@@ -511,7 +513,7 @@ public abstract class wn extends pr {
    @Override
    public void b(pk var1, int var2) {
       this.s(var2);
-      List<auk> var3 = this.cp().a(auu.f);
+      List<auk> var3 = new ArrayList<auk>(this.cp().a(auu.f));
       if (var1 instanceof wn) {
          this.b(na.B);
          var3.addAll(this.cp().a(auu.e));

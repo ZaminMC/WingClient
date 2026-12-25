@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class zZ {
+   static final int[] Xs = new int[Ah.a.values().length];
    static {
       try {
          Xs[Ah.a.HALF.ordinal()] = 1;

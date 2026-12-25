@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class ano {
+   static final int[] bBf = new int[ann.c.values().length];
    static {
       try {
          bBf[ann.c.START.ordinal()] = 1;

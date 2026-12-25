@@ -1,6 +1,7 @@
 package mc;
 // $VF: synthetic class
 class bgo$1 {
+   static final int[] $SwitchMap$net$minecraft$util$EnumFacing$Axis = new int[cq.a.values().length];
    static {
       try {
          $SwitchMap$net$minecraft$util$EnumFacing$Axis[cq.a.a.ordinal()] = 1;

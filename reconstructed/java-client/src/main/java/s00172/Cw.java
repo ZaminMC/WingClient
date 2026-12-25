@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class Cw {
+   static final int[] aba = new int[net.badlion.clientcommon.mods.render.crosshair.b.values().length];
    static {
       try {
          aba[net.badlion.clientcommon.mods.render.crosshair.b.AUTO.ordinal()] = 1;

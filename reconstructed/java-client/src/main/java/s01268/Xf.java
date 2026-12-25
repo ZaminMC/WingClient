@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class Xf {
+   static final int[] aNC = new int[Xe.values().length];
    static {
       try {
          aND[Xe.c.HORIZONTAL.ordinal()] = 1;

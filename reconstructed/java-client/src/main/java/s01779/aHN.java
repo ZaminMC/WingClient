@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class aHN {
+   static final int[] cBn = new int[aHG.values().length];
    static {
       try {
          cBn[aHG.OPEN_URL.ordinal()] = 1;

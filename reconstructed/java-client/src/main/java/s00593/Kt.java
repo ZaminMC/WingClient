@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class Kt {
+   static final int[] aov = new int[Ks.a.values().length];
    static {
       try {
          aov[Ks.a.TOP.ordinal()] = 1;

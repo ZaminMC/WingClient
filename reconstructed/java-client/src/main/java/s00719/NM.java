@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class NM {
+   static final int[] aCN = new int[aOj.values().length];
    static {
       try {
          aCN[aOj.LEAF.ordinal()] = 1;

@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class ah {
+   static final int[] cbb = new int[net.badlion.a.aui.values().length];
    static {
       try {
          cbb[net.badlion.a.aui.HORIZONTAL.ordinal()] = 1;

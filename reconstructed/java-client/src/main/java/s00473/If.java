@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class If {
+   static final int[] ako = new int[Kb.values().length];
    static {
       try {
          ako[Kb.SMALL.ordinal()] = 1;

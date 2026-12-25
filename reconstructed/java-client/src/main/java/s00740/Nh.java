@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class Nh {
+   static final int[] aAn = new int[Nc.b.values().length];
    static {
       try {
          aAn[Nc.b.BUFFER.ordinal()] = 1;
@@ -20,7 +21,7 @@ class Nh {
       } catch (NoSuchFieldError var7) {
       }
 
-      aAq = new int[Nc.c.values().length];
+      aAq = new int[Nc.values().length];
 
       try {
          aAq[Nc.c.COLOR_FLOAT.ordinal()] = 1;

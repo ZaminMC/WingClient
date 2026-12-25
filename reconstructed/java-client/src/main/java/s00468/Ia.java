@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class Ia {
+   static final int[] akd = new int[aAi.a.values().length];
    static {
       try {
          akd[aAi.a.APPROVED.ordinal()] = 1;

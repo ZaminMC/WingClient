@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class Mk {
+   static final int[] avg = new int[Mj.d.values().length];
    static {
       try {
          avg[Mj.d.MERGED.ordinal()] = 1;

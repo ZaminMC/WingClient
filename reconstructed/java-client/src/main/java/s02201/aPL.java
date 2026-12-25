@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class aPL {
+   static final int[] cVT = new int[Wf.a.values().length];
    static {
       try {
          cVT[Wf.a.POSITION_TEX.ordinal()] = 1;

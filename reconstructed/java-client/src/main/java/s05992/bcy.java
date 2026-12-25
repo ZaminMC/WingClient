@@ -711,7 +711,7 @@ public class bcy implements fj {
          if (this.f.E() && this.f.t.c > 16) {
             this.f.a(new axs(this));
          } else {
-            this.f.a(null);
+            this.f.a((Runnable)null);
 
             while (Keyboard.next()) {
             }
@@ -768,7 +768,7 @@ public class bcy implements fj {
          var4.bk.d = var1.a();
       } else {
          bez var5 = new bez(var1.b(), var1.c(), var1.d());
-         var4.a(var5);
+         McNames.bewA(var4, var5);
          var4.bk.d = var1.a();
       }
    }
@@ -1393,7 +1393,7 @@ public class bcy implements fj {
             var3.a(var1.b());
             var3.b(var1.c());
             var3.c(var1.d());
-            var3.a(a.a(var1.h()));
+            var3.c(var1.h());
             var3.a(var1.g());
             auq.a var6 = auq.a.a(var1.i());
             if (var6 != null) {

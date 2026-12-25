@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class aqN {
+   static final int[] bvn = new int[akB.values().length];
    static {
       try {
          bvn[akB.FLOOR_III.ordinal()] = 1;

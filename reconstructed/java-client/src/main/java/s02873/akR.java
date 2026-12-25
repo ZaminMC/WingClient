@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class akR {
+   static final int[] btI = new int[alK.values().length];
    static {
       try {
          btI[alK.PUZZLE.ordinal()] = 1;

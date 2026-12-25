@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class aoI {
+   static final int[] bEx = new int[nY.values().length];
    static {
       try {
          bEx[nY.AVG_AH.ordinal()] = 1;

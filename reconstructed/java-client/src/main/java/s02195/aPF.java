@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class aPF {
+   static final int[] cK = new int[Wa.a.values().length];
    static {
       try {
          cK[Wa.a.PLAYER_LEFT_ARMWEAR.ordinal()] = 1;

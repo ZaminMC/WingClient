@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class alm {
+   static final int[] buL = new int[akA.values().length];
    static {
       try {
          buL[akA.MAGE.ordinal()] = 1;

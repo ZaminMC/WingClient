@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class q {
+   static final int[] cK = new int[Wa.a.values().length];
    static {
       try {
          cK[Wa.a.BIPED_BODY.ordinal()] = 1;

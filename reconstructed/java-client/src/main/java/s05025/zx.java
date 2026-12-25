@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class zx {
+   static final int[] Ws = new int[net.badlion.a.zw.c.values().length];
    static {
       try {
          Ws[net.badlion.a.zw.c.FLEX_START.ordinal()] = 1;

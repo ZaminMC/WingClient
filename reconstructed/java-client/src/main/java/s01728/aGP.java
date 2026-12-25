@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class aGP {
+   static final int[] crZ = new int[aBS.values().length];
    static {
       try {
          crZ[aBS.v1_7.ordinal()] = 1;

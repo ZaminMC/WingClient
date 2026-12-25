@@ -1,6 +1,7 @@
 package mc;
 // $VF: synthetic class
 class bfn$1 {
+   static final int[] $SwitchMap$net$minecraft$item$EnumAction = new int[aba.values().length];
    static {
       try {
          $SwitchMap$net$minecraft$item$EnumAction[aba.a.ordinal()] = 1;

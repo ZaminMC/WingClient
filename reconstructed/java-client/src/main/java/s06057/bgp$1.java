@@ -1,6 +1,7 @@
 package mc;
 // $VF: synthetic class
 class bgp$1 {
+   static final int[] $SwitchMap$net$minecraft$client$renderer$block$model$ItemModelGenerator$SpanFacing = new int[bgp.b.values().length];
    static {
       try {
          $SwitchMap$net$minecraft$client$renderer$block$model$ItemModelGenerator$SpanFacing[bgp.b.a.ordinal()] = 1;

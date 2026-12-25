@@ -44350,5 +44350,26 @@
   "declared": "RealmsBridge",
   "path": "D:\\Projects\\WingClient\\analysis\\work\\stage3\\s9956\\net\\minecraft\\realms\\RealmsBridge.java",
   "base": "RealmsBridge"
+ },
+ {
+  "internal": "or",
+  "origin": "synthetic-default-pkg-bridge",
+  "declared": "or",
+  "path": "D:\\Projects\\WingClient\\analysis\\work\\stage3\\s9952\\or.java",
+  "base": "or"
+ },
+ {
+  "internal": "l",
+  "origin": "synthetic-default-pkg-bridge",
+  "declared": "l",
+  "path": "D:\\Projects\\WingClient\\analysis\\work\\stage3\\s9951\\l.java",
+  "base": "l"
+ },
+ {
+  "internal": "js",
+  "origin": "synthetic-default-pkg-bridge",
+  "declared": "js",
+  "path": "D:\\Projects\\WingClient\\analysis\\work\\stage3\\s9950\\js.java",
+  "base": "js"
  }
 ]
