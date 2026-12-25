@@ -12211,6 +12211,21 @@ class bot$1 implements Comparator<bov> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06162/bpz$2.java:4: error: bpz$2 is not abstract and does not override abstract method g() in bqb
 class bpz$2 implements bqb<bpw> {
 ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06166/bqs.java:673: error: cannot find symbol
+   public static int GL_COPY_READ_BUFFER = GL15.GL_COPY_READ_BUFFER;
+                                               ^
+  symbol:   variable GL_COPY_READ_BUFFER
+  location: class GL15
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06166/bqs.java:674: error: cannot find symbol
+   public static int GL_COPY_WRITE_BUFFER = GL15.GL_COPY_WRITE_BUFFER;
+                                                ^
+  symbol:   variable GL_COPY_WRITE_BUFFER
+  location: class GL15
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06166/bqs.java:693: error: cannot find symbol
+      GL15.glCopyBufferSubData(var0, var1, var2, var3);
+          ^
+  symbol:   method glCopyBufferSubData(int,int,long,long)
+  location: class GL15
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06168/cm.java:16: error: cannot infer type arguments for b<>
       return new cm.b<>(var0, b(Iterable.class, var1), null);
              ^
@@ -13384,11 +13399,6 @@ public class aRv implements Ut {
   where V,U are type-variables:
     V extends pr declared in method <V,U>a(U)
     U extends blb<V> declared in method <V,U>a(U)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:32: error: cannot find symbol
-      bqs.glBufferData(bqs.R, var3, bqs.S);
-         ^
-  symbol:   method glBufferData(int,long,int)
-  location: class bqs
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:44: error: cannot find symbol
             this.rangeList.remove((Node<VboRange>)(var2.getNode()));
                                    ^
@@ -13404,16 +13414,9 @@ public class aRv implements Ut {
                                     ^
   symbol:   class Node
   location: class VboRegion
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:64: error: cannot find symbol
-         bqs.glBufferSubData(bqs.R, var6, var1);
-            ^
-  symbol:   method glBufferSubData(int,long,ByteBuffer)
-  location: class bqs
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:80: error: cannot find symbol
-         VboRange var4 = var2.getPrev();
-                             ^
-  symbol:   method getPrev()
-  location: variable var2 of type VboRange
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:75: error: incompatible types: Node<VboRange> cannot be converted to VboRange
+         if (var2 == null || !this.rangeList.contains((VboRange)(var2.getNode()))) {
+                                                                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:107: error: cannot find symbol
                   this.rangeList.remove((Node<VboRange>)(var2.getNode()));
                                          ^
@@ -13424,76 +13427,18 @@ public class aRv implements Ut {
                                           ^
   symbol:   class Node
   location: class VboRegion
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:133: error: cannot find symbol
-         VboRange var4 = var3.getPrev();
-                             ^
-  symbol:   method getPrev()
-  location: variable var3 of type VboRange
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:161: error: cannot find symbol
-      bqs.g(bqs.GL_COPY_READ_BUFFER, this.glBufferId);
-               ^
-  symbol:   variable GL_COPY_READ_BUFFER
-  location: class bqs
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:162: error: cannot find symbol
-      bqs.g(bqs.GL_COPY_WRITE_BUFFER, this.glBufferId);
-               ^
-  symbol:   variable GL_COPY_WRITE_BUFFER
-  location: class bqs
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:163: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:163: error: method glCopyBufferSubData in class bqs cannot be applied to given types;
       bqs.glCopyBufferSubData(bqs.GL_COPY_READ_BUFFER, bqs.GL_COPY_WRITE_BUFFER, var4, var6, var8);
-                                 ^
-  symbol:   variable GL_COPY_READ_BUFFER
-  location: class bqs
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:163: error: cannot find symbol
-      bqs.glCopyBufferSubData(bqs.GL_COPY_READ_BUFFER, bqs.GL_COPY_WRITE_BUFFER, var4, var6, var8);
-                                                          ^
-  symbol:   variable GL_COPY_WRITE_BUFFER
-  location: class bqs
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:165: error: cannot find symbol
-      bqs.g(bqs.GL_COPY_READ_BUFFER, 0);
-               ^
-  symbol:   variable GL_COPY_READ_BUFFER
-  location: class bqs
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:166: error: cannot find symbol
-      bqs.g(bqs.GL_COPY_WRITE_BUFFER, 0);
-               ^
-  symbol:   variable GL_COPY_WRITE_BUFFER
-  location: class bqs
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:180: error: cannot find symbol
-      bqs.glBufferData(bqs.R, var5, bqs.S);
          ^
-  symbol:   method glBufferData(int,long,int)
-  location: class bqs
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:183: error: cannot find symbol
-      bqs.g(bqs.GL_COPY_READ_BUFFER, this.glBufferId);
-               ^
-  symbol:   variable GL_COPY_READ_BUFFER
-  location: class bqs
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:184: error: cannot find symbol
-      bqs.g(bqs.GL_COPY_WRITE_BUFFER, var7);
-               ^
-  symbol:   variable GL_COPY_WRITE_BUFFER
-  location: class bqs
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:185: error: cannot find symbol
+  required: int,int,long,long
+  found:    int,int,long,long,long
+  reason: actual and formal argument lists differ in length
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:185: error: method glCopyBufferSubData in class bqs cannot be applied to given types;
       bqs.glCopyBufferSubData(bqs.GL_COPY_READ_BUFFER, bqs.GL_COPY_WRITE_BUFFER, 0L, 0L, var3);
-                                 ^
-  symbol:   variable GL_COPY_READ_BUFFER
-  location: class bqs
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:185: error: cannot find symbol
-      bqs.glCopyBufferSubData(bqs.GL_COPY_READ_BUFFER, bqs.GL_COPY_WRITE_BUFFER, 0L, 0L, var3);
-                                                          ^
-  symbol:   variable GL_COPY_WRITE_BUFFER
-  location: class bqs
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:187: error: cannot find symbol
-      bqs.g(bqs.GL_COPY_READ_BUFFER, 0);
-               ^
-  symbol:   variable GL_COPY_READ_BUFFER
-  location: class bqs
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:188: error: cannot find symbol
-      bqs.g(bqs.GL_COPY_WRITE_BUFFER, 0);
-               ^
-  symbol:   variable GL_COPY_WRITE_BUFFER
-  location: class bqs
+         ^
+  required: int,int,long,long
+  found:    int,int,long,long,long
+  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:217: error: method a in class bfy cannot be applied to given types;
       var1.a();
           ^
@@ -13718,5 +13663,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-2932 errors
+2921 errors
 14 warnings

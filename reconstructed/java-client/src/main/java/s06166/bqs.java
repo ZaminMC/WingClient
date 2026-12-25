@@ -670,4 +670,27 @@ public class bqs {
    public static String j() {
       return aa == null ? "<unknown>" : aa;
    }
+   public static int GL_COPY_READ_BUFFER = GL15.GL_COPY_READ_BUFFER;
+   public static int GL_COPY_WRITE_BUFFER = GL15.GL_COPY_WRITE_BUFFER;
+
+   public static void glBufferData(int var0, long var1, int var2) {
+      if (ab) {
+         ARBVertexBufferObject.glBufferDataARB(var0, var1, var2);
+      } else {
+         GL15.glBufferData(var0, var1, var2);
+      }
+   }
+
+   public static void glBufferSubData(int var0, long var1, ByteBuffer var2) {
+      if (ab) {
+         ARBVertexBufferObject.glBufferSubDataARB(var0, var1, var2);
+      } else {
+         GL15.glBufferSubData(var0, var1, var2);
+      }
+   }
+
+   public static void glCopyBufferSubData(int var0, int var1, long var2, long var3) {
+      GL15.glCopyBufferSubData(var0, var1, var2, var3);
+   }
+
 }
