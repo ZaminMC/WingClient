@@ -38,6 +38,10 @@ import org.joml.Vector3d;
 import org.joml.Vector3dc;
 
 public class aOu extends aOt implements UP {
+   public wn Za() {
+      return this.bJf();
+   }
+
    private static final Function<pf, Xy> cUd = new aOv();
    private final wn cUe;
    private final Vi cUf;

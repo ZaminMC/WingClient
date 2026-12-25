@@ -3,6 +3,9 @@ import mc.*;
 
 
 class ae implements net.badlion.clientcommon.util.cx<net.badlion.a.aui> {
+
+
+
    public void update(aui var1) {
       this.a(var1);
    }

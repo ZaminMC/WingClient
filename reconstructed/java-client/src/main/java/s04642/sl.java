@@ -3,6 +3,13 @@ import mc.*;
 
 
 class sl implements net.badlion.clientcommon.util.cx<Boolean> {
+   public void update(Boolean var1) {
+      this.f(var1);
+   }
+   public void update(Object var1) {
+      this.f((Boolean)var1);
+   }
+
    private final sg MT;
    sl(sg var1) {
       this.MT = var1;

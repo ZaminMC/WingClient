@@ -4,6 +4,10 @@ import mc.auu;
 
 
 public final class aPU implements Wu {
+   public auu agb() {
+      return this.bJz();
+   }
+
    private final auu cWe;
 
    public aPU(auu var1) {

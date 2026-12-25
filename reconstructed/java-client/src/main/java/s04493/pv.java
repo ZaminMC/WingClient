@@ -8,6 +8,9 @@ class pv implements Function<VJ.b, String> {
    public String apply(b var1) {
       return this.b(var1);
    }
+   public String apply(b var1) {
+      return this.b(var1);
+   }
    public String apply(Object var1) {
       return this.b((b)var1);
    }

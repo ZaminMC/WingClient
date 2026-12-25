@@ -3,6 +3,9 @@ import mc.*;
 
 
 class aaD implements net.badlion.clientcommon.util.cx<aaz.b> {
+
+
+
    public void update(b var1) {
       this.a(var1);
    }

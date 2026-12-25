@@ -5,6 +5,13 @@ import mc.*;
 import net.badlion.a.gb;
 
 class bO implements net.badlion.clientcommon.util.cx<gb> {
+   public void update(gb var1) {
+      this.c(var1);
+   }
+   public void update(Object var1) {
+      this.c((gb)var1);
+   }
+
    private final bF cdg;
    bO(bF var1, bF[] var2) {
       this.cdg = var1;

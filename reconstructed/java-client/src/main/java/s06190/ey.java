@@ -2,6 +2,10 @@ package mc;
 import java.util.Date;
 
 public class ey extends es {
+   public ey f() {
+      return this.h();
+   }
+
    private final String b;
    private Date date = new Date();
 

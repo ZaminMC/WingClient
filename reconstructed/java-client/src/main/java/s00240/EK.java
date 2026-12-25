@@ -3,6 +3,13 @@ import mc.*;
 
 
 class EK implements net.badlion.clientcommon.util.cx<String> {
+   public void update(String var1) {
+      this.av(var1);
+   }
+   public void update(Object var1) {
+      this.av((String)var1);
+   }
+
    private final EJ afb;
    private final net.badlion.clientcommon.util.cx aeU;
    EK(EJ var1, net.badlion.clientcommon.util.cx var2) {

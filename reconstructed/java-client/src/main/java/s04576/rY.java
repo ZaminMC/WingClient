@@ -7,6 +7,13 @@ import java.util.List;
 import java.util.Map;
 
 class rY implements net.badlion.clientcommon.util.cx<String> {
+   public void update(String var1) {
+      this.av(var1);
+   }
+   public void update(Object var1) {
+      this.av((String)var1);
+   }
+
    private final rQ MH;
    rY(rQ var1) {
       this.MH = var1;

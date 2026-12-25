@@ -7,6 +7,12 @@ import org.jetbrains.annotations.NotNull;
 import org.joml.Vector3i;
 
 public class Ms<T> implements Iterable<T> {
+
+
+   public Ms iterator() {
+      return this.NW();
+   }
+
    static int b(Ms var0) {
       return var0.awv;
    }

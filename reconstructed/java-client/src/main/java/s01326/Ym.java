@@ -5,6 +5,13 @@ import mc.*;
 import java.util.Comparator;
 
 class Ym implements Comparator<Yq> {
+   public int compare(Yq var1, Yq var2) {
+      return this.a(var1, var2);
+   }
+   public int compare(Object var1, Object var2) {
+      return this.a((Yq)var1, (Yq)var2);
+   }
+
    private final Yl aRd;
    Ym(Yl var1) {
       this.aRd = var1;

@@ -6,6 +6,10 @@ import mc.auq;
 
 
 public class aQa implements Wz {
+   public aul agn() {
+      return this.bJB();
+   }
+
    private final auq cWo;
 
    public aQa(auq var1) {

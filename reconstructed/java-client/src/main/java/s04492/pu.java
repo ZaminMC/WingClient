@@ -3,6 +3,9 @@ import mc.*;
 
 
 class pu implements net.badlion.clientcommon.util.cx<VJ.b> {
+
+
+
    public void update(b var1) {
       this.a(var1);
    }

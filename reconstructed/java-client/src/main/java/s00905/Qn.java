@@ -5,6 +5,13 @@ import mc.*;
 import org.jetbrains.annotations.Nullable;
 
 class Qn implements Um<Integer> {
+   public String format(Integer var1) {
+      return this.i(var1);
+   }
+   public String format(Object var1) {
+      return this.i((Integer)var1);
+   }
+
    private final Qm aHE;
    private final Qm.a aHD;
    Qn(Qm var1, Qm.a var2) {

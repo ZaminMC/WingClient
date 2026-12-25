@@ -5,6 +5,13 @@ import mc.*;
 import org.jetbrains.annotations.Nullable;
 
 class Qq implements Ui<String> {
+   public void onChange(String var1) {
+      this.dx(var1);
+   }
+   public void onChange(Object var1) {
+      this.dx((String)var1);
+   }
+
    private final Qm aHE;
    Qq(Qm var1, String[] var2) {
       this.aHE = var1;

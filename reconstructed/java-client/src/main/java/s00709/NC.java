@@ -3,6 +3,20 @@ import mc.*;
 
 
 final class NC implements Xg<NB> {
+   public void o(NB var1) {
+      this.i(var1);
+   }
+   public void o(Object var1) {
+      this.i((NB)var1);
+   }
+
+   public void n(NB var1) {
+      this.j(var1);
+   }
+   public void n(Object var1) {
+      this.j((NB)var1);
+   }
+
    public void i(NB var1) {
    }
 

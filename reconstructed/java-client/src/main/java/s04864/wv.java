@@ -3,6 +3,13 @@ import mc.*;
 
 
 class wv implements net.badlion.clientcommon.util.cx<Integer> {
+   public void update(Integer var1) {
+      this.b(var1);
+   }
+   public void update(Object var1) {
+      this.b((Integer)var1);
+   }
+
    private final wf QT;
    wv(wf var1) {
       this.QT = var1;

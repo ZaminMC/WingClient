@@ -3,6 +3,9 @@ import mc.*;
 
 
 class HX implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.type.cosmetics.response.f> {
+
+
+
    public void update(f var1) {
       this.b(var1);
    }

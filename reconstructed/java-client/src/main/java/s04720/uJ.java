@@ -8,6 +8,9 @@ class uJ implements Function<uT.a, String> {
    public String apply(a var1) {
       return this.c(var1);
    }
+   public String apply(a var1) {
+      return this.c(var1);
+   }
    public String apply(Object var1) {
       return this.c((a)var1);
    }

@@ -3,6 +3,9 @@ import mc.*;
 
 
 class atK implements net.badlion.clientcommon.util.cx<atE.a> {
+
+
+
    public void update(a var1) {
       this.a(var1);
    }

@@ -5,7 +5,12 @@ import mc.*;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonPrimitive;
 
-public class adc extends acY<acf> {
+public class adc extends acY<acf> {   public acf serialize(Object var1) {
+      return this.d((JsonElement)var1);
+   }
+   public acf serialize(acf var1) {
+      return this.d((JsonElement)var1);
+   }
    public acf d(JsonElement var1) {
       return this.h(var1);
    }

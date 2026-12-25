@@ -5,6 +5,13 @@ import mc.*;
 import org.jetbrains.annotations.Nullable;
 
 class Rc implements Ui<String> {
+   public void onChange(String var1) {
+      this.dx(var1);
+   }
+   public void onChange(Object var1) {
+      this.dx((String)var1);
+   }
+
    private final QX aIh;
    private final PP aHI;
    private final Sf aIi;

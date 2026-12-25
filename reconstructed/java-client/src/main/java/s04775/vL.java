@@ -3,6 +3,13 @@ import mc.*;
 
 
 class vL implements net.badlion.clientcommon.util.cx<Integer> {
+   public void update(Integer var1) {
+      this.b(var1);
+   }
+   public void update(Object var1) {
+      this.b((Integer)var1);
+   }
+
    private final vC Qt;
    vL(vC var1) {
       this.Qt = var1;

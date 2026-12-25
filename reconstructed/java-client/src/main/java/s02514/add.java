@@ -6,6 +6,13 @@ import com.google.gson.JsonElement;
 import com.google.gson.JsonPrimitive;
 
 public class add extends acY<adQ> {
+   public JsonElement serialize(adQ var1) {
+      return this.c(var1);
+   }
+   public JsonElement serialize(Object var1) {
+      return this.c((adQ)var1);
+   }
+
    public adQ d(JsonElement var1) {
       return this.i(var1);
    }

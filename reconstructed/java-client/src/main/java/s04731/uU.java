@@ -5,6 +5,13 @@ import mc.*;
 import java.io.File;
 
 class uU implements net.badlion.clientcommon.util.cx<File> {
+   public void update(File var1) {
+      this.g(var1);
+   }
+   public void update(Object var1) {
+      this.g((File)var1);
+   }
+
    private final uT PZ;
    uU(uT var1) {
       this.PZ = var1;

@@ -3,6 +3,13 @@ import mc.*;
 
 
 class jr extends Ch {
+   public void accept(aCU var1) {
+      this.d(var1);
+   }
+   public void accept(Object var1) {
+      this.d((aCU)var1);
+   }
+
    private final jn BR;
    private final aCU BS;
    jr(jn var1, aCU var2) {

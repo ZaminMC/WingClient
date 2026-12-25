@@ -5,6 +5,13 @@ import mc.*;
 import org.jetbrains.annotations.Nullable;
 
 class Tm implements Ui<String> {
+   public void onChange(String var1) {
+      this.dx(var1);
+   }
+   public void onChange(Object var1) {
+      this.dx((String)var1);
+   }
+
    private final Tl aJV;
    private final aNr aJQ;
    Tm(Tl var1, aNr var2) {

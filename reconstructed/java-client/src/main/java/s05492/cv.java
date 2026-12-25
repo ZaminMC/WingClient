@@ -3,6 +3,9 @@ import mc.*;
 
 
 class cv implements net.badlion.clientcommon.util.cx<cr.a> {
+
+
+
    public void update(a var1) {
       this.b(var1);
    }

@@ -3,6 +3,13 @@ import mc.*;
 
 
 class FS implements net.badlion.clientcommon.util.cx<Boolean> {
+   public void update(Boolean var1) {
+      this.f(var1);
+   }
+   public void update(Object var1) {
+      this.f((Boolean)var1);
+   }
+
    private final FR agX;
    FS(FR var1) {
       this.agX = var1;

@@ -3,6 +3,13 @@ import mc.*;
 
 
 class xV implements net.badlion.clientcommon.util.cx<IR> {
+   public void update(IR var1) {
+      this.d(var1);
+   }
+   public void update(Object var1) {
+      this.d((IR)var1);
+   }
+
    private final xU St;
    private final IS Sg;
    xV(xU var1, IS var2) {

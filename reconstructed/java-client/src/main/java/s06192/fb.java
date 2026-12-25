@@ -10,6 +10,10 @@ import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
 public class fb extends es {
+   public fb f() {
+      return this.h();
+   }
+
    private final String d;
    private final Object[] e;
    private final Object f = new Object();

@@ -9,6 +9,13 @@ import net.badlion.a.Um;
 import org.jetbrains.annotations.Nullable;
 
 class aJ implements Um<Integer> {
+   public String format(Integer var1) {
+      return this.i(var1);
+   }
+   public String format(Object var1) {
+      return this.i((Integer)var1);
+   }
+
    private final aB cby;
    private final AtomicReference aJM;
    aJ(aB var1, AtomicReference var2) {

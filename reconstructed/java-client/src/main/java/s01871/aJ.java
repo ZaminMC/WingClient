@@ -15,6 +15,13 @@ import java.util.Map;
 import org.apache.commons.lang3.StringUtils;
 
 public class aJ extends TypeAdapter<bgl> {
+   public void write(JsonWriter var1, bgl var2) {
+      this.a(var1, var2);
+   }
+   public void write(JsonWriter var1, Object var2) {
+      this.a(var1, (bgl)var2);
+   }
+
    public bgl read(JsonReader var1) {
       return this.r(var1);
    }

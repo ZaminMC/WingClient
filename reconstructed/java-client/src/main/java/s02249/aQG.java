@@ -33,6 +33,10 @@ import org.joml.Vector3d;
 import org.joml.Vector3dc;
 
 public class aQG implements Yc {
+   public adm anh() {
+      return this.bJN();
+   }
+
    private static final List<arm> cXC = Arrays.asList(arm.j, arm.r);
    private static final Function<pk, UI> cXD = new aQH();
    private final adm fj;

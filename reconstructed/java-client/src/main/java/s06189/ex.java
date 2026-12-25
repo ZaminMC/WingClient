@@ -3,6 +3,10 @@ import java.util.Date;
 import net.minecraft.server.MinecraftServer;
 
 public class ex extends es {
+   public ex f() {
+      return this.i();
+   }
+
    private final String b;
    private final String c;
    private String d = "";

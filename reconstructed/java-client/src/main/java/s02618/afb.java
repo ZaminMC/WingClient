@@ -3,6 +3,13 @@ import mc.*;
 
 
 final class afb implements net.badlion.clientcommon.util.cx<aCN> {
+   public void update(aCN var1) {
+      this.f(var1);
+   }
+   public void update(Object var1) {
+      this.f((aCN)var1);
+   }
+
    public void f(aCN var1) {
       var1.d(aCN.a.STATIC);
       int var2 = var1.brc();

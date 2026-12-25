@@ -3,6 +3,13 @@ import mc.*;
 
 
 final class BT extends Ch {
+   public void accept(aCU var1) {
+      this.d(var1);
+   }
+   public void accept(Object var1) {
+      this.d((aCU)var1);
+   }
+
    private final aNM BT;
    BT(aNM var1) {
       this.BT = var1;

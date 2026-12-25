@@ -8,6 +8,9 @@ import java.util.Map;
 import net.badlion.a.db;
 
 final class B implements cx<t.a> {
+
+
+
    public void update(a var1) {
       this.a(var1);
    }

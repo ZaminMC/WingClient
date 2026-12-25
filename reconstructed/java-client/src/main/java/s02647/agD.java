@@ -9,6 +9,10 @@ import java.io.IOException;
 import org.joml.Vector3d;
 
 public class agD implements ahb {
+   public agC aAw() {
+      return this.aAv();
+   }
+
    public static final ahM bdU = new agJ("camera", "");
    public static final ahL<Vector3d> bdV = new agF("position", "", bdU, new Vector3d(0.0, 0.0, 0.0));
    public static final ahL<agu> bdW = new agK("rotation", "", bdU, new agu(0.0F, 0.0F, 0.0F));

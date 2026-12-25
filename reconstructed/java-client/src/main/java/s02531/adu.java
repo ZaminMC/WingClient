@@ -3,6 +3,13 @@ import mc.*;
 
 
 final class adu implements adK<adF, adk> {
+   public void accept(adF var1, adk var2) {
+      this.a(var1, var2);
+   }
+   public void accept(Object var1, Object var2) {
+      this.a((adF)var1, (adk)var2);
+   }
+
    public void a(adF var1, adk var2) {
       var1.en(var2.getInt("xpSent"));
    }

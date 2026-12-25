@@ -3,6 +3,10 @@ import java.util.Date;
 import java.util.List;
 
 public class fa extends es {
+   public fa f() {
+      return this.h();
+   }
+
    public String b;
    public transient int width = -1;
    public transient String formattedString;

@@ -5,6 +5,13 @@ import mc.*;
 import java.util.List;
 
 class uS implements net.badlion.clientcommon.util.cx<List<aIM>> {
+   public void update(List var1) {
+      this.l(var1);
+   }
+   public void update(Object var1) {
+      this.l((List)var1);
+   }
+
    private final uM Py;
    private final List Pz;
    private final aID PA;

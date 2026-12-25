@@ -3,6 +3,13 @@ import mc.*;
 
 
 class GZ implements adM<Void> {
+   public void accept(Void var1) {
+      this.b(var1);
+   }
+   public void accept(Object var1) {
+      this.b((Void)var1);
+   }
+
    private final GU aiJ;
    private final String aiK;
    GZ(GU var1, String var2) {

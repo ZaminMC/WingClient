@@ -3,6 +3,13 @@ import mc.*;
 
 
 class xc implements net.badlion.clientcommon.util.cx<net.badlion.a.xo> {
+   public void update(xo var1) {
+      this.a(var1);
+   }
+   public void update(Object var1) {
+      this.a((xo)var1);
+   }
+
    private final xa RV;
    xc(xa var1) {
       this.RV = var1;

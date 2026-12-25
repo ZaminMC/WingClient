@@ -3,6 +3,13 @@ import mc.*;
 
 
 class tA implements net.badlion.clientcommon.util.cx<String> {
+   public void update(String var1) {
+      this.av(var1);
+   }
+   public void update(Object var1) {
+      this.av((String)var1);
+   }
+
    private final ty Oi;
    tA(ty var1) {
       this.Oi = var1;

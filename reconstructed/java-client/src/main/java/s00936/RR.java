@@ -5,6 +5,13 @@ import mc.*;
 import org.jetbrains.annotations.Nullable;
 
 final class RR implements Ui<Float> {
+   public void onChange(Float var1) {
+      this.d(var1);
+   }
+   public void onChange(Object var1) {
+      this.d((Float)var1);
+   }
+
    public void d(@Nullable Float var1) {
       db.minecraft.getGameSettings().t(var1 / 100.0F);
    }

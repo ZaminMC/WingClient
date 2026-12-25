@@ -6,6 +6,9 @@ import com.google.gson.JsonSyntaxException;
 import java.util.List;
 
 class afu implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.util.t.a> {
+
+
+
    public void update(a var1) {
       this.a(var1);
    }

@@ -3,6 +3,13 @@ import mc.*;
 
 
 class YV implements net.badlion.clientcommon.util.cx<Boolean> {
+   public void update(Boolean var1) {
+      this.f(var1);
+   }
+   public void update(Object var1) {
+      this.f((Boolean)var1);
+   }
+
    private final YS aSi;
    private final Zk aSj;
    YV(YS var1, Zk var2) {

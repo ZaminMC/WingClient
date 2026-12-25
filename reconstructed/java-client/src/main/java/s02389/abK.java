@@ -8,6 +8,9 @@ class abK implements Function<abF.a, String> {
    public String apply(a var1) {
       return this.b(var1);
    }
+   public String apply(a var1) {
+      return this.b(var1);
+   }
    public String apply(Object var1) {
       return this.b((a)var1);
    }

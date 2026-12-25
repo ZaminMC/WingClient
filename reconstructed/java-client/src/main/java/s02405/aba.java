@@ -3,6 +3,9 @@ import mc.*;
 
 
 class aba implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.mods.render.crosshair.b> {
+
+
+
    public void update(b var1) {
       this.d(var1);
    }

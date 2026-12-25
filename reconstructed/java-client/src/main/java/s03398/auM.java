@@ -3,6 +3,13 @@ import mc.*;
 
 
 class auM implements net.badlion.clientcommon.util.cx<String> {
+   public void update(String var1) {
+      this.av(var1);
+   }
+   public void update(Object var1) {
+      this.av((String)var1);
+   }
+
    private final auK cig;
    private final auV cif;
    auM(auK var1, auV var2) {

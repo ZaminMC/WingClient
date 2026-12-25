@@ -3,6 +3,10 @@ import com.google.common.collect.Lists;
 import java.util.List;
 
 public class awf extends awd {
+   public a b(int var1) {
+      return this.c(var1);
+   }
+
    private final List<awf.a> u = Lists.newArrayList();
 
    public awf(ave var1, int var2, int var3, int var4, int var5, int var6, avh.a... var7) {

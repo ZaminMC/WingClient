@@ -9,6 +9,10 @@ import mc.ez;
 import java.util.Objects;
 
 public class aQx implements Xu {
+   public ez ajS() {
+      return this.bJI();
+   }
+
    private static final a[] cXn = a.values();
    private ez cXo;
 
