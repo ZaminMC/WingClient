@@ -235,4 +235,8 @@ public class bmh extends bly implements bmn {
    public bmi f() {
       return this.o;
    }
+
+   public int getCountRegisteredSprites() {
+      return 0;
+   }
 }

@@ -12112,80 +12112,20 @@ public class aRv implements Ut {
                                   ^
   symbol:   method cleanup()
   location: class CapeImageBuffer
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:152: error: cannot find symbol
-         int var2 = var0.getIndexInMap();
-                        ^
-  symbol:   method getIndexInMap()
-  location: variable var0 of type bmi
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:179: error: cannot find symbol
-         int var3 = var0.getIndexInMap();
-                        ^
-  symbol:   method getIndexInMap()
-  location: variable var0 of type bmi
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:190: error: method makeBakedQuad in class BlockModelUtils cannot be applied to given types;
                var6 = BlockModelUtils.makeBakedQuad(var5, var0, var2);
                                      ^
   required: Object,Object,Object,Object,long,Object
   found:    cq,bmi,int
   reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:217: error: cannot find symbol
-      double var8 = var2.getSpriteU16(var6);
-                        ^
-  symbol:   method getSpriteU16(float)
-  location: variable var2 of type bmi
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:218: error: cannot find symbol
-      double var10 = var2.getSpriteV16(var7);
-                         ^
-  symbol:   method getSpriteV16(float)
-  location: variable var2 of type bmi
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:230: error: incompatible types: bgg[][] cannot be converted to List
          List var7 = var5.getListQuadsCtmMultipass(var6);
                                                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:264: error: cannot find symbol
-            int var11 = var10.getIndexInMap();
-                             ^
-  symbol:   method getIndexInMap()
-  location: variable var10 of type bmi
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:284: error: cannot find symbol
-            int var17 = var7.getBlockId();
-                            ^
-  symbol:   method getBlockId()
-  location: variable var7 of type RenderEnv
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:356: error: cannot find symbol
-         if (var0.getMetadataMax() <= 3) {
-                 ^
-  symbol:   method getMetadataMax()
-  location: variable var0 of type ConnectedProperties
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:363: error: cannot find symbol
-         if (var0.getMetadataMax() <= 2 && var10 > 2) {
-                 ^
-  symbol:   method getMetadataMax()
-  location: variable var0 of type ConnectedProperties
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:368: error: cannot find symbol
-      if (!var0.matchesBlock(var2.getBlockId(), var10)) {
-               ^
-  symbol:   method matchesBlock(int,int)
-  location: variable var0 of type ConnectedProperties
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:383: error: cannot find symbol
          if (var0.heights != null && !var0.heights.isInRange(var14)) {
-                 ^
-  symbol:   variable heights
-  location: variable var0 of type ConnectedProperties
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:383: error: cannot find symbol
-         if (var0.heights != null && !var0.heights.isInRange(var14)) {
-                                          ^
-  symbol:   variable heights
-  location: variable var0 of type ConnectedProperties
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:388: error: cannot find symbol
-               if (!var0.matchesBiome(var13)) {
-                        ^
-  symbol:   method matchesBiome(ady)
-  location: variable var0 of type ConnectedProperties
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:393: error: cannot find symbol
-            if (var0.nbtName != null) {
-                    ^
-  symbol:   variable nbtName
-  location: variable var0 of type ConnectedProperties
+                                                  ^
+  symbol:   method isInRange(int)
+  location: variable heights of type Object
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:394: error: method getTileEntityName in class TileEntityUtils cannot be applied to given types;
                String var15 = TileEntityUtils.getTileEntityName(var1, var3);
                                              ^
@@ -12194,9 +12134,9 @@ public class aRv implements Ut {
   reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:395: error: cannot find symbol
                if (!var0.nbtName.matchesValue(var15)) {
-                        ^
-  symbol:   variable nbtName
-  location: variable var0 of type ConnectedProperties
+                                ^
+  symbol:   method matchesValue(String)
+  location: variable nbtName of type Object
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:520: error: bad operand types for binary operator '<'
          for (int var12 = 0; var12 < var0.randomLoops; var12++) {
                                    ^
@@ -12211,16 +12151,9 @@ public class aRv implements Ut {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:1218: error: incompatible types: Object cannot be converted to Object[]
             if (!Config.isSameOne(var9, var0.connectTileIcons)) {
                                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:1248: error: cannot find symbol
-            if (!var0.matchesBlock(var8.getBlockId(), var8.getMetadata())) {
-                     ^
-  symbol:   method matchesBlock(int,int)
-  location: variable var0 of type ConnectedProperties
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:1310: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:1310: error: incompatible types: cj cannot be converted to int
                var7 = BetterGrass.getFaceQuads(var0, var3, var2, var6, var7);
-                      ^
-  symbol:   variable BetterGrass
-  location: class ConnectedTextures
+                                                           ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:1500: error: incompatible types: Object[] cannot be converted to bmi[]
       bmi[] var8 = var0.tileIcons;
                        ^
@@ -12231,21 +12164,6 @@ public class aRv implements Ut {
       return var8 ? var0.tileIcons[0] : null;
                                   ^
     Object cannot be converted to bmi
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:1577: error: cannot find symbol
-         spriteQuadMaps = new Map[var0.getCountRegisteredSprites() + 1];
-                                      ^
-  symbol:   method getCountRegisteredSprites()
-  location: variable var0 of type bmh
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:1578: error: cannot find symbol
-         spriteQuadFullMaps = new Map[var0.getCountRegisteredSprites() + 1];
-                                          ^
-  symbol:   method getCountRegisteredSprites()
-  location: variable var0 of type bmh
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:1579: error: cannot find symbol
-         spriteQuadCompactMaps = new Map[var0.getCountRegisteredSprites() + 1][];
-                                             ^
-  symbol:   method getCountRegisteredSprites()
-  location: variable var0 of type bmh
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:1667: error: incompatible types: Object[] cannot be converted to ConnectedProperties[]
       ConnectedProperties[] var7 = var0.toArray(new ConnectedProperties[var0.size()]);
                                                ^
@@ -12257,19 +12175,9 @@ public class aRv implements Ut {
                                 ^
   symbol:   method matchTileIcons()
   location: variable var0 of type ConnectedProperties
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:1707: error: cannot find symbol
-               int var4 = var3.getIndexInMap();
-                              ^
-  symbol:   method getIndexInMap()
-  location: variable var3 of type bmi
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:1720: error: cannot find symbol
-         for (int var2 = 0; var2 < var0.matchBlocks.length; var2++) {
-                                                   ^
-  symbol:   variable length
-  location: variable matchBlocks of type String
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:1721: error: array required, but String found
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:1721: error: int cannot be dereferenced
             int var3 = var0.matchBlocks[var2].getBlockId();
-                                       ^
+                                             ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:1773: error: incompatible types: Object[] cannot be converted to String[]
       return var0.toArray(new String[var0.size()]);
                          ^
@@ -12862,5 +12770,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-2730 errors
+2712 errors
 14 warnings

@@ -2,7 +2,7 @@ package net.optifine;
 
 public class ConnectedProperties {
    public String name = null;
-   public String matchBlocks = null;
+   public int[] matchBlocks = null;
    public int[] metadata = null;
    public String[] biomes = null;
    public int[] matchTileIconsType = null;
@@ -48,4 +48,11 @@ public class ConnectedProperties {
    public void setOverlaysRendered(Object[] sprites, boolean rendered) {}
    public static Object propertyListToArray(java.util.List<ConnectedProperties> list) { return null; }
    public int getIndexInMap(Object icon, Object icons) { return 0; }
+   public Object heights = null;
+   public Object nbtName = null;
+   public Object length = null;
+
+   public int getMetadataMax() { return 0; }
+   public boolean matchesBlock(int blockId, int metadata) { return false; }
+   public boolean matchesBiome(Object biome) { return false; }
 }

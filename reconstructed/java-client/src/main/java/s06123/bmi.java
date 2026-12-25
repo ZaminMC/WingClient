@@ -338,4 +338,14 @@ public class bmi {
       float var2 = (float)this.e / (float)this.f;
       return var2 + var1 / (float)this.f;
    }
+
+   public int getIndexInMap() {
+      return 0;
+   }
+   public float getSpriteU16(float f) {
+      return 0.0F;
+   }
+   public float getSpriteV16(float f) {
+      return 0.0F;
+   }
 }

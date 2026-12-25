@@ -72,4 +72,8 @@ public class RenderEnv {
       }
       return this.overlays[var1];
    }
+
+   public int getBlockId() {
+      return 0;
+   }
 }
