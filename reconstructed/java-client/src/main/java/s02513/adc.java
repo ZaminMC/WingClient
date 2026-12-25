@@ -10,15 +10,7 @@ public class adc extends acY<acf> {
       return this.d((JsonElement)var1);
    }
 
-   public com.google.gson.JsonElement serialize(java.lang.Object var0) {
-      return this.d(var1);
-   }
 
-   public acf serialize(Object var1) {
-      return this.d((JsonElement)var1);
-   }   public acf serialize(JsonElement var1) {
-      return this.d((JsonElement)var1);
-   }
    public acf d(JsonElement var1) {
       return this.h(var1);
    }

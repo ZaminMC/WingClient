@@ -8,9 +8,6 @@ import net.badlion.a.aCN;
 import net.badlion.a.db;
 
 final class bX implements Xg<bV> {
-   public void o(Object var1) {
-      this.g((bV)var1);
-   }
 
    public void n(bV var1) {
       this.h(var1);

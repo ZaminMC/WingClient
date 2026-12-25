@@ -6,9 +6,6 @@ import net.badlion.a.Xg;
 import net.badlion.a.Xu;
 
 final class bW implements Xg<bV> {
-   public void o(Object var1) {
-      this.g((bV)var1);
-   }
 
    public void n(bV var1) {
       this.h(var1);

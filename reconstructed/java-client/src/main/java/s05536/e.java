@@ -7,9 +7,6 @@ import net.badlion.clientcommon.util.cx;
 import org.apache.commons.lang3.mutable.MutableBoolean;
 
 class e implements cx<MutableBoolean> {
-   public void update(Object var1) {
-      this.g((MutableBoolean)var1);
-   }
 
    private final MouseStrokes ckN;
    e(MouseStrokes var1) {

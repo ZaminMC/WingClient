@@ -211,9 +211,6 @@
                                     ^
   symbol:   class zw
   location: class mc
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02513/adc.java:17: error: method serialize(Object) is already defined in class adc
-   public acf serialize(Object var1) {
-              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02697/ahA.java:296: error: cannot find symbol
       b(double v0,  net.badlion.a.ahA$a[] v1,  net.badlion.a.ahB v2) {
                                  ^
@@ -302,22 +299,16 @@
                  ^
   symbol:   class adm
   location: class mc
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03857/dv.java:16: error: method compare(b,b) is already defined in class dv
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03857/dv.java:17: error: method compare(b,b) is already defined in class dv
    public int compare(net.badlion.a.dt.b var1, net.badlion.a.dt.b var2) {
               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03857/dv.java:19: error: method compare(Object,Object) is already defined in class dv
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03857/dv.java:20: error: method compare(Object,Object) is already defined in class dv
    public int compare(Object var1, Object var2) {
               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03857/dv.java:23: error: method compare(b,b) is already defined in class dv
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03857/dv.java:24: error: method compare(b,b) is already defined in class dv
    public int compare(net.badlion.a.dt.b var1, net.badlion.a.dt.b var2) {
               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03857/dv.java:26: error: method compare(Object,Object) is already defined in class dv
-   public int compare(Object var1, Object var2) {
-              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03857/dv.java:30: error: method compare(b,b) is already defined in class dv
-   public int compare(net.badlion.a.dt.b var1, net.badlion.a.dt.b var2) {
-              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03857/dv.java:33: error: method compare(Object,Object) is already defined in class dv
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03857/dv.java:27: error: method compare(Object,Object) is already defined in class dv
    public int compare(Object var1, Object var2) {
               ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04387/nv.java:15: error: method b(mR) is already defined in class nv
@@ -332,22 +323,16 @@
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04389/nx.java:18: error: method b(mR) is already defined in class nx
    public Fo b(mR var1) {
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04636/sf.java:16: error: method compare(a,a) is already defined in class sf
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04636/sf.java:17: error: method compare(a,a) is already defined in class sf
    public int compare(net.badlion.a.rQ.a var1, net.badlion.a.rQ.a var2) {
               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04636/sf.java:19: error: method compare(Object,Object) is already defined in class sf
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04636/sf.java:20: error: method compare(Object,Object) is already defined in class sf
    public int compare(Object var1, Object var2) {
               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04636/sf.java:23: error: method compare(a,a) is already defined in class sf
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04636/sf.java:24: error: method compare(a,a) is already defined in class sf
    public int compare(net.badlion.a.rQ.a var1, net.badlion.a.rQ.a var2) {
               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04636/sf.java:26: error: method compare(Object,Object) is already defined in class sf
-   public int compare(Object var1, Object var2) {
-              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04636/sf.java:30: error: method compare(a,a) is already defined in class sf
-   public int compare(net.badlion.a.rQ.a var1, net.badlion.a.rQ.a var2) {
-              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04636/sf.java:33: error: method compare(Object,Object) is already defined in class sf
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04636/sf.java:27: error: method compare(Object,Object) is already defined in class sf
    public int compare(Object var1, Object var2) {
               ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05049/b.java:33: warning: FwDispatcher is internal proprietary API and may be removed in a future release
@@ -364,25 +349,19 @@ import sun.misc.Unsafe;
                       ^
   symbol:   class DotType
   location: class f
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05545/u.java:15: error: method compare(Object,Object) is already defined in class u
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05545/u.java:16: error: method compare(Object,Object) is already defined in class u
    public int compare(Object var1, Object var2) {
               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05545/u.java:19: error: method compare(c,c) is already defined in class u
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05545/u.java:20: error: method compare(c,c) is already defined in class u
    public int compare(net.badlion.clientcommon.mods.render.g.c var1, net.badlion.clientcommon.mods.render.g.c var2) {
               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05545/u.java:22: error: method compare(Object,Object) is already defined in class u
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05545/u.java:23: error: method compare(Object,Object) is already defined in class u
    public int compare(Object var1, Object var2) {
               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05545/u.java:26: error: method compare(c,c) is already defined in class u
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05545/u.java:27: error: method compare(c,c) is already defined in class u
    public int compare(net.badlion.clientcommon.mods.render.g.c var1, net.badlion.clientcommon.mods.render.g.c var2) {
               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05545/u.java:29: error: method compare(Object,Object) is already defined in class u
-   public int compare(Object var1, Object var2) {
-              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05545/u.java:33: error: method compare(c,c) is already defined in class u
-   public int compare(net.badlion.clientcommon.mods.render.g.c var1, net.badlion.clientcommon.mods.render.g.c var2) {
-              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05545/u.java:36: error: method compare(Object,Object) is already defined in class u
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05545/u.java:30: error: method compare(Object,Object) is already defined in class u
    public int compare(Object var1, Object var2) {
               ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05607/Internals.java:9: warning: Unsafe is internal proprietary API and may be removed in a future release
@@ -1604,9 +1583,6 @@ class Dr implements net.badlion.clientcommon.util.cx<Boolean> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00220/Dr.java:33: error: Si has private access in Dq
                Dm.b(this.acG.acE).cE(this.acG.Si.getName());
                                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00220/Dr.java:44: error: name clash: update(Object) in Dr and update(Boolean) in cx have the same erasure, yet neither overrides the other
-   public void update(Object var1) {
-               ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00222/Dt.java:5: error: Dt is not abstract and does not override abstract method update(Boolean) in cx
 class Dt implements net.badlion.clientcommon.util.cx<Boolean> {
 ^
@@ -1619,15 +1595,9 @@ class Dt implements net.badlion.clientcommon.util.cx<Boolean> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00222/Dt.java:18: error: Si has private access in Ds
          Dm.b(this.acH.acE).m(this.acH.Si);
                                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00222/Dt.java:24: error: name clash: update(Object) in Dt and update(Boolean) in cx have the same erasure, yet neither overrides the other
-   public void update(Object var1) {
-               ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00235/EF.java:5: error: EF is not abstract and does not override abstract method update(String) in cx
 class EF implements net.badlion.clientcommon.util.cx<String> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00235/EF.java:34: error: name clash: update(Object) in EF and update(String) in cx have the same erasure, yet neither overrides the other
-   public void update(Object var1) {
-               ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00240/EK.java:5: error: EK is not abstract and does not override abstract method update(String) in cx
 class EK implements net.badlion.clientcommon.util.cx<String> {
 ^
@@ -2125,15 +2095,7 @@ final class NC implements Xg<NB> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00710/ND.java:5: error: ND is not abstract and does not override abstract method n(NB) in Xg
 final class ND implements Xg<NB> {
       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00710/ND.java:145: error: name clash: n(Object) in ND and n(NB) in Xg have the same erasure, yet neither overrides the other
-   public void n(Object var1) {
-               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00710/ND.java:149: error: name clash: class ND has two methods with the same erasure, yet neither overrides the other
-   public void o(NB var1) {
-               ^
-  first method:  o(NB) in Xg
-  second method: o(Object) in ND
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00710/ND.java:153: error: name clash: o(Object) in ND and o(NB) in Xg have the same erasure, yet neither overrides the other
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00710/ND.java:147: error: name clash: o(Object) in ND and o(NB) in Xg have the same erasure, yet neither overrides the other
    public void o(Object var1) {
                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00711/NE.java:7: error: a has private access in NB
@@ -4538,25 +4500,9 @@ class abz implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02436/acE.java:5: error: acE is not abstract and does not override abstract method accept(a) in adM
 class acE implements adM<acx.a> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02441/acJ.java:14: error: acJ is not abstract and does not override abstract method preVisitDirectory(Path,BasicFileAttributes) in FileVisitor
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02441/acJ.java:14: error: acJ is not abstract and does not override abstract method postVisitDirectory(Path,IOException) in FileVisitor
 class acJ implements FileVisitor<Path> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02441/acJ.java:20: error: name clash: class acJ has two methods with the same erasure, yet neither overrides the other
-   public FileVisitResult postVisitDirectory(Path var1, IOException var2) {
-                          ^
-  first method:  postVisitDirectory(Path,IOException) in FileVisitor
-  second method: postVisitDirectory(Object,IOException) in acJ
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02441/acJ.java:23: error: name clash: postVisitDirectory(Object,IOException) in acJ and postVisitDirectory(Path,IOException) in FileVisitor have the same erasure, yet neither overrides the other
-   public FileVisitResult postVisitDirectory(Object var1, IOException var2) {
-                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02441/acJ.java:27: error: name clash: class acJ has two methods with the same erasure, yet neither overrides the other
-   public FileVisitResult visitFile(Path var1, BasicFileAttributes var2) {
-                          ^
-  first method:  visitFile(Path,BasicFileAttributes) in FileVisitor
-  second method: visitFile(Object,BasicFileAttributes) in acJ
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02441/acJ.java:30: error: name clash: visitFile(Object,BasicFileAttributes) in acJ and visitFile(Path,BasicFileAttributes) in FileVisitor have the same erasure, yet neither overrides the other
-   public FileVisitResult visitFile(Object var1, BasicFileAttributes var2) {
-                          ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02453/acV.java:13: error: aWJ has private access in acU
       this.aWL.aWJ.login();
               ^
@@ -4624,14 +4570,6 @@ public class adc extends acY<acf> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02513/adc.java:10: error: incompatible types: acf cannot be converted to JsonElement
       return this.d((JsonElement)var1);
                                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02513/adc.java:13: error: name clash: serialize(Object) in adc and serialize(acf) in acY have the same erasure, yet neither overrides the other
-   public com.google.gson.JsonElement serialize(java.lang.Object var0) {
-                                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02513/adc.java:14: error: cannot find symbol
-      return this.d(var1);
-                    ^
-  symbol:   variable var1
-  location: class adc
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02514/add.java:8: error: add is not abstract and does not override abstract method serialize(adQ) in acY
 public class add extends acY<adQ> {
        ^
@@ -5018,25 +4956,9 @@ class ajd implements net.badlion.clientcommon.util.cx<String[]> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02867/akL.java:20: error: b has private access in akK
          btr[akK.b.a.LEVER.ordinal()] = 3;
                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02869/akN.java:12: error: akN is not abstract and does not override abstract method preVisitDirectory(Path,BasicFileAttributes) in FileVisitor
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02869/akN.java:12: error: akN is not abstract and does not override abstract method postVisitDirectory(Path,IOException) in FileVisitor
 class akN implements FileVisitor<Path> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02869/akN.java:18: error: name clash: class akN has two methods with the same erasure, yet neither overrides the other
-   public FileVisitResult postVisitDirectory(Path var1, IOException var2) {
-                          ^
-  first method:  postVisitDirectory(Path,IOException) in FileVisitor
-  second method: postVisitDirectory(Object,IOException) in akN
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02869/akN.java:21: error: name clash: postVisitDirectory(Object,IOException) in akN and postVisitDirectory(Path,IOException) in FileVisitor have the same erasure, yet neither overrides the other
-   public FileVisitResult postVisitDirectory(Object var1, IOException var2) {
-                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02869/akN.java:25: error: name clash: class akN has two methods with the same erasure, yet neither overrides the other
-   public FileVisitResult visitFile(Path var1, BasicFileAttributes var2) {
-                          ^
-  first method:  visitFile(Path,BasicFileAttributes) in FileVisitor
-  second method: visitFile(Object,BasicFileAttributes) in akN
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02869/akN.java:28: error: name clash: visitFile(Object,BasicFileAttributes) in akN and visitFile(Path,BasicFileAttributes) in FileVisitor have the same erasure, yet neither overrides the other
-   public FileVisitResult visitFile(Object var1, BasicFileAttributes var2) {
-                          ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02871/akP.java:20: error: cannot assign a value to static final variable btH
       btH = new int[alJ.values().length];
       ^
@@ -5076,25 +4998,9 @@ class akN implements FileVisitor<Path> {
                     ^
   symbol:   method access$000()
   location: class ad
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02997/amj.java:12: error: amj is not abstract and does not override abstract method preVisitDirectory(Path,BasicFileAttributes) in FileVisitor
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02997/amj.java:12: error: amj is not abstract and does not override abstract method postVisitDirectory(Path,IOException) in FileVisitor
 class amj implements FileVisitor<Path> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02997/amj.java:18: error: name clash: class amj has two methods with the same erasure, yet neither overrides the other
-   public FileVisitResult postVisitDirectory(Path var1, IOException var2) {
-                          ^
-  first method:  postVisitDirectory(Path,IOException) in FileVisitor
-  second method: postVisitDirectory(Object,IOException) in amj
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02997/amj.java:21: error: name clash: postVisitDirectory(Object,IOException) in amj and postVisitDirectory(Path,IOException) in FileVisitor have the same erasure, yet neither overrides the other
-   public FileVisitResult postVisitDirectory(Object var1, IOException var2) {
-                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02997/amj.java:25: error: name clash: class amj has two methods with the same erasure, yet neither overrides the other
-   public FileVisitResult visitFile(Path var1, BasicFileAttributes var2) {
-                          ^
-  first method:  visitFile(Path,BasicFileAttributes) in FileVisitor
-  second method: visitFile(Object,BasicFileAttributes) in amj
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02997/amj.java:28: error: name clash: visitFile(Object,BasicFileAttributes) in amj and visitFile(Path,BasicFileAttributes) in FileVisitor have the same erasure, yet neither overrides the other
-   public FileVisitResult visitFile(Object var1, BasicFileAttributes var2) {
-                          ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03017/anC.java:44: error: a(anC) in anC cannot implement a(Point) in anA
    public void a(anC var1) {
                ^
@@ -6388,20 +6294,20 @@ class dZ implements Function<Boolean, Boolean> {
            ^
   symbol:   method eR()
   location: class db
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03857/dv.java:9: error: name clash: class dv has two methods with the same erasure, yet neither overrides the other
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03857/dv.java:10: error: name clash: class dv has two methods with the same erasure, yet neither overrides the other
    public int compare(net.badlion.a.dt.b var1, net.badlion.a.dt.b var2) {
               ^
   first method:  compare(b,b) in Comparator
   second method: compare(Object,Object) in dv
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03857/dv.java:12: error: name clash: compare(Object,Object) in dv and compare(b,b) in Comparator have the same erasure, yet neither overrides the other
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03857/dv.java:13: error: name clash: compare(Object,Object) in dv and compare(b,b) in Comparator have the same erasure, yet neither overrides the other
    public int compare(Object var1, Object var2) {
               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03857/dv.java:43: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03857/dv.java:37: error: cannot find symbol
       return Long.compare(dt.b.g(var2).getAverage(), dt.b.g(var1).getAverage());
                               ^
   symbol:   method g(b)
   location: class b
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03857/dv.java:43: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03857/dv.java:37: error: cannot find symbol
       return Long.compare(dt.b.g(var2).getAverage(), dt.b.g(var1).getAverage());
                                                          ^
   symbol:   method g(b)
@@ -7866,20 +7772,20 @@ class se implements net.badlion.clientcommon.util.cx<Boolean> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04635/se.java:13: error: MH has private access in sc
       rQ.e(this.MK.MH);
                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04636/sf.java:9: error: name clash: class sf has two methods with the same erasure, yet neither overrides the other
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04636/sf.java:10: error: name clash: class sf has two methods with the same erasure, yet neither overrides the other
    public int compare(net.badlion.a.rQ.a var1, net.badlion.a.rQ.a var2) {
               ^
   first method:  compare(a,a) in Comparator
   second method: compare(Object,Object) in sf
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04636/sf.java:12: error: name clash: compare(Object,Object) in sf and compare(a,a) in Comparator have the same erasure, yet neither overrides the other
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04636/sf.java:13: error: name clash: compare(Object,Object) in sf and compare(a,a) in Comparator have the same erasure, yet neither overrides the other
    public int compare(Object var1, Object var2) {
               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04636/sf.java:43: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04636/sf.java:37: error: cannot find symbol
       return rQ.a.a(var1).compareTo(rQ.a.a(var2));
                  ^
   symbol:   method a(a)
   location: class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04636/sf.java:43: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04636/sf.java:37: error: cannot find symbol
       return rQ.a.a(var1).compareTo(rQ.a.a(var2));
                                         ^
   symbol:   method a(a)
@@ -8566,31 +8472,15 @@ class e implements FwDispatcher {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05120/Launch.java:258: warning: Unsafe is internal proprietary API and may be removed in a future release
          Unsafe var1 = (Unsafe)var0.get(null);
                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05137/c.java:12: error: c is not abstract and does not override abstract method preVisitDirectory(Path,BasicFileAttributes) in FileVisitor
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05137/c.java:12: error: c is not abstract and does not override abstract method postVisitDirectory(Path,IOException) in FileVisitor
 class c implements FileVisitor<Path> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05137/c.java:18: error: name clash: class c has two methods with the same erasure, yet neither overrides the other
-   public FileVisitResult postVisitDirectory(Path var1, IOException var2) {
-                          ^
-  first method:  postVisitDirectory(Path,IOException) in FileVisitor
-  second method: postVisitDirectory(Object,IOException) in c
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05137/c.java:21: error: name clash: postVisitDirectory(Object,IOException) in c and postVisitDirectory(Path,IOException) in FileVisitor have the same erasure, yet neither overrides the other
-   public FileVisitResult postVisitDirectory(Object var1, IOException var2) {
-                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05137/c.java:25: error: name clash: class c has two methods with the same erasure, yet neither overrides the other
-   public FileVisitResult visitFileFailed(Path var1, IOException var2) {
-                          ^
-  first method:  visitFileFailed(Path,IOException) in FileVisitor
-  second method: visitFileFailed(Object,IOException) in c
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05137/c.java:28: error: name clash: visitFileFailed(Object,IOException) in c and visitFileFailed(Path,IOException) in FileVisitor have the same erasure, yet neither overrides the other
-   public FileVisitResult visitFileFailed(Object var1, IOException var2) {
-                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05137/c.java:44: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05137/c.java:35: error: cannot find symbol
       net.badlion.clientcommon.mods.importer.b.access$000().debug("Visiting file {}", var1);
                                               ^
   symbol:   method access$000()
   location: class b
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05137/c.java:45: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05137/c.java:36: error: cannot find symbol
       if (net.badlion.clientcommon.mods.importer.b.a(this.aSP).equals(var1.getFileName().toString())) {
                                                   ^
   symbol:   method a(b)
@@ -9297,9 +9187,6 @@ class _do
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05519/i.java:7: error: i is not abstract and does not override abstract method update(aHf) in cx
 class i implements net.badlion.clientcommon.util.cx<aHf> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05519/i.java:8: error: name clash: update(Object) in i and update(aHf) in cx have the same erasure, yet neither overrides the other
-   public void update(Object var1) {
-               ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05520/j.java:18: error: name clash: class j has two methods with the same erasure, yet neither overrides the other
    public List<zu<?>> apply(aHf var1, Float var2) {
                       ^
@@ -9321,10 +9208,7 @@ class i implements net.badlion.clientcommon.util.cx<aHf> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05521/k.java:5: error: k is not abstract and does not override abstract method update(String) in cx
 class k implements net.badlion.clientcommon.util.cx<String> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05521/k.java:6: error: name clash: update(Object) in k and update(String) in cx have the same erasure, yet neither overrides the other
-   public void update(Object var1) {
-               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05521/k.java:18: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05521/k.java:15: error: cannot find symbol
       g.c.a(this.bZx, var1);
          ^
   symbol:   method a(c,String)
@@ -9332,10 +9216,7 @@ class k implements net.badlion.clientcommon.util.cx<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05529/l.java:5: error: l is not abstract and does not override abstract method update(String) in cx
 class l implements net.badlion.clientcommon.util.cx<String> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05529/l.java:6: error: name clash: update(Object) in l and update(String) in cx have the same erasure, yet neither overrides the other
-   public void update(Object var1) {
-               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05529/l.java:18: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05529/l.java:15: error: cannot find symbol
       g.c.b(this.bZx, var1);
          ^
   symbol:   method b(c,String)
@@ -9361,27 +9242,18 @@ class l implements net.badlion.clientcommon.util.cx<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05534/c.java:11: error: c is not abstract and does not override abstract method update(MutableBoolean) in cx
 class c implements cx<MutableBoolean> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05534/c.java:12: error: name clash: update(Object) in c and update(MutableBoolean) in cx have the same erasure, yet neither overrides the other
-   public void update(Object var1) {
-               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05534/c.java:23: error: incompatible types: net.badlion.clientcommon.mods.render.mousestrokes.f cannot be converted to net.badlion.a.f
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05534/c.java:20: error: incompatible types: net.badlion.clientcommon.mods.render.mousestrokes.f cannot be converted to net.badlion.a.f
       net.badlion.a.f var3 = MouseStrokes.a(this.ckN);
                                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05534/c.java:33: error: incompatible types: net.badlion.clientcommon.mods.render.mousestrokes.f cannot be converted to net.badlion.a.f
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05534/c.java:30: error: incompatible types: net.badlion.clientcommon.mods.render.mousestrokes.f cannot be converted to net.badlion.a.f
          var2.registerBox(MouseStrokes.b(this.ckN));
                                         ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05536/e.java:9: error: e is not abstract and does not override abstract method update(MutableBoolean) in cx
 class e implements cx<MutableBoolean> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05536/e.java:10: error: name clash: update(Object) in e and update(MutableBoolean) in cx have the same erasure, yet neither overrides the other
-   public void update(Object var1) {
-               ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05538/n.java:7: error: n is not abstract and does not override abstract method update(aHf) in cx
 class n implements net.badlion.clientcommon.util.cx<aHf> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05538/n.java:8: error: name clash: update(Object) in n and update(aHf) in cx have the same erasure, yet neither overrides the other
-   public void update(Object var1) {
-               ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05539/o.java:19: error: name clash: class o has two methods with the same erasure, yet neither overrides the other
    public List<zu<?>> apply(aHf var1, Float var2) {
                       ^
@@ -9459,15 +9331,12 @@ class n implements net.badlion.clientcommon.util.cx<aHf> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05540/p.java:5: error: p is not abstract and does not override abstract method update(String) in cx
 class p implements net.badlion.clientcommon.util.cx<String> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05540/p.java:6: error: name clash: update(Object) in p and update(String) in cx have the same erasure, yet neither overrides the other
-   public void update(Object var1) {
-               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05540/p.java:18: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05540/p.java:15: error: cannot find symbol
       if (g.b.b(this.bZz).isTrue()) {
              ^
   symbol:   method b(b)
   location: class b
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05540/p.java:22: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05540/p.java:19: error: cannot find symbol
       this.bZA.bZw.refreshSettingsPage();
               ^
   symbol:   variable bZw
@@ -9475,21 +9344,15 @@ class p implements net.badlion.clientcommon.util.cx<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05541/q.java:5: error: q is not abstract and does not override abstract method update(String) in cx
 class q implements net.badlion.clientcommon.util.cx<String> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05541/q.java:6: error: name clash: update(Object) in q and update(String) in cx have the same erasure, yet neither overrides the other
-   public void update(Object var1) {
-               ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05542/r.java:5: error: r is not abstract and does not override abstract method update(a) in cx
 class r implements net.badlion.clientcommon.util.cx<g.a> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05542/r.java:8: error: name clash: update(Object) in r and update(a) in cx have the same erasure, yet neither overrides the other
-   public void update(Object var1) {
-               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05542/r.java:20: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05542/r.java:17: error: cannot find symbol
       g.b.a(this.bZz, var1);
          ^
   symbol:   method a(b,a)
   location: class b
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05542/r.java:21: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05542/r.java:18: error: cannot find symbol
       this.bZA.bZw.refreshSettingsPage();
               ^
   symbol:   variable bZw
@@ -9503,23 +9366,20 @@ class s implements Function<g.a, String> {   public String apply(Object var1) {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05544/t.java:5: error: t is not abstract and does not override abstract method update(String) in cx
 class t implements net.badlion.clientcommon.util.cx<String> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05544/t.java:6: error: name clash: update(Object) in t and update(String) in cx have the same erasure, yet neither overrides the other
-   public void update(Object var1) {
-               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05544/t.java:18: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05544/t.java:15: error: cannot find symbol
       g.b.a(this.bZz, var1.trim());
          ^
   symbol:   method a(b,String)
   location: class b
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05545/u.java:8: error: name clash: compare(Object,Object) in u and compare(c,c) in Comparator have the same erasure, yet neither overrides the other
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05545/u.java:9: error: name clash: compare(Object,Object) in u and compare(c,c) in Comparator have the same erasure, yet neither overrides the other
    public int compare(Object var1, Object var2) {
               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05545/u.java:46: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05545/u.java:40: error: cannot find symbol
       return g.c.d(var1).compareTo(g.c.d(var2));
                 ^
   symbol:   method d(c)
   location: class c
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05545/u.java:46: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05545/u.java:40: error: cannot find symbol
       return g.c.d(var1).compareTo(g.c.d(var2));
                                       ^
   symbol:   method d(c)
@@ -9527,31 +9387,28 @@ class t implements net.badlion.clientcommon.util.cx<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05546/v.java:10: error: v is not abstract and does not override abstract method apply(Boolean) in Function
 class v implements Function<Boolean, Boolean> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05546/v.java:11: error: name clash: apply(Object) in v and apply(Boolean) in Function have the same erasure, yet neither overrides the other
-   public Boolean apply(Object var1) {
-                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05546/v.java:22: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05546/v.java:19: error: cannot find symbol
       if (var1 && var2.isEnabled() && this.bZB.isEnabled() && g.c.e(this.bZB) != null && !g.c.e(this.bZB).isEmpty() && net.badlion.a.db.minecraft.UP() != null) {
                                                                  ^
   symbol:   method e(c)
   location: class c
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05546/v.java:22: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05546/v.java:19: error: cannot find symbol
       if (var1 && var2.isEnabled() && this.bZB.isEnabled() && g.c.e(this.bZB) != null && !g.c.e(this.bZB).isEmpty() && net.badlion.a.db.minecraft.UP() != null) {
                                                                                              ^
   symbol:   method e(c)
   location: class c
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05546/v.java:27: error: d has private access in g
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05546/v.java:24: error: d has private access in g
             for (g.d var5 : g.c(var2)) {
                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05546/v.java:28: error: d has private access in g
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05546/v.java:25: error: d has private access in g
                if (g.d.a(var5, g.c.e(this.bZB))) {
                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05546/v.java:28: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05546/v.java:25: error: cannot find symbol
                if (g.d.a(var5, g.c.e(this.bZB))) {
                                   ^
   symbol:   method e(c)
   location: class c
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05546/v.java:43: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05546/v.java:40: error: cannot find symbol
             net.badlion.a.db.minecraft.UP().dP(g.c.e(this.bZB));
                                                   ^
   symbol:   method e(c)
@@ -9691,25 +9548,22 @@ class v implements Function<Boolean, Boolean> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05599/B.java:10: error: B is not abstract and does not override abstract method update(a) in cx
 final class B implements cx<t.a> {
       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05599/B.java:13: error: name clash: update(Object) in B and update(a) in cx have the same erasure, yet neither overrides the other
-   public void update(Object var1) {
-               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05599/B.java:20: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05599/B.java:17: error: cannot find symbol
          A.B((Map)db.iR.fromJson(var2, new C(this).getType()));
           ^
   symbol:   method B(Map)
   location: class A
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05599/B.java:22: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05599/B.java:19: error: cannot find symbol
          A.eR().error("An error occurred while trying to load the remote biome colors file! Falling back on local data.");
           ^
   symbol:   method eR()
   location: class A
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05599/B.java:27: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05599/B.java:24: error: cannot find symbol
             A.B((Map)db.iR.fromJson(var4, new D(this).getType()));
              ^
   symbol:   method B(Map)
   location: class A
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05599/B.java:29: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05599/B.java:26: error: cannot find symbol
             A.eR().error("An error occurred while trying to fall back on the local biome colors file!", var6);
              ^
   symbol:   method eR()
@@ -9802,15 +9656,9 @@ class as extends TypeAdapter<T> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05702/bW.java:8: error: bW is not abstract and does not override abstract method o(bV) in Xg
 final class bW implements Xg<bV> {
       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05702/bW.java:9: error: name clash: o(Object) in bW and o(bV) in Xg have the same erasure, yet neither overrides the other
-   public void o(Object var1) {
-               ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05703/bX.java:10: error: bX is not abstract and does not override abstract method o(bV) in Xg
 final class bX implements Xg<bV> {
       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05703/bX.java:11: error: name clash: o(Object) in bX and o(bV) in Xg have the same erasure, yet neither overrides the other
-   public void o(Object var1) {
-               ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05713/bh.java:7: error: a has private access in bg
    static final int[] cGK = new int[bg.a.values().length];
                                       ^
@@ -14758,5 +14606,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-3197 errors
+3153 errors
 14 warnings

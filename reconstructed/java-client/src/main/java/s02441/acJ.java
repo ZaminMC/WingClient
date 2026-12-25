@@ -17,18 +17,9 @@ class acJ implements FileVisitor<Path> {
       return this.a(var1, (BasicFileAttributes)var2);
    }
 
-   public FileVisitResult postVisitDirectory(Path var1, IOException var2) {
-      return this.b(var1, (BasicFileAttributes)var2);
-   }
-   public FileVisitResult postVisitDirectory(Object var1, IOException var2) {
-      return this.b((Path)var1, var2);
-   }
 
    public FileVisitResult visitFile(Path var1, BasicFileAttributes var2) {
       return this.b(var1, var2);
-   }
-   public FileVisitResult visitFile(Object var1, BasicFileAttributes var2) {
-      return this.b((Path)var1, var2);
    }
 
    private final acI aWs;

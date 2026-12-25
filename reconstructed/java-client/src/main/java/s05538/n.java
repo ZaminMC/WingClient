@@ -5,9 +5,6 @@ import mc.*;
 import net.badlion.a.aHf;
 
 class n implements net.badlion.clientcommon.util.cx<aHf> {
-   public void update(Object var1) {
-      this.c((aHf)var1);
-   }
 
    private final g bZw;
    n(g var1) {

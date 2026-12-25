@@ -142,13 +142,7 @@ final class ND implements Xg<NB> {
    }
 
 
-   public void n(Object var1) {
-      this.i((NB)var1);
-   }
 
-   public void o(NB var1) {
-      this.j(var1);
-   }
 
    public void o(Object var1) {
       this.j((NB)var1);
