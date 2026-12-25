@@ -6910,45 +6910,6 @@ class oM implements net.badlion.clientcommon.util.cx<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04407/oO.java:8: error: oO is not abstract and does not override abstract method update(Map<amQ,t>) in cx
 class oO implements net.badlion.clientcommon.util.cx<Map<amQ, aIR.t>> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04408/oP.java:22: error: Jq has private access in oO
-      oL.b(this.Ju.Jq).Bi();
-                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04408/oP.java:23: error: Jq has private access in oO
-      oL.c(this.Ju.Jq).clear();
-                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04408/oP.java:24: error: Jq has private access in oO
-      this.Ju.Jq.j(this.Jr);
-             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04408/oP.java:25: error: Jq has private access in oO
-      this.Ju.Jq.j(this.Js);
-             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04408/oP.java:26: error: Jq has private access in oO
-      oL.d(this.Ju.Jq).l(oL.a(this.Ju.Jq, amQ.ENDERCHEST, Collections.emptyList()));
-                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04408/oP.java:26: error: Jq has private access in oO
-      oL.d(this.Ju.Jq).l(oL.a(this.Ju.Jq, amQ.ENDERCHEST, Collections.emptyList()));
-                                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04408/oP.java:27: error: Jq has private access in oO
-      oL.d(this.Ju.Jq).Bl();
-                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04408/oP.java:28: error: Jq has private access in oO
-      oL.e(this.Ju.Jq).l(oL.a(this.Ju.Jq, amQ.BACKPACK, this.Jt));
-                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04408/oP.java:28: error: Jq has private access in oO
-      oL.e(this.Ju.Jq).l(oL.a(this.Ju.Jq, amQ.BACKPACK, this.Jt));
-                                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04408/oP.java:29: error: Jq has private access in oO
-      oL.e(this.Ju.Jq).Bl();
-                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04408/oP.java:30: error: Jq has private access in oO
-      oL.b(this.Ju.Jq).l(oL.c(this.Ju.Jq));
-                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04408/oP.java:30: error: Jq has private access in oO
-      oL.b(this.Ju.Jq).l(oL.c(this.Ju.Jq));
-                                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04408/oP.java:31: error: Jq has private access in oO
-      oL.b(this.Ju.Jq).Bl();
-                  ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04413/oU.java:334: error: incompatible types: Ay cannot be converted to IH
       this.FJ.st().y(var2 = new IH("center-igm-filter-tab", (String)null, var1.getName()).s(() -> var1 == Jy).f(() -> {
                                                                                                                ^
@@ -11515,48 +11476,6 @@ class bfk$4 implements Callable<String> {
       (argument mismatch; bfk cannot be converted to bni)
     method bfk.a(float) is not applicable
       (argument mismatch; bfk cannot be converted to float)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06036/bfl.java:8: error: constructor a in class a cannot be applied to given types;
-   public static bfl.a a = new bfl.a(null);
-                           ^
-  required: no arguments
-  found:    <null>
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06036/bfl.java:11: error: constructor h in class h cannot be applied to given types;
-   private static bfl.h d = new bfl.h(null);
-                            ^
-  required: no arguments
-  found:    <null>
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06036/bfl.java:12: error: constructor b in class b cannot be applied to given types;
-   public static bfl.b e = new bfl.b(null);
-                           ^
-  required: no arguments
-  found:    <null>
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06036/bfl.java:13: error: constructor j in class j cannot be applied to given types;
-   public static bfl.j f = new bfl.j(null);
-                           ^
-  required: no arguments
-  found:    <null>
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06036/bfl.java:14: error: constructor k in class k cannot be applied to given types;
-   public static bfl.k g = new bfl.k(null);
-                           ^
-  required: no arguments
-  found:    <null>
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06036/bfl.java:15: error: constructor i in class i cannot be applied to given types;
-   private static bfl.i h = new bfl.i(null);
-                            ^
-  required: no arguments
-  found:    <null>
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06036/bfl.java:16: error: constructor l in class l cannot be applied to given types;
-   private static bfl.l i = new bfl.l(null);
-                            ^
-  required: no arguments
-  found:    <null>
-  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06036/bfl.java:17: error: constructor f in class f cannot be applied to given types;
    private static bfl.f j = new bfl.f(null);
                             ^
@@ -13158,5 +13077,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-2805 errors
+2785 errors
 14 warnings

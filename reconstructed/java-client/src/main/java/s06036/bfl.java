@@ -5,15 +5,15 @@ import org.joml.Matrix4f;
 import org.lwjgl.opengl.GL11;
 
 public class bfl {
-   public static bfl.a a = new bfl.a(null);
+   public static bfl.a a = new bfl.a();
    public static bfl.c b = new bfl.c(2896);
    private static bfl.c[] c = new bfl.c[8];
-   private static bfl.h d = new bfl.h(null);
-   public static bfl.b e = new bfl.b(null);
-   public static bfl.j f = new bfl.j(null);
-   public static bfl.k g = new bfl.k(null);
-   private static bfl.i h = new bfl.i(null);
-   private static bfl.l i = new bfl.l(null);
+   private static bfl.h d = new bfl.h();
+   public static bfl.b e = new bfl.b();
+   public static bfl.j f = new bfl.j();
+   public static bfl.k g = new bfl.k();
+   private static bfl.i h = new bfl.i();
+   private static bfl.l i = new bfl.l();
    private static bfl.f j = new bfl.f(null);
    private static bfl.q k = new bfl.q(null);
    private static bfl.d l = new bfl.d(null);
@@ -462,7 +462,7 @@ public class bfl {
       public int b = 519;
       public float c = -1.0F;
 
-      private a() {
+      a() {
       }
    }
 
@@ -473,7 +473,7 @@ public class bfl {
       public int d = 1;
       public int e = 0;
 
-      private b() {
+      b() {
       }
    }
 
@@ -554,7 +554,7 @@ public class bfl {
       public int b = 1032;
       public int c = 5634;
 
-      private h() {
+      h() {
       }
    }
 
@@ -562,7 +562,7 @@ public class bfl {
       public bfl.c a = new bfl.c(2884);
       public int b = 1029;
 
-      private i() {
+      i() {
       }
    }
 
@@ -571,7 +571,7 @@ public class bfl {
       public boolean b = true;
       public int c = 513;
 
-      private j() {
+      j() {
       }
    }
 
@@ -582,7 +582,7 @@ public class bfl {
       public float d = 0.0F;
       public float e = 1.0F;
 
-      private k() {
+      k() {
       }
    }
 
@@ -592,7 +592,7 @@ public class bfl {
       public float c = 0.0F;
       public float d = 0.0F;
 
-      private l() {
+      l() {
       }
    }
 
@@ -601,7 +601,7 @@ public class bfl {
       public int b = 0;
       public int c = -1;
 
-      private m() {
+      m() {
       }
    }
 
@@ -612,7 +612,7 @@ public class bfl {
       public int d = 7680;
       public int e = 7680;
 
-      private n() {
+      n() {
       }
    }
 
@@ -640,7 +640,7 @@ public class bfl {
       public bfl.p c = new bfl.p(8194, 3170);
       public bfl.p d = new bfl.p(8195, 3171);
 
-      private q() {
+      q() {
       }
    }
 
@@ -648,7 +648,7 @@ public class bfl {
       public bfl.c a = new bfl.c(3553);
       public int b = 0;
 
-      private r() {
+      r() {
       }
    }
 }
