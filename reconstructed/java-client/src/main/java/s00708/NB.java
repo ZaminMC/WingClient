@@ -12,6 +12,87 @@ import org.lwjgl.opengl.GL11;
 import org.lwjgl.opengl.GL13;
 
 public class NB {
+
+   static int c(NB var0, int var1) {
+      var0.aBB = var1;
+      return var1;
+   }
+
+   static float a(NB var0, int var1, boolean var2, float var3, boolean var4) {
+      return var0.a(var1, var2, var3, var4);
+   }
+
+   static float a(NB var0, String var1, int var2, float var3, int var4, boolean var5, Xu var6) {
+      return var0.a(var1, var2, var3, var4, var5, var6);
+   }
+
+
+   static float a(NB var0) {
+      return var0.azy;
+   }
+
+   static int b(NB var0) {
+      return var0.azL;
+   }
+
+   static int a(NB var0, int var1) {
+      var0.azL = var1;
+      return var1;
+   }
+
+   static void a(NB var0, double var1, double var3, int var5, boolean var6) {
+      var0.b(var1, var3, var5, var6);
+   }
+
+   static void b(NB var0, double var1, double var3, int var5, boolean var6) {
+      var0.a(var1, var3, var5, var6);
+   }
+
+   static int b(NB var0, int var1) {
+      var0.aBA = var1;
+      return var1;
+   }
+
+   static boolean a(NB var0, boolean var1) {
+      var0.azN = var1;
+      return var1;
+   }
+
+   static float a(NB var0, float var1) {
+      var0.azz = var1;
+      return var1;
+   }
+
+   static float b(NB var0, float var1) {
+      var0.aBL = var1;
+      return var1;
+   }
+
+
+   static boolean c(NB var0) {
+      return var0.shadow;
+   }
+
+   static boolean d(NB var0) {
+      return var0.aBO;
+   }
+
+   static Xl e(NB var0) {
+      return var0.qE;
+   }
+
+   static float f(NB var0) {
+      return var0.azz;
+   }
+
+   static int g(NB var0) {
+      return var0.aBA;
+   }
+
+   static int h(NB var0) {
+      return var0.aAg;
+   }
+
    private static final boolean aBw = db.getInstance().fr().is1_14AndUp();
    private static final Logger LOGGER = LogManager.getLogger(NB.class);
    private static final Xg<NB> aBx = QH();

@@ -2,6 +2,7 @@ package mc;
 import mc.n.a;
 
 class aln$1 implements m {
+   private final aln this$0;
    aln$1(aln var1) {
       this.this$0 = var1;
    }

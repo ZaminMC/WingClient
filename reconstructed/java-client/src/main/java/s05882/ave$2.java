@@ -3,6 +3,7 @@ import java.util.concurrent.Callable;
 import net.minecraft.client.ClientBrandRetriever;
 
 class ave$2 implements Callable<String> {
+   private final ave this$0;
    ave$2(ave var1) {
       this.this$0 = var1;
    }

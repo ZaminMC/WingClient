@@ -11,6 +11,11 @@ import java.net.URL;
 import java.net.URLEncoder;
 
 class aFY implements Runnable {
+   private final aFX czx;
+   private final File czu;
+   private final String Lg;
+   private final net.badlion.clientcommon.util.cx czv;
+   private final net.badlion.clientcommon.util.cx czw;
    aFY(aFX var1, File var2, String var3, net.badlion.clientcommon.util.cx var4, net.badlion.clientcommon.util.cx var5) {
       this.czx = var1;
       this.czu = var2;

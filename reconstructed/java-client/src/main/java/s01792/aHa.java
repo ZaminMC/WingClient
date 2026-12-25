@@ -13,6 +13,8 @@ import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 
 class aHa extends TypeAdapter<T> {
+   private final aGZ czP;
+   private final TypeAdapter czK;
    aHa(aGZ var1, TypeAdapter var2) {
       this.czP = var1;
       this.czK = var2;

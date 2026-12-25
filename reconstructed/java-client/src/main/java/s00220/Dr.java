@@ -39,4 +39,12 @@ class Dr implements net.badlion.clientcommon.util.cx<Boolean> {
          Dm.a(this.acG.acE).yl();
       }
    }
+
+   public void update(Boolean var1) {
+      this.f(var1);
+   }
+
+   public void update(Object var1) {
+      this.f((Boolean)var1);
+   }
 }

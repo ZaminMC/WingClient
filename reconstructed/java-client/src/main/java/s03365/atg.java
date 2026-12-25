@@ -243,7 +243,7 @@ public class atg extends Ys {
                bYE = null;
                break;
             case "p":
-               atg.c var8 = new atg.c(Integer.parseInt(var2[1]), Integer.parseInt(var2[2]), Integer.parseInt(var2[3]), Integer.parseInt(var2[4]), null);
+               atg.c var8 = new atg.c(Integer.parseInt(var2[1]), Integer.parseInt(var2[2]), Integer.parseInt(var2[3]), Integer.parseInt(var2[4]));
                bYy.put(var8.id, var8);
                if (bYB == atg.f.POLYHEDRON) {
                   bYz.clear();

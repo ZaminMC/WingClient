@@ -6,6 +6,15 @@ import com.mojang.authlib.properties.Property;
 import java.util.List;
 
 public class gz implements ff<fj> {
+
+   public static a constA() {
+      return a.a;
+   }
+
+   public static a constB() {
+      return a.b;
+   }
+
    public gz.a a;
    public final List<gz.b> b = Lists.newArrayList();
 

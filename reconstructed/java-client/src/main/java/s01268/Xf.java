@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class Xf {
+   static final int[] aND = new int[Xe.c.HORIZONTAL.values().length];
    static final int[] aNC = new int[Xe.values().length];
    static {
       try {

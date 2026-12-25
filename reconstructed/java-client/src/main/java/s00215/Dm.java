@@ -3,6 +3,15 @@ import mc.*;
 
 
 public class Dm extends Db<IR, Dm> {
+
+   static xU a(Dm var0) {
+      return var0.acC;
+   }
+
+   static IS b(Dm var0) {
+      return var0.acB;
+   }
+
    private final IS acB;
    private final xU acC;
 

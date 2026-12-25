@@ -6,6 +6,7 @@ import net.badlion.a.gb;
 
 // $VF: synthetic class
 class bm {
+   static final int[] ccb = new int[bh.a.PERCENT.values().length];
    static final int[] bEO = new int[gb.values().length];
    static {
       try {

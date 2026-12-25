@@ -1,5 +1,6 @@
 package net.badlion.a;
 import mc.*;
+import mc.du;
 import mc.awr;
 import mc.awu;
 import mc.awv;
@@ -57,7 +58,7 @@ import java.util.List;
 import java.util.Map;
 
 public class aPS implements Wr {
-   private static final Map<Class<? extends avp>, Wk> cWb = new HashMap<>();
+   private static final Map<Class<?>, Wk> cWb = new HashMap<>();
    private final axu cWc;
    private final Wk guiType;
 

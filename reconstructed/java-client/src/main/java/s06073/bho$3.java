@@ -1,5 +1,10 @@
 package mc;
 class bho$3 implements Runnable {
+   private final bho this$0;
+   private final adf val$player;
+   private final bfd val$localvar_uploadChunk_1;
+   private final bht val$chunkRenderer;
+   private final bhq val$compiledChunkIn;
    bho$3(bho var1, adf var2, bfd var3, bht var4, bhq var5) {
       this.this$0 = var1;
       this.val$player = var2;

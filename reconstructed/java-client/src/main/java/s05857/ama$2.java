@@ -2,6 +2,7 @@ package mc;
 import java.util.Comparator;
 
 class ama$2 implements Comparator<amo> {
+   private final ama this$0;
    ama$2(ama var1) {
       this.this$0 = var1;
    }

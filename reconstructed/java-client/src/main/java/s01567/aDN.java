@@ -4,6 +4,8 @@ import mc.*;
 
 // $VF: synthetic class
 class aDN {
+   static final int[] cwm = new int[aOd.SINGLE.values().length];
+   static final int[] ea = new int[aNH.EARS.values().length];
    static final int[] cwn = new int[Wg.values().length];
    static {
       try {

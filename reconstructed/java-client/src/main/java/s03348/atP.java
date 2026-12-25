@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class atP {
+   static final int[] cfz = new int[atE.b.OFFHAND.values().length];
    static final int[] cfA = new int[auj.values().length];
    static {
       try {

@@ -12,6 +12,14 @@ import java.util.concurrent.CountDownLatch;
 import net.optifine.util.TextureUtils;
 
 final class aRy implements Runnable {
+   private final Entry a;
+   private final bni b;
+   private final jy c;
+   private final bmh d;
+   private final CountDownLatch e;
+   private final int f;
+   private final jy g;
+   private final bmf h;
    aRy(Entry var1, bni var2, jy var3, bmh var4, CountDownLatch var5, int var6, jy var7, bmf var8) {
       this.a = var1;
       this.b = var2;

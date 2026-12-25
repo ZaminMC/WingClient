@@ -3,7 +3,7 @@ import mc.*;
 
 
 class Ds implements At.a {
-   private final Dm acE;
+   final Dm acE;
    private final IR Si;
    Ds(Dm var1, IR var2) {
       this.acE = var1;

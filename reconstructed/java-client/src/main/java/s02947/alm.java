@@ -4,6 +4,10 @@ import mc.*;
 
 // $VF: synthetic class
 class alm {
+   static final int[] buI = new int[alL.SPAWN.values().length];
+   static final int[] buK = new int[alv.FANCY.values().length];
+   static final int[] buJ = new int[alE.COMPLETED.values().length];
+   static final int[] buH = new int[alu.HYPIXEL.values().length];
    static final int[] buL = new int[akA.values().length];
    static {
       try {

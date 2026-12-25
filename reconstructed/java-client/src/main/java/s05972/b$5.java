@@ -2,6 +2,7 @@ package mc;
 import java.util.concurrent.Callable;
 
 class b$5 implements Callable<String> {
+   private final b this$0;
    b$5(b var1) {
       this.this$0 = var1;
    }

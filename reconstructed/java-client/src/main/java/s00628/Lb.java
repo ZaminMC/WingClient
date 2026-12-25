@@ -4,6 +4,8 @@ import mc.*;
 
 // $VF: synthetic class
 class Lb {
+   static final int[] ara = new int[aGj.a.STATE.values().length];
+   static final int[] aqY = new int[aGg.FRIEND.values().length];
    static final int[] aqZ = new int[aGh.values().length];
    static {
       try {

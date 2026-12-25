@@ -2,6 +2,8 @@ package mc;
 import java.util.concurrent.Callable;
 
 class bmh$2 implements Callable<String> {
+   private final bmh this$0;
+   private final bmi val$textureatlassprite1;
    bmh$2(bmh var1, bmi var2) {
       this.this$0 = var1;
       this.val$textureatlassprite1 = var2;

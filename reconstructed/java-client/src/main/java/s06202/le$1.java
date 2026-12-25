@@ -2,6 +2,7 @@ package mc;
 import com.google.common.base.Predicate;
 
 class le$1 implements Predicate<pr> {
+   private final le this$0;
    le$1(le var1) {
       this.this$0 = var1;
    }

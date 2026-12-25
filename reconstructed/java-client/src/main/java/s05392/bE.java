@@ -6,6 +6,7 @@ import net.badlion.a.gb;
 
 // $VF: synthetic class
 class bE {
+   static final int[] ccI = new int[bC.a.NOT_ON_TARGET.values().length];
    static final int[] bEO = new int[gb.values().length];
    static {
       try {

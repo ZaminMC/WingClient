@@ -3,6 +3,7 @@ import com.google.common.primitives.Floats;
 import java.util.Comparator;
 
 class bfd$1 implements Comparator<Integer> {
+   private final bfd this$0;
    bfd$1(bfd var1, float[] var2) {
       this.this$0 = var1;
       this.val$afloat = var2;

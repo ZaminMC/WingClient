@@ -2,6 +2,7 @@ package mc;
 import paulscode.sound.SoundSystemConfig;
 
 class bpx$1 implements Runnable {
+   private final bpx this$0;
    bpx$1(bpx var1) {
       this.this$0 = var1;
    }

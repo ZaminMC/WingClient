@@ -2,6 +2,8 @@ package mc;
 import java.util.Comparator;
 
 class ayf$a$1 implements Comparator<mu> {
+   private final ayf.a this$1;
+   private final ayf val$this$0;
    ayf$a$1(ayf.a var1, ayf var2) {
       this.this$1 = var1;
       this.val$this$0 = var2;

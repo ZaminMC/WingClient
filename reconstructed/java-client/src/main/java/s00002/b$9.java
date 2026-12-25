@@ -4,6 +4,7 @@ import net.badlion.a.db;
 import net.badlion.client.Wrapper;
 
 class b$9 implements Callable<String> {
+   private final b this$0;
    b$9(b var1) {
       this.this$0 = var1;
    }

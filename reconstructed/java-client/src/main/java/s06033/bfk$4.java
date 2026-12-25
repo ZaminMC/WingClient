@@ -2,6 +2,8 @@ package mc;
 import java.util.concurrent.Callable;
 
 class bfk$4 implements Callable<String> {
+   private final bfk this$0;
+   private final avr val$scaledresolution;
    bfk$4(bfk var1, avr var2) {
       this.this$0 = var1;
       this.val$scaledresolution = var2;

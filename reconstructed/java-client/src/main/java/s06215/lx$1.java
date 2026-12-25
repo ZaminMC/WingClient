@@ -2,6 +2,7 @@ package mc;
 import mc.hg.a;
 
 class lx$1 implements amq {
+   private final lx this$0;
    lx$1(lx var1) {
       this.this$0 = var1;
    }

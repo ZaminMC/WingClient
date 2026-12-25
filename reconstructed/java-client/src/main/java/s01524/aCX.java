@@ -171,7 +171,7 @@ public class aCX {
          try (BufferedReader var2 = net.badlion.clientcommon.util.x.j(var1)) {
             Map var4 = ((aNQ)db.iR.fromJson(var2, aNQ.class)).bsD();
 
-            for (Entry var6 : var4.entrySet()) {
+            for (Map.Entry var6 : var4.entrySet()) {
                if (var6.getKey() == null) {
                   LOGGER.info("Cosmetic Key is null while loading!");
                } else {

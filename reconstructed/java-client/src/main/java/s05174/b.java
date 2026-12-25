@@ -11,6 +11,7 @@ import org.apache.http.client.methods.CloseableHttpResponse;
 import org.apache.http.client.methods.HttpGet;
 
 class b implements Runnable {
+   private final a bzS;
    b(a var1) {
       this.bzS = var1;
    }

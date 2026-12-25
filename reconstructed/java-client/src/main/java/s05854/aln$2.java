@@ -2,6 +2,8 @@ package mc;
 import mc.n.a;
 
 class aln$2 implements m {
+   private final aln this$0;
+   private final wn val$localvar_executeCommand_0;
    aln$2(aln var1, wn var2) {
       this.this$0 = var1;
       this.val$localvar_executeCommand_0 = var2;

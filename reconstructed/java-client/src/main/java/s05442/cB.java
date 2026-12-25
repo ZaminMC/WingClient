@@ -7,6 +7,9 @@ import net.badlion.a.gb;
 
 // $VF: synthetic class
 class cB {
+   static final int[] ceh = new int[aBR.DOT.values().length];
+   static final int[] cef = new int[cz.b.COMPASS.values().length];
+   static final int[] ceg = new int[cz.a.NW.values().length];
    static final int[] bEO = new int[gb.values().length];
    static {
       try {

@@ -11,7 +11,7 @@ import java.util.Set;
 import java.util.UUID;
 
 public class In extends zu<In> {
-   private static final Map<UU, Wa.a> akH = new EnumMap<>(UU.class);
+   private static final Map<UU, net.badlion.a.Wa.a> akH = new EnumMap<>(UU.class);
    private static final List<Integer> akI = Arrays.asList(2, 3, 1, 0);
    public static boolean akJ = false;
    private final Wa Xf;
@@ -183,7 +183,7 @@ public class In extends zu<In> {
             String var21 = var18.kC().i(var18);
             if (var21 == null) {
                if (var17 == 0) {
-                  db.minecraft.UV().a(var18, var20.a(Wa.a.BIPED_HEAD));
+                  db.minecraft.UV().a(var18, var20.a(net.badlion.a.Wa.a.BIPED_HEAD));
                }
             } else {
                db.minecraft.UM().q(db.minecraft.UV().a(var18, var17, null));
@@ -214,12 +214,12 @@ public class In extends zu<In> {
    }
 
    private void a(Wa var1, float var2, Set<UU> var3) {
-      var1.a(Wa.a.BIPED_HEAD).d(var2, false);
-      var1.a(Wa.a.BIPED_BODY).d(var2, false);
-      var1.a(Wa.a.BIPED_RIGHT_ARM).d(var2, false);
-      var1.a(Wa.a.BIPED_LEFT_ARM).d(var2, false);
-      var1.a(Wa.a.BIPED_RIGHT_LEG).d(var2, false);
-      var1.a(Wa.a.BIPED_LEFT_LEG).d(var2, false);
+      var1.a(net.badlion.a.Wa.a.BIPED_HEAD).d(var2, false);
+      var1.a(net.badlion.a.Wa.a.BIPED_BODY).d(var2, false);
+      var1.a(net.badlion.a.Wa.a.BIPED_RIGHT_ARM).d(var2, false);
+      var1.a(net.badlion.a.Wa.a.BIPED_LEFT_ARM).d(var2, false);
+      var1.a(net.badlion.a.Wa.a.BIPED_RIGHT_LEG).d(var2, false);
+      var1.a(net.badlion.a.Wa.a.BIPED_LEFT_LEG).d(var2, false);
 
       for (UU var5 : var3) {
          Wb var6 = var1.a(akH.get(var5));
@@ -232,22 +232,22 @@ public class In extends zu<In> {
    private void a(Wa var1, int var2) {
       switch (var2) {
          case 0:
-            var1.a(Wa.a.BIPED_HEAD).d(0.0625F, false);
-            var1.a(Wa.a.BIPED_HEADWEAR).d(0.0625F, false);
+            var1.a(net.badlion.a.Wa.a.BIPED_HEAD).d(0.0625F, false);
+            var1.a(net.badlion.a.Wa.a.BIPED_HEADWEAR).d(0.0625F, false);
             break;
          case 1:
-            var1.a(Wa.a.BIPED_BODY).d(0.0625F, false);
-            var1.a(Wa.a.BIPED_RIGHT_ARM).d(0.0625F, false);
-            var1.a(Wa.a.BIPED_LEFT_ARM).d(0.0625F, false);
+            var1.a(net.badlion.a.Wa.a.BIPED_BODY).d(0.0625F, false);
+            var1.a(net.badlion.a.Wa.a.BIPED_RIGHT_ARM).d(0.0625F, false);
+            var1.a(net.badlion.a.Wa.a.BIPED_LEFT_ARM).d(0.0625F, false);
             break;
          case 2:
-            var1.a(Wa.a.BIPED_BODY).d(0.0625F, false);
-            var1.a(Wa.a.BIPED_RIGHT_LEG).d(0.0625F, false);
-            var1.a(Wa.a.BIPED_LEFT_LEG).d(0.0625F, false);
+            var1.a(net.badlion.a.Wa.a.BIPED_BODY).d(0.0625F, false);
+            var1.a(net.badlion.a.Wa.a.BIPED_RIGHT_LEG).d(0.0625F, false);
+            var1.a(net.badlion.a.Wa.a.BIPED_LEFT_LEG).d(0.0625F, false);
             break;
          case 3:
-            var1.a(Wa.a.BIPED_RIGHT_LEG).d(0.0625F, false);
-            var1.a(Wa.a.BIPED_LEFT_LEG).d(0.0625F, false);
+            var1.a(net.badlion.a.Wa.a.BIPED_RIGHT_LEG).d(0.0625F, false);
+            var1.a(net.badlion.a.Wa.a.BIPED_LEFT_LEG).d(0.0625F, false);
       }
    }
 
@@ -298,12 +298,12 @@ public class In extends zu<In> {
    }
 
    static {
-      akH.put(UU.HAT, Wa.a.BIPED_HEADWEAR);
-      akH.put(UU.JACKET, Wa.a.PLAYER_BODY_WEAR);
-      akH.put(UU.LEFT_SLEEVE, Wa.a.PLAYER_LEFT_ARMWEAR);
-      akH.put(UU.RIGHT_SLEEVE, Wa.a.PLAYER_RIGHT_ARMWEAR);
-      akH.put(UU.LEFT_PANTS_LEG, Wa.a.PLAYER_LEFT_LEGWEAR);
-      akH.put(UU.RIGHT_PANTS_LEG, Wa.a.PLAYER_RIGHT_LEGWEAR);
-      akH.put(UU.CAPE, Wa.a.PLAYER_CLOAK);
+      akH.put(UU.HAT, net.badlion.a.Wa.a.BIPED_HEADWEAR);
+      akH.put(UU.JACKET, net.badlion.a.Wa.a.PLAYER_BODY_WEAR);
+      akH.put(UU.LEFT_SLEEVE, net.badlion.a.Wa.a.PLAYER_LEFT_ARMWEAR);
+      akH.put(UU.RIGHT_SLEEVE, net.badlion.a.Wa.a.PLAYER_RIGHT_ARMWEAR);
+      akH.put(UU.LEFT_PANTS_LEG, net.badlion.a.Wa.a.PLAYER_LEFT_LEGWEAR);
+      akH.put(UU.RIGHT_PANTS_LEG, net.badlion.a.Wa.a.PLAYER_RIGHT_LEGWEAR);
+      akH.put(UU.CAPE, net.badlion.a.Wa.a.PLAYER_CLOAK);
    }
 }

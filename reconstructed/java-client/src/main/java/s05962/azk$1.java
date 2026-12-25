@@ -2,6 +2,7 @@ package mc;
 import java.net.UnknownHostException;
 
 class azk$1 implements Runnable {
+   private final azk this$0;
    azk$1(azk var1) {
       this.this$0 = var1;
    }

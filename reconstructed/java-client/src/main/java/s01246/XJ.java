@@ -40,4 +40,8 @@ class XJ extends AbstractIterator<XH> {
          return new XH(this.aPG, this.aPH, this.aPI);
       }
    }
+
+   protected XH computeNext() {
+      return this.akh();
+   }
 }

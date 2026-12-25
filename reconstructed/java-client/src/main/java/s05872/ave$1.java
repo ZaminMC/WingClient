@@ -1,5 +1,6 @@
 package mc;
 class ave$1 implements ms {
+   private final ave this$0;
    ave$1(ave var1) {
       this.this$0 = var1;
    }

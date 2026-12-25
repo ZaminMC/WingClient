@@ -2,6 +2,8 @@ package mc;
 import java.util.concurrent.Callable;
 
 class adm$2 implements Callable<String> {
+   private final adm this$0;
+   private final afh val$blockIn;
    adm$2(adm var1, afh var2) {
       this.this$0 = var1;
       this.val$blockIn = var2;

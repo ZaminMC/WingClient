@@ -6,6 +6,8 @@ import net.badlion.a.Xe;
 
 // $VF: synthetic class
 class ar {
+   static final int[] bLa = new int[aq.b.RED_WOOL.values().length];
+   static final int[] bKZ = new int[aq.d.CORRECT_PANES.values().length];
    static final int[] aNC = new int[Xe.values().length];
    static {
       try {

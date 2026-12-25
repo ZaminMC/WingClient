@@ -4,6 +4,8 @@ import mc.*;
 
 // $VF: synthetic class
 class avY {
+   static final int[] ceh = new int[aBR.DOT.values().length];
+   static final int[] cjt = new int[avQ.a.ROUND.values().length];
    static final int[] cju = new int[awa.values().length];
    static {
       try {

@@ -3,6 +3,7 @@ import com.google.common.base.Predicate;
 import java.net.IDN;
 
 class axi$1 implements Predicate<String> {
+   private final axi this$0;
    axi$1(axi var1) {
       this.this$0 = var1;
    }

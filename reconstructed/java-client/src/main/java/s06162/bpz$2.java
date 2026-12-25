@@ -2,6 +2,9 @@ package mc;
 import mc.bph.a;
 
 class bpz$2 implements bqb<bpw> {
+   private final bpz this$0;
+   private final String val$s1;
+   private final a val$soundentry;
    final jy a;
 
    bpz$2(bpz var1, String var2, a var3) {

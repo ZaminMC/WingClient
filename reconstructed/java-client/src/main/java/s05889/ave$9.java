@@ -1,5 +1,6 @@
 package mc;
 class ave$9 implements awx {
+   private final ave this$0;
    ave$9(ave var1) {
       this.this$0 = var1;
    }

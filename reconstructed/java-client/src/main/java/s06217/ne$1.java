@@ -4,6 +4,8 @@ import java.util.Iterator;
 import java.util.List;
 
 class ne$1<S> implements Iterable<S> {
+   private final ne this$0;
+   private final Class val$localvar_getByClass_0;
    ne$1(ne var1, Class var2) {
       this.this$0 = var1;
       this.val$localvar_getByClass_0 = var2;

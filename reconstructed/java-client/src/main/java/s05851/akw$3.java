@@ -2,6 +2,7 @@ package mc;
 import java.util.concurrent.Callable;
 
 class akw$3 implements Callable<String> {
+   private final akw this$0;
    akw$3(akw var1) {
       this.this$0 = var1;
    }

@@ -2,6 +2,7 @@ package mc;
 import java.util.List;
 
 class azp$1 implements awx {
+   private final azp this$0;
    azp$1(azp var1) {
       this.this$0 = var1;
    }

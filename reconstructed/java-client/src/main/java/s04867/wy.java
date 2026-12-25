@@ -4,6 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class wy {
+   static final int[] ea = new int[aNH.CAPE.values().length];
    static final int[] Rn = new int[MT.values().length];
    static {
       try {

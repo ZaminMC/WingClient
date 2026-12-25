@@ -1,5 +1,8 @@
 package mc;
 class bcy$3 implements Runnable {
+   private final bcy this$0;
+   private final String val$s1;
+   private final String val$s;
    bcy$3(bcy var1, String var2, String var3) {
       this.this$0 = var1;
       this.val$s1 = var2;

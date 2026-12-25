@@ -4,6 +4,8 @@ import mc.*;
 
 // $VF: synthetic class
 class oJ {
+   static final int[] Ja = new int[oG.b.WEAPONS.values().length];
+   static final int[] IY = new int[Vl.INK_SAC.values().length];
    static final int[] IZ = new int[UX.values().length];
    static {
       try {

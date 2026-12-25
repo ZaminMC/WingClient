@@ -2,6 +2,8 @@ package mc;
 import java.util.concurrent.Callable;
 
 class bec$4 implements Callable<String> {
+   private final bec this$0;
+   private final int val$finalI;
    bec$4(bec var1, int var2) {
       this.this$0 = var1;
       this.val$finalI = var2;

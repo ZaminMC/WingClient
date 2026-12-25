@@ -1,5 +1,6 @@
 package mc;
 class bjh$5 implements bfp {
+   private final bjh this$0;
    bjh$5(bjh var1) {
       this.this$0 = var1;
    }

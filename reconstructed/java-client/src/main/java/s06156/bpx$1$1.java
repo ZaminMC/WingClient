@@ -2,6 +2,7 @@ package mc;
 import paulscode.sound.SoundSystemLogger;
 
 class bpx$1$1 extends SoundSystemLogger {
+   private final bpx$1 this$1;
    bpx$1$1(bpx$1 var1) {
       this.this$1 = var1;
    }

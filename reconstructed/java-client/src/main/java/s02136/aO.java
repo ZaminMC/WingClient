@@ -133,7 +133,7 @@ public class aO extends afQ {
          this.dG();
          fi var11 = new fi(var1.s, var1.t, var1.u, var1.y, var1.z, Collections.emptySet());
          this.b(var11);
-         LinkedList var12 = new LinkedList();
+         LinkedList<ff> var12 = new LinkedList<ff>();
          this.dF();
          this.fj = var1.e();
          this.a((wn)var1, var12);
@@ -164,7 +164,7 @@ public class aO extends afQ {
 
    public void dF() {
       if (ave.A().u() != null) {
-         gz var1 = new gz(gz.a.a);
+         gz var1 = new gz(gz.constA());
 
          for (bdc var4 : ave.A().u().d()) {
             var1.b.add(new gz.b(var4.a(), var4.c(), var4.b(), var4.k()));
@@ -223,7 +223,7 @@ public class aO extends afQ {
          gp var2 = new gp(var1);
          this.b(var2);
 
-         for (amy var4 : var1) {
+         for (amy var4 : (java.util.List<amy>)var1) {
             for (akw var6 : var4.r().values()) {
                ff var7 = var6.y_();
                if (var7 != null) {

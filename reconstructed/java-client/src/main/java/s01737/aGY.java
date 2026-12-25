@@ -12,6 +12,8 @@ import com.google.gson.stream.JsonWriter;
 import com.google.gson.stream.MalformedJsonException;
 
 class aGY extends TypeAdapter<T> {
+   private final aGX czO;
+   private final TypeAdapter czK;
    aGY(aGX var1, TypeAdapter var2) {
       this.czO = var1;
       this.czK = var2;

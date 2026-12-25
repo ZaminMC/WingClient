@@ -2,6 +2,7 @@ package mc;
 import java.util.concurrent.Callable;
 
 class bmi$1 implements Callable<String> {
+   private final bmi this$0;
    bmi$1(bmi var1, int[][] var2) {
       this.this$0 = var1;
       this.val$aint = var2;

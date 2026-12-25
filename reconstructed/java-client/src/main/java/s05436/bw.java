@@ -21,6 +21,7 @@ import net.badlion.a.zu;
 import org.apache.commons.lang3.mutable.MutableBoolean;
 
 class bw implements adL<aHf, Float, List<zu<?>>> {
+   private final bs ccz;
    bw(bs var1) {
       this.ccz = var1;
    }

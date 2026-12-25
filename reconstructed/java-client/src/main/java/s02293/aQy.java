@@ -5,6 +5,7 @@ import mc.a;
 
 // $VF: synthetic class
 class aQy {
+   static final int[] cXp = new int[a.a.values().length];
    static final int[] aNA = new int[WY.values().length];
    static {
       try {

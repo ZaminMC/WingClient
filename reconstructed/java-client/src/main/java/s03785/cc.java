@@ -1,4 +1,6 @@
 package net.badlion.a;
+import mc.AhuNames;
+import mc.CqANames;
 import mc.*;
 import mc.afh;
 import mc.ahu;
@@ -20,7 +22,6 @@ import org.apache.logging.log4j.LogManager;
 public class cc {
    public static final cc gI = new cc();
    private static final cq[][] gJ = new cq[cq.n.length][];
-   private static final cq.a[][] gK = new cq.a[cq.a.values().length][];
    private static final ahw.a[][] gL = new ahw.a[cq.a.values().length][];
    private static final aiw.a[][] gM = new aiw.a[cq.a.values().length][];
 
@@ -184,7 +185,7 @@ public class cc {
    }
 
    private static cq.a a(cq var0, cq.a var1) {
-      return gK[var0.k().ordinal()][var1.ordinal()];
+      return CqANames.row(var0.k().ordinal())[var1.ordinal()];
    }
 
    private static ahw.a a(cq var0, ahw.a var1) {
@@ -198,13 +199,13 @@ public class cc {
    private static ahu.a b(cq var0, ahu.a var1) {
       cq var2;
       if (var0.k().b() && var1.c().k().b()) {
-         var2 = var1 != ahu.a.g && var1 != ahu.a.a ? cq.e : cq.c;
+         var2 = var1 != AhuNames.gConst() && var1 != AhuNames.aConst() ? cq.e : cq.c;
       } else {
          var2 = var1.c();
       }
 
       cq var3 = b(var0, var1.c());
-      return ahu.a.a(var3, var2);
+      return AhuNames.resolve(var3, var2);
    }
 
    static {
@@ -214,9 +215,9 @@ public class cc {
       gJ[cq.d.ordinal()] = new cq[]{cq.e, cq.f, cq.c, cq.d, cq.b, cq.a};
       gJ[cq.e.ordinal()] = new cq[]{cq.c, cq.d, cq.b, cq.a, cq.e, cq.f};
       gJ[cq.f.ordinal()] = new cq[]{cq.d, cq.c, cq.a, cq.b, cq.e, cq.f};
-      gK[cq.a.a.ordinal()] = new cq.a[]{cq.a.a, cq.a.c, cq.a.b};
-      gK[cq.a.b.ordinal()] = new cq.a[]{cq.a.c, cq.a.b, cq.a.a};
-      gK[cq.a.c.ordinal()] = new cq.a[]{cq.a.b, cq.a.a, cq.a.c};
+      CqANames.row(0, CqANames.of(CqANames.c(0), CqANames.c(2), CqANames.c(1)));
+      CqANames.row(1, CqANames.of(CqANames.c(2), CqANames.c(1), CqANames.c(0)));
+      CqANames.row(2, CqANames.of(CqANames.c(1), CqANames.c(0), CqANames.c(2)));
       gL[cq.a.a.ordinal()] = new ahw.a[]{ahw.a.a, ahw.a.c, ahw.a.b, ahw.a.d};
       gL[cq.a.b.ordinal()] = new ahw.a[]{ahw.a.c, ahw.a.b, ahw.a.a, ahw.a.d};
       gL[cq.a.c.ordinal()] = new ahw.a[]{ahw.a.b, ahw.a.a, ahw.a.c, ahw.a.d};
