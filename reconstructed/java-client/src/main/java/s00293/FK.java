@@ -3,6 +3,8 @@ import mc.*;
 
 
 class FK implements Iq.a {
+   private final FH agG;
+   private final Iq.a agE;
    FK(FH var1, Iq.a var2) {
       this.agG = var1;
       this.agE = var2;

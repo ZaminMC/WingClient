@@ -3,6 +3,7 @@ import mc.*;
 
 
 class mH extends CY {
+   private final mF FX;
    mH(mF var1) {
       this.FX = var1;
    }

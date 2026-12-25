@@ -3,6 +3,7 @@ import mc.*;
 
 
 class avh implements At.a {
+   private final net.badlion.a.ava civ;
    avh(net.badlion.a.ava var1) {
       this.civ = var1;
    }

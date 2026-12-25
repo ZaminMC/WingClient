@@ -3,6 +3,7 @@ import mc.*;
 
 
 class ro implements net.badlion.clientcommon.util.ac<Yl> {
+   private final ri Mc;
    ro(ri var1) {
       this.Mc = var1;
    }

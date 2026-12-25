@@ -6,6 +6,11 @@ import java.util.HashMap;
 import net.badlion.clientcommon.util.Pair;
 
 class oI extends HashMap<zu<?>, Pair<Integer, aIR.l>> {
+   private final oG IX;
+   private final zu IS;
+   private final zu IT;
+   private final zu IU;
+   private final zu IW;
    oI(oG var1, zu var2, zu var3, zu var4, zu var5) {
       this.IX = var1;
       this.IS = var2;

@@ -3,6 +3,7 @@ import mc.*;
 
 
 class aat implements At.a {
+   private final aas aTf;
    aat(aas var1) {
       this.aTf = var1;
    }

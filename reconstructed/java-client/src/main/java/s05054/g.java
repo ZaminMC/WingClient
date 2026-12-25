@@ -9,6 +9,7 @@ import org.cef.browser.CefFrame;
 import org.cef.handler.CefDisplayHandlerAdapter;
 
 class g extends CefDisplayHandlerAdapter {
+   private final net.badlion.clientcommon.cef.b nd;
    g(net.badlion.clientcommon.cef.b var1) {
       this.nd = var1;
    }

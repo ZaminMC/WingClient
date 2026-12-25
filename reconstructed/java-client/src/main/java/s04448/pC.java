@@ -3,6 +3,7 @@ import mc.*;
 
 
 class pC implements At.a {
+   private final py Kq;
    pC(py var1) {
       this.Kq = var1;
    }

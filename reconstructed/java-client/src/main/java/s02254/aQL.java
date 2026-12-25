@@ -4,6 +4,7 @@ import mc.anm;
 
 
 class aQL extends anm {
+   private final aQJ cXF;
    aQL(aQJ var1) {
       this.cXF = var1;
    }

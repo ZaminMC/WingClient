@@ -3,6 +3,7 @@ import mc.*;
 
 
 class tl implements Iq.a {
+   private final sZ NY;
    tl(sZ var1) {
       this.NY = var1;
    }

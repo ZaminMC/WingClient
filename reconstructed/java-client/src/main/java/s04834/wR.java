@@ -3,6 +3,7 @@ import mc.*;
 
 
 class wR implements At.a {
+   private final wQ RF;
    wR(wQ var1) {
       this.RF = var1;
    }

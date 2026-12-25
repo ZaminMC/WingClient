@@ -3,6 +3,7 @@ import mc.*;
 
 
 class GH implements net.badlion.clientcommon.util.co<Boolean> {
+   private final GE aiv;
    GH(GE var1) {
       this.aiv = var1;
    }

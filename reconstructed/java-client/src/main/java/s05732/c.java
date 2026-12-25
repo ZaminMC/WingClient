@@ -5,6 +5,7 @@ import mc.*;
 import java.util.Comparator;
 
 class c implements Comparator<String> {
+   private final net.badlion.clientcommon.util.b cCk;
    c(net.badlion.clientcommon.util.b var1) {
       this.cCk = var1;
    }

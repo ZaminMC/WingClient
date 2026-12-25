@@ -3,6 +3,7 @@ import mc.*;
 
 
 class uL implements At.a {
+   private final uK Pr;
    uL(uK var1) {
       this.Pr = var1;
    }

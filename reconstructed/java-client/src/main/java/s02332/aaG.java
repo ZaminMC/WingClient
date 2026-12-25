@@ -3,6 +3,7 @@ import mc.*;
 
 
 class aaG implements net.badlion.clientcommon.util.cx<aHf> {
+   private final aaz aTn;
    aaG(aaz var1) {
       this.aTn = var1;
    }

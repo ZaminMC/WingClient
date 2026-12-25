@@ -6,6 +6,7 @@ import java.io.File;
 import org.apache.commons.io.FileUtils;
 
 class vl implements CY.a {
+   private final uT PZ;
    vl(uT var1) {
       this.PZ = var1;
    }

@@ -5,6 +5,7 @@ import mc.*;
 import java.util.Comparator;
 
 class rA implements Comparator<YB> {
+   private final ry Ms;
    rA(ry var1) {
       this.Ms = var1;
    }

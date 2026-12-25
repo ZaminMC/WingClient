@@ -5,6 +5,9 @@ import mc.*;
 import java.awt.image.BufferedImage;
 
 class aIA implements Runnable {
+   private final aIz cBF;
+   private final aIM.a cBE;
+   private final BufferedImage cqg;
    aIA(aIz var1, aIM.a var2, BufferedImage var3) {
       this.cBF = var1;
       this.cBE = var2;

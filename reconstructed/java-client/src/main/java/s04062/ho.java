@@ -3,6 +3,8 @@ import mc.*;
 
 
 class ho implements At.a {
+   private final hm Ap;
+   private final agf Aq;
    ho(hm var1, agf var2) {
       this.Ap = var1;
       this.Aq = var2;

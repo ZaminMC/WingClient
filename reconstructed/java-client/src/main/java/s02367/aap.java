@@ -3,6 +3,9 @@ import mc.*;
 
 
 class aap implements At.a {
+   private final aan aSZ;
+   private final aeK aSY;
+   private final EI aTa;
    aap(aan var1, aeK var2, EI var3) {
       this.aSZ = var1;
       this.aSY = var2;

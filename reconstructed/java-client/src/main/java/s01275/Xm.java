@@ -5,6 +5,8 @@ import mc.*;
 import java.util.Iterator;
 
 class Xm implements Iterable<Xl> {
+   private final Xl aNK;
+   private final boolean aNJ;
    Xm(Xl var1, boolean var2) {
       this.aNK = var1;
       this.aNJ = var2;

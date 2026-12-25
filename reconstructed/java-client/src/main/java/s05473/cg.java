@@ -3,6 +3,7 @@ import mc.*;
 
 
 class cg implements net.badlion.clientcommon.util.cx<bY.a> {
+   private final bY cdv;
    cg(bY var1) {
       this.cdv = var1;
    }

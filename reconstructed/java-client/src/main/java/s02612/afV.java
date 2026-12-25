@@ -3,6 +3,8 @@ import mc.*;
 
 
 class afV implements Runnable {
+   private final afR bcC;
+   private final agB bcF;
    afV(afR var1, agB var2) {
       this.bcC = var1;
       this.bcF = var2;

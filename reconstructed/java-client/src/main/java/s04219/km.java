@@ -3,6 +3,7 @@ import mc.*;
 
 
 class km implements At.a {
+   private final kj CK;
    km(kj var1) {
       this.CK = var1;
    }

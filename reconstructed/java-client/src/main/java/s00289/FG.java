@@ -3,6 +3,10 @@ import mc.*;
 
 
 class FG implements At.a {
+   private final FF agt;
+   private final gb agr;
+   private final gb ags;
+   private final net.badlion.clientcommon.util.cx Cd;
    FG(FF var1, gb var2, gb var3, net.badlion.clientcommon.util.cx var4) {
       this.agt = var1;
       this.agr = var2;

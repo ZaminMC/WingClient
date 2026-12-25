@@ -4,6 +4,8 @@ import mc.awx;
 
 
 class aPg implements awx {
+   private final aPf cUV;
+   private final Wt cUU;
    aPg(aPf var1, Wt var2) {
       this.cUV = var1;
       this.cUU = var2;

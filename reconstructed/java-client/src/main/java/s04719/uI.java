@@ -3,6 +3,7 @@ import mc.*;
 
 
 class uI implements net.badlion.clientcommon.util.cx<uT.a> {
+   private final uB Pq;
    uI(uB var1) {
       this.Pq = var1;
    }

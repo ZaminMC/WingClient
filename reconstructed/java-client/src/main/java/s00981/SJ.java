@@ -5,6 +5,7 @@ import mc.*;
 import org.jetbrains.annotations.Nullable;
 
 class SJ implements Ui<String> {
+   private final Sf aJr;
    SJ(Sf var1) {
       this.aJr = var1;
    }

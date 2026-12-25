@@ -3,6 +3,8 @@ import mc.*;
 
 
 class vo implements At.a {
+   private final uT PZ;
+   private final String Qd;
    vo(uT var1, String var2) {
       this.PZ = var1;
       this.Qd = var2;

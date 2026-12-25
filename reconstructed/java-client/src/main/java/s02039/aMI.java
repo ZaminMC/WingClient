@@ -6,6 +6,7 @@ import java.util.Map;
 import java.util.Set;
 
 class aMI implements net.badlion.clientcommon.util.co<Map<Integer, Set<XU>>> {
+   private final aMF cRj;
    aMI(aMF var1) {
       this.cRj = var1;
    }

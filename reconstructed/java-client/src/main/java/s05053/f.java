@@ -8,6 +8,7 @@ import org.cef.browser.CefFrame;
 import org.cef.handler.CefLifeSpanHandlerAdapter;
 
 class f extends CefLifeSpanHandlerAdapter {
+   private final net.badlion.clientcommon.cef.b nd;
    f(net.badlion.clientcommon.cef.b var1) {
       this.nd = var1;
    }

@@ -3,6 +3,7 @@ import mc.*;
 
 
 class lw implements At.a {
+   private final ls DN;
    lw(ls var1) {
       this.DN = var1;
    }

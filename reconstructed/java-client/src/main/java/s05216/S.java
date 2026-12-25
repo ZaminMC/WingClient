@@ -5,6 +5,7 @@ import mc.*;
 import net.badlion.a.At;
 
 class S implements At.a {
+   private final Q bIM;
    S(Q var1) {
       this.bIM = var1;
    }

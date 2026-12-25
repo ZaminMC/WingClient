@@ -5,6 +5,8 @@ import mc.*;
 import java.util.UUID;
 
 class iN implements At.a {
+   private final iE Bx;
+   private final UUID Bz;
    iN(iE var1, UUID var2) {
       this.Bx = var1;
       this.Bz = var2;

@@ -3,6 +3,7 @@ import mc.*;
 
 
 public class TV<D extends TV.b> {
+   private final TV.c aGO;
    public static final TV.b aKA = new TV.b();
    public final TV.c aKB;
    public final D aKC;

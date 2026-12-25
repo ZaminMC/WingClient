@@ -3,6 +3,8 @@ import mc.*;
 
 
 class acE implements adM<acx.a> {
+   private final acD aWm;
+   private final acH aWl;
    acE(acD var1, acH var2) {
       this.aWm = var1;
       this.aWl = var2;

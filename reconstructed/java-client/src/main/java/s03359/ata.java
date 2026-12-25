@@ -5,6 +5,7 @@ import mc.*;
 import com.google.common.base.Function;
 
 class ata implements Function<Ve, aeN> {
+   private final asZ bYr;
    ata(asZ var1) {
       this.bYr = var1;
    }

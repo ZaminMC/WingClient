@@ -3,6 +3,7 @@ import mc.*;
 
 
 class atK implements net.badlion.clientcommon.util.cx<atE.a> {
+   private final atE cfo;
    atK(atE var1) {
       this.cfo = var1;
    }

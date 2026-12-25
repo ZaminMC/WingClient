@@ -5,6 +5,7 @@ import mc.*;
 import java.util.Set;
 
 class lt implements net.badlion.a.zq.a {
+   private final ls DN;
    lt(ls var1) {
       this.DN = var1;
    }

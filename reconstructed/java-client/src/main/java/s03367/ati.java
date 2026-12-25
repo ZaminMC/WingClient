@@ -3,6 +3,7 @@ import mc.*;
 
 
 class ati implements Iq.a {
+   private final atg bYG;
    ati(atg var1) {
       this.bYG = var1;
    }

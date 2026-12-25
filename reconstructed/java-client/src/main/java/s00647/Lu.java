@@ -5,6 +5,9 @@ import mc.*;
 import com.google.gson.JsonObject;
 
 class Lu implements Runnable {
+   private final Lt arG;
+   private final No arE;
+   private final JsonObject arF;
    Lu(Lt var1, No var2, JsonObject var3) {
       this.arG = var1;
       this.arE = var2;

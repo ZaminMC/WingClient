@@ -5,6 +5,9 @@ import mc.*;
 import java.util.concurrent.CountDownLatch;
 
 final class ag implements Runnable {
+   private final bot ev;
+   private final bov ew;
+   private final CountDownLatch eq;
    ag(bot var1, bov var2, CountDownLatch var3) {
       this.ev = var1;
       this.ew = var2;

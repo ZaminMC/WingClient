@@ -5,6 +5,7 @@ import mc.*;
 import java.util.ArrayList;
 
 class aeY implements Runnable {
+   private final aeX baQ;
    aeY(aeX var1, String[] var2) {
       this.baQ = var1;
       this.baP = var2;

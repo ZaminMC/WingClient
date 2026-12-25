@@ -3,6 +3,8 @@ import mc.*;
 
 
 class ou implements At.a {
+   private final os HT;
+   private final afK HU;
    ou(os var1, afK var2) {
       this.HT = var1;
       this.HU = var2;

@@ -3,6 +3,7 @@ import mc.*;
 
 
 class ZM implements VO {
+   private final ZK aSH;
    ZM(ZK var1) {
       this.aSH = var1;
    }

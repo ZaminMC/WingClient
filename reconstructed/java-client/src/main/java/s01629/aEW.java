@@ -3,6 +3,7 @@ import mc.*;
 
 
 final class aEW extends aEJ.a<NL> {
+   private final aOh cxX;
    aEW(Class var1, aOh var2) {
       super(var1);
       this.cxX = var2;

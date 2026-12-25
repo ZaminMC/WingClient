@@ -3,6 +3,10 @@ import mc.*;
 
 
 class d implements Runnable {
+   private final net.badlion.clientcommon.util.b cCk;
+   private final String RU;
+   private final String cCl;
+   private final cx Cd;
    d(net.badlion.clientcommon.util.b var1, String var2, String var3, cx var4) {
       this.cCk = var1;
       this.RU = var2;

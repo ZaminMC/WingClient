@@ -6,6 +6,8 @@ import com.google.common.base.Function;
 import java.util.Map.Entry;
 
 class dL implements Function<Boolean, Boolean> {
+   private final dI oD;
+   private final Entry oE;
    dL(dI var1, Entry var2) {
       this.oD = var1;
       this.oE = var2;

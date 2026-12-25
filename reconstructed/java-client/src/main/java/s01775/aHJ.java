@@ -6,6 +6,8 @@ import java.net.URI;
 import java.net.URISyntaxException;
 
 class aHJ implements At.a {
+   private final aHI cBk;
+   private final String cBj;
    aHJ(aHI var1, String var2) {
       this.cBk = var1;
       this.cBj = var2;

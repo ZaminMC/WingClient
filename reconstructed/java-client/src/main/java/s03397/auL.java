@@ -5,6 +5,8 @@ import mc.*;
 import java.util.Locale;
 
 class auL implements net.badlion.clientcommon.util.cx<String> {
+   private final auK cig;
+   private final auV cif;
    auL(auK var1, auV var2) {
       this.cig = var1;
       this.cif = var2;

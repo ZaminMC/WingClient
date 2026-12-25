@@ -3,6 +3,7 @@ import mc.*;
 
 
 class hw implements net.badlion.clientcommon.util.co<Boolean> {
+   private final hm Ap;
    hw(hm var1) {
       this.Ap = var1;
    }

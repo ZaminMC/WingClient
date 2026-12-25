@@ -6,6 +6,8 @@ import java.util.Iterator;
 import java.util.NoSuchElementException;
 
 class Xr implements Iterator<Xl.a> {
+   private final Xl aNK;
+   private final Iterator aNW;
    Xr(Xl var1, Iterator var2) {
       this.aNK = var1;
       this.aNW = var2;

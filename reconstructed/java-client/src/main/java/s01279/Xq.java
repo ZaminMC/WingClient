@@ -7,6 +7,11 @@ import java.util.List;
 import org.apache.commons.lang3.mutable.MutableInt;
 
 class Xq implements Xl.b {
+   private final Xl aNK;
+   private final MutableInt aNS;
+   private final int aNT;
+   private final int aNU;
+   private final Xu aNV;
    Xq(Xl var1, MutableInt var2, int var3, int var4, Xu var5) {
       this.aNK = var1;
       this.aNS = var2;

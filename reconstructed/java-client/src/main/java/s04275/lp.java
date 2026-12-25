@@ -3,6 +3,9 @@ import mc.*;
 
 
 class lp implements At.a {
+   private final lm DD;
+   private final kW DC;
+   private final UE DE;
    lp(lm var1, kW var2, UE var3) {
       this.DD = var1;
       this.DC = var2;

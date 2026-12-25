@@ -6,6 +6,7 @@ import java.awt.image.BufferedImage;
 import java.io.IOException;
 
 class bZ extends net.badlion.clientcommon.util.aY<String> {
+   private final bY cdv;
    bZ(bY var1) {
       this.cdv = var1;
    }

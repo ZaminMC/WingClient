@@ -3,6 +3,8 @@ import mc.*;
 
 
 class qr implements At.a {
+   private final qp Lt;
+   private final net.badlion.clientcommon.util.cx Lu;
    qr(qp var1, net.badlion.clientcommon.util.cx var2) {
       this.Lt = var1;
       this.Lu = var2;

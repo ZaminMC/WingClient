@@ -7,6 +7,10 @@ import java.util.Map;
 import java.util.Map.Entry;
 
 final class lU implements Runnable {
+   private final List Ee;
+   private final List Ef;
+   private final List Eg;
+   private final IR Eh;
    lU(List var1, List var2, List var3, IR var4) {
       this.Ee = var1;
       this.Ef = var2;

@@ -3,6 +3,7 @@ import mc.*;
 
 
 class RV implements Uk {
+   private final RC aIN;
    RV(RC var1) {
       this.aIN = var1;
    }

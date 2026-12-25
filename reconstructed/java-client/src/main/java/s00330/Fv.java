@@ -3,6 +3,7 @@ import mc.*;
 
 
 class Fv implements At.a {
+   private final Fu agg;
    Fv(Fu var1) {
       this.agg = var1;
    }

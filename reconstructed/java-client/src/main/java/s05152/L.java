@@ -11,6 +11,7 @@ import net.badlion.a.ais;
 import net.badlion.a.db;
 
 class L extends HashMap<String, Set<String>> {
+   private final K bpf;
    L(K var1) {
       this.bpf = var1;
       ais.bgW.a("tooltipmanager-excoops", var1x -> var1x.allProfiles.forEach(var1xx -> {

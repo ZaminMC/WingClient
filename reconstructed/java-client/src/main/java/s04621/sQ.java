@@ -3,6 +3,8 @@ import mc.*;
 
 
 class sQ implements Iq.a {
+   private final sA NK;
+   private final age NM;
    sQ(sA var1, age var2) {
       this.NK = var1;
       this.NM = var2;

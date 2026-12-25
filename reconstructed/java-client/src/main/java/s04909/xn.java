@@ -3,6 +3,8 @@ import mc.*;
 
 
 class xn implements Runnable {
+   private final xm RZ;
+   private final aAn RY;
    xn(xm var1, aAn var2) {
       this.RZ = var1;
       this.RY = var2;

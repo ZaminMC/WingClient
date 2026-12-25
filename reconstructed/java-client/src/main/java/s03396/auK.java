@@ -6,6 +6,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 class auK implements adL<aHf, Float, List<zu<?>>> {
+   private final auG cie;
    auK(auG var1) {
       this.cie = var1;
    }

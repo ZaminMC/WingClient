@@ -8,6 +8,9 @@ import com.google.gson.JsonParser;
 import java.io.File;
 
 class aAm implements Runnable {
+   private final aAj cqe;
+   private final String FN;
+   private final File cqi;
    aAm(aAj var1, String var2, File var3) {
       this.cqe = var1;
       this.FN = var2;

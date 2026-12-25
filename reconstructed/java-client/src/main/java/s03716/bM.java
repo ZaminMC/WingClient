@@ -3,6 +3,11 @@ import mc.*;
 
 
 class bM implements Runnable {
+   private final bL gC;
+   private final adf gy;
+   private final bfd gz;
+   private final bht gA;
+   private final bhq gB;
    bM(bL var1, adf var2, bfd var3, bht var4, bhq var5) {
       this.gC = var1;
       this.gy = var2;

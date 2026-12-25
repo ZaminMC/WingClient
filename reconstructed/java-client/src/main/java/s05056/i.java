@@ -8,6 +8,8 @@ import org.cef.browser.CefBrowser;
 import org.cef.handler.CefFocusHandlerAdapter;
 
 class i extends CefFocusHandlerAdapter {
+   private final net.badlion.clientcommon.cef.b nd;
+   private final Set ne;
    i(net.badlion.clientcommon.cef.b var1, Set var2) {
       this.nd = var1;
       this.ne = var2;

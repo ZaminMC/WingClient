@@ -3,6 +3,7 @@ import mc.*;
 
 
 class vp implements Runnable {
+   private final uT PZ;
    vp(uT var1) {
       this.PZ = var1;
    }

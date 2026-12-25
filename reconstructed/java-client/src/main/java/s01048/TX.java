@@ -5,6 +5,7 @@ import mc.*;
 import java.util.Comparator;
 
 class TX implements Comparator<TQ> {
+   private final TW aKF;
    TX(TW var1) {
       this.aKF = var1;
    }

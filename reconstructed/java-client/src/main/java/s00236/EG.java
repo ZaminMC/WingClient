@@ -3,6 +3,7 @@ import mc.*;
 
 
 class EG implements At.a {
+   private final EE aeV;
    EG(EE var1) {
       this.aeV = var1;
    }

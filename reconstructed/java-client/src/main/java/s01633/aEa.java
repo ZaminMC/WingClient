@@ -6,6 +6,7 @@ import java.nio.FloatBuffer;
 import org.joml.Vector2f;
 
 class aEa extends aKo<Vector2f> {
+   private final aDY cxa;
    aEa(aDY var1, int var2, int var3, int var4, FloatBuffer var5) {
       super(var2, var3, var4, var5);
       this.cxa = var1;

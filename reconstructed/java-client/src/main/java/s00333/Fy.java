@@ -3,6 +3,8 @@ import mc.*;
 
 
 class Fy implements At.a {
+   private final Fu agg;
+   private final net.badlion.clientcommon.util.bo agi;
    Fy(Fu var1, net.badlion.clientcommon.util.bo var2) {
       this.agg = var1;
       this.agi = var2;

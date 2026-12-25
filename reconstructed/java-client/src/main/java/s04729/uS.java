@@ -5,6 +5,10 @@ import mc.*;
 import java.util.List;
 
 class uS implements net.badlion.clientcommon.util.cx<List<aIM>> {
+   private final uM Py;
+   private final List Pz;
+   private final aID PA;
+   private final int PB;
    uS(uM var1, List var2, aID var3, int var4) {
       this.Py = var1;
       this.Pz = var2;

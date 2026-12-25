@@ -5,6 +5,7 @@ import mc.*;
 import org.objectweb.asm.signature.SignatureVisitor;
 
 class h extends SignatureVisitor {
+   private final g cBW;
    h(g var1, int var2) {
       super(var2);
       this.cBW = var1;

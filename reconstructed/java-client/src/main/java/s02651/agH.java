@@ -5,6 +5,7 @@ import mc.*;
 import org.joml.Vector3d;
 
 class agH extends ahK<Vector3d> {
+   private final agF bee;
    agH(agF var1, ahL var2, boolean var3) {
       super(var2, var3);
       this.bee = var1;

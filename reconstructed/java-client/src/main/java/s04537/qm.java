@@ -3,6 +3,7 @@ import mc.*;
 
 
 class qm implements At.a {
+   private final qk Lp;
    qm(qk var1) {
       this.Lp = var1;
    }

@@ -5,6 +5,9 @@ import mc.*;
 import org.jetbrains.annotations.Nullable;
 
 class SE implements Ui<Integer> {
+   private final Sf aJr;
+   private final PY aJx;
+   private final Ui aJy;
    SE(Sf var1, PY var2, Ui var3) {
       this.aJr = var1;
       this.aJx = var2;

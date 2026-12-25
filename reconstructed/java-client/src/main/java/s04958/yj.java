@@ -3,6 +3,7 @@ import mc.*;
 
 
 class yj implements net.badlion.clientcommon.util.cx<Boolean> {
+   private final yf SU;
    yj(yf var1) {
       this.SU = var1;
    }

@@ -3,6 +3,8 @@ import mc.*;
 
 
 class TA implements Ul {
+   private final Tr aKk;
+   private final Wr aHJ;
    TA(Tr var1, Wr var2) {
       this.aKk = var1;
       this.aHJ = var2;

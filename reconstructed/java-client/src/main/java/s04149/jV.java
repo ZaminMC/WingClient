@@ -3,6 +3,8 @@ import mc.*;
 
 
 class jV implements At.a {
+   private final jS Ce;
+   private final aNG BU;
    jV(jS var1, aNG var2) {
       this.Ce = var1;
       this.BU = var2;

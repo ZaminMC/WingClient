@@ -5,6 +5,8 @@ import mc.*;
 import java.util.UUID;
 
 class iR implements At.a {
+   private final iE Bx;
+   private final aCl BA;
    iR(iE var1, aCl var2) {
       this.Bx = var1;
       this.BA = var2;

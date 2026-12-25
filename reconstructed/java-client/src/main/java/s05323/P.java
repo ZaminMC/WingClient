@@ -5,6 +5,7 @@ import mc.*;
 import java.util.Date;
 
 class P extends net.badlion.a.aug {
+   private final M caL;
    P(M var1) {
       this.caL = var1;
    }

@@ -3,6 +3,7 @@ import mc.*;
 
 
 class abt implements Runnable {
+   private final abq aUT;
    abt(abq var1) {
       this.aUT = var1;
    }

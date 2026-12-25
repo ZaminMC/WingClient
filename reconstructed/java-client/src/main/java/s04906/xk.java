@@ -3,6 +3,7 @@ import mc.*;
 
 
 class xk implements Runnable {
+   private final xj RW;
    xk(xj var1) {
       this.RW = var1;
    }

@@ -3,6 +3,9 @@ import mc.*;
 
 
 class qg implements Runnable {
+   private final pY Lc;
+   private final String Lf;
+   private final String Lg;
    qg(pY var1, String var2, String var3) {
       this.Lc = var1;
       this.Lf = var2;

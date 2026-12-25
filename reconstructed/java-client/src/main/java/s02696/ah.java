@@ -6,6 +6,10 @@ import mc.jy;
 import java.util.concurrent.Phaser;
 
 final class ah implements Runnable {
+   private final bot ev;
+   private final bgl ex;
+   private final jy es;
+   private final Phaser ek;
    ah(bot var1, bgl var2, jy var3, Phaser var4) {
       this.ev = var1;
       this.ex = var2;

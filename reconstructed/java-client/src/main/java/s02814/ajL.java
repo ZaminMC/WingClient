@@ -7,6 +7,8 @@ import com.google.gson.JsonObject;
 import java.util.LinkedList;
 
 class ajL implements adM<JsonObject> {
+   private final ajI bpY;
+   private final int bqb;
    ajL(ajI var1, int var2) {
       this.bpY = var1;
       this.bqb = var2;

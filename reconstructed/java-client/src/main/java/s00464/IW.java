@@ -7,6 +7,7 @@ import java.io.FilenameFilter;
 import java.util.Locale;
 
 class IW implements FilenameFilter {
+   private final IS ame;
    IW(IS var1) {
       this.ame = var1;
    }

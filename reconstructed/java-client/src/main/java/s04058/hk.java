@@ -5,6 +5,7 @@ import mc.*;
 import com.google.common.base.Function;
 
 class hk implements Function<Boolean, String> {
+   private final gQ Af;
    hk(gQ var1) {
       this.Af = var1;
    }

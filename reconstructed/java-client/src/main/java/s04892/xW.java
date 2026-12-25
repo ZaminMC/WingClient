@@ -3,6 +3,7 @@ import mc.*;
 
 
 class xW implements At.a {
+   private final xU St;
    xW(xU var1) {
       this.St = var1;
    }

@@ -7,6 +7,13 @@ import java.util.Set;
 import java.util.concurrent.Phaser;
 
 final class ON implements Runnable {
+   private final Vy aEc;
+   private final OJ aEg;
+   private final int aEh;
+   private final int aEi;
+   private final List aEd;
+   private final Set aEe;
+   private final Phaser ek;
    ON(Vy var1, OJ var2, int var3, int var4, List var5, Set var6, Phaser var7) {
       this.aEc = var1;
       this.aEg = var2;

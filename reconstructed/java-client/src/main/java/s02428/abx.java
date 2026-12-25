@@ -3,6 +3,7 @@ import mc.*;
 
 
 class abx implements Iq.a {
+   private final abq aUT;
    abx(abq var1) {
       this.aUT = var1;
    }

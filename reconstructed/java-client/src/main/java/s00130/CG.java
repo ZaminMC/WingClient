@@ -7,6 +7,9 @@ import java.util.Set;
 import net.badlion.clientcommon.mods.render.crosshair.Preset;
 
 class CG implements Comparator<Preset> {
+   private final CF abp;
+   private final net.badlion.clientcommon.mods.render.aq abn;
+   private final Set abo;
    CG(CF var1, net.badlion.clientcommon.mods.render.aq var2, Set var3) {
       this.abp = var1;
       this.abn = var2;

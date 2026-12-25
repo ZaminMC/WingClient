@@ -3,6 +3,8 @@ import mc.*;
 
 
 class aAb implements Runnable {
+   private final aAa cpL;
+   private final String cpK;
    aAb(aAa var1, String var2) {
       this.cpL = var1;
       this.cpK = var2;

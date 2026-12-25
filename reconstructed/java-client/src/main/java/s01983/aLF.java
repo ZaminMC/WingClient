@@ -6,6 +6,7 @@ import java.util.Collections;
 import java.util.List;
 
 class aLF implements net.badlion.clientcommon.util.co<List<aMf>> {
+   private final aLD cOb;
    aLF(aLD var1) {
       this.cOb = var1;
    }

@@ -3,6 +3,7 @@ import mc.*;
 
 
 class qs implements net.badlion.clientcommon.util.cx<String> {
+   private final qp Lt;
    qs(qp var1) {
       this.Lt = var1;
    }

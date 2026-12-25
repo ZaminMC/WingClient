@@ -3,6 +3,8 @@ import mc.*;
 
 
 class Lf implements Runnable {
+   private final KV aqT;
+   private final aGa adm;
    Lf(KV var1, aGa var2) {
       this.aqT = var1;
       this.adm = var2;

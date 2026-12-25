@@ -6,6 +6,7 @@ import java.util.List;
 import java.util.Objects;
 
 final class Uq extends Up {
+   private final net.badlion.clientcommon.util.co aLb;
    String aKZ;
    String[] aLa;
 

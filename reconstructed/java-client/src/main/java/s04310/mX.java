@@ -3,6 +3,8 @@ import mc.*;
 
 
 class mX implements At.a {
+   private final mW Gj;
+   private final String FN;
    mX(mW var1, String var2) {
       this.Gj = var1;
       this.FN = var2;

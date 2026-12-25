@@ -9,6 +9,7 @@ import java.util.Map;
 import java.util.Set;
 
 class ZI implements WC {
+   private final ZG aSG;
    ZI(ZG var1) {
       this.aSG = var1;
    }

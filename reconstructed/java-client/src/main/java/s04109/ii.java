@@ -3,6 +3,7 @@ import mc.*;
 
 
 class ii implements At.a {
+   private final hX AL;
    ii(hX var1) {
       this.AL = var1;
    }

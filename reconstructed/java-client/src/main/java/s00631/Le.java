@@ -3,6 +3,8 @@ import mc.*;
 
 
 class Le implements Runnable {
+   private final KV aqT;
+   private final aGf ado;
    Le(KV var1, aGf var2) {
       this.aqT = var1;
       this.ado = var2;

@@ -7,6 +7,7 @@ import java.util.Map;
 import net.badlion.a.WY;
 
 class C extends TypeToken<Map<String, WY>> {
+   private final B cDB;
    C(B var1) {
       this.cDB = var1;
    }

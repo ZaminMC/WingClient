@@ -3,6 +3,8 @@ import mc.*;
 
 
 class rp implements Runnable {
+   private final ri Mc;
+   private final YB Me;
    rp(ri var1, YB var2) {
       this.Mc = var1;
       this.Me = var2;

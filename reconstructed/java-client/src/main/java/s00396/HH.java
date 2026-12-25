@@ -6,6 +6,7 @@ import com.google.common.io.Files;
 import java.io.File;
 
 class HH implements net.badlion.clientcommon.util.cx<String> {
+   private final HE ajD;
    HH(HE var1) {
       this.ajD = var1;
    }

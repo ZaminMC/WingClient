@@ -3,6 +3,8 @@ import mc.*;
 
 
 class KS implements Runnable {
+   private final KR aqE;
+   private final MP aqD;
    KS(KR var1, MP var2) {
       this.aqE = var1;
       this.aqD = var2;

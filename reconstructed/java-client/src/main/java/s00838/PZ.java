@@ -3,6 +3,7 @@ import mc.*;
 
 
 class PZ extends Up {
+   private final PY aHf;
    PZ(PY var1, boolean var2, String[] var3) {
       super(var2);
       this.aHf = var1;

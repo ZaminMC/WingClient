@@ -5,6 +5,7 @@ import mc.*;
 import com.google.gson.JsonObject;
 
 class Eg implements net.badlion.clientcommon.util.cx<String> {
+   private final Ef adw;
    Eg(Ef var1) {
       this.adw = var1;
    }

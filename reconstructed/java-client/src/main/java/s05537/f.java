@@ -5,6 +5,7 @@ import mc.*;
 import net.badlion.clientcommon.util.cx;
 
 class f implements cx<MouseStrokes.DotType> {
+   private final MouseStrokes ckN;
    f(MouseStrokes var1) {
       this.ckN = var1;
    }

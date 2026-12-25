@@ -3,6 +3,7 @@ import mc.*;
 
 
 class Cf implements net.badlion.clientcommon.util.cx<aCN> {
+   private final BY aal;
    Cf(BY var1) {
       this.aal = var1;
    }

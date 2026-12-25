@@ -3,6 +3,8 @@ import mc.*;
 
 
 class pE implements At.a {
+   private final py Kq;
+   private final Go Kr;
    pE(py var1, Go var2) {
       this.Kq = var1;
       this.Kr = var2;

@@ -3,6 +3,8 @@ import mc.*;
 
 
 class iU implements At.a {
+   private final iE Bx;
+   private final aCl BA;
    iU(iE var1, aCl var2) {
       this.Bx = var1;
       this.BA = var2;

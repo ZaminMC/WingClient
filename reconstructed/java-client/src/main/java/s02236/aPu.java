@@ -6,6 +6,7 @@ import mc.a;
 import java.net.UnknownHostException;
 
 class aPu implements Runnable {
+   private final aPs cVB;
    aPu(aPs var1) {
       this.cVB = var1;
    }

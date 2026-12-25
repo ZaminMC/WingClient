@@ -3,6 +3,7 @@ import mc.*;
 
 
 class ate implements net.badlion.clientcommon.util.cx<String> {
+   private final atd bYw;
    ate(atd var1) {
       this.bYw = var1;
    }

@@ -3,6 +3,8 @@ import mc.*;
 
 
 class kH implements At.a {
+   private final kB Dc;
+   private final String De;
    kH(kB var1, String var2) {
       this.Dc = var1;
       this.De = var2;

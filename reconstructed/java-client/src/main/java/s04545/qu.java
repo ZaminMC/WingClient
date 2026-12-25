@@ -3,6 +3,7 @@ import mc.*;
 
 
 class qu implements net.badlion.clientcommon.util.co<aCN> {
+   private final qt LB;
    private final aCN LA;
 
    qu(qt var1) {

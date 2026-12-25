@@ -3,6 +3,7 @@ import mc.*;
 
 
 class auJ implements net.badlion.clientcommon.util.cx<aHf> {
+   private final auG cie;
    auJ(auG var1) {
       this.cie = var1;
    }

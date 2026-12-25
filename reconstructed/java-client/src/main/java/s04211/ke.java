@@ -5,6 +5,7 @@ import mc.*;
 import java.util.Locale;
 
 class ke implements Iq.a {
+   private final kb Cr;
    ke(kb var1) {
       this.Cr = var1;
    }

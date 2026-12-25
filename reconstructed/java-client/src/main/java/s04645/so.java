@@ -3,6 +3,7 @@ import mc.*;
 
 
 class so implements Runnable {
+   private final sm MU;
    so(sm var1) {
       this.MU = var1;
    }

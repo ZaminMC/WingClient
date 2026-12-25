@@ -5,6 +5,7 @@ import mc.*;
 import net.badlion.a.Up;
 
 class aG extends Up {
+   private final aB cby;
    aG(aB var1, boolean var2) {
       super(var2);
       this.cby = var1;

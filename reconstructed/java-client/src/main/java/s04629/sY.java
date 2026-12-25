@@ -3,6 +3,8 @@ import mc.*;
 
 
 class sY implements At.a {
+   private final sA NK;
+   private final agf NJ;
    sY(sA var1, agf var2) {
       this.NK = var1;
       this.NJ = var2;

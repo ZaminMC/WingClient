@@ -6,6 +6,7 @@ import java.io.DataOutput;
 import java.util.Set;
 
 class ZL implements VN {
+   private final ZK aSH;
    ZL(ZK var1) {
       this.aSH = var1;
    }

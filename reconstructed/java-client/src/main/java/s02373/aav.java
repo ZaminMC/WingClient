@@ -6,6 +6,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 class aav implements adL<aHf, Float, List<zu<?>>> {
+   private final aas aTf;
    aav(aas var1) {
       this.aTf = var1;
    }

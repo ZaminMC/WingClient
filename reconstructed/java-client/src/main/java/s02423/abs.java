@@ -3,6 +3,7 @@ import mc.*;
 
 
 class abs implements At.a {
+   private final abq aUT;
    abs(abq var1) {
       this.aUT = var1;
    }

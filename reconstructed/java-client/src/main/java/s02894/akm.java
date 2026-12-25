@@ -3,6 +3,7 @@ import mc.*;
 
 
 class akm implements aki.a {
+   private final akl brg;
    akm(akl var1) {
       this.brg = var1;
    }

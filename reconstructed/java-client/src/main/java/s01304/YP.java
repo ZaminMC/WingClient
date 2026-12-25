@@ -6,6 +6,7 @@ import java.util.Comparator;
 import java.util.Map.Entry;
 
 class YP implements Comparator<Entry<String, YQ>> {
+   private final YO aSd;
    YP(YO var1) {
       this.aSd = var1;
    }

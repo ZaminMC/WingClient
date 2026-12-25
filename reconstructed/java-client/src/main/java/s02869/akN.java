@@ -10,6 +10,8 @@ import java.nio.file.attribute.BasicFileAttributes;
 import java.util.List;
 
 class akN implements FileVisitor<Path> {
+   private final akM btF;
+   private final List btE;
    akN(akM var1, List var2) {
       this.btF = var1;
       this.btE = var2;

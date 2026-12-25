@@ -5,6 +5,9 @@ import mc.*;
 import com.google.gson.JsonObject;
 
 class ajN implements Runnable {
+   private final ajI bpY;
+   private final JsonObject bqc;
+   private final boolean bqd;
    ajN(ajI var1, JsonObject var2, boolean var3) {
       this.bpY = var1;
       this.bqc = var2;

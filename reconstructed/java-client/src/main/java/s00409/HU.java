@@ -5,6 +5,7 @@ import mc.*;
 import org.apache.commons.lang3.mutable.MutableBoolean;
 
 class HU implements net.badlion.clientcommon.util.cx<MutableBoolean> {
+   private final HT ajX;
    HU(HT var1) {
       this.ajX = var1;
    }

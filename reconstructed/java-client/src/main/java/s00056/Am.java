@@ -3,6 +3,7 @@ import mc.*;
 
 
 class Am implements At.a {
+   private final Ak Yb;
    Am(Ak var1) {
       this.Yb = var1;
    }

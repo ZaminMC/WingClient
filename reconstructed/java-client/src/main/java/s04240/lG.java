@@ -3,6 +3,8 @@ import mc.*;
 
 
 class lG implements At.a {
+   private final lF DV;
+   private final dF DU;
    lG(lF var1, dF var2) {
       this.DV = var1;
       this.DU = var2;

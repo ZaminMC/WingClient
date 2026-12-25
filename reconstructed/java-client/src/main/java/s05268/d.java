@@ -3,6 +3,7 @@ import mc.*;
 
 
 class d implements Runnable {
+   private final c bRb;
    d(c var1) {
       this.bRb = var1;
    }

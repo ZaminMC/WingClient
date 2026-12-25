@@ -5,6 +5,7 @@ import mc.*;
 import com.google.common.base.Function;
 
 class Lm implements Function<Nd, Nd> {
+   private final Lk arp;
    Lm(Lk var1) {
       this.arp = var1;
    }

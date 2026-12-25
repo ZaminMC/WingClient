@@ -5,6 +5,10 @@ import mc.*;
 import java.util.List;
 
 class agd implements Runnable {
+   private final agc bdq;
+   private final List bdn;
+   private final boolean bdo;
+   private final long bdp;
    agd(agc var1, List var2, boolean var3, long var4) {
       this.bdq = var1;
       this.bdn = var2;

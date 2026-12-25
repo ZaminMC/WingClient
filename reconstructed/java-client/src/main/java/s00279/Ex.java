@@ -3,6 +3,8 @@ import mc.*;
 
 
 class Ex implements At.a {
+   private final Ew adK;
+   private final aHj adH;
    Ex(Ew var1, aHj var2) {
       this.adK = var1;
       this.adH = var2;

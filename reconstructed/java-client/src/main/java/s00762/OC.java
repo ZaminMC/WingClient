@@ -3,6 +3,8 @@ import mc.*;
 
 
 class OC implements At.a {
+   private final OA aDy;
+   private final aIc aDx;
    OC(OA var1, aIc var2) {
       this.aDy = var1;
       this.aDx = var2;

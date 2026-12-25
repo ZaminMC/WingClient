@@ -3,6 +3,11 @@ import mc.*;
 
 
 class xL implements At.a {
+   private final xG Sj;
+   private final aCN Sm;
+   private final aCN Sk;
+   private final IS Sg;
+   private final IR Si;
    xL(xG var1, aCN var2, aCN var3, IS var4, IR var5) {
       this.Sj = var1;
       this.Sm = var2;

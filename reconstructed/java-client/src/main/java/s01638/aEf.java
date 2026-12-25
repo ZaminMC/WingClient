@@ -6,6 +6,7 @@ import java.nio.FloatBuffer;
 import org.joml.Vector3f;
 
 class aEf extends aKo<Vector3f> {
+   private final aEc cxk;
    private final Vector3f cxb;
    private final Vector3f cxc;
    private final Vector3f cxd;

@@ -3,6 +3,7 @@ import mc.*;
 
 
 class wT implements Runnable {
+   private final wS RG;
    wT(wS var1) {
       this.RG = var1;
    }

@@ -7,6 +7,10 @@ import net.badlion.a.aCN;
 import net.badlion.a.gc;
 
 class bG implements gc.a {
+   private final bF cdg;
+   private final boolean cdd;
+   private final int cde;
+   private final float cdf;
    bG(bF var1, boolean var2, int var3, float var4) {
       this.cdg = var1;
       this.cdd = var2;

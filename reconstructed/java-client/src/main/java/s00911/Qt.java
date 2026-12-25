@@ -3,6 +3,7 @@ import mc.*;
 
 
 class Qt implements Uk {
+   private final Qm aHE;
    Qt(Qm var1) {
       this.aHE = var1;
    }

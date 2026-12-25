@@ -7,6 +7,7 @@ import java.io.FilenameFilter;
 import java.util.Locale;
 
 class KT implements FilenameFilter {
+   private final KN aqz;
    KT(KN var1) {
       this.aqz = var1;
    }

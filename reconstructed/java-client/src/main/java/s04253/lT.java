@@ -6,6 +6,7 @@ import java.lang.reflect.Constructor;
 import java.util.List;
 
 final class lT implements Runnable {
+   private final List Ee;
    lT(List var1) {
       this.Ee = var1;
    }

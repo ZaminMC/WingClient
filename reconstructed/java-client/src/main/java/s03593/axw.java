@@ -5,6 +5,7 @@ import mc.*;
 import java.awt.image.BufferedImage;
 
 class axw implements Runnable {
+   private final net.badlion.a.axv cmx;
    axw(net.badlion.a.axv var1) {
       this.cmx = var1;
    }

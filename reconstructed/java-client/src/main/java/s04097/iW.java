@@ -3,6 +3,7 @@ import mc.*;
 
 
 class iW implements net.badlion.clientcommon.util.co<Boolean> {
+   private final iE Bx;
    iW(iE var1) {
       this.Bx = var1;
    }

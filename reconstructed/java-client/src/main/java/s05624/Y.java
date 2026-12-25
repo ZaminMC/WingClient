@@ -8,6 +8,7 @@ import net.badlion.a.UP;
 import net.badlion.a.db;
 
 class Y implements Runnable {
+   private final X cEp;
    Y(X var1) {
       this.cEp = var1;
    }

@@ -3,6 +3,7 @@ import mc.*;
 
 
 class FQ implements At.a {
+   private final FN agT;
    FQ(FN var1) {
       this.agT = var1;
    }

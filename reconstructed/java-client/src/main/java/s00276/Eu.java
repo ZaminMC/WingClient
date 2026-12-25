@@ -3,6 +3,7 @@ import mc.*;
 
 
 class Eu implements At.a {
+   private final Et adG;
    Eu(Et var1) {
       this.adG = var1;
    }

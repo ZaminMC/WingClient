@@ -3,6 +3,7 @@ import mc.*;
 
 
 class Dy implements net.badlion.clientcommon.util.cx<T> {
+   private final Dw acJ;
    Dy(Dw var1) {
       this.acJ = var1;
    }

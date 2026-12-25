@@ -3,6 +3,7 @@ import mc.*;
 
 
 class dd implements Runnable {
+   private final dc kV;
    dd(dc var1) {
       this.kV = var1;
    }

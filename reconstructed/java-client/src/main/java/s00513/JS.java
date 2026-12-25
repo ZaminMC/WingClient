@@ -5,6 +5,7 @@ import mc.*;
 import com.google.common.base.Function;
 
 class JS implements Function<Nd, Nd> {
+   private final JR anL;
    JS(JR var1) {
       this.anL = var1;
    }

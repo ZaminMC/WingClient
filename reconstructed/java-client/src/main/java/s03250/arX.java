@@ -8,6 +8,7 @@ import java.util.Map;
 import net.badlion.clientcommon.util.Pair;
 
 class arX extends TypeToken<Map<Integer, Map<UX, List<Pair<UX, arV.c>>>>> {
+   private final arV bVI;
    arX(arV var1) {
       this.bVI = var1;
    }

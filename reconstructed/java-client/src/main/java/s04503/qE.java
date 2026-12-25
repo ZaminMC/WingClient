@@ -3,6 +3,7 @@ import mc.*;
 
 
 class qE implements At.a {
+   private final qD LD;
    qE(qD var1) {
       this.LD = var1;
    }

@@ -3,6 +3,7 @@ import mc.*;
 
 
 class aaq implements At.a {
+   private final aak aSX;
    aaq(aak var1) {
       this.aSX = var1;
    }

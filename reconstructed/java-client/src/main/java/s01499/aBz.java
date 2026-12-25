@@ -5,6 +5,10 @@ import mc.*;
 import java.util.UUID;
 
 class aBz implements Runnable {
+   private final aBy crL;
+   private final aBy.b crI;
+   private final UUID crJ;
+   private final String crK;
    aBz(aBy var1, aBy.b var2, UUID var3, String var4) {
       this.crL = var1;
       this.crI = var2;

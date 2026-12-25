@@ -3,6 +3,7 @@ import mc.*;
 
 
 class HF implements Runnable {
+   private final HE ajD;
    HF(HE var1) {
       this.ajD = var1;
    }

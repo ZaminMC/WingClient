@@ -3,6 +3,7 @@ import mc.*;
 
 
 class GJ implements net.badlion.clientcommon.util.cx<Integer> {
+   private final GE aiv;
    GJ(GE var1) {
       this.aiv = var1;
    }

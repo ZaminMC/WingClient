@@ -3,6 +3,7 @@ import mc.*;
 
 
 class Dr implements net.badlion.clientcommon.util.cx<Boolean> {
+   private final Dq acG;
    Dr(Dq var1) {
       this.acG = var1;
    }

@@ -5,6 +5,7 @@ import mc.*;
 import com.google.common.base.Function;
 
 class abQ implements Function<aHF, Float> {
+   private final abP aVf;
    abQ(abP var1) {
       this.aVf = var1;
    }

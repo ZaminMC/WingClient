@@ -3,6 +3,7 @@ import mc.*;
 
 
 class mr implements At.a {
+   private final mp FF;
    mr(mp var1) {
       this.FF = var1;
    }

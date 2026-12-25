@@ -5,6 +5,8 @@ import mc.*;
 import java.awt.image.BufferedImage;
 
 class rx implements Runnable {
+   private final rw Mp;
+   private final BufferedImage Mo;
    rx(rw var1, BufferedImage var2) {
       this.Mp = var1;
       this.Mo = var2;

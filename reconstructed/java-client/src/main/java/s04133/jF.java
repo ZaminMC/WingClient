@@ -3,6 +3,8 @@ import mc.*;
 
 
 class jF extends Ch {
+   private final jn BR;
+   private final aCU BS;
    jF(jn var1, aCU var2) {
       this.BR = var1;
       this.BS = var2;

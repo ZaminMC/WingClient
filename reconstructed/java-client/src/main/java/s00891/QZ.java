@@ -6,6 +6,10 @@ import java.util.concurrent.atomic.AtomicReference;
 import org.jetbrains.annotations.Nullable;
 
 class QZ implements Ui<String> {
+   private final QX aIh;
+   private final Sf aIi;
+   private final AtomicReference aIj;
+   private final Uh aHG;
    QZ(QX var1, Sf var2, AtomicReference var3, Uh var4) {
       this.aIh = var1;
       this.aIi = var2;

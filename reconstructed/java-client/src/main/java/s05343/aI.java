@@ -7,6 +7,8 @@ import net.badlion.a.Ui;
 import org.jetbrains.annotations.Nullable;
 
 class aI implements Ui<String> {
+   private final aB cby;
+   private final PP aJz;
    aI(aB var1, PP var2) {
       this.cby = var1;
       this.aJz = var2;

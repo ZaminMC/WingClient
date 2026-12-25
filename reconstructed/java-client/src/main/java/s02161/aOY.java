@@ -4,6 +4,8 @@ import mc.awz;
 
 
 class aOY implements At.a {
+   private final aOX cUM;
+   private final awz cUL;
    aOY(aOX var1, awz var2) {
       this.cUM = var1;
       this.cUL = var2;

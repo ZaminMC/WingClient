@@ -3,6 +3,7 @@ import mc.*;
 
 
 class pZ implements At.a {
+   private final pY Lc;
    pZ(pY var1) {
       this.Lc = var1;
    }

@@ -5,6 +5,7 @@ import mc.*;
 import java.util.HashMap;
 
 class akg extends HashMap<String, Boolean> {
+   private final akf bqT;
    akg(akf var1) {
       this.bqT = var1;
       ais.bgW.a("chocoupgrades-einstein-checks", var1x -> var1x.allProfiles.forEach(var1xx -> {

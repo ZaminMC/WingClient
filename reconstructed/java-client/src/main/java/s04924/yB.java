@@ -3,6 +3,7 @@ import mc.*;
 
 
 class yB extends Ah {
+   private final yz Tz;
    yB(yz var1, String var2) {
       super(var2);
       this.Tz = var1;

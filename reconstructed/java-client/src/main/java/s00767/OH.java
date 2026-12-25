@@ -3,6 +3,7 @@ import mc.*;
 
 
 class OH implements Runnable {
+   private final OG aDX;
    OH(OG var1) {
       this.aDX = var1;
    }

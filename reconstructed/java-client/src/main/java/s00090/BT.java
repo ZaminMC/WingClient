@@ -3,6 +3,7 @@ import mc.*;
 
 
 final class BT extends Ch {
+   private final aNM BT;
    BT(aNM var1) {
       this.BT = var1;
    }

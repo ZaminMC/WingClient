@@ -3,6 +3,7 @@ import mc.*;
 
 
 class DB implements net.badlion.clientcommon.util.cx<T> {
+   private final Dz acN;
    DB(Dz var1) {
       this.acN = var1;
    }

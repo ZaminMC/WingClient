@@ -3,6 +3,7 @@ import mc.*;
 
 
 class CU implements At.a {
+   private final CR abJ;
    CU(CR var1) {
       this.abJ = var1;
    }

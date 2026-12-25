@@ -5,6 +5,7 @@ import mc.*;
 import java.util.Collections;
 
 class YE implements Runnable {
+   private final YC aRP;
    YE(YC var1) {
       this.aRP = var1;
    }

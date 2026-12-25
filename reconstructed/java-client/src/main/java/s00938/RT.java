@@ -5,6 +5,7 @@ import mc.*;
 import org.jetbrains.annotations.Nullable;
 
 class RT implements Ui<RC.a> {
+   private final RC aIN;
    RT(RC var1) {
       this.aIN = var1;
    }

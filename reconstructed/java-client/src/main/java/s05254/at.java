@@ -6,6 +6,7 @@ import java.util.Comparator;
 import java.util.Map.Entry;
 
 class at implements Comparator<Entry<Integer, Integer>> {
+   private final as bLv;
    at(as var1) {
       this.bLv = var1;
    }

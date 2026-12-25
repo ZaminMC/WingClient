@@ -5,6 +5,7 @@ import mc.*;
 import net.badlion.a.ET;
 
 class by implements ET {
+   private final bw ccB;
    by(bw var1) {
       this.ccB = var1;
    }

@@ -3,6 +3,7 @@ import mc.*;
 
 
 class atC implements Iq.a {
+   private final atn bZf;
    atC(atn var1) {
       this.bZf = var1;
    }

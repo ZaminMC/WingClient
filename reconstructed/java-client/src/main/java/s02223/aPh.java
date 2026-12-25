@@ -4,6 +4,8 @@ import mc.awx;
 
 
 class aPh implements awx {
+   private final aPf cUV;
+   private final Wt cUU;
    aPh(aPf var1, Wt var2) {
       this.cUV = var1;
       this.cUU = var2;

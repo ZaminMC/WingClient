@@ -3,6 +3,8 @@ import mc.*;
 
 
 class HK implements At.a {
+   private final HJ ajP;
+   private final At.a ajO;
    HK(HJ var1, At.a var2) {
       this.ajP = var1;
       this.ajO = var2;

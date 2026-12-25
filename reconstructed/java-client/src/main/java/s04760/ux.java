@@ -3,6 +3,7 @@ import mc.*;
 
 
 class ux implements At.a {
+   private final uw Pp;
    ux(uw var1) {
       this.Pp = var1;
    }

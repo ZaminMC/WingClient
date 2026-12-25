@@ -3,6 +3,9 @@ import mc.*;
 
 
 class Hl implements At.a {
+   private final Hk aja;
+   private final sr aiY;
+   private final UP aiZ;
    Hl(Hk var1, sr var2, UP var3) {
       this.aja = var1;
       this.aiY = var2;

@@ -5,6 +5,7 @@ import mc.*;
 import com.google.common.base.Function;
 
 class abK implements Function<abF.a, String> {
+   private final abF aUX;
    abK(abF var1) {
       this.aUX = var1;
    }

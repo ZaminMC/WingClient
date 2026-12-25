@@ -3,6 +3,7 @@ import mc.*;
 
 
 class uy implements At.a {
+   private final uw Pp;
    uy(uw var1) {
       this.Pp = var1;
    }

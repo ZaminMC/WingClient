@@ -3,6 +3,7 @@ import mc.*;
 
 
 class Rb implements Uk {
+   private final QX aIh;
    Rb(QX var1) {
       this.aIh = var1;
    }

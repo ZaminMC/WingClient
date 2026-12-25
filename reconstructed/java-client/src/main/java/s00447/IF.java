@@ -3,6 +3,8 @@ import mc.*;
 
 
 class IF implements net.badlion.clientcommon.util.co<Boolean> {
+   private final IB alj;
+   private final int LC;
    IF(IB var1, int var2) {
       this.alj = var1;
       this.LC = var2;

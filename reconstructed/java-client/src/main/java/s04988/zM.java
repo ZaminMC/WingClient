@@ -3,6 +3,7 @@ import mc.*;
 
 
 class zM extends Ah {
+   private final zJ WX;
    zM(zJ var1, String var2) {
       super(var2);
       this.WX = var1;

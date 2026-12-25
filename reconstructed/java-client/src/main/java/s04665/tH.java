@@ -3,6 +3,7 @@ import mc.*;
 
 
 class tH implements At.a {
+   private final tE Om;
    tH(tE var1) {
       this.Om = var1;
    }

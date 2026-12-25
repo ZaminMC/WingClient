@@ -3,6 +3,8 @@ import mc.*;
 
 
 class mt implements net.badlion.clientcommon.util.co<aCN> {
+   private final mp FF;
+   private final XT FG;
    mt(mp var1, XT var2) {
       this.FF = var1;
       this.FG = var2;

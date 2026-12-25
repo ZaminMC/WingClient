@@ -7,6 +7,7 @@ import net.badlion.a.afn;
 import net.badlion.a.db;
 
 class p implements Runnable {
+   private final o blk;
    p(o var1) {
       this.blk = var1;
    }

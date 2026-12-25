@@ -3,6 +3,8 @@ import mc.*;
 
 
 class kI implements net.badlion.clientcommon.util.co<Boolean> {
+   private final kB Dc;
+   private final String De;
    kI(kB var1, String var2) {
       this.Dc = var1;
       this.De = var2;

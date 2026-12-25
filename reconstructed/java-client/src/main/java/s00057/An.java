@@ -3,6 +3,8 @@ import mc.*;
 
 
 class An implements net.badlion.clientcommon.util.cx<VL> {
+   private final Ak Yb;
+   private final VL Yc;
    An(Ak var1, VL var2) {
       this.Yb = var1;
       this.Yc = var2;

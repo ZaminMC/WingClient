@@ -3,6 +3,9 @@ import mc.*;
 
 
 class xI implements net.badlion.clientcommon.util.cx<aCN> {
+   private final xG Sj;
+   private final IS Sg;
+   private final IR Si;
    xI(xG var1, IS var2, IR var3) {
       this.Sj = var1;
       this.Sg = var2;

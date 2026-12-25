@@ -6,6 +6,7 @@ import java.util.Collections;
 import java.util.List;
 
 class afp implements Xl.b {
+   private final afo bbt;
    afp(afo var1) {
       this.bbt = var1;
    }

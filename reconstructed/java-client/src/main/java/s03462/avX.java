@@ -3,6 +3,7 @@ import mc.*;
 
 
 class avX implements Iq.a {
+   private final avQ cjs;
    avX(avQ var1) {
       this.cjs = var1;
    }

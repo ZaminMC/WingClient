@@ -3,6 +3,7 @@ import mc.*;
 
 
 class tw implements At.a {
+   private final tv Of;
    tw(tv var1) {
       this.Of = var1;
    }

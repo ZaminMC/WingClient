@@ -3,6 +3,9 @@ import mc.*;
 
 
 class aut implements net.badlion.clientcommon.util.cx<String> {
+   private final auq chL;
+   private final auv chM;
+   private final String chN;
    aut(auq var1, auv var2, String var3, String[] var4, Enum[] var5) {
       this.chL = var1;
       this.chM = var2;

@@ -3,6 +3,7 @@ import mc.*;
 
 
 class aLG implements net.badlion.clientcommon.util.co<WJ> {
+   private final aLD cOb;
    aLG(aLD var1) {
       this.cOb = var1;
    }

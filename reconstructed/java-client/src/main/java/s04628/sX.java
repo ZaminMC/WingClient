@@ -3,6 +3,7 @@ import mc.*;
 
 
 class sX implements net.badlion.clientcommon.util.co<gN> {
+   private final sA NK;
    sX(sA var1) {
       this.NK = var1;
    }

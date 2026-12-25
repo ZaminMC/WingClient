@@ -6,6 +6,9 @@ import java.util.concurrent.atomic.AtomicReference;
 import org.jetbrains.annotations.Nullable;
 
 class Tc implements Ui<String> {
+   private final SZ aJK;
+   private final aMR aJL;
+   private final AtomicReference aJM;
    Tc(SZ var1, aMR var2, AtomicReference var3) {
       this.aJK = var1;
       this.aJL = var2;

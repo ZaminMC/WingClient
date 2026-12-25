@@ -3,6 +3,7 @@ import mc.*;
 
 
 class Bn implements At.a {
+   private final Bk ZI;
    Bn(Bk var1) {
       this.ZI = var1;
    }

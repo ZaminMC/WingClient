@@ -3,6 +3,7 @@ import mc.*;
 
 
 final class azS implements Runnable {
+   private final adM cpq;
    azS(adM var1) {
       this.cpq = var1;
    }

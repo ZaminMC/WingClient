@@ -3,6 +3,7 @@ import mc.*;
 
 
 class LM implements Runnable {
+   private final LJ atq;
    LM(LJ var1) {
       this.atq = var1;
    }

@@ -7,6 +7,7 @@ import java.util.Map;
 import net.badlion.a.aIR;
 
 class A extends TypeToken<Map<Integer, aIR.l>> {
+   private final z bnj;
    A(z var1) {
       this.bnj = var1;
    }

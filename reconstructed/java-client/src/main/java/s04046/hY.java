@@ -3,6 +3,7 @@ import mc.*;
 
 
 class hY implements At.a {
+   private final hX AL;
    hY(hX var1) {
       this.AL = var1;
    }

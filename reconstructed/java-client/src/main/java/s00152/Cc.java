@@ -5,6 +5,7 @@ import mc.*;
 import java.util.HashSet;
 
 class Cc implements At.a {
+   private final BY aal;
    Cc(BY var1) {
       this.aal = var1;
    }

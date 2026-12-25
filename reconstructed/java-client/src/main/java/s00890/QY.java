@@ -5,6 +5,8 @@ import mc.*;
 import org.jetbrains.annotations.Nullable;
 
 class QY implements Um<String> {
+   private final QX aIh;
+   private final QX.a aIg;
    QY(QX var1, QX.a var2) {
       this.aIh = var1;
       this.aIg = var2;

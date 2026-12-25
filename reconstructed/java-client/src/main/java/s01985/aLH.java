@@ -3,6 +3,7 @@ import mc.*;
 
 
 class aLH implements net.badlion.clientcommon.util.co<net.badlion.clientcommon.util.U> {
+   private final aLD cOb;
    aLH(aLD var1) {
       this.cOb = var1;
    }

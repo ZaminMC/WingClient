@@ -7,6 +7,8 @@ import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 
 class aPe implements FutureCallback<Object> {
+   private final aPd cUT;
+   private final Runnable cUS;
    aPe(aPd var1, Runnable var2) {
       this.cUT = var1;
       this.cUS = var2;

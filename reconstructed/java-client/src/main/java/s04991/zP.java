@@ -3,6 +3,7 @@ import mc.*;
 
 
 class zP implements At.a {
+   private final zO Xe;
    zP(zO var1) {
       this.Xe = var1;
    }

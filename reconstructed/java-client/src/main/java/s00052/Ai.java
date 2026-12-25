@@ -3,6 +3,9 @@ import mc.*;
 
 
 class Ai implements net.badlion.clientcommon.util.cu<String> {
+   private final Ah XY;
+   private final float XW;
+   private final Jm XX;
    Ai(Ah var1, float var2, Jm var3) {
       this.XY = var1;
       this.XW = var2;

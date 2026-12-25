@@ -3,6 +3,7 @@ import mc.*;
 
 
 class Dd implements At.a {
+   private final Db acy;
    Dd(Db var1) {
       this.acy = var1;
    }

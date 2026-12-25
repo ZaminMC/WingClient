@@ -3,6 +3,9 @@ import mc.*;
 
 
 class asR implements Runnable {
+   private final asQ bYg;
+   private final Vg bYe;
+   private final int bYf;
    asR(asQ var1, Vg var2, int var3) {
       this.bYg = var1;
       this.bYe = var2;

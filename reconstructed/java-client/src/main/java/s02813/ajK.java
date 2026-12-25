@@ -5,6 +5,8 @@ import mc.*;
 import java.util.Set;
 
 class ajK implements Runnable {
+   private final ajJ bqa;
+   private final Set bpZ;
    ajK(ajJ var1, Set var2) {
       this.bqa = var1;
       this.bpZ = var2;

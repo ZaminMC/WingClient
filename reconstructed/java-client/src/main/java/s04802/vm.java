@@ -3,6 +3,7 @@ import mc.*;
 
 
 class vm implements CY.a {
+   private final uT PZ;
    vm(uT var1) {
       this.PZ = var1;
    }

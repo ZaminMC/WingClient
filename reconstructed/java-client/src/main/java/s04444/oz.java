@@ -3,6 +3,7 @@ import mc.*;
 
 
 class oz implements At.a {
+   private final ow HV;
    oz(ow var1) {
       this.HV = var1;
    }

@@ -3,6 +3,7 @@ import mc.*;
 
 
 class Ee implements Runnable {
+   private final Ed adt;
    Ee(Ed var1) {
       this.adt = var1;
    }

@@ -5,6 +5,7 @@ import mc.*;
 import java.util.Comparator;
 
 class YF implements Comparator<YB> {
+   private final YE aRQ;
    YF(YE var1) {
       this.aRQ = var1;
    }

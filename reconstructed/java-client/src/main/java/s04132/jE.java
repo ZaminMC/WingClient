@@ -5,6 +5,7 @@ import mc.*;
 import java.util.Comparator;
 
 class jE implements Comparator<aCU> {
+   private final jn BR;
    jE(jn var1) {
       this.BR = var1;
    }

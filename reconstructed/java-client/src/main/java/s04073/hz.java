@@ -3,6 +3,7 @@ import mc.*;
 
 
 class hz implements At.a {
+   private final hm Ap;
    hz(hm var1) {
       this.Ap = var1;
    }

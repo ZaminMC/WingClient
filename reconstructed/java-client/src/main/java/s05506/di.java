@@ -6,6 +6,7 @@ import com.google.common.base.Function;
 import net.badlion.a.pm;
 
 class di implements Function<Boolean, Boolean> {
+   private final dh cff;
    di(dh var1) {
       this.cff = var1;
    }

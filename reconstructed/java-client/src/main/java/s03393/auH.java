@@ -3,6 +3,7 @@ import mc.*;
 
 
 class auH implements Iq.a {
+   private final auG cie;
    auH(auG var1) {
       this.cie = var1;
    }

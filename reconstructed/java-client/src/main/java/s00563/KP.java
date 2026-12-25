@@ -5,6 +5,7 @@ import mc.*;
 import com.mlomb.freetypejni.Library;
 
 class KP extends Thread {
+   private final KN aqz;
    KP(KN var1) {
       this.aqz = var1;
    }

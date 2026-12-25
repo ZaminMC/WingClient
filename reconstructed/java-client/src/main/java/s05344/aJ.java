@@ -9,6 +9,8 @@ import net.badlion.a.Um;
 import org.jetbrains.annotations.Nullable;
 
 class aJ implements Um<Integer> {
+   private final aB cby;
+   private final AtomicReference aJM;
    aJ(aB var1, AtomicReference var2) {
       this.cby = var1;
       this.aJM = var2;

@@ -3,6 +3,7 @@ import mc.*;
 
 
 class sj implements At.a {
+   private final sg MT;
    sj(sg var1) {
       this.MT = var1;
    }

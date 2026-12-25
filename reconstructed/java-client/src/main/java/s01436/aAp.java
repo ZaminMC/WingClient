@@ -7,6 +7,8 @@ import java.io.IOException;
 import java.util.Set;
 
 class aAp implements Runnable {
+   private final aAo cqq;
+   private final Set cqp;
    aAp(aAo var1, Set var2) {
       this.cqq = var1;
       this.cqp = var2;

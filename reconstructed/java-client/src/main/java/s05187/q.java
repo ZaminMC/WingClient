@@ -9,6 +9,9 @@ import net.badlion.a.aHI;
 import net.badlion.a.db;
 
 class q implements o.e {
+   private final o blk;
+   private final String bll;
+   private final String Lf;
    q(o var1, String var2, String var3) {
       this.blk = var1;
       this.bll = var2;

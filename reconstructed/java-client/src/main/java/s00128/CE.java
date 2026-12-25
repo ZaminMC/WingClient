@@ -3,6 +3,10 @@ import mc.*;
 
 
 class CE implements net.badlion.clientcommon.util.co<aCN> {
+   private final CA.a abm;
+   private final CA abj;
+   private final aCN abk;
+   private final aCN abl;
    CE(CA.a var1, CA var2, aCN var3, aCN var4) {
       this.abm = var1;
       this.abj = var2;

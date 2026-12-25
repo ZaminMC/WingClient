@@ -3,6 +3,7 @@ import mc.*;
 
 
 class sS implements Iq.a {
+   private final sA NK;
    sS(sA var1) {
       this.NK = var1;
    }

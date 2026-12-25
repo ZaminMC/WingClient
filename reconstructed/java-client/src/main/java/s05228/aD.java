@@ -6,6 +6,7 @@ import net.badlion.a.gy;
 import net.badlion.clientcommon.util.cx;
 
 class aD implements cx<Object> {
+   private final aC bLR;
    aD(aC var1) {
       this.bLR = var1;
    }

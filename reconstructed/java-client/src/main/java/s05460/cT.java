@@ -5,6 +5,7 @@ import mc.*;
 import net.badlion.a.WY;
 
 class cT implements net.badlion.clientcommon.util.cx<WY> {
+   private final cN ceC;
    cT(cN var1) {
       this.ceC = var1;
    }

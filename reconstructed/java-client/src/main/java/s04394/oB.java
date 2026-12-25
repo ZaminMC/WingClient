@@ -3,6 +3,7 @@ import mc.*;
 
 
 class oB implements At.a {
+   private final oA HW;
    oB(oA var1) {
       this.HW = var1;
    }

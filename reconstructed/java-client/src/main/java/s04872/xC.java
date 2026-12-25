@@ -3,6 +3,7 @@ import mc.*;
 
 
 class xC implements At.a {
+   private final xB Sh;
    xC(xB var1) {
       this.Sh = var1;
    }

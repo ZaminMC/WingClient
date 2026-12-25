@@ -7,6 +7,7 @@ import java.util.ArrayList;
 import java.util.Scanner;
 
 class afw implements Runnable {
+   private final aft bbD;
    afw(aft var1) {
       this.bbD = var1;
    }

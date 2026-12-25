@@ -3,6 +3,8 @@ import mc.*;
 
 
 class kG implements net.badlion.clientcommon.util.co<Boolean> {
+   private final kB Dc;
+   private final aFT Dd;
    kG(kB var1, aFT var2) {
       this.Dc = var1;
       this.Dd = var2;

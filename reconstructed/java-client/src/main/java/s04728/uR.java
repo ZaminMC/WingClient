@@ -3,6 +3,7 @@ import mc.*;
 
 
 class uR implements At.a {
+   private final uM Py;
    uR(uM var1) {
       this.Py = var1;
    }

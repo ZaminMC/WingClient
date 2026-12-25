@@ -5,6 +5,9 @@ import mc.*;
 import org.jetbrains.annotations.Nullable;
 
 class SX implements Um<V> {
+   private final ST aJC;
+   private final Um aJF;
+   private final String aJE;
    SX(ST var1, Um var2, String var3) {
       this.aJC = var1;
       this.aJF = var2;

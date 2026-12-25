@@ -5,6 +5,9 @@ import mc.*;
 import java.io.IOException;
 
 class Ti implements Uk {
+   private final SZ aJK;
+   private final aNr aJQ;
+   private final aMQ aJJ;
    Ti(SZ var1, aNr var2, aMQ var3) {
       this.aJK = var1;
       this.aJQ = var2;

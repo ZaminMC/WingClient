@@ -3,6 +3,7 @@ import mc.*;
 
 
 class Gu implements At.a {
+   private final Gs aid;
    Gu(Gs var1) {
       this.aid = var1;
    }

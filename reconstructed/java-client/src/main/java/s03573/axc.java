@@ -3,6 +3,7 @@ import mc.*;
 
 
 class axc implements net.badlion.clientcommon.util.cx<Float> {
+   private final axb clw;
    axc(axb var1) {
       this.clw = var1;
    }

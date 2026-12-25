@@ -6,6 +6,7 @@ import java.io.File;
 import java.io.FileFilter;
 
 class sn implements FileFilter {
+   private final sm MU;
    sn(sm var1) {
       this.MU = var1;
    }

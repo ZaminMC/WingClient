@@ -8,6 +8,12 @@ import java.util.Set;
 import java.util.concurrent.Phaser;
 
 final class OM implements Runnable {
+   private final Vy aEc;
+   private final File acT;
+   private final List aEd;
+   private final Set aEe;
+   private final OJ aEf;
+   private final Phaser ek;
    OM(Vy var1, File var2, List var3, Set var4, OJ var5, Phaser var6) {
       this.aEc = var1;
       this.acT = var2;

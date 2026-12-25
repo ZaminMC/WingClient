@@ -5,6 +5,7 @@ import mc.*;
 import java.util.concurrent.ThreadFactory;
 
 class KO implements ThreadFactory {
+   private final KN aqz;
    KO(KN var1) {
       this.aqz = var1;
    }

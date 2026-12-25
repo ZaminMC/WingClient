@@ -3,6 +3,9 @@ import mc.*;
 
 
 class yA extends AC {
+   private final yz Tz;
+   private final net.badlion.a.azb Tx;
+   private final boolean Ty;
    yA(yz var1, gN var2, net.badlion.a.azb var3, boolean var4) {
       super(var2);
       this.Tz = var1;

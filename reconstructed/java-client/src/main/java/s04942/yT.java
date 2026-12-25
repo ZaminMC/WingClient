@@ -5,6 +5,7 @@ import mc.*;
 import com.google.common.base.Function;
 
 class yT implements Function<Boolean, Boolean> {
+   private final yQ UT;
    yT(yQ var1) {
       this.UT = var1;
    }

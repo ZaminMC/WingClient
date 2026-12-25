@@ -3,6 +3,8 @@ import mc.*;
 
 
 class rO implements net.badlion.clientcommon.util.co<Boolean> {
+   private final rM MC;
+   private final YK Mn;
    rO(rM var1, YK var2) {
       this.MC = var1;
       this.Mn = var2;

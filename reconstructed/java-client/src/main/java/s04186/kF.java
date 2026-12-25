@@ -3,6 +3,8 @@ import mc.*;
 
 
 class kF implements At.a {
+   private final kB Dc;
+   private final aFT Dd;
    kF(kB var1, aFT var2) {
       this.Dc = var1;
       this.Dd = var2;

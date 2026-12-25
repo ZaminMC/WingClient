@@ -3,6 +3,7 @@ import mc.*;
 
 
 class vS implements At.a {
+   private final vP QB;
    vS(vP var1) {
       this.QB = var1;
    }

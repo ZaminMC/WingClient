@@ -9,6 +9,8 @@ import com.google.gson.stream.JsonWriter;
 import java.util.Map;
 
 class as extends TypeAdapter<T> {
+   private final ar cFb;
+   private final Map cFa;
    as(ar var1, Map var2) {
       this.cFb = var1;
       this.cFa = var2;

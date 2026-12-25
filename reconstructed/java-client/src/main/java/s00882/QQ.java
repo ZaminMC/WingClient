@@ -5,6 +5,8 @@ import mc.*;
 import org.jetbrains.annotations.Nullable;
 
 class QQ implements Ui<Float> {
+   private final Qw aHM;
+   private final azX aHF;
    QQ(Qw var1, azX var2) {
       this.aHM = var1;
       this.aHF = var2;

@@ -3,6 +3,7 @@ import mc.*;
 
 
 class ox implements At.a {
+   private final ow HV;
    ox(ow var1) {
       this.HV = var1;
    }

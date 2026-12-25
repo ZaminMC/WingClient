@@ -3,6 +3,8 @@ import mc.*;
 
 
 class eW implements Runnable {
+   private final eV qM;
+   private final UI qL;
    eW(eV var1, UI var2) {
       this.qM = var1;
       this.qL = var2;

@@ -3,6 +3,7 @@ import mc.*;
 
 
 class uV implements net.badlion.clientcommon.util.cx<String> {
+   private final uT PZ;
    uV(uT var1) {
       this.PZ = var1;
    }

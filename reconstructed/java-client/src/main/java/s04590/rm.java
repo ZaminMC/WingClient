@@ -3,6 +3,9 @@ import mc.*;
 
 
 class rm implements At.a {
+   private final ri Mc;
+   private final YB Md;
+   private final int LC;
    rm(ri var1, YB var2, int var3) {
       this.Mc = var1;
       this.Md = var2;

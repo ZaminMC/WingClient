@@ -6,6 +6,7 @@ import com.google.gson.reflect.TypeToken;
 import java.util.List;
 
 class axK extends TypeToken<List<String>> {
+   private final axJ cmV;
    axK(axJ var1) {
       this.cmV = var1;
    }

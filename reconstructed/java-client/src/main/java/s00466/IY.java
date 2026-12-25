@@ -5,6 +5,8 @@ import mc.*;
 import java.io.File;
 
 class IY implements Runnable {
+   private final IS ame;
+   private final String FN;
    IY(IS var1, String var2) {
       this.ame = var1;
       this.FN = var2;

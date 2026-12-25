@@ -3,6 +3,8 @@ import mc.*;
 
 
 class YX implements net.badlion.clientcommon.util.co<EC> {
+   private final YS aSi;
+   private final EI aSl;
    YX(YS var1, EI var2) {
       this.aSi = var1;
       this.aSl = var2;

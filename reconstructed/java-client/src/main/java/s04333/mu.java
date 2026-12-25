@@ -3,6 +3,8 @@ import mc.*;
 
 
 class mu implements At.a {
+   private final mp FF;
+   private final XT FG;
    mu(mp var1, XT var2) {
       this.FF = var1;
       this.FG = var2;

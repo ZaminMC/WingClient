@@ -3,6 +3,7 @@ import mc.*;
 
 
 final class al implements Runnable {
+   private final bfm eA;
    al(bfm var1) {
       this.eA = var1;
    }

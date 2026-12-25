@@ -5,6 +5,7 @@ import mc.*;
 import java.util.ArrayList;
 
 class vr implements net.badlion.clientcommon.util.cx<String> {
+   private final vq Qe;
    vr(vq var1) {
       this.Qe = var1;
    }

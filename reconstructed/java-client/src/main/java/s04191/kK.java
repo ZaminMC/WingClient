@@ -3,6 +3,7 @@ import mc.*;
 
 
 class kK implements Runnable {
+   private final kJ Df;
    kK(kJ var1) {
       this.Df = var1;
    }

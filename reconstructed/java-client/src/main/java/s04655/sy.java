@@ -3,6 +3,7 @@ import mc.*;
 
 
 class sy implements At.a {
+   private final sv Nw;
    sy(sv var1) {
       this.Nw = var1;
    }

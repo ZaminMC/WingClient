@@ -3,6 +3,8 @@ import mc.*;
 
 
 class na implements At.a {
+   private final mW Gj;
+   private final Ys FL;
    na(mW var1, Ys var2) {
       this.Gj = var1;
       this.FL = var2;

@@ -3,6 +3,7 @@ import mc.*;
 
 
 class tB implements net.badlion.clientcommon.util.cx<String> {
+   private final ty Oi;
    tB(ty var1) {
       this.Oi = var1;
    }

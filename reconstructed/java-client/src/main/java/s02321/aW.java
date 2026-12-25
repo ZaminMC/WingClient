@@ -3,6 +3,7 @@ import mc.*;
 
 
 class aW implements Runnable {
+   private final aV fo;
    aW(aV var1) {
       this.fo = var1;
    }

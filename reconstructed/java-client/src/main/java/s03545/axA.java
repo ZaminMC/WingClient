@@ -3,6 +3,9 @@ import mc.*;
 
 
 class axA implements Runnable {
+   private final axy cmD;
+   private final axB cmE;
+   private final String cmF;
    axA(axy var1, axB var2, String var3) {
       this.cmD = var1;
       this.cmE = var2;

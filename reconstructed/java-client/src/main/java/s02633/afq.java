@@ -5,6 +5,7 @@ import mc.*;
 import java.util.Comparator;
 
 class afq implements Comparator<afm> {
+   private final afo bbt;
    afq(afo var1) {
       this.bbt = var1;
    }

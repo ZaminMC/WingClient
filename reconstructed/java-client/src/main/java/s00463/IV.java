@@ -6,6 +6,7 @@ import java.util.ArrayList;
 import java.util.Map.Entry;
 
 class IV implements Runnable {
+   private final IU amf;
    IV(IU var1) {
       this.amf = var1;
    }

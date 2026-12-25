@@ -6,6 +6,7 @@ import mc.atp;
 import java.io.File;
 
 class aQK implements atp {
+   private final aQJ cXF;
    aQK(aQJ var1) {
       this.cXF = var1;
    }

@@ -8,6 +8,9 @@ import java.io.UnsupportedEncodingException;
 import java.net.URLEncoder;
 
 class XN implements Runnable {
+   private final XK aPL;
+   private final File acT;
+   private final String aPM;
    XN(XK var1, File var2, String var3) {
       this.aPL = var1;
       this.acT = var2;

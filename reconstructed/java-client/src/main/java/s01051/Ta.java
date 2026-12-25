@@ -6,6 +6,8 @@ import java.io.InputStream;
 import java.util.List;
 
 class Ta extends Uh {
+   private final SZ aJK;
+   private final aMQ aJJ;
    Ta(SZ var1, List var2, aMQ var3) {
       super(var2);
       this.aJK = var1;

@@ -5,6 +5,8 @@ import mc.*;
 import org.jetbrains.annotations.Nullable;
 
 class Rn implements Ui<String> {
+   private final QX aIh;
+   private final String aHN;
    Rn(QX var1, String var2) {
       this.aIh = var1;
       this.aHN = var2;

@@ -3,6 +3,7 @@ import mc.*;
 
 
 class in implements net.badlion.clientcommon.util.cx<aGe> {
+   private final im Bb;
    in(im var1) {
       this.Bb = var1;
    }

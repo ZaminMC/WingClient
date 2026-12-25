@@ -3,6 +3,7 @@ import mc.*;
 
 
 class kQ implements At.a {
+   private final kL Dm;
    kQ(kL var1) {
       this.Dm = var1;
    }

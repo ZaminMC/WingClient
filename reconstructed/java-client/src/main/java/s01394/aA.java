@@ -4,6 +4,7 @@ import mc.avs;
 
 
 class aA implements net.badlion.clientcommon.util.ac<Qd> {
+   private final av eQ;
    aA(av var1) {
       this.eQ = var1;
    }

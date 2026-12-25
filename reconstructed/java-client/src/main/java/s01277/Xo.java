@@ -7,6 +7,9 @@ import java.util.List;
 import java.util.Objects;
 
 class Xo implements Xl.b {
+   private final Xl aNK;
+   private final char aNO;
+   private final char aNP;
    Xo(Xl var1, char var2, char var3) {
       this.aNK = var1;
       this.aNO = var2;

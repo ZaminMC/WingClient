@@ -3,6 +3,7 @@ import mc.*;
 
 
 class ax implements net.badlion.clientcommon.util.ac<Qf> {
+   private final av eQ;
    ax(av var1) {
       this.eQ = var1;
    }

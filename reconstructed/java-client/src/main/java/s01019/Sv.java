@@ -3,6 +3,7 @@ import mc.*;
 
 
 class Sv implements Runnable {
+   private final Su aJq;
    Sv(Su var1) {
       this.aJq = var1;
    }

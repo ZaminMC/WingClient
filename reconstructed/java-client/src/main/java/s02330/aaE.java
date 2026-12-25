@@ -5,6 +5,7 @@ import mc.*;
 import com.google.common.base.Function;
 
 class aaE implements Function<aaz.b, String> {
+   private final aaz aTn;
    aaE(aaz var1) {
       this.aTn = var1;
    }

@@ -3,6 +3,7 @@ import mc.*;
 
 
 class aP implements aO.a<T> {
+   private final aO cbC;
    aP(aO var1) {
       this.cbC = var1;
    }

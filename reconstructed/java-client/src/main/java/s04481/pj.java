@@ -3,6 +3,7 @@ import mc.*;
 
 
 class pj implements At.a {
+   private final pi JP;
    pj(pi var1) {
       this.JP = var1;
    }

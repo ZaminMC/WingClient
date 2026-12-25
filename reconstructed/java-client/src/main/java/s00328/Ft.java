@@ -3,6 +3,8 @@ import mc.*;
 
 
 class Ft implements At.a {
+   private final Fs agd;
+   private final net.badlion.clientcommon.mods.render.bF agc;
    Ft(Fs var1, net.badlion.clientcommon.mods.render.bF var2) {
       this.agd = var1;
       this.agc = var2;

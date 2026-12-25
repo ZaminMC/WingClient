@@ -3,6 +3,7 @@ import mc.*;
 
 
 class lK implements At.a {
+   private final lF DV;
    lK(lF var1) {
       this.DV = var1;
    }

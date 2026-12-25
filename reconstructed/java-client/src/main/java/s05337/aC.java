@@ -6,6 +6,7 @@ import net.badlion.a.At;
 import net.badlion.a.WY;
 
 class aC implements At.a {
+   private final aB cby;
    aC(aB var1) {
       this.cby = var1;
    }

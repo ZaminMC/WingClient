@@ -6,6 +6,8 @@ import java.util.HashMap;
 import java.util.Map;
 
 class afT implements Runnable {
+   private final afR bcC;
+   private final int bcE;
    afT(afR var1, String var2, byte[] var3, int var4) {
       this.bcC = var1;
       this.val$hash = var2;

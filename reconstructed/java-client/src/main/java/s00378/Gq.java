@@ -3,6 +3,7 @@ import mc.*;
 
 
 class Gq implements At.a {
+   private final Gp ahY;
    Gq(Gp var1) {
       this.ahY = var1;
    }

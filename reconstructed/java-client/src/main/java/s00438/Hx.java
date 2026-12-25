@@ -3,6 +3,7 @@ import mc.*;
 
 
 class Hx implements At.a {
+   private final Hv ajp;
    Hx(Hv var1) {
       this.ajp = var1;
    }

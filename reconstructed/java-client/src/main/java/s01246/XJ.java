@@ -5,6 +5,7 @@ import mc.*;
 import com.google.common.collect.AbstractIterator;
 
 class XJ extends AbstractIterator<XH> {
+   private final XI aPJ;
    private boolean first;
    private int aPG;
    private int aPH;

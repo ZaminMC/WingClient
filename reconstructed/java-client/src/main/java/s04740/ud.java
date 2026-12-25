@@ -3,6 +3,7 @@ import mc.*;
 
 
 class ud implements At.a {
+   private final uc OJ;
    ud(uc var1) {
       this.OJ = var1;
    }

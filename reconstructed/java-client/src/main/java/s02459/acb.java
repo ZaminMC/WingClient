@@ -5,6 +5,7 @@ import mc.*;
 import org.apache.commons.lang3.mutable.MutableDouble;
 
 class acb implements Iq.a {
+   private final abW aVU;
    acb(abW var1) {
       this.aVU = var1;
    }

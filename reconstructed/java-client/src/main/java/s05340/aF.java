@@ -6,6 +6,7 @@ import net.badlion.a.PO;
 import net.badlion.a.Ul;
 
 class aF implements Ul {
+   private final aB cby;
    aF(aB var1) {
       this.cby = var1;
    }

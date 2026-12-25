@@ -3,6 +3,7 @@ import mc.*;
 
 
 class FL implements net.badlion.clientcommon.util.co<aCN> {
+   private final FH agG;
    FL(FH var1) {
       this.agG = var1;
    }

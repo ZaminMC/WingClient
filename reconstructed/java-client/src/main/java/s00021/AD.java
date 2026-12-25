@@ -3,6 +3,7 @@ import mc.*;
 
 
 class AD implements net.badlion.clientcommon.util.co<aCN> {
+   private final AC YC;
    AD(AC var1) {
       this.YC = var1;
    }

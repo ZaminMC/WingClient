@@ -3,6 +3,7 @@ import mc.*;
 
 
 class ub implements net.badlion.clientcommon.util.cx<String> {
+   private final ua OA;
    ub(ua var1) {
       this.OA = var1;
    }

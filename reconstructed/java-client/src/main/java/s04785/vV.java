@@ -6,6 +6,7 @@ import java.io.File;
 import java.util.Comparator;
 
 class vV implements Comparator<File> {
+   private final vP QB;
    vV(vP var1) {
       this.QB = var1;
    }

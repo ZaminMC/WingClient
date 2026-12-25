@@ -3,6 +3,9 @@ import mc.*;
 
 
 class KY implements Runnable {
+   private final KV aqT;
+   private final boolean aqV;
+   private final boolean aqW;
    KY(KV var1, boolean var2, boolean var3) {
       this.aqT = var1;
       this.aqV = var2;

@@ -3,6 +3,7 @@ import mc.*;
 
 
 class TB implements Uk {
+   private final Tr aKk;
    TB(Tr var1) {
       this.aKk = var1;
    }

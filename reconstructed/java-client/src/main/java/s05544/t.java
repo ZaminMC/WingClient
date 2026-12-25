@@ -3,6 +3,8 @@ import mc.*;
 
 
 class t implements net.badlion.clientcommon.util.cx<String> {
+   private final o bZA;
+   private final g.b bZz;
    t(o var1, g.b var2) {
       this.bZA = var1;
       this.bZz = var2;

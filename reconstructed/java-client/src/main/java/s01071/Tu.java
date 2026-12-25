@@ -3,6 +3,8 @@ import mc.*;
 
 
 class Tu implements Qc {
+   private final Tr aKk;
+   private final PP.a aKj;
    Tu(Tr var1, PP.a var2) {
       this.aKk = var1;
       this.aKj = var2;

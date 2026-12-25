@@ -3,6 +3,8 @@ import mc.*;
 
 
 class jR implements At.a {
+   private final jL Cb;
+   private final aDt BG;
    jR(jL var1, aDt var2) {
       this.Cb = var1;
       this.BG = var2;

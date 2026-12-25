@@ -3,6 +3,8 @@ import mc.*;
 
 
 class bH implements Runnable {
+   private final bF cIs;
+   private final Runnable cIt;
    bH(bF var1, Runnable var2) {
       this.cIs = var1;
       this.cIt = var2;

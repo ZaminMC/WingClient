@@ -3,6 +3,7 @@ import mc.*;
 
 
 class bk extends net.badlion.a.aug {
+   private final bh cca;
    bk(bh var1) {
       this.cca = var1;
    }

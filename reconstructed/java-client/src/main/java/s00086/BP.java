@@ -5,6 +5,7 @@ import mc.*;
 import com.google.gson.JsonObject;
 
 final class BP extends Ch {
+   private final aCU BS;
    BP(aCU var1) {
       this.BS = var1;
    }

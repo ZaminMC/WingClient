@@ -6,6 +6,9 @@ import java.util.Collections;
 import java.util.List;
 
 class Xp implements Xl.b {
+   private final Xl aNK;
+   private final String aNQ;
+   private final String aNR;
    Xp(Xl var1, String var2, String var3) {
       this.aNK = var1;
       this.aNQ = var2;

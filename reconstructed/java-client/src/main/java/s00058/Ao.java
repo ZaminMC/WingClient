@@ -3,6 +3,8 @@ import mc.*;
 
 
 class Ao implements At.a {
+   private final Ak Yb;
+   private final VL Yc;
    Ao(Ak var1, VL var2) {
       this.Yb = var1;
       this.Yc = var2;

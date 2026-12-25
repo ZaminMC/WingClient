@@ -5,6 +5,7 @@ import mc.*;
 import net.badlion.a.At;
 
 class m implements At.a {
+   private final g bZw;
    m(g var1) {
       this.bZw = var1;
    }

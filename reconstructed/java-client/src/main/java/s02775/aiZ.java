@@ -5,6 +5,8 @@ import mc.*;
 import java.util.UUID;
 
 class aiZ implements Runnable {
+   private final UUID biX;
+   private final String biY;
    aiZ(UUID var1, String var2) {
       this.biX = var1;
       this.biY = var2;

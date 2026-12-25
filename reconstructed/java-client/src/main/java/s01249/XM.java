@@ -6,6 +6,8 @@ import com.google.gson.JsonElement;
 import java.io.File;
 
 class XM implements Runnable {
+   private final XK aPL;
+   private final File acT;
    XM(XK var1, File var2) {
       this.aPL = var1;
       this.acT = var2;

@@ -5,6 +5,8 @@ import mc.*;
 import org.jetbrains.annotations.Nullable;
 
 class SC implements Ui<Integer> {
+   private final Sf aJr;
+   private final Runnable aJt;
    SC(Sf var1, Runnable var2) {
       this.aJr = var1;
       this.aJt = var2;

@@ -3,6 +3,7 @@ import mc.*;
 
 
 class abH implements net.badlion.clientcommon.util.cx<abF.b> {
+   private final abF aUX;
    abH(abF var1) {
       this.aUX = var1;
    }

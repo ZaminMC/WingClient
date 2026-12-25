@@ -3,6 +3,7 @@ import mc.*;
 
 
 class kp implements net.badlion.clientcommon.util.cx<Integer> {
+   private final kj CK;
    kp(kj var1) {
       this.CK = var1;
    }

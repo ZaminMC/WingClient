@@ -5,6 +5,8 @@ import mc.*;
 import org.joml.Vector2i;
 
 class ms implements At.a {
+   private final mp FF;
+   private final awk FE;
    ms(mp var1, awk var2) {
       this.FF = var1;
       this.FE = var2;

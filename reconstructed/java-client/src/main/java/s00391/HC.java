@@ -5,6 +5,8 @@ import mc.*;
 import java.util.HashSet;
 
 class HC implements At.a {
+   private final HB ajx;
+   private final uT ajw;
    HC(HB var1, uT var2) {
       this.ajx = var1;
       this.ajw = var2;

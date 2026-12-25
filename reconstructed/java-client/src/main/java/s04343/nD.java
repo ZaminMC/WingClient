@@ -3,6 +3,7 @@ import mc.*;
 
 
 class nD implements net.badlion.clientcommon.util.cx<String> {
+   private final nB Hi;
    nD(nB var1) {
       this.Hi = var1;
    }

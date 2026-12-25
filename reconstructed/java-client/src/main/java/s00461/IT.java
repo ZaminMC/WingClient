@@ -5,6 +5,7 @@ import mc.*;
 import java.util.concurrent.ThreadFactory;
 
 class IT implements ThreadFactory {
+   private final IS ame;
    IT(IS var1) {
       this.ame = var1;
    }

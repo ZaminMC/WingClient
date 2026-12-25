@@ -6,6 +6,8 @@ import org.joml.Vector2f;
 import org.joml.Vector2ic;
 
 class mq implements net.badlion.clientcommon.util.ac<Vector2ic> {
+   private final mp FF;
+   private final awk FE;
    mq(mp var1, awk var2) {
       this.FF = var1;
       this.FE = var2;

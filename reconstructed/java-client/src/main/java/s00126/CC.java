@@ -3,6 +3,7 @@ import mc.*;
 
 
 class CC implements At.a {
+   private final CA abi;
    CC(CA var1) {
       this.abi = var1;
    }

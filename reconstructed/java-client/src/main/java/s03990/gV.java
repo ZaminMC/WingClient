@@ -3,6 +3,7 @@ import mc.*;
 
 
 class gV implements net.badlion.clientcommon.util.cx<Boolean> {
+   private final gQ Af;
    gV(gQ var1) {
       this.Af = var1;
    }

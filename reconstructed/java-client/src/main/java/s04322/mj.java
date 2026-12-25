@@ -6,6 +6,8 @@ import com.google.common.base.Predicate;
 import java.util.Locale;
 
 class mj implements Predicate<aeN> {
+   private final mh EW;
+   private final String EX;
    mj(mh var1, String var2) {
       this.EW = var1;
       this.EX = var2;

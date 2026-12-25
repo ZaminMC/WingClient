@@ -3,6 +3,8 @@ import mc.*;
 
 
 class qA implements At.a {
+   private final qt LB;
+   private final int LC;
    qA(qt var1, int var2) {
       this.LB = var1;
       this.LC = var2;

@@ -8,6 +8,11 @@ import net.badlion.a.gc;
 import org.apache.commons.lang3.mutable.MutableInt;
 
 class bN implements gc.a {
+   private final bF cdg;
+   private final boolean cdd;
+   private final int cdh;
+   private final boolean cdi;
+   private final boolean cdj;
    bN(bF var1, boolean var2, int var3, boolean var4, boolean var5, MutableInt[] var6, int[] var7) {
       this.cdg = var1;
       this.cdd = var2;

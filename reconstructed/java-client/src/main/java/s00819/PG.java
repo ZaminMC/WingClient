@@ -3,6 +3,7 @@ import mc.*;
 
 
 class PG implements Runnable {
+   private final PF aGj;
    PG(PF var1) {
       this.aGj = var1;
    }

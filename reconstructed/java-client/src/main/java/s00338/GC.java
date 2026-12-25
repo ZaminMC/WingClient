@@ -3,6 +3,7 @@ import mc.*;
 
 
 class GC implements net.badlion.clientcommon.util.co<Boolean> {
+   private final GB aio;
    GC(GB var1) {
       this.aio = var1;
    }

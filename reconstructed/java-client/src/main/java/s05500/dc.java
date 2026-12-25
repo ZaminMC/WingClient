@@ -3,6 +3,7 @@ import mc.*;
 
 
 class dc extends net.badlion.a.aug {
+   private final db ceO;
    dc(db var1) {
       this.ceO = var1;
    }

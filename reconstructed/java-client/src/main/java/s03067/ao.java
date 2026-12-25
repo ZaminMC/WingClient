@@ -9,6 +9,9 @@ import com.mojang.authlib.minecraft.MinecraftProfileTexture.Type;
 import java.util.UUID;
 
 class ao implements bnp.a {
+   private final an eE;
+   private final GameProfile eC;
+   private final UUID eD;
    ao(an var1, GameProfile var2, UUID var3) {
       this.eE = var1;
       this.eC = var2;

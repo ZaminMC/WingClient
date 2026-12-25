@@ -3,6 +3,7 @@ import mc.*;
 
 
 class we implements At.a {
+   private final vY QJ;
    we(vY var1) {
       this.QJ = var1;
    }

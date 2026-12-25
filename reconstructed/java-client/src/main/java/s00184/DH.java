@@ -3,6 +3,7 @@ import mc.*;
 
 
 class DH implements At.a {
+   private final DF acS;
    DH(DF var1) {
       this.acS = var1;
    }

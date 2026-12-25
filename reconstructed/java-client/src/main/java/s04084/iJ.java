@@ -3,6 +3,7 @@ import mc.*;
 
 
 class iJ implements At.a {
+   private final iE Bx;
    iJ(iE var1) {
       this.Bx = var1;
    }

@@ -3,6 +3,8 @@ import mc.*;
 
 
 class Du implements net.badlion.clientcommon.util.co<aCN> {
+   private final Dm acE;
+   private final aCN Sl;
    Du(Dm var1, aCN var2) {
       this.acE = var1;
       this.Sl = var2;

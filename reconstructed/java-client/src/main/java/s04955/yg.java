@@ -3,6 +3,7 @@ import mc.*;
 
 
 class yg implements At.a {
+   private final yf SU;
    yg(yf var1) {
       this.SU = var1;
    }

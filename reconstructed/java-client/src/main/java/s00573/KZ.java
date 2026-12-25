@@ -3,6 +3,8 @@ import mc.*;
 
 
 class KZ implements Runnable {
+   private final KV aqT;
+   private final String aqX;
    KZ(KV var1, String var2) {
       this.aqT = var1;
       this.aqX = var2;

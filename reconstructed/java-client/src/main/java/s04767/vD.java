@@ -3,6 +3,7 @@ import mc.*;
 
 
 class vD implements At.a {
+   private final vC Qt;
    vD(vC var1) {
       this.Qt = var1;
    }

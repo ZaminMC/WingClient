@@ -3,6 +3,8 @@ import mc.*;
 
 
 class lj implements At.a {
+   private final kW Dx;
+   private final UD Dy;
    lj(kW var1, UD var2) {
       this.Dx = var1;
       this.Dy = var2;

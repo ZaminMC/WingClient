@@ -3,6 +3,7 @@ import mc.*;
 
 
 class GN implements Runnable {
+   private final GM aiy;
    GN(GM var1) {
       this.aiy = var1;
    }

@@ -6,6 +6,8 @@ import mc.a;
 import java.net.UnknownHostException;
 
 class aPt implements Runnable {
+   private final aPs cVB;
+   private final bde cVA;
    aPt(aPs var1, bde var2) {
       this.cVB = var1;
       this.cVA = var2;

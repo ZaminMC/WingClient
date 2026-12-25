@@ -3,6 +3,7 @@ import mc.*;
 
 
 class OI implements Runnable {
+   private final OG aDX;
    OI(OG var1) {
       this.aDX = var1;
    }

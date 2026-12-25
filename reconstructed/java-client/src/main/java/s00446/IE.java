@@ -3,6 +3,7 @@ import mc.*;
 
 
 class IE implements At.a {
+   private final IB alj;
    IE(IB var1) {
       this.alj = var1;
    }

@@ -5,6 +5,8 @@ import mc.*;
 import java.net.URI;
 
 class aHK implements Wt {
+   private final aHJ cBm;
+   private final URI cBl;
    aHK(aHJ var1, URI var2) {
       this.cBm = var1;
       this.cBl = var2;

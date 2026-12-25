@@ -5,6 +5,7 @@ import mc.*;
 import com.google.common.base.Function;
 
 class pv implements Function<VJ.b, String> {
+   private final net.badlion.a.pr Ki;
    pv(net.badlion.a.pr var1) {
       this.Ki = var1;
    }

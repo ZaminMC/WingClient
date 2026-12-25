@@ -3,6 +3,8 @@ import mc.*;
 
 
 class Cm implements net.badlion.clientcommon.util.co<String> {
+   private final Ck aax;
+   private final int aay;
    Cm(Ck var1, int var2) {
       this.aax = var1;
       this.aay = var2;

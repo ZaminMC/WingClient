@@ -3,6 +3,7 @@ import mc.*;
 
 
 class Sz implements Ul {
+   private final Sf aJr;
    Sz(Sf var1) {
       this.aJr = var1;
    }

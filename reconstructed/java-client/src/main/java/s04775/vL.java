@@ -3,6 +3,7 @@ import mc.*;
 
 
 class vL implements net.badlion.clientcommon.util.cx<Integer> {
+   private final vC Qt;
    vL(vC var1) {
       this.Qt = var1;
    }

@@ -3,6 +3,7 @@ import mc.*;
 
 
 class rU implements At.a {
+   private final rQ MH;
    rU(rQ var1) {
       this.MH = var1;
    }

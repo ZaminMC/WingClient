@@ -3,6 +3,7 @@ import mc.*;
 
 
 class pz implements net.badlion.clientcommon.util.cx<String> {
+   private final py Kq;
    pz(py var1) {
       this.Kq = var1;
    }

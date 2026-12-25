@@ -5,6 +5,7 @@ import mc.*;
 import java.io.InputStream;
 
 final class aiq extends InputStream {
+   private final InputStream bgN;
    boolean closed;
 
    aiq(InputStream var1) {

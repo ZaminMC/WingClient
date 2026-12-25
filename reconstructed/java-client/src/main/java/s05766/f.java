@@ -3,6 +3,7 @@ import mc.*;
 
 
 class f implements Runnable {
+   private final net.badlion.clientcommon.util.b cCk;
    f(net.badlion.clientcommon.util.b var1) {
       this.cCk = var1;
    }

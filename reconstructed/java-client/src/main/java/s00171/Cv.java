@@ -3,6 +3,7 @@ import mc.*;
 
 
 class Cv implements At.a {
+   private final Cu aaZ;
    Cv(Cu var1) {
       this.aaZ = var1;
    }

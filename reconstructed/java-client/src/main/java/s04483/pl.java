@@ -5,6 +5,7 @@ import mc.*;
 import java.util.HashMap;
 
 class pl implements At.a {
+   private final pi JP;
    pl(pi var1) {
       this.JP = var1;
    }

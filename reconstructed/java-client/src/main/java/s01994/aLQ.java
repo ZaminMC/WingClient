@@ -5,6 +5,7 @@ import mc.*;
 import java.util.Map;
 
 class aLQ implements aMo<Map<WJ, WJ>> {
+   private final aLO cPA;
    aLQ(aLO var1) {
       this.cPA = var1;
    }

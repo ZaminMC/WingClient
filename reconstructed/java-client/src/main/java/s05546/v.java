@@ -8,6 +8,7 @@ import net.badlion.a.WY;
 import net.badlion.a.Xl;
 
 class v implements Function<Boolean, Boolean> {
+   private final g.c bZB;
    v(g.c var1) {
       this.bZB = var1;
    }

@@ -3,6 +3,7 @@ import mc.*;
 
 
 class jT implements At.a {
+   private final jS Ce;
    jT(jS var1) {
       this.Ce = var1;
    }

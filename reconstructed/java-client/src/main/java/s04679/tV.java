@@ -3,6 +3,7 @@ import mc.*;
 
 
 class tV implements At.a {
+   private final tU Ou;
    tV(tU var1) {
       this.Ou = var1;
    }

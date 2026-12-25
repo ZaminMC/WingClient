@@ -5,6 +5,8 @@ import mc.*;
 import org.jetbrains.annotations.Nullable;
 
 class Ro implements Ui<String> {
+   private final QX aIh;
+   private final String aIm;
    Ro(QX var1, String var2) {
       this.aIh = var1;
       this.aIm = var2;

@@ -9,6 +9,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 class bp implements bh {
+   private final bk fI;
    bp(bk var1) {
       this.fI = var1;
    }

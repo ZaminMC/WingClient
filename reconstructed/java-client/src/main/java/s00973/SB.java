@@ -5,6 +5,8 @@ import mc.*;
 import java.util.concurrent.atomic.AtomicReference;
 
 class SB implements Runnable {
+   private final Sf aJr;
+   private final AtomicReference aJs;
    SB(Sf var1, AtomicReference var2) {
       this.aJr = var1;
       this.aJs = var2;

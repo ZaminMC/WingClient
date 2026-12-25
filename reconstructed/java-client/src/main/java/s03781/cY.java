@@ -6,6 +6,12 @@ import mc.cj;
 import com.google.common.collect.AbstractIterator;
 
 final class cY extends AbstractIterator<cj.a> {
+   private final int iI;
+   private final int iJ;
+   private final int iK;
+   private final int iL;
+   private final int iM;
+   private final int iN;
    private cj.a iH;
 
    cY(int var1, int var2, int var3, int var4, int var5, int var6) {

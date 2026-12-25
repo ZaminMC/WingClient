@@ -7,6 +7,7 @@ import com.google.common.collect.Lists;
 import java.util.ArrayList;
 
 class aBj implements net.badlion.clientcommon.util.aB<yk> {
+   private final aBi crs;
    aBj(aBi var1) {
       this.crs = var1;
    }

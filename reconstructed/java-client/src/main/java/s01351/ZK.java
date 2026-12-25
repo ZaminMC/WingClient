@@ -6,6 +6,7 @@ import java.io.File;
 import java.io.InputStream;
 
 class ZK implements VM {
+   private final ZG aSG;
    ZK(ZG var1) {
       this.aSG = var1;
    }

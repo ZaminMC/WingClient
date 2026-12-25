@@ -3,6 +3,8 @@ import mc.*;
 
 
 class kM implements At.a {
+   private final kL Dm;
+   private final aFS Dl;
    kM(kL var1, aFS var2) {
       this.Dm = var1;
       this.Dl = var2;

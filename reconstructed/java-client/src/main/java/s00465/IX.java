@@ -5,6 +5,8 @@ import mc.*;
 import java.io.File;
 
 class IX implements Runnable {
+   private final IS ame;
+   private final IR Si;
    IX(IS var1, IR var2) {
       this.ame = var1;
       this.Si = var2;

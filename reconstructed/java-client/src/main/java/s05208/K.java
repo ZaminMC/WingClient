@@ -8,6 +8,7 @@ import java.util.Map;
 import net.badlion.a.asw;
 
 class K extends TypeToken<Map<asw, List<FairySoulWaypoints.FairySoul>>> {
+   private final FairySoulWaypoints bHU;
    K(FairySoulWaypoints var1) {
       this.bHU = var1;
    }

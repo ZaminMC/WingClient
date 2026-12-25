@@ -3,6 +3,7 @@ import mc.*;
 
 
 class aay implements net.badlion.clientcommon.util.cx<aHf> {
+   private final aas aTf;
    aay(aas var1) {
       this.aTf = var1;
    }

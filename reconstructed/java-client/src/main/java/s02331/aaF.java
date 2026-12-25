@@ -3,6 +3,7 @@ import mc.*;
 
 
 class aaF implements At.a {
+   private final aaz aTn;
    aaF(aaz var1) {
       this.aTn = var1;
    }

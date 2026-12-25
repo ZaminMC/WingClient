@@ -3,6 +3,7 @@ import mc.*;
 
 
 class avb implements net.badlion.clientcommon.util.cx<aHf> {
+   private final net.badlion.a.ava civ;
    avb(net.badlion.a.ava var1) {
       this.civ = var1;
    }

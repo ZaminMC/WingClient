@@ -3,6 +3,7 @@ import mc.*;
 
 
 class abV implements net.badlion.clientcommon.util.cx<abU.a> {
+   private final abU aVK;
    abV(abU var1) {
       this.aVK = var1;
    }

@@ -9,6 +9,7 @@ import org.cef.handler.CefLoadHandlerAdapter;
 import org.cef.network.CefRequest.TransitionType;
 
 class h extends CefLoadHandlerAdapter {
+   private final net.badlion.clientcommon.cef.b nd;
    h(net.badlion.clientcommon.cef.b var1) {
       this.nd = var1;
    }

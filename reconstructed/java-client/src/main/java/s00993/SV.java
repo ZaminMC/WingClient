@@ -5,6 +5,9 @@ import mc.*;
 import org.jetbrains.annotations.Nullable;
 
 class SV implements Um<Float> {
+   private final ST aJC;
+   private final Um aJD;
+   private final String aJE;
    SV(ST var1, Um var2, String var3) {
       this.aJC = var1;
       this.aJD = var2;

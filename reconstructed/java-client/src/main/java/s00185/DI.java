@@ -5,6 +5,8 @@ import mc.*;
 import java.io.File;
 
 class DI implements At.a {
+   private final DF acS;
+   private final File acT;
    DI(DF var1, File var2) {
       this.acS = var1;
       this.acT = var2;

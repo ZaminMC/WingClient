@@ -3,6 +3,7 @@ import mc.*;
 
 
 class abb implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.mods.render.crosshair.b> {
+   private final aaW aUA;
    abb(aaW var1) {
       this.aUA = var1;
    }

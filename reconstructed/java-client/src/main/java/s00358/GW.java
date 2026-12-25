@@ -3,6 +3,7 @@ import mc.*;
 
 
 class GW implements At.a {
+   private final GU aiJ;
    GW(GU var1) {
       this.aiJ = var1;
    }

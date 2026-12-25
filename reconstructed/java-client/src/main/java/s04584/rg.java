@@ -3,6 +3,7 @@ import mc.*;
 
 
 class rg implements net.badlion.clientcommon.util.cx<String> {
+   private final qZ LV;
    rg(qZ var1) {
       this.LV = var1;
    }

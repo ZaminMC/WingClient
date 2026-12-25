@@ -3,6 +3,7 @@ import mc.*;
 
 
 class Ra implements net.badlion.clientcommon.util.ac<Boolean> {
+   private final QZ aIk;
    Ra(QZ var1) {
       this.aIk = var1;
    }

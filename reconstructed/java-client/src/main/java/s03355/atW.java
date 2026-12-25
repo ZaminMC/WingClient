@@ -7,6 +7,8 @@ import java.util.Locale;
 import net.badlion.clientcommon.util.Pair;
 
 class atW implements Runnable {
+   private final atV.b cgy;
+   private final String cgx;
    atW(atV.b var1, String var2) {
       this.cgy = var1;
       this.cgx = var2;

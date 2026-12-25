@@ -5,6 +5,8 @@ import mc.*;
 import org.jetbrains.annotations.Nullable;
 
 class QE implements Ui<String> {
+   private final Qw aHM;
+   private final String aHN;
    QE(Qw var1, String var2) {
       this.aHM = var1;
       this.aHN = var2;

@@ -5,6 +5,8 @@ import mc.*;
 import net.badlion.clientcommon.emotes.emotes.Emote;
 
 class Eb implements At.a {
+   private final Ea adr;
+   private final Emote adq;
    Eb(Ea var1, Emote var2) {
       this.adr = var1;
       this.adq = var2;

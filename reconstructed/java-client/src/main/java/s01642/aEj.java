@@ -3,6 +3,7 @@ import mc.*;
 
 
 class aEj implements Runnable {
+   private final aEi cxt;
    aEj(aEi var1) {
       this.cxt = var1;
    }

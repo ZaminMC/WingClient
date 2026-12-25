@@ -3,6 +3,8 @@ import mc.*;
 
 
 class vb implements At.a {
+   private final uT PZ;
+   private final HE Qa;
    vb(uT var1, HE var2) {
       this.PZ = var1;
       this.Qa = var2;

@@ -3,6 +3,7 @@ import mc.*;
 
 
 class pS implements Runnable {
+   private final pR KO;
    pS(pR var1) {
       this.KO = var1;
    }

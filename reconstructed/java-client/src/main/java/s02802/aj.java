@@ -8,6 +8,10 @@ import java.util.Map.Entry;
 import java.util.concurrent.CountDownLatch;
 
 final class aj implements Runnable {
+   private final Entry em;
+   private final bot ev;
+   private final dd ey;
+   private final CountDownLatch eq;
    aj(Entry var1, bot var2, dd var3, CountDownLatch var4) {
       this.em = var1;
       this.ev = var2;

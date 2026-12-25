@@ -3,6 +3,8 @@ import mc.*;
 
 
 class jv implements At.a {
+   private final jn BR;
+   private final aNG BU;
    jv(jn var1, aNG var2) {
       this.BR = var1;
       this.BU = var2;

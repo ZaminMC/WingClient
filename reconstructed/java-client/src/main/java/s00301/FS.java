@@ -3,6 +3,7 @@ import mc.*;
 
 
 class FS implements net.badlion.clientcommon.util.cx<Boolean> {
+   private final FR agX;
    FS(FR var1) {
       this.agX = var1;
    }

@@ -5,6 +5,9 @@ import mc.*;
 import org.jetbrains.annotations.Nullable;
 
 class TE implements Ui<V> {
+   private final Tr aKk;
+   private final Qd aJN;
+   private final Ui aKp;
    TE(Tr var1, Qd var2, Ui var3) {
       this.aKk = var1;
       this.aJN = var2;

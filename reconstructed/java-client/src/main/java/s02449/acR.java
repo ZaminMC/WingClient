@@ -7,6 +7,9 @@ import java.util.concurrent.ExecutionException;
 import java.util.concurrent.Future;
 
 class acR implements Runnable {
+   private final acQ aWH;
+   private final Future aWF;
+   private final acQ.a aWG;
    acR(acQ var1, Future var2, acQ.a var3) {
       this.aWH = var1;
       this.aWF = var2;

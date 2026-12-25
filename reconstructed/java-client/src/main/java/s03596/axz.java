@@ -3,6 +3,7 @@ import mc.*;
 
 
 class axz implements Runnable {
+   private final axy cmD;
    axz(axy var1) {
       this.cmD = var1;
    }

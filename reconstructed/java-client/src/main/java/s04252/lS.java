@@ -3,6 +3,7 @@ import mc.*;
 
 
 class lS implements Runnable {
+   private final lQ Ed;
    lS(lQ var1) {
       this.Ed = var1;
    }

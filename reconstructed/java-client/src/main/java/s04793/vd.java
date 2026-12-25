@@ -3,6 +3,7 @@ import mc.*;
 
 
 class vd implements At.a {
+   private final uT PZ;
    vd(uT var1) {
       this.PZ = var1;
    }

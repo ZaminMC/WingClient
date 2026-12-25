@@ -3,6 +3,8 @@ import mc.*;
 
 
 class abD implements At.a {
+   private final abB aUV;
+   private final abq.a aUU;
    abD(abB var1, abq.a var2) {
       this.aUV = var1;
       this.aUU = var2;

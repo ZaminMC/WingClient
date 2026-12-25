@@ -3,6 +3,8 @@ import mc.*;
 
 
 class xA implements At.a {
+   private final xw Sf;
+   private final IS Sg;
    xA(xw var1, IS var2) {
       this.Sf = var1;
       this.Sg = var2;

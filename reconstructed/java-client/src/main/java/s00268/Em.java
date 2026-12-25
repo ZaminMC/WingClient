@@ -3,6 +3,9 @@ import mc.*;
 
 
 class Em implements At.a {
+   private final El adA;
+   private final Yq Gk;
+   private final boolean adz;
    Em(El var1, Yq var2, boolean var3) {
       this.adA = var1;
       this.Gk = var2;

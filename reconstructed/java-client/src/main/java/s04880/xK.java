@@ -3,6 +3,8 @@ import mc.*;
 
 
 class xK implements net.badlion.clientcommon.util.co<aCN> {
+   private final xG Sj;
+   private final aCN Sl;
    xK(xG var1, aCN var2) {
       this.Sj = var1;
       this.Sl = var2;

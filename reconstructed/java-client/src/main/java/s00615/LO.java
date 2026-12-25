@@ -3,6 +3,8 @@ import mc.*;
 
 
 class LO implements Runnable {
+   private final LJ atq;
+   private final yM atr;
    LO(LJ var1, yM var2) {
       this.atq = var1;
       this.atr = var2;

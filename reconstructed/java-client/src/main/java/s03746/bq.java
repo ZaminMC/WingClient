@@ -9,6 +9,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 class bq implements bh {
+   private final bk fI;
    bq(bk var1) {
       this.fI = var1;
    }

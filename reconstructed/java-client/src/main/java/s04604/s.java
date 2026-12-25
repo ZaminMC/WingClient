@@ -6,6 +6,13 @@ import mc.wx;
 
 
 class s implements Runnable {
+   private final r cS;
+   private final double cM;
+   private final double cN;
+   private final double cO;
+   private final double cP;
+   private final double cQ;
+   private final double cR;
    s(r var1, double var2, double var4, double var6, double var8, double var10, double var12) {
       this.cS = var1;
       this.cM = var2;

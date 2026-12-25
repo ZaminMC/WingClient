@@ -6,6 +6,10 @@ import com.mlomb.freetypejni.Library;
 import java.util.concurrent.CountDownLatch;
 
 class KQ implements Runnable {
+   private final KN aqz;
+   private final MT aqA;
+   private final Object aqB;
+   private final CountDownLatch eq;
    KQ(KN var1, MT var2, Object var3, CountDownLatch var4) {
       this.aqz = var1;
       this.aqA = var2;

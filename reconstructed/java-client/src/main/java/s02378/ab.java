@@ -5,6 +5,7 @@ import mc.*;
 import java.util.concurrent.Callable;
 
 class ab implements Callable<String> {
+   private final Z el;
    ab(Z var1) {
       this.el = var1;
    }

@@ -3,6 +3,8 @@ import mc.*;
 
 
 class Gr implements At.a {
+   private final Gp ahY;
+   private final At.a ahZ;
    Gr(Gp var1, At.a var2) {
       this.ahY = var1;
       this.ahZ = var2;

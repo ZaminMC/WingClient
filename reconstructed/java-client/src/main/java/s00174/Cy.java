@@ -3,6 +3,10 @@ import mc.*;
 
 
 class Cy implements At.a {
+   private final Cx abd;
+   private final net.badlion.clientcommon.mods.render.crosshair.a abb;
+   private final net.badlion.clientcommon.mods.render.crosshair.a abc;
+   private final net.badlion.clientcommon.util.cx Cd;
    Cy(
       Cx var1,
       net.badlion.clientcommon.mods.render.crosshair.a var2,

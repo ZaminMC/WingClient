@@ -4,6 +4,7 @@ import mc.axh;
 
 
 class T implements Runnable {
+   private final S dZ;
    T(S var1) {
       this.dZ = var1;
    }

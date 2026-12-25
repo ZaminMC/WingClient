@@ -3,6 +3,9 @@ import mc.*;
 
 
 class Qo implements Ui<Integer> {
+   private final Qm aHE;
+   private final azX aHF;
+   private final Qm.a aHD;
    Qo(Qm var1, azX var2, Qm.a var3) {
       this.aHE = var1;
       this.aHF = var2;

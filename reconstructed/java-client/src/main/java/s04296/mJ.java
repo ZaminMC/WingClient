@@ -3,6 +3,7 @@ import mc.*;
 
 
 class mJ implements Iq.a {
+   private final mF FX;
    mJ(mF var1) {
       this.FX = var1;
    }

@@ -9,6 +9,7 @@ import java.util.List;
 import org.apache.commons.io.IOUtils;
 
 class wd implements At.a {
+   private final vY QJ;
    wd(vY var1) {
       this.QJ = var1;
    }

@@ -3,6 +3,8 @@ import mc.*;
 
 
 class aKw implements Runnable {
+   private final aKv cKR;
+   private final aeU cKQ;
    aKw(aKv var1, aeU var2) {
       this.cKR = var1;
       this.cKQ = var2;

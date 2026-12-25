@@ -7,6 +7,7 @@ import javax.sound.sampled.FloatControl.Type;
 import net.badlion.a.Iq;
 
 class aA implements Iq.a {
+   private final aw cbv;
    aA(aw var1) {
       this.cbv = var1;
    }

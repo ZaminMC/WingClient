@@ -9,6 +9,7 @@ import java.net.URL;
 import javax.imageio.ImageIO;
 
 class aIx implements Runnable {
+   private final aIv cBB;
    aIx(aIv var1) {
       this.cBB = var1;
    }

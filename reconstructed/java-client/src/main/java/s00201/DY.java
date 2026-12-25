@@ -3,6 +3,8 @@ import mc.*;
 
 
 class DY implements At.a {
+   private final DW adp;
+   private final aGf ado;
    DY(DW var1, aGf var2) {
       this.adp = var1;
       this.ado = var2;

@@ -5,6 +5,7 @@ import mc.*;
 import com.google.common.base.Function;
 
 class dN implements Function<Boolean, Boolean> {
+   private final dM oF;
    dN(dM var1) {
       this.oF = var1;
    }

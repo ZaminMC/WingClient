@@ -5,6 +5,7 @@ import mc.*;
 import net.badlion.a.LC;
 
 class cK extends net.badlion.a.aug {
+   private final cJ cev;
    cK(cJ var1) {
       this.cev = var1;
    }

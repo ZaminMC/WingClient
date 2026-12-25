@@ -3,6 +3,8 @@ import mc.*;
 
 
 class is implements At.a {
+   private final ir Bl;
+   private final String Bk;
    is(ir var1, String var2) {
       this.Bl = var1;
       this.Bk = var2;

@@ -5,6 +5,8 @@ import mc.*;
 import org.jetbrains.annotations.Nullable;
 
 class Tz implements Ui<String> {
+   private final Tr aKk;
+   private final Wr aHJ;
    Tz(Tr var1, Wr var2) {
       this.aKk = var1;
       this.aHJ = var2;

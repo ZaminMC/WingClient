@@ -3,6 +3,9 @@ import mc.*;
 
 
 class XL implements Runnable {
+   private final XK aPL;
+   private final String Lf;
+   private final String Bk;
    XL(XK var1, String var2, String var3) {
       this.aPL = var1;
       this.Lf = var2;

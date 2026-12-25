@@ -5,6 +5,8 @@ import mc.*;
 import org.jetbrains.annotations.Nullable;
 
 class RW implements Um<Boolean> {
+   private final RC aIN;
+   private final String aIO;
    RW(RC var1, String var2) {
       this.aIN = var1;
       this.aIO = var2;

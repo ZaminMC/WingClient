@@ -3,6 +3,7 @@ import mc.*;
 
 
 class ID implements At.a {
+   private final IB alj;
    ID(IB var1) {
       this.alj = var1;
    }

@@ -6,6 +6,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 class aLP implements aMo<List<aLS.b>> {
+   private final aLO cPA;
    aLP(aLO var1) {
       this.cPA = var1;
    }

@@ -5,6 +5,9 @@ import mc.*;
 import org.jetbrains.annotations.Nullable;
 
 class Qr implements Ui<String> {
+   private final Qm aHE;
+   private final PP aHI;
+   private final Wr aHJ;
    Qr(Qm var1, PP var2, Wr var3) {
       this.aHE = var1;
       this.aHI = var2;

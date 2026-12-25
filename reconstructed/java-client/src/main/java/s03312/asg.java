@@ -3,6 +3,7 @@ import mc.*;
 
 
 class asg implements net.badlion.clientcommon.util.cx<Object> {
+   private final asf bWd;
    asg(asf var1) {
       this.bWd = var1;
    }

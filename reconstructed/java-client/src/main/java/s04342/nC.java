@@ -3,6 +3,7 @@ import mc.*;
 
 
 class nC implements At.a {
+   private final nB Hi;
    nC(nB var1) {
       this.Hi = var1;
    }

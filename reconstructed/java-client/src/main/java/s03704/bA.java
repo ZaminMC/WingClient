@@ -3,6 +3,7 @@ import mc.*;
 
 
 class bA implements bi {
+   private final bk fI;
    bA(bk var1) {
       this.fI = var1;
    }

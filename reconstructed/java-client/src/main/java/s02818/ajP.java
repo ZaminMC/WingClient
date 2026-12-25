@@ -5,6 +5,8 @@ import mc.*;
 import java.util.Comparator;
 
 class ajP implements Comparator<String> {
+   private final ajI bpY;
+   private final ok bqh;
    ajP(ajI var1, ok var2) {
       this.bpY = var1;
       this.bqh = var2;

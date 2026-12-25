@@ -6,6 +6,9 @@ import com.google.gson.JsonObject;
 import java.io.File;
 
 class XO implements Runnable {
+   private final XK aPL;
+   private final File acT;
+   private final String aPM;
    XO(XK var1, File var2, String var3) {
       this.aPL = var1;
       this.acT = var2;

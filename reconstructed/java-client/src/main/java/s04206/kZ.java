@@ -3,6 +3,8 @@ import mc.*;
 
 
 class kZ implements net.badlion.clientcommon.util.cx<String> {
+   private final kW Dx;
+   private final UD Dz;
    kZ(kW var1, UD var2) {
       this.Dx = var1;
       this.Dz = var2;

@@ -5,6 +5,8 @@ import mc.*;
 import com.google.common.base.Function;
 
 class qR implements Function<Boolean, Boolean> {
+   private final qM LJ;
+   private final qM.a LL;
    qR(qM var1, qM.a var2) {
       this.LJ = var1;
       this.LL = var2;

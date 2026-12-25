@@ -3,6 +3,7 @@ import mc.*;
 
 
 class HG implements At.a {
+   private final HE ajD;
    HG(HE var1) {
       this.ajD = var1;
    }

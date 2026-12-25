@@ -3,6 +3,7 @@ import mc.*;
 
 
 class ip implements net.badlion.clientcommon.util.cx<String> {
+   private final im Bb;
    ip(im var1) {
       this.Bb = var1;
    }

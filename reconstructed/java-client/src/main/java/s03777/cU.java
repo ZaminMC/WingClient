@@ -6,6 +6,9 @@ import java.lang.reflect.Field;
 import java.security.PrivilegedAction;
 
 class cU implements PrivilegedAction {
+   private final cS iD;
+   private final Field iE;
+   private final Field iF;
    cU(cS var1, Field var2, Field var3) {
       this.iD = var1;
       this.iE = var2;

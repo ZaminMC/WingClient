@@ -5,6 +5,7 @@ import mc.*;
 import java.util.ArrayList;
 
 class ot implements CY.a {
+   private final os HT;
    ot(os var1) {
       this.HT = var1;
    }

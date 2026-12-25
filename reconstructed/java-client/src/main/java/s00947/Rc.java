@@ -5,6 +5,9 @@ import mc.*;
 import org.jetbrains.annotations.Nullable;
 
 class Rc implements Ui<String> {
+   private final QX aIh;
+   private final PP aHI;
+   private final Sf aIi;
    Rc(QX var1, PP var2, Sf var3) {
       this.aIh = var1;
       this.aHI = var2;

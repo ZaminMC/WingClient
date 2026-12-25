@@ -3,6 +3,7 @@ import mc.*;
 
 
 class agb implements Runnable {
+   private final aga bdi;
    agb(aga var1) {
       this.bdi = var1;
    }

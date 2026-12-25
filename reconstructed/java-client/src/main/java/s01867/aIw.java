@@ -5,6 +5,7 @@ import mc.*;
 import net.badlion.clientcommon.util.Pair;
 
 class aIw implements Runnable {
+   private final aIv cBB;
    aIw(aIv var1) {
       this.cBB = var1;
    }

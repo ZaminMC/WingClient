@@ -3,6 +3,7 @@ import mc.*;
 
 
 class zF implements At.a {
+   private final zE WK;
    zF(zE var1) {
       this.WK = var1;
    }

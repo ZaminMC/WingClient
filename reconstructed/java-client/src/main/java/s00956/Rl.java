@@ -3,6 +3,8 @@ import mc.*;
 
 
 class Rl implements Um<Integer> {
+   private final QX aIh;
+   private final QX.a aIg;
    Rl(QX var1, QX.a var2) {
       this.aIh = var1;
       this.aIg = var2;

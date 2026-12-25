@@ -7,6 +7,7 @@ import net.badlion.a.aBP;
 import sun.awt.FwDispatcher;
 
 class e implements FwDispatcher {
+   private final net.badlion.clientcommon.cef.b nd;
    e(net.badlion.clientcommon.cef.b var1) {
       this.nd = var1;
    }

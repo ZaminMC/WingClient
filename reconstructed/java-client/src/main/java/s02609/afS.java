@@ -6,6 +6,7 @@ import java.io.File;
 import java.io.IOException;
 
 class afS implements Runnable {
+   private final afR bcC;
    afS(afR var1) {
       this.bcC = var1;
    }

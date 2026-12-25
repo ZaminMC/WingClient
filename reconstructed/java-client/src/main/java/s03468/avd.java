@@ -8,6 +8,7 @@ import java.util.List;
 import org.apache.commons.lang3.mutable.MutableBoolean;
 
 class avd implements adL<aHf, Float, List<zu<?>>> {
+   private final net.badlion.a.ava civ;
    avd(net.badlion.a.ava var1) {
       this.civ = var1;
    }

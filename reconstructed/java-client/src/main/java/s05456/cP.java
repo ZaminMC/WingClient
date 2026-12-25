@@ -5,6 +5,7 @@ import mc.*;
 import net.badlion.a.gp;
 
 class cP implements net.badlion.clientcommon.util.cx<String> {
+   private final cN ceC;
    cP(cN var1) {
       this.ceC = var1;
    }

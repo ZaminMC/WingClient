@@ -7,6 +7,7 @@ import javax.sound.sampled.LineListener;
 import javax.sound.sampled.LineEvent.Type;
 
 class ay implements LineListener {
+   private final ax cbu;
    ay(ax var1) {
       this.cbu = var1;
    }

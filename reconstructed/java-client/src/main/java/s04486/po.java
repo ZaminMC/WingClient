@@ -5,6 +5,7 @@ import mc.*;
 import java.util.HashMap;
 
 class po implements At.a {
+   private final pm Ke;
    po(pm var1) {
       this.Ke = var1;
    }

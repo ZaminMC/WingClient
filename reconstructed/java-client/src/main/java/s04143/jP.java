@@ -3,6 +3,8 @@ import mc.*;
 
 
 class jP implements At.a {
+   private final jL Cb;
+   private final net.badlion.clientcommon.util.cx Cd;
    jP(jL var1, net.badlion.clientcommon.util.cx var2) {
       this.Cb = var1;
       this.Cd = var2;

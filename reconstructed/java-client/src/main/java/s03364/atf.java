@@ -5,6 +5,9 @@ import mc.*;
 import java.util.List;
 
 class atf implements zJ.b {
+   private final asZ.a bYv;
+   private final zJ.b bYx;
+   private final asY bYs;
    atf(asZ.a var1, zJ.b var2, asY var3) {
       this.bYv = var1;
       this.bYx = var2;

@@ -7,6 +7,7 @@ import java.io.FilenameFilter;
 import java.util.Locale;
 
 class aDv implements FilenameFilter {
+   private final aDu cva;
    aDv(aDu var1) {
       this.cva = var1;
    }

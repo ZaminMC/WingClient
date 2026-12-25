@@ -3,6 +3,9 @@ import mc.*;
 
 
 class Eo implements At.a {
+   private final En adC;
+   private final Class adB;
+   private final wF Rq;
    Eo(En var1, Class var2, wF var3) {
       this.adC = var1;
       this.adB = var2;

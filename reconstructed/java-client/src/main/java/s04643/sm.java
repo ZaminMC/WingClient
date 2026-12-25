@@ -7,6 +7,7 @@ import java.io.File;
 import java.util.Date;
 
 class sm implements Runnable {
+   private final sg MT;
    sm(sg var1) {
       this.MT = var1;
    }

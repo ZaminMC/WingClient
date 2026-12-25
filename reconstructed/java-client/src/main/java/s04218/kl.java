@@ -5,6 +5,7 @@ import mc.*;
 import com.google.common.base.Function;
 
 class kl implements Function<String, String> {
+   private final kj CK;
    kl(kj var1) {
       this.CK = var1;
    }

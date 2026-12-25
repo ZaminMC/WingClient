@@ -3,6 +3,7 @@ import mc.*;
 
 
 class vk implements net.badlion.clientcommon.util.cx<String> {
+   private final uT PZ;
    vk(uT var1) {
       this.PZ = var1;
    }

@@ -3,6 +3,8 @@ import mc.*;
 
 
 final class aI implements aF.b {
+   private final String cGj;
+   private final boolean cdj;
    aI(String var1, boolean var2) {
       this.cGj = var1;
       this.cdj = var2;

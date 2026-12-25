@@ -3,6 +3,7 @@ import mc.*;
 
 
 class ov implements At.a {
+   private final os HT;
    ov(os var1) {
       this.HT = var1;
    }

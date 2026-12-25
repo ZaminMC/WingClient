@@ -3,6 +3,9 @@ import mc.*;
 
 
 class jl implements net.badlion.clientcommon.util.cx<Boolean> {
+   private final je BD;
+   private final aDt BG;
+   private final Bu BH;
    jl(je var1, aDt var2, Bu var3) {
       this.BD = var1;
       this.BG = var2;

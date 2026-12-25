@@ -3,6 +3,8 @@ import mc.*;
 
 
 class mP implements CY.a {
+   private final mF FX;
+   private final aud FY;
    mP(mF var1, aud var2) {
       this.FX = var1;
       this.FY = var2;

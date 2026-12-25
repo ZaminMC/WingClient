@@ -3,6 +3,7 @@ import mc.*;
 
 
 class QM implements Ui<Float> {
+   private final Qw aHM;
    QM(Qw var1) {
       this.aHM = var1;
    }

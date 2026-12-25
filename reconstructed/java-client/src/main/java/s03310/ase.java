@@ -3,6 +3,7 @@ import mc.*;
 
 
 class ase implements net.badlion.clientcommon.util.cx<Object> {
+   private final asd bWa;
    ase(asd var1) {
       this.bWa = var1;
    }

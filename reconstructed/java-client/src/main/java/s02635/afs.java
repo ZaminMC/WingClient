@@ -5,6 +5,7 @@ import mc.*;
 import java.util.Map;
 
 class afs implements VA.a {
+   private final afr bbz;
    afs(afr var1) {
       this.bbz = var1;
    }

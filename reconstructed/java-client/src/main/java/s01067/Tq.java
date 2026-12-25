@@ -5,6 +5,10 @@ import mc.*;
 import org.jetbrains.annotations.Nullable;
 
 class Tq implements Um<String> {
+   private final SZ aJK;
+   private final aMR aJL;
+   private final Uh aHG;
+   private final PP.a aJY;
    Tq(SZ var1, aMR var2, Uh var3, PP.a var4) {
       this.aJK = var1;
       this.aJL = var2;

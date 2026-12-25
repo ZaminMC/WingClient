@@ -5,6 +5,8 @@ import mc.*;
 import java.util.Objects;
 
 class xm implements Runnable {
+   private final xa RV;
+   private final String RX;
    xm(xa var1, String var2) {
       this.RV = var1;
       this.RX = var2;

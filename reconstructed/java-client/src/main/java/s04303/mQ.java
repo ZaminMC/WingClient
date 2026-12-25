@@ -3,6 +3,7 @@ import mc.*;
 
 
 class mQ implements CY.a {
+   private final mF FX;
    mQ(mF var1) {
       this.FX = var1;
    }

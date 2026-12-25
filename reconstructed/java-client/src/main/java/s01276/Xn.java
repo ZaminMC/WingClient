@@ -8,6 +8,10 @@ import org.apache.commons.lang3.mutable.MutableBoolean;
 import org.apache.commons.lang3.mutable.MutableInt;
 
 class Xn implements Xl.b {
+   private final Xl aNK;
+   private final MutableBoolean aNL;
+   private final MutableInt aNM;
+   private final MutableInt aNN;
    Xn(Xl var1, MutableBoolean var2, MutableInt var3, MutableInt var4) {
       this.aNK = var1;
       this.aNL = var2;

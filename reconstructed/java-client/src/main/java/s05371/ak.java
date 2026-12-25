@@ -7,6 +7,7 @@ import net.badlion.a.yM;
 import org.apache.commons.lang3.mutable.MutableBoolean;
 
 class ak implements net.badlion.clientcommon.util.cx<MutableBoolean> {
+   private final Z cba;
    ak(Z var1) {
       this.cba = var1;
    }

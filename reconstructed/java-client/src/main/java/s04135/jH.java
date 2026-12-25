@@ -5,6 +5,8 @@ import mc.*;
 import com.google.gson.JsonObject;
 
 class jH extends Ch {
+   private final jn BR;
+   private final aCU BS;
    jH(jn var1, aCU var2) {
       this.BR = var1;
       this.BS = var2;

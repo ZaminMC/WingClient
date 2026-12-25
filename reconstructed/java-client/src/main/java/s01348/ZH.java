@@ -8,6 +8,7 @@ import java.util.Optional;
 import org.jetbrains.annotations.NotNull;
 
 class ZH implements Vg {
+   private final ZG aSG;
    ZH(ZG var1) {
       this.aSG = var1;
    }

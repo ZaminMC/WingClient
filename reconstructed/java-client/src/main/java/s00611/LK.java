@@ -5,6 +5,7 @@ import mc.*;
 import com.google.gson.JsonObject;
 
 class LK implements Runnable {
+   private final LJ atq;
    LK(LJ var1) {
       this.atq = var1;
    }

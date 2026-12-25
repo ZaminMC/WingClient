@@ -6,6 +6,10 @@ import java.io.File;
 import org.apache.commons.io.FilenameUtils;
 
 class YG implements Runnable {
+   private final YC aRP;
+   private final YB aRR;
+   private final Yl aRS;
+   private final net.badlion.clientcommon.util.ac aRT;
    YG(YC var1, YB var2, Yl var3, net.badlion.clientcommon.util.ac var4) {
       this.aRP = var1;
       this.aRR = var2;

@@ -5,6 +5,7 @@ import mc.*;
 import java.util.Comparator;
 
 class aQg implements Comparator<String> {
+   private final aQc cWW;
    aQg(aQc var1) {
       this.cWW = var1;
    }

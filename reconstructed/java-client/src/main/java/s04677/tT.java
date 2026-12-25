@@ -3,6 +3,7 @@ import mc.*;
 
 
 class tT implements At.a {
+   private final tO Op;
    tT(tO var1) {
       this.Op = var1;
    }

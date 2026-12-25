@@ -5,6 +5,8 @@ import mc.*;
 import org.jetbrains.annotations.Nullable;
 
 class Qx implements Ui<String> {
+   private final Qw aHM;
+   private final azX aHF;
    Qx(Qw var1, String[] var2, azX var3) {
       this.aHM = var1;
       this.aHL = var2;

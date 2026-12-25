@@ -7,6 +7,7 @@ import com.google.common.base.Function;
 import javax.annotation.Nullable;
 
 class aOD implements Function<zx, Vg> {
+   private final aOC cUo;
    aOD(aOC var1) {
       this.cUo = var1;
    }

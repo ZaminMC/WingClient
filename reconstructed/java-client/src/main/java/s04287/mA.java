@@ -3,6 +3,8 @@ import mc.*;
 
 
 class mA implements At.a {
+   private final mx FK;
+   private final Ys FL;
    mA(mx var1, Ys var2) {
       this.FK = var1;
       this.FL = var2;

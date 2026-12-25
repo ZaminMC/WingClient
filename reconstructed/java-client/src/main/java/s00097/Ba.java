@@ -5,6 +5,7 @@ import mc.*;
 import java.awt.Color;
 
 class Ba implements net.badlion.clientcommon.util.cx<String> {
+   private final AZ Zz;
    Ba(AZ var1) {
       this.Zz = var1;
    }

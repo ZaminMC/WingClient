@@ -5,6 +5,7 @@ import mc.*;
 import java.net.URISyntaxException;
 
 class Fb implements At.a {
+   private final Fa afw;
    Fb(Fa var1) {
       this.afw = var1;
    }

@@ -9,6 +9,7 @@ import java.net.HttpURLConnection;
 import java.net.URL;
 
 class aIB implements Runnable {
+   private final aIv cBB;
    aIB(aIv var1) {
       this.cBB = var1;
    }

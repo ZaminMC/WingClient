@@ -5,6 +5,8 @@ import mc.*;
 import java.io.IOException;
 
 class agX implements Runnable {
+   private final agW beK;
+   private final boolean beJ;
    agX(agW var1, boolean var2) {
       this.beK = var1;
       this.beJ = var2;

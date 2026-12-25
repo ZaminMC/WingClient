@@ -5,6 +5,7 @@ import mc.*;
 import org.apache.commons.lang3.mutable.MutableDouble;
 
 class Is implements Iq.a {
+   private final MutableDouble Oj;
    Is(MutableDouble var1) {
       this.Oj = var1;
    }

@@ -5,6 +5,7 @@ import mc.*;
 import net.badlion.a.Iq;
 
 class cm implements Iq.a {
+   private final ci cdE;
    cm(ci var1) {
       this.cdE = var1;
    }

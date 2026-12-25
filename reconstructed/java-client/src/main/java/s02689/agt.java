@@ -5,6 +5,7 @@ import mc.*;
 import com.google.common.base.Function;
 
 class agt implements Function<Boolean, Boolean> {
+   private final agf bdG;
    agt(agf var1) {
       this.bdG = var1;
    }

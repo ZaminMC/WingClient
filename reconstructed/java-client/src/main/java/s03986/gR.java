@@ -3,6 +3,8 @@ import mc.*;
 
 
 class gR implements At.a {
+   private final gQ Af;
+   private final Class Ae;
    gR(gQ var1, Class var2) {
       this.Af = var1;
       this.Ae = var2;

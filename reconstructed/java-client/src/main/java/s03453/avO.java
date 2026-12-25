@@ -3,6 +3,7 @@ import mc.*;
 
 
 class avO implements Runnable {
+   private final avM ciS;
    avO(avM var1) {
       this.ciS = var1;
    }

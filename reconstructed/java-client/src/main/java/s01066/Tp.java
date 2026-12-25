@@ -5,6 +5,9 @@ import mc.*;
 import java.util.Set;
 
 class Tp implements SZ.a<aMR> {
+   private final SZ aJK;
+   private final Set aJX;
+   private final Uh aHG;
    Tp(SZ var1, Set var2, Uh var3) {
       this.aJK = var1;
       this.aJX = var2;

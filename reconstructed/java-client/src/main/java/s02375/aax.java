@@ -6,6 +6,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 class aax implements At.a {
+   private final aas aTf;
    aax(aas var1) {
       this.aTf = var1;
    }

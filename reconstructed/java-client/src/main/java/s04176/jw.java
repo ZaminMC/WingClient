@@ -5,6 +5,8 @@ import mc.*;
 import org.apache.commons.lang3.mutable.MutableBoolean;
 
 class jw implements net.badlion.clientcommon.util.cx<Boolean> {
+   private final jn BR;
+   private final MutableBoolean BV;
    jw(jn var1, MutableBoolean var2) {
       this.BR = var1;
       this.BV = var2;

@@ -3,6 +3,7 @@ import mc.*;
 
 
 class AQ implements At.a {
+   private final AP YQ;
    AQ(AP var1) {
       this.YQ = var1;
    }

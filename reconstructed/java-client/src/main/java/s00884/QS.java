@@ -5,6 +5,7 @@ import mc.*;
 import org.jetbrains.annotations.Nullable;
 
 class QS implements Ui<Integer> {
+   private final Qw aHM;
    QS(Qw var1) {
       this.aHM = var1;
    }

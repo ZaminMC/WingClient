@@ -3,6 +3,7 @@ import mc.*;
 
 
 class Lh implements Runnable {
+   private final KV aqT;
    Lh(KV var1) {
       this.aqT = var1;
    }

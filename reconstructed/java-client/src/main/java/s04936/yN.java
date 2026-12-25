@@ -5,6 +5,8 @@ import mc.*;
 import java.util.Set;
 
 class yN implements Runnable {
+   private final yM Up;
+   private final Set Uo;
    yN(yM var1, Set var2) {
       this.Up = var1;
       this.Uo = var2;

@@ -5,6 +5,7 @@ import mc.*;
 import java.util.HashSet;
 
 class Bq implements At.a {
+   private final Bk ZI;
    Bq(Bk var1) {
       this.ZI = var1;
    }

@@ -6,6 +6,7 @@ import java.util.Collections;
 import java.util.List;
 
 class zK implements zJ.b {
+   private final zJ WX;
    zK(zJ var1) {
       this.WX = var1;
    }

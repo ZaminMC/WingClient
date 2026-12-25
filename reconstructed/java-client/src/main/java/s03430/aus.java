@@ -3,6 +3,7 @@ import mc.*;
 
 
 class aus implements At.a {
+   private final auq chL;
    aus(auq var1) {
       this.chL = var1;
    }

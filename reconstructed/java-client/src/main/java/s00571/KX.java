@@ -3,6 +3,8 @@ import mc.*;
 
 
 class KX implements At.a {
+   private final KV aqT;
+   private final aGf aqU;
    KX(KV var1, aGf var2) {
       this.aqT = var1;
       this.aqU = var2;

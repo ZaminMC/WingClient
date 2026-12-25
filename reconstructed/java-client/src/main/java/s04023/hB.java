@@ -3,6 +3,7 @@ import mc.*;
 
 
 class hB implements At.a {
+   private final hm Ap;
    hB(hm var1) {
       this.Ap = var1;
    }

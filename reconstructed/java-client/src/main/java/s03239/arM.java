@@ -5,6 +5,7 @@ import mc.*;
 import java.util.Comparator;
 
 class arM implements Comparator<UI> {
+   private final arL bUn;
    arM(arL var1) {
       this.bUn = var1;
    }

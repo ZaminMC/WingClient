@@ -3,6 +3,7 @@ import mc.*;
 
 
 class yb implements net.badlion.clientcommon.util.cx<Boolean> {
+   private final ya Su;
    yb(ya var1) {
       this.Su = var1;
    }

@@ -5,6 +5,9 @@ import mc.*;
 import net.badlion.clientcommon.mods.render.crosshair.Preset;
 
 class CB implements At.a {
+   private final CA abi;
+   private final net.badlion.clientcommon.util.cx Cd;
+   private final Preset abh;
    CB(CA var1, net.badlion.clientcommon.util.cx var2, Preset var3) {
       this.abi = var1;
       this.Cd = var2;

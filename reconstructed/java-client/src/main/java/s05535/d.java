@@ -5,6 +5,7 @@ import mc.*;
 import net.badlion.a.Iq;
 
 class d implements Iq.a {
+   private final MouseStrokes ckN;
    d(MouseStrokes var1) {
       this.ckN = var1;
    }

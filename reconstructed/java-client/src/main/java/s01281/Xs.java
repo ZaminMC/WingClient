@@ -6,6 +6,8 @@ import com.google.common.base.Function;
 import java.util.Iterator;
 
 final class Xs implements Function<Xl, Iterator<Xl>> {
+   private final Xl aNX;
+   private final boolean aNJ;
    Xs(Xl var1, boolean var2) {
       this.aNX = var1;
       this.aNJ = var2;

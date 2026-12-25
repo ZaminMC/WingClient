@@ -3,6 +3,9 @@ import mc.*;
 
 
 class xF implements At.a {
+   private final xB Sh;
+   private final IS Sg;
+   private final IR Si;
    xF(xB var1, IS var2, IR var3) {
       this.Sh = var1;
       this.Sg = var2;

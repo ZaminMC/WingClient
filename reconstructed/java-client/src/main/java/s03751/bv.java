@@ -8,6 +8,7 @@ import mc.wn;
 
 
 class bv implements bi {
+   private final bk fI;
    bv(bk var1) {
       this.fI = var1;
    }

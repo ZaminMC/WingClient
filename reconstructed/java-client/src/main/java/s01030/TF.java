@@ -5,6 +5,8 @@ import mc.*;
 import org.jetbrains.annotations.Nullable;
 
 class TF implements Ui<V> {
+   private final Tr aKk;
+   private final String aKq;
    TF(Tr var1, String var2) {
       this.aKk = var1;
       this.aKq = var2;

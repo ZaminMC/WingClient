@@ -6,6 +6,7 @@ import java.nio.FloatBuffer;
 import org.joml.Vector4f;
 
 class en extends aKo<Vector4f> {
+   private final em pn;
    en(em var1, int var2, int var3, int var4, FloatBuffer var5) {
       super(var2, var3, var4, var5);
       this.pn = var1;

@@ -5,6 +5,8 @@ import mc.*;
 import java.util.Map.Entry;
 
 class op implements At.a {
+   private final on HP;
+   private final Entry HQ;
    op(on var1, Entry var2) {
       this.HP = var1;
       this.HQ = var2;

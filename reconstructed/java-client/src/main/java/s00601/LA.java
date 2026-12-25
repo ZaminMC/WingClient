@@ -3,6 +3,7 @@ import mc.*;
 
 
 class LA implements Runnable {
+   private final Ly.a arX;
    LA(Ly.a var1) {
       this.arX = var1;
    }

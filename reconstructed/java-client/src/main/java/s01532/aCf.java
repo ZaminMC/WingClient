@@ -3,6 +3,7 @@ import mc.*;
 
 
 class aCf implements At.a {
+   private final aCd csg;
    aCf(aCd var1) {
       this.csg = var1;
    }

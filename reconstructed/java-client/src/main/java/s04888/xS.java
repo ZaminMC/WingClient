@@ -3,6 +3,7 @@ import mc.*;
 
 
 class xS implements net.badlion.clientcommon.util.co<Boolean> {
+   private final xO So;
    xS(xO var1) {
       this.So = var1;
    }

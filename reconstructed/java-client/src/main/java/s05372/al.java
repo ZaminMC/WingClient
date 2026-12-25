@@ -3,6 +3,7 @@ import mc.*;
 
 
 class al implements net.badlion.clientcommon.util.cx<String> {
+   private final Z cba;
    al(Z var1) {
       this.cba = var1;
    }

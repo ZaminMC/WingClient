@@ -3,6 +3,8 @@ import mc.*;
 
 
 class qq implements At.a {
+   private final qp Lt;
+   private final net.badlion.clientcommon.util.cx Ls;
    qq(qp var1, net.badlion.clientcommon.util.cx var2) {
       this.Lt = var1;
       this.Ls = var2;

@@ -7,6 +7,7 @@ import java.nio.file.Files;
 import net.badlion.clientcommon.main.Launch;
 
 class de implements Runnable {
+   private final db kU;
    de(db var1) {
       this.kU = var1;
    }

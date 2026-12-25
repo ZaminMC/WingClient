@@ -5,6 +5,7 @@ import mc.*;
 import java.util.List;
 
 class at implements net.badlion.clientcommon.util.cx<String> {
+   private final as cbn;
    at(as var1) {
       this.cbn = var1;
    }

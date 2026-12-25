@@ -3,6 +3,7 @@ import mc.*;
 
 
 class zL extends AS {
+   private final zJ WX;
    zL(zJ var1) {
       this.WX = var1;
    }

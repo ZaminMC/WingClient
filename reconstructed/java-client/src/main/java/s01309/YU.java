@@ -3,6 +3,8 @@ import mc.*;
 
 
 class YU implements net.badlion.clientcommon.util.cx<Boolean> {
+   private final YS aSi;
+   private final Zl aSh;
    YU(YS var1, Zl var2) {
       this.aSi = var1;
       this.aSh = var2;

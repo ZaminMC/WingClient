@@ -5,6 +5,9 @@ import mc.*;
 import org.jetbrains.annotations.Nullable;
 
 class SW implements Um<V> {
+   private final ST aJC;
+   private final Um aJF;
+   private final String aJE;
    SW(ST var1, Um var2, String var3) {
       this.aJC = var1;
       this.aJF = var2;

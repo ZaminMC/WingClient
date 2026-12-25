@@ -3,6 +3,9 @@ import mc.*;
 
 
 class QB implements Ui<Integer> {
+   private final Qw aHM;
+   private final String aHQ;
+   private final azX aHF;
    QB(Qw var1, String var2, String[] var3, azX var4) {
       this.aHM = var1;
       this.aHQ = var2;

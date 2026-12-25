@@ -6,6 +6,8 @@ import java.util.Set;
 import net.badlion.clientcommon.mods.render.crosshair.Preset;
 
 class CH implements net.badlion.clientcommon.util.cx<Preset> {
+   private final CF abp;
+   private final Set abo;
    CH(CF var1, Set var2) {
       this.abp = var1;
       this.abo = var2;

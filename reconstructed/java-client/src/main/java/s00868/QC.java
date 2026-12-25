@@ -3,6 +3,9 @@ import mc.*;
 
 
 class QC implements Um<Double> {
+   private final Qw aHM;
+   private final Uh aHG;
+   private final String aHR;
    QC(Qw var1, Uh var2, String var3) {
       this.aHM = var1;
       this.aHG = var2;

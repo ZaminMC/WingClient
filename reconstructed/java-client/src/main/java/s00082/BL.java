@@ -3,6 +3,7 @@ import mc.*;
 
 
 final class BL extends Ch {
+   private final aCU BS;
    BL(aCU var1) {
       this.BS = var1;
    }

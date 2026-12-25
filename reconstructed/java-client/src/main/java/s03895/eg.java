@@ -6,6 +6,8 @@ import com.google.common.base.Function;
 import java.util.Map.Entry;
 
 class eg implements Function<Boolean, Boolean> {
+   private final ed oJ;
+   private final Entry oE;
    eg(ed var1, Entry var2) {
       this.oJ = var1;
       this.oE = var2;

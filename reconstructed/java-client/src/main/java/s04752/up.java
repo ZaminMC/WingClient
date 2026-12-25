@@ -5,6 +5,7 @@ import mc.*;
 import java.util.Date;
 
 class up implements net.badlion.clientcommon.util.co<String> {
+   private final un Pl;
    up(un var1) {
       this.Pl = var1;
    }

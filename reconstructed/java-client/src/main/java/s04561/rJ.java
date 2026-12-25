@@ -5,6 +5,7 @@ import mc.*;
 import com.google.common.base.Function;
 
 class rJ implements Function<gc, String> {
+   private final rE Mv;
    rJ(rE var1) {
       this.Mv = var1;
    }

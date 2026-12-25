@@ -3,6 +3,7 @@ import mc.*;
 
 
 class avi implements Iq.a {
+   private final net.badlion.a.ava civ;
    avi(net.badlion.a.ava var1) {
       this.civ = var1;
    }

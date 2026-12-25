@@ -5,6 +5,7 @@ import mc.*;
 import java.util.Comparator;
 
 class sf implements Comparator<rQ.a> {
+   private final rQ MH;
    sf(rQ var1) {
       this.MH = var1;
    }

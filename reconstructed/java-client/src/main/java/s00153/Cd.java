@@ -5,6 +5,8 @@ import mc.*;
 import java.util.List;
 
 class Cd implements At.a {
+   private final BY aal;
+   private final List aam;
    Cd(BY var1, List var2) {
       this.aal = var1;
       this.aam = var2;

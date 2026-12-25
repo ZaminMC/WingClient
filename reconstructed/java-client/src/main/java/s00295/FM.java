@@ -3,6 +3,9 @@ import mc.*;
 
 
 class FM implements net.badlion.clientcommon.util.cx<Boolean> {
+   private final FH agG;
+   private final Aq agH;
+   private final zu agI;
    FM(FH var1, Aq var2, zu var3) {
       this.agG = var1;
       this.agH = var2;

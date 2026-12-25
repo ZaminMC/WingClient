@@ -3,6 +3,8 @@ import mc.*;
 
 
 class Ry implements Ui<Integer> {
+   private final Rq aIn;
+   private final azX aHF;
    Ry(Rq var1, azX var2) {
       this.aIn = var1;
       this.aHF = var2;

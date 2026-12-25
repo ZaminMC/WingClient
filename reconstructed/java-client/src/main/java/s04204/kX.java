@@ -3,6 +3,7 @@ import mc.*;
 
 
 class kX implements At.a {
+   private final kW Dx;
    kX(kW var1) {
       this.Dx = var1;
    }

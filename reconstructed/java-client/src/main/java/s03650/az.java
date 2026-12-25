@@ -5,6 +5,9 @@ import mc.*;
 import org.lwjgl.input.Mouse;
 
 class az implements net.badlion.clientcommon.util.ac<PW> {
+   private final av eQ;
+   private final int eR;
+   private final int eS;
    az(av var1, int var2, int var3) {
       this.eQ = var1;
       this.eR = var2;

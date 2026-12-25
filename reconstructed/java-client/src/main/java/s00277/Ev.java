@@ -3,6 +3,8 @@ import mc.*;
 
 
 class Ev implements net.badlion.clientcommon.util.co<Boolean> {
+   private final Et adG;
+   private final aHj adH;
    Ev(Et var1, aHj var2) {
       this.adG = var1;
       this.adH = var2;

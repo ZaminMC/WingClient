@@ -3,6 +3,8 @@ import mc.*;
 
 
 class Dq implements At.a {
+   private final Dm acE;
+   private final IR Si;
    Dq(Dm var1, IR var2) {
       this.acE = var1;
       this.Si = var2;

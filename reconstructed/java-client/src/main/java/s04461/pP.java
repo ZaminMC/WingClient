@@ -3,6 +3,7 @@ import mc.*;
 
 
 class pP implements At.a {
+   private final pL KM;
    pP(pL var1) {
       this.KM = var1;
    }

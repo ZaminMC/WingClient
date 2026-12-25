@@ -3,6 +3,7 @@ import mc.*;
 
 
 class Sy implements Uk {
+   private final Sf aJr;
    Sy(Sf var1) {
       this.aJr = var1;
    }

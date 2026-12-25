@@ -3,6 +3,7 @@ import mc.*;
 
 
 class mz implements CY.a {
+   private final mx FK;
    mz(mx var1) {
       this.FK = var1;
    }

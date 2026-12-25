@@ -7,6 +7,7 @@ import java.util.Map;
 import net.badlion.clientcommon.mods.misc.skyblockaddons.manager.fishing.FishingData;
 
 class aoB extends TypeToken<Map<FishingData.Event, Map<String, aoz>>> {
+   private final aoA bEt;
    aoB(aoA var1) {
       this.bEt = var1;
    }

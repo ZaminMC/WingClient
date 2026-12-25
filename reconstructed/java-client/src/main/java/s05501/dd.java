@@ -5,6 +5,7 @@ import mc.*;
 import com.google.common.base.Function;
 
 class dd implements Function<Boolean, Boolean> {
+   private final db ceO;
    dd(db var1) {
       this.ceO = var1;
    }

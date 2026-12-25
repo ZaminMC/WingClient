@@ -5,6 +5,7 @@ import mc.*;
 import com.google.gson.JsonObject;
 
 class jC implements At.a {
+   private final jn BR;
    jC(jn var1) {
       this.BR = var1;
    }

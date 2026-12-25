@@ -6,6 +6,8 @@ import com.mlomb.freetypejni.Library;
 import java.util.List;
 
 class KR implements Runnable {
+   private final KN aqz;
+   private final List aqC;
    KR(KN var1, List var2) {
       this.aqz = var1;
       this.aqC = var2;

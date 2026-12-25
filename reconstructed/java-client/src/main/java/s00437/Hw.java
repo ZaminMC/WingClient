@@ -5,6 +5,7 @@ import mc.*;
 import java.util.ArrayList;
 
 class Hw implements At.a {
+   private final Hv ajp;
    Hw(Hv var1) {
       this.ajp = var1;
    }

@@ -3,6 +3,8 @@ import mc.*;
 
 
 class rN implements At.a {
+   private final rM MC;
+   private final YK Mn;
    rN(rM var1, YK var2) {
       this.MC = var1;
       this.Mn = var2;

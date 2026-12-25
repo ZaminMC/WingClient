@@ -3,6 +3,9 @@ import mc.*;
 
 
 class DN implements net.badlion.clientcommon.util.co<Boolean> {
+   private final DM ada;
+   private final hX acZ;
+   private final YB Md;
    DN(DM var1, hX var2, YB var3) {
       this.ada = var1;
       this.acZ = var2;

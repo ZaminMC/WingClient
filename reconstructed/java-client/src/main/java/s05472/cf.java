@@ -5,6 +5,7 @@ import mc.*;
 import com.google.common.base.Function;
 
 class cf implements Function<bY.a, String> {
+   private final bY cdv;
    cf(bY var1) {
       this.cdv = var1;
    }

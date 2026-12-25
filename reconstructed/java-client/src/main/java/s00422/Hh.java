@@ -3,6 +3,7 @@ import mc.*;
 
 
 class Hh implements net.badlion.clientcommon.util.cx<String> {
+   private final Hf aiU;
    Hh(Hf var1) {
       this.aiU = var1;
    }

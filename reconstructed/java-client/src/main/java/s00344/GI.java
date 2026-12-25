@@ -3,6 +3,7 @@ import mc.*;
 
 
 class GI implements At.a {
+   private final GE aiv;
    GI(GE var1) {
       this.aiv = var1;
    }

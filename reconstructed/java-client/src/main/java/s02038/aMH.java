@@ -7,6 +7,7 @@ import java.util.Map;
 import net.badlion.clientcommon.util.Pair;
 
 class aMH implements net.badlion.clientcommon.util.co<Map<Integer, aMj>> {
+   private final aMF cRj;
    aMH(aMF var1) {
       this.cRj = var1;
    }

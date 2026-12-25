@@ -3,6 +3,7 @@ import mc.*;
 
 
 class gY implements Iq.a {
+   private final gQ Af;
    gY(gQ var1) {
       this.Af = var1;
    }

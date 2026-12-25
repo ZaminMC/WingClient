@@ -3,6 +3,8 @@ import mc.*;
 
 
 class DX implements At.a {
+   private final DW adp;
+   private final aGf ado;
    DX(DW var1, aGf var2) {
       this.adp = var1;
       this.ado = var2;

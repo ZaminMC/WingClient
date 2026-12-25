@@ -3,6 +3,9 @@ import mc.*;
 
 
 class Rk implements Ui<Integer> {
+   private final QX aIh;
+   private final azX aHF;
+   private final QX.a aIg;
    Rk(QX var1, azX var2, QX.a var3) {
       this.aIh = var1;
       this.aHF = var2;

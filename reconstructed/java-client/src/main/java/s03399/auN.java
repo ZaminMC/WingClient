@@ -3,6 +3,9 @@ import mc.*;
 
 
 class auN implements At.a {
+   private final auK cig;
+   private final auV cif;
+   private final EI cih;
    auN(auK var1, auV var2, EI var3) {
       this.cig = var1;
       this.cif = var2;

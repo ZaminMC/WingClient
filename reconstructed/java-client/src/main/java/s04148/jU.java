@@ -3,6 +3,8 @@ import mc.*;
 
 
 class jU implements net.badlion.clientcommon.util.co<Boolean> {
+   private final jS Ce;
+   private final aNG BU;
    jU(jS var1, aNG var2) {
       this.Ce = var1;
       this.BU = var2;

@@ -6,6 +6,8 @@ import java.util.concurrent.atomic.AtomicReference;
 import org.jetbrains.annotations.Nullable;
 
 class Tv implements Ui<String> {
+   private final Tr aKk;
+   private final AtomicReference aKl;
    Tv(Tr var1, AtomicReference var2) {
       this.aKk = var1;
       this.aKl = var2;

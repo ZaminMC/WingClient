@@ -5,6 +5,7 @@ import mc.*;
 import net.badlion.clientcommon.util.Pair;
 
 class qd implements net.badlion.clientcommon.util.cx<Pair<String, String>> {
+   private final qc Le;
    qd(qc var1) {
       this.Le = var1;
    }

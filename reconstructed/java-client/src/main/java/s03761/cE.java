@@ -5,6 +5,8 @@ import mc.*;
 import java.util.concurrent.Callable;
 
 class cE implements Callable {
+   private final cD ij;
+   private final cv ii;
    cE(cD var1, cv var2) {
       this.ij = var1;
       this.ii = var2;

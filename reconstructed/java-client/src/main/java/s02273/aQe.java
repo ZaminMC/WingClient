@@ -6,6 +6,8 @@ import mc.avh;
 
 
 class aQe implements net.badlion.clientcommon.util.cx<Boolean> {
+   private final aQc cWW;
+   private final avb cWX;
    aQe(aQc var1, avb var2) {
       this.cWW = var1;
       this.cWX = var2;

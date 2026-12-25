@@ -7,6 +7,7 @@ import java.util.List;
 import java.util.Map;
 
 class y extends TypeToken<Map<String, List<x.b>>> {
+   private final x bHv;
    y(x var1) {
       this.bHv = var1;
    }

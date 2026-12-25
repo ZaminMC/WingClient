@@ -3,6 +3,7 @@ import mc.*;
 
 
 class HZ implements Runnable {
+   private final HY akc;
    HZ(HY var1) {
       this.akc = var1;
    }

@@ -3,6 +3,8 @@ import mc.*;
 
 
 class FX implements At.a {
+   private final FW ahb;
+   private final net.badlion.clientcommon.util.bo agi;
    FX(FW var1, net.badlion.clientcommon.util.bo var2) {
       this.ahb = var1;
       this.agi = var2;

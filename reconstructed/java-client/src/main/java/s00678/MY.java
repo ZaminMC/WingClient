@@ -6,6 +6,7 @@ import org.lwjgl.opengl.GL15;
 import org.lwjgl.opengl.GL30;
 
 class MY implements Runnable {
+   private final MX azZ;
    MY(MX var1) {
       this.azZ = var1;
    }

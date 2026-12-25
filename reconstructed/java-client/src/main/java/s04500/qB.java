@@ -3,6 +3,8 @@ import mc.*;
 
 
 class qB implements net.badlion.clientcommon.util.co<Boolean> {
+   private final qt LB;
+   private final int LC;
    qB(qt var1, int var2) {
       this.LB = var1;
       this.LC = var2;

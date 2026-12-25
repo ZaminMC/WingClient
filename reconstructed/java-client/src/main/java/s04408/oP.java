@@ -6,6 +6,10 @@ import java.util.Collections;
 import java.util.List;
 
 class oP implements Runnable {
+   private final oO Ju;
+   private final List Jr;
+   private final List Js;
+   private final List Jt;
    oP(oO var1, List var2, List var3, List var4) {
       this.Ju = var1;
       this.Jr = var2;

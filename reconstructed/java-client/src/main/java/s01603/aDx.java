@@ -5,6 +5,8 @@ import mc.*;
 import java.io.File;
 
 class aDx implements Runnable {
+   private final aDu cva;
+   private final aDt BG;
    aDx(aDu var1, aDt var2) {
       this.cva = var1;
       this.BG = var2;

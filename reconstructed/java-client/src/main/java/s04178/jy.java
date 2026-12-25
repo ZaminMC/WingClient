@@ -3,6 +3,7 @@ import mc.*;
 
 
 class jy implements net.badlion.clientcommon.util.cx<String> {
+   private final jn BR;
    jy(jn var1) {
       this.BR = var1;
    }

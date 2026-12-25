@@ -3,6 +3,7 @@ import mc.*;
 
 
 class kP implements net.badlion.clientcommon.util.cx<Boolean> {
+   private final kN Dn;
    kP(kN var1) {
       this.Dn = var1;
    }

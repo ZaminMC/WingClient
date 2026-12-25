@@ -3,6 +3,8 @@ import mc.*;
 
 
 class sp implements At.a {
+   private final sg MT;
+   private final sg.a MV;
    sp(sg var1, sg.a var2) {
       this.MT = var1;
       this.MV = var2;

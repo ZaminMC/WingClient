@@ -3,6 +3,8 @@ import mc.*;
 
 
 class iK implements At.a {
+   private final iE Bx;
+   private final aCd By;
    iK(iE var1, aCd var2) {
       this.Bx = var1;
       this.By = var2;

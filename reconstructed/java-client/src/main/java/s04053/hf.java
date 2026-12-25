@@ -3,6 +3,8 @@ import mc.*;
 
 
 class hf implements At.a {
+   private final gQ Af;
+   private final WD Ag;
    hf(gQ var1, WD var2) {
       this.Af = var1;
       this.Ag = var2;

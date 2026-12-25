@@ -5,6 +5,7 @@ import mc.*;
 import org.apache.commons.lang3.mutable.MutableBoolean;
 
 class auQ implements net.badlion.clientcommon.util.cx<MutableBoolean> {
+   private final auK cig;
    auQ(auK var1) {
       this.cig = var1;
    }

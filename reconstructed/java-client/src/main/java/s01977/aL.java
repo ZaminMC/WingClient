@@ -5,6 +5,7 @@ import mc.*;
 import com.google.common.base.Supplier;
 
 class aL implements Supplier<atV> {
+   private final aK eY;
    aL(aK var1) {
       this.eY = var1;
    }

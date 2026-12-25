@@ -5,6 +5,7 @@ import mc.*;
 import org.apache.commons.io.FileUtils;
 
 class va implements net.badlion.clientcommon.util.cx<Boolean> {
+   private final uZ Qc;
    va(uZ var1) {
       this.Qc = var1;
    }

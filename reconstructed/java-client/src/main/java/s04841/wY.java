@@ -5,6 +5,8 @@ import mc.*;
 import java.util.List;
 
 class wY implements Runnable {
+   private final wQ RF;
+   private final List RJ;
    wY(wQ var1, List var2) {
       this.RF = var1;
       this.RJ = var2;

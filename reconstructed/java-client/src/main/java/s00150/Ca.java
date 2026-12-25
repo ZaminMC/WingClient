@@ -3,6 +3,7 @@ import mc.*;
 
 
 class Ca implements At.a {
+   private final BY aal;
    Ca(BY var1) {
       this.aal = var1;
    }

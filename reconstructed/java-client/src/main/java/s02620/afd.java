@@ -5,6 +5,7 @@ import mc.*;
 import com.google.common.base.Function;
 
 class afd implements Function<Boolean, Boolean> {
+   private final afa baX;
    afd(afa var1) {
       this.baX = var1;
    }

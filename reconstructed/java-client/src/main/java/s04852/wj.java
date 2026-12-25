@@ -3,6 +3,7 @@ import mc.*;
 
 
 class wj implements At.a {
+   private final wf QT;
    wj(wf var1) {
       this.QT = var1;
    }

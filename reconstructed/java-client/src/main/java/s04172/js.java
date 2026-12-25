@@ -3,6 +3,8 @@ import mc.*;
 
 
 class js extends Ch {
+   private final jn BR;
+   private final aNM BT;
    js(jn var1, aNM var2) {
       this.BR = var1;
       this.BT = var2;

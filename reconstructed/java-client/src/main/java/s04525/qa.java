@@ -3,6 +3,7 @@ import mc.*;
 
 
 class qa implements At.a {
+   private final pY Lc;
    qa(pY var1) {
       this.Lc = var1;
    }

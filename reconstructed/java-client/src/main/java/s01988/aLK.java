@@ -5,6 +5,9 @@ import mc.*;
 import java.util.Map;
 
 class aLK implements aMo<Map<K, V>> {
+   private final aLJ cOE;
+   private final aMo cOC;
+   private final aMo cOD;
    aLK(aLJ var1, aMo var2, aMo var3) {
       this.cOE = var1;
       this.cOC = var2;

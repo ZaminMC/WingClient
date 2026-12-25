@@ -3,6 +3,8 @@ import mc.*;
 
 
 class lH implements net.badlion.clientcommon.util.co<Boolean> {
+   private final lF DV;
+   private final dF DU;
    lH(lF var1, dF var2) {
       this.DV = var1;
       this.DU = var2;

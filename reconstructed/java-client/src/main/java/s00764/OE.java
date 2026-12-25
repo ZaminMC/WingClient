@@ -3,6 +3,8 @@ import mc.*;
 
 
 class OE implements Runnable {
+   private final OD aDN;
+   private final String aqX;
    OE(OD var1, String var2) {
       this.aDN = var1;
       this.aqX = var2;

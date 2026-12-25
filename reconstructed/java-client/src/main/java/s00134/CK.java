@@ -3,6 +3,9 @@ import mc.*;
 
 
 class CK implements adM<Void> {
+   private final CJ abt;
+   private final String abs;
+   private final aFS Dl;
    CK(CJ var1, String var2, aFS var3) {
       this.abt = var1;
       this.abs = var2;

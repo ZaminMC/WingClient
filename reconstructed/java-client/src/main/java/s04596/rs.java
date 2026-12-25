@@ -3,6 +3,7 @@ import mc.*;
 
 
 class rs implements At.a {
+   private final rq Mm;
    rs(rq var1) {
       this.Mm = var1;
    }

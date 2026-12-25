@@ -9,6 +9,7 @@ import mc.wn;
 
 
 class by implements bi {
+   private final bk fI;
    by(bk var1) {
       this.fI = var1;
    }

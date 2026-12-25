@@ -3,6 +3,7 @@ import mc.*;
 
 
 class mK implements At.a {
+   private final mF FX;
    mK(mF var1) {
       this.FX = var1;
    }

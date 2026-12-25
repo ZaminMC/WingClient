@@ -6,6 +6,7 @@ import java.util.List;
 import java.util.Map;
 
 class oO implements net.badlion.clientcommon.util.cx<Map<amQ, aIR.t>> {
+   private final oL Jq;
    oO(oL var1) {
       this.Jq = var1;
    }

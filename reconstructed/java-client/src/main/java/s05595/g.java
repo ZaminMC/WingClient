@@ -6,6 +6,7 @@ import java.util.List;
 import org.objectweb.asm.signature.SignatureVisitor;
 
 final class g extends SignatureVisitor {
+   private final List cBU;
    boolean cBT;
 
    g(int var1, List var2, String[] var3) {

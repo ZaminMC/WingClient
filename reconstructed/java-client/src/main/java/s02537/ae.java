@@ -11,6 +11,11 @@ import java.util.Map.Entry;
 import java.util.concurrent.CountDownLatch;
 
 final class ae implements Runnable {
+   private final Entry em;
+   private final bmh en;
+   private final bni eo;
+   private final bmf ep;
+   private final CountDownLatch eq;
    ae(Entry var1, bmh var2, bni var3, bmf var4, CountDownLatch var5) {
       this.em = var1;
       this.en = var2;

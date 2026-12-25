@@ -5,6 +5,8 @@ import mc.*;
 import org.jetbrains.annotations.Nullable;
 
 class PR implements Um<V> {
+   private final PP aGD;
+   private final String aGE;
    PR(PP var1, String var2) {
       this.aGD = var1;
       this.aGE = var2;

@@ -3,6 +3,7 @@ import mc.*;
 
 
 class auS implements At.a {
+   private final auG cie;
    auS(auG var1) {
       this.cie = var1;
    }

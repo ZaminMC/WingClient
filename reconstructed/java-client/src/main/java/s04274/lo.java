@@ -3,6 +3,8 @@ import mc.*;
 
 
 class lo implements At.a {
+   private final lm DD;
+   private final kW DC;
    lo(lm var1, kW var2) {
       this.DD = var1;
       this.DC = var2;

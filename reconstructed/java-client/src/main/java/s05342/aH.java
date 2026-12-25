@@ -5,6 +5,7 @@ import mc.*;
 import net.badlion.a.Uj;
 
 class aH implements Uj {
+   private final aB cby;
    aH(aB var1) {
       this.cby = var1;
    }

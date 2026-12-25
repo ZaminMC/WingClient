@@ -3,6 +3,7 @@ import mc.*;
 
 
 class bd implements net.badlion.clientcommon.util.cx<String> {
+   private final bc cbV;
    bd(bc var1) {
       this.cbV = var1;
    }

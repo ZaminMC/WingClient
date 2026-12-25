@@ -3,6 +3,7 @@ import mc.*;
 
 
 class AG implements At.a {
+   private final AE YF;
    AG(AE var1) {
       this.YF = var1;
    }

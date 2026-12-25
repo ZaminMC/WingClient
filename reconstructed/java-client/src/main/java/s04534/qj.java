@@ -3,6 +3,8 @@ import mc.*;
 
 
 class qj implements Runnable {
+   private final qh Ll;
+   private final ye Lm;
    qj(qh var1, ye var2) {
       this.Ll = var1;
       this.Lm = var2;

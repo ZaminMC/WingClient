@@ -7,6 +7,7 @@ import net.badlion.a.LC;
 import net.badlion.a.gm;
 
 class h implements At.a {
+   private final g bZw;
    h(g var1) {
       this.bZw = var1;
    }

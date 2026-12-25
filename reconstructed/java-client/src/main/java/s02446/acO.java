@@ -3,6 +3,7 @@ import mc.*;
 
 
 class acO implements Runnable {
+   private final acK aWB;
    acO(acK var1) {
       this.aWB = var1;
    }

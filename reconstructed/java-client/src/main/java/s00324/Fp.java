@@ -3,6 +3,8 @@ import mc.*;
 
 
 class Fp implements At.a {
+   private final Fo aga;
+   private final ayS afZ;
    Fp(Fo var1, ayS var2) {
       this.aga = var1;
       this.afZ = var2;

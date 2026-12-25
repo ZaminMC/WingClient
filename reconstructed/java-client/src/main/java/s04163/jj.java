@@ -3,6 +3,9 @@ import mc.*;
 
 
 class jj implements net.badlion.clientcommon.util.cx<String> {
+   private final je BD;
+   private final aDu BF;
+   private final aDt BG;
    jj(je var1, aDu var2, aDt var3) {
       this.BD = var1;
       this.BF = var2;

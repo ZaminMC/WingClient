@@ -5,6 +5,8 @@ import mc.*;
 import java.util.ArrayList;
 
 class abm implements Runnable {
+   private final abk aUH;
+   private final String aUI;
    abm(abk var1, String var2) {
       this.aUH = var1;
       this.aUI = var2;

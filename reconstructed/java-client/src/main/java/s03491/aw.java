@@ -3,6 +3,7 @@ import mc.*;
 
 
 class aw implements net.badlion.clientcommon.util.ac<PW> {
+   private final av eQ;
    aw(av var1) {
       this.eQ = var1;
    }

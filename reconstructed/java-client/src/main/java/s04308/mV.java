@@ -3,6 +3,7 @@ import mc.*;
 
 
 class mV implements net.badlion.clientcommon.util.cx<String> {
+   private final mR Gd;
    mV(mR var1) {
       this.Gd = var1;
    }

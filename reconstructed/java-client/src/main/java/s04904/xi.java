@@ -3,6 +3,7 @@ import mc.*;
 
 
 class xi implements At.a {
+   private final xa RV;
    xi(xa var1) {
       this.RV = var1;
    }

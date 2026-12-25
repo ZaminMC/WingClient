@@ -3,6 +3,7 @@ import mc.*;
 
 
 class sR implements net.badlion.clientcommon.util.cx<Boolean> {
+   private final sA NK;
    sR(sA var1) {
       this.NK = var1;
    }

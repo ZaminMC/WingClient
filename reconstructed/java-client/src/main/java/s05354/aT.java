@@ -5,6 +5,7 @@ import mc.*;
 import java.util.Map;
 
 class aT implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.util.t.a> {
+   private final aQ cbP;
    aT(aQ var1) {
       this.cbP = var1;
    }

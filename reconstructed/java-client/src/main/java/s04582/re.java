@@ -3,6 +3,7 @@ import mc.*;
 
 
 class re implements At.a {
+   private final qZ LV;
    re(qZ var1) {
       this.LV = var1;
    }

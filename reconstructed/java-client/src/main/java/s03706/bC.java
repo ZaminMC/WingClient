@@ -5,6 +5,7 @@ import mc.alz;
 
 
 class bC implements bg {
+   private final bk fI;
    bC(bk var1) {
       this.fI = var1;
    }

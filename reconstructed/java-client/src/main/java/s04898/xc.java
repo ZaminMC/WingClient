@@ -3,6 +3,7 @@ import mc.*;
 
 
 class xc implements net.badlion.clientcommon.util.cx<net.badlion.a.xo> {
+   private final xa RV;
    xc(xa var1) {
       this.RV = var1;
    }

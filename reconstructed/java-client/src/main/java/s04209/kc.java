@@ -3,6 +3,7 @@ import mc.*;
 
 
 class kc implements At.a {
+   private final kb Cr;
    kc(kb var1) {
       this.Cr = var1;
    }

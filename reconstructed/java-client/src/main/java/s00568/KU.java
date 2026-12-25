@@ -5,6 +5,7 @@ import mc.*;
 import java.util.Comparator;
 
 class KU implements Comparator<String> {
+   private final KN aqz;
    KU(KN var1) {
       this.aqz = var1;
    }

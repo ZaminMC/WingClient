@@ -3,6 +3,7 @@ import mc.*;
 
 
 class wp implements net.badlion.clientcommon.util.cx<wf.a> {
+   private final wf QT;
    wp(wf var1) {
       this.QT = var1;
    }

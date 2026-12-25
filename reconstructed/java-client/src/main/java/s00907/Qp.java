@@ -5,6 +5,10 @@ import mc.*;
 import org.jetbrains.annotations.Nullable;
 
 class Qp implements Ui<String> {
+   private final Qm aHE;
+   private final azX aHF;
+   private final Qm.a aHD;
+   private final Uh aHG;
    Qp(Qm var1, azX var2, Qm.a var3, Uh var4) {
       this.aHE = var1;
       this.aHF = var2;

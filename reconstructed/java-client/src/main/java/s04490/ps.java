@@ -3,6 +3,7 @@ import mc.*;
 
 
 class ps implements net.badlion.clientcommon.util.cx<String> {
+   private final net.badlion.a.pr Ki;
    ps(net.badlion.a.pr var1) {
       this.Ki = var1;
    }

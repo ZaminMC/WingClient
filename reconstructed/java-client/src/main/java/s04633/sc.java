@@ -5,6 +5,7 @@ import mc.*;
 import java.util.Map;
 
 class sc implements net.badlion.clientcommon.util.cx<String> {
+   private final rQ MH;
    sc(rQ var1) {
       this.MH = var1;
    }

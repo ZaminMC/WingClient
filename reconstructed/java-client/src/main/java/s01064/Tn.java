@@ -5,6 +5,7 @@ import mc.*;
 import org.jetbrains.annotations.Nullable;
 
 class Tn implements Um<String> {
+   private final Tl aJV;
    Tn(Tl var1) {
       this.aJV = var1;
    }

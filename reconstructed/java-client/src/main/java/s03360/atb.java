@@ -5,6 +5,7 @@ import mc.*;
 import com.google.common.base.Predicate;
 
 class atb implements Predicate<Ve> {
+   private final asZ bYr;
    atb(asZ var1) {
       this.bYr = var1;
    }

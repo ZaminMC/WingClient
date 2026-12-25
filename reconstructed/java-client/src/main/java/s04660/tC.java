@@ -5,6 +5,9 @@ import mc.*;
 import org.apache.commons.lang3.mutable.MutableDouble;
 
 class tC implements Iq.a {
+   private final ty Oi;
+   private final MutableDouble Oj;
+   private final Ah Ok;
    tC(ty var1, MutableDouble var2, Ah var3) {
       this.Oi = var1;
       this.Oj = var2;

@@ -5,6 +5,10 @@ import mc.*;
 import java.text.DecimalFormat;
 
 class avf implements Iq.a {
+   private final avd cix;
+   private final net.badlion.a.avo ciw;
+   private final Ah ciy;
+   private final DecimalFormat ciz;
    avf(avd var1, net.badlion.a.avo var2, Ah var3, DecimalFormat var4) {
       this.cix = var1;
       this.ciw = var2;

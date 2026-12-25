@@ -3,6 +3,7 @@ import mc.*;
 
 
 class iQ implements At.a {
+   private final iE Bx;
    iQ(iE var1) {
       this.Bx = var1;
    }

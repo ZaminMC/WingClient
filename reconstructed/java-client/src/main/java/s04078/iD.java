@@ -5,6 +5,7 @@ import mc.*;
 import com.google.common.base.Function;
 
 class iD implements Function<String, zu<?>> {
+   private final ir Bl;
    iD(ir var1) {
       this.Bl = var1;
    }

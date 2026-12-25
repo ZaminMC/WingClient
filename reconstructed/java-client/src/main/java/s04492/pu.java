@@ -3,6 +3,7 @@ import mc.*;
 
 
 class pu implements net.badlion.clientcommon.util.cx<VJ.b> {
+   private final net.badlion.a.pr Ki;
    pu(net.badlion.a.pr var1) {
       this.Ki = var1;
    }

@@ -5,6 +5,7 @@ import mc.*;
 import com.google.common.base.Function;
 
 class sw implements Function<Boolean, Boolean> {
+   private final sv Nw;
    sw(sv var1) {
       this.Nw = var1;
    }

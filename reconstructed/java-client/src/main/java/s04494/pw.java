@@ -3,6 +3,7 @@ import mc.*;
 
 
 class pw implements At.a {
+   private final net.badlion.a.pr Ki;
    pw(net.badlion.a.pr var1) {
       this.Ki = var1;
    }

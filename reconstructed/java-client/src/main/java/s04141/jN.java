@@ -3,6 +3,7 @@ import mc.*;
 
 
 class jN implements At.a {
+   private final jL Cb;
    jN(jL var1) {
       this.Cb = var1;
    }

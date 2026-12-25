@@ -5,6 +5,7 @@ import mc.*;
 import org.joml.Vector2f;
 
 class J extends H<Vector2f> {
+   private final I cDP;
    J(I var1) {
       this.cDP = var1;
    }

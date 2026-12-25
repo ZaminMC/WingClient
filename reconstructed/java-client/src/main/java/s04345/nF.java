@@ -5,6 +5,8 @@ import mc.*;
 import java.util.ArrayList;
 
 class nF implements Runnable {
+   private final nE Hl;
+   private final ArrayList Hk;
    nF(nE var1, ArrayList var2) {
       this.Hl = var1;
       this.Hk = var2;

@@ -8,6 +8,9 @@ import mc.zw;
 import java.util.concurrent.Phaser;
 
 final class am implements Runnable {
+   private final bot et;
+   private final zw eB;
+   private final Phaser ek;
    am(bot var1, zw var2, Phaser var3) {
       this.et = var1;
       this.eB = var2;

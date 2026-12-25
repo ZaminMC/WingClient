@@ -3,6 +3,7 @@ import mc.*;
 
 
 class Rx implements Um<Integer> {
+   private final Rq aIn;
    Rx(Rq var1) {
       this.aIn = var1;
    }

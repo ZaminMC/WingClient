@@ -3,6 +3,8 @@ import mc.*;
 
 
 class Fn implements At.a {
+   private final Fm afX;
+   private final Yq Gk;
    Fn(Fm var1, Yq var2) {
       this.afX = var1;
       this.Gk = var2;

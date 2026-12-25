@@ -3,6 +3,7 @@ import mc.*;
 
 
 class bH implements bR {
+   private final bF gs;
    bH(bF var1) {
       this.gs = var1;
    }

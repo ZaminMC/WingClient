@@ -5,6 +5,7 @@ import mc.*;
 import org.apache.commons.lang3.mutable.MutableBoolean;
 
 class cQ implements net.badlion.clientcommon.util.cx<MutableBoolean> {
+   private final cN ceC;
    cQ(cN var1) {
       this.ceC = var1;
    }

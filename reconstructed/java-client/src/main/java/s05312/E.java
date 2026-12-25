@@ -5,6 +5,7 @@ import mc.*;
 import net.badlion.a.gy;
 
 class E implements net.badlion.clientcommon.util.cx<Object> {
+   private final D caj;
    E(D var1) {
       this.caj = var1;
    }

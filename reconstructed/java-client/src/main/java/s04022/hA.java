@@ -3,6 +3,7 @@ import mc.*;
 
 
 class hA implements net.badlion.clientcommon.util.co<gN> {
+   private final hm Ap;
    hA(hm var1) {
       this.Ap = var1;
    }

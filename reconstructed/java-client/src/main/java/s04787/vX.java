@@ -5,6 +5,8 @@ import mc.*;
 import java.util.List;
 
 class vX implements Runnable {
+   private final vP QB;
+   private final List QD;
    vX(vP var1, List var2) {
       this.QB = var1;
       this.QD = var2;

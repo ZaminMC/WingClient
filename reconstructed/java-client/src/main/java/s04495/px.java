@@ -3,6 +3,8 @@ import mc.*;
 
 
 class px implements At.a {
+   private final net.badlion.a.pr Ki;
+   private final VJ Kj;
    px(net.badlion.a.pr var1, VJ var2) {
       this.Ki = var1;
       this.Kj = var2;

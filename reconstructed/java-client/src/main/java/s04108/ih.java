@@ -3,6 +3,7 @@ import mc.*;
 
 
 class ih implements net.badlion.clientcommon.util.co<Boolean> {
+   private final hX AL;
    ih(hX var1) {
       this.AL = var1;
    }

@@ -3,6 +3,7 @@ import mc.*;
 
 
 class EM implements At.a {
+   private final EL afd;
    EM(EL var1) {
       this.afd = var1;
    }

@@ -5,6 +5,9 @@ import mc.*;
 import java.util.ArrayList;
 
 class abn implements Runnable {
+   private final abk aUH;
+   private final String aUJ;
+   private final ArrayList Hk;
    abn(abk var1, String var2, ArrayList var3) {
       this.aUH = var1;
       this.aUJ = var2;

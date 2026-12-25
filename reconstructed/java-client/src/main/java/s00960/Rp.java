@@ -5,6 +5,10 @@ import mc.*;
 import org.jetbrains.annotations.Nullable;
 
 class Rp implements Ui<String> {
+   private final QX aIh;
+   private final azX aHF;
+   private final QX.a aIg;
+   private final String aHN;
    Rp(QX var1, azX var2, QX.a var3, String var4) {
       this.aIh = var1;
       this.aHF = var2;

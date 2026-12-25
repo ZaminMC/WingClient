@@ -8,6 +8,10 @@ import java.util.Map;
 import java.util.Set;
 
 class nI implements Function<Boolean, Boolean> {
+   private final nG Ho;
+   private final Set Hp;
+   private final Map Hq;
+   private final ajY Hr;
    nI(nG var1, Set var2, Map var3, ajY var4) {
       this.Ho = var1;
       this.Hp = var2;

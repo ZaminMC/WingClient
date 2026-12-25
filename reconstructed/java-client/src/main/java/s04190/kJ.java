@@ -5,6 +5,7 @@ import mc.*;
 import java.util.Collections;
 
 class kJ implements Runnable {
+   private final kB Dc;
    kJ(kB var1) {
       this.Dc = var1;
    }

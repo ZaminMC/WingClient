@@ -5,6 +5,8 @@ import mc.*;
 import java.util.Locale;
 
 class aao implements net.badlion.clientcommon.util.cx<String> {
+   private final aan aSZ;
+   private final aeK aSY;
    aao(aan var1, aeK var2) {
       this.aSZ = var1;
       this.aSY = var2;

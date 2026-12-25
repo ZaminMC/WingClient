@@ -3,6 +3,7 @@ import mc.*;
 
 
 final class OL implements Runnable {
+   private final Runnable aEb;
    OL(Runnable var1) {
       this.aEb = var1;
    }

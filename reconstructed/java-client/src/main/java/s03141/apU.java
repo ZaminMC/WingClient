@@ -6,6 +6,7 @@ import java.util.HashMap;
 import java.util.Map;
 
 class apU extends HashMap<String, Map<apS, Long>> {
+   private final apT bMR;
    apU(apT var1) {
       this.bMR = var1;
       ais.bgW.a("caketime-expiry", var1x -> var1x.allProfiles.forEach(var1xx -> {

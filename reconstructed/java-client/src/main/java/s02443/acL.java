@@ -5,6 +5,8 @@ import mc.*;
 import java.util.concurrent.Callable;
 
 class acL implements Callable<acj> {
+   private final acK aWB;
+   private final acr aWA;
    acL(acK var1, acr var2) {
       this.aWB = var1;
       this.aWA = var2;

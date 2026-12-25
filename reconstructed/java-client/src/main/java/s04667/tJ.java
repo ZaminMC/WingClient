@@ -3,6 +3,7 @@ import mc.*;
 
 
 class tJ implements At.a {
+   private final tI On;
    tJ(tI var1) {
       this.On = var1;
    }

@@ -6,6 +6,9 @@ import java.io.BufferedReader;
 import java.util.concurrent.atomic.AtomicInteger;
 
 class auu implements Runnable {
+   private final auq chL;
+   private final auv chM;
+   private final AtomicInteger chQ;
    auu(auq var1, auv var2, AtomicInteger var3) {
       this.chL = var1;
       this.chM = var2;

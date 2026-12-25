@@ -5,6 +5,7 @@ import mc.*;
 import net.badlion.a.Iq;
 
 class aV implements Iq.a {
+   private final aQ cbP;
    aV(aQ var1) {
       this.cbP = var1;
    }

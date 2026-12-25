@@ -6,6 +6,8 @@ import java.util.Map.Entry;
 import org.jetbrains.annotations.Nullable;
 
 class Tk implements Ui<String> {
+   private final Tj aJS;
+   private final Entry aJR;
    Tk(Tj var1, Entry var2) {
       this.aJS = var1;
       this.aJR = var2;

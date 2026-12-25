@@ -3,6 +3,7 @@ import mc.*;
 
 
 class oN implements At.a {
+   private final oL Jq;
    oN(oL var1) {
       this.Jq = var1;
    }

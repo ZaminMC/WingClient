@@ -3,6 +3,8 @@ import mc.*;
 
 
 class Hm implements net.badlion.clientcommon.util.co<Boolean> {
+   private final Hk aja;
+   private final UP aiZ;
    Hm(Hk var1, UP var2) {
       this.aja = var1;
       this.aiZ = var2;

@@ -10,6 +10,8 @@ import java.nio.file.attribute.BasicFileAttributes;
 import java.util.List;
 
 class c implements FileVisitor<Path> {
+   private final net.badlion.clientcommon.mods.importer.b aSP;
+   private final List aSO;
    c(net.badlion.clientcommon.mods.importer.b var1, List var2) {
       this.aSP = var1;
       this.aSO = var2;

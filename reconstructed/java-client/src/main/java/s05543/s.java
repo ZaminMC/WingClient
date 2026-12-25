@@ -5,6 +5,7 @@ import mc.*;
 import com.google.common.base.Function;
 
 class s implements Function<g.a, String> {
+   private final o bZA;
    s(o var1) {
       this.bZA = var1;
    }

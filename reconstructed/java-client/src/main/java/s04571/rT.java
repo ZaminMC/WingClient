@@ -3,6 +3,8 @@ import mc.*;
 
 
 class rT implements net.badlion.clientcommon.util.co<Boolean> {
+   private final rQ MH;
+   private final rQ.a MI;
    rT(rQ var1, rQ.a var2) {
       this.MH = var1;
       this.MI = var2;

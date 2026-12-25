@@ -5,6 +5,8 @@ import mc.*;
 import org.apache.commons.lang3.mutable.MutableBoolean;
 
 class Zc implements net.badlion.clientcommon.util.cx<MutableBoolean> {
+   private final YY aSm;
+   private final Zo aSk;
    Zc(YY var1, Zo var2) {
       this.aSm = var1;
       this.aSk = var2;

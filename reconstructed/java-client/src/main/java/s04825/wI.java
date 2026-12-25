@@ -5,6 +5,7 @@ import mc.*;
 import com.google.common.base.Function;
 
 class wI implements Function<wF, String> {
+   private final wG Rx;
    wI(wG var1) {
       this.Rx = var1;
    }

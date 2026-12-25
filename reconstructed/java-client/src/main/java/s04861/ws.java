@@ -3,6 +3,7 @@ import mc.*;
 
 
 class ws implements net.badlion.clientcommon.util.cx<Integer> {
+   private final wf QT;
    ws(wf var1) {
       this.QT = var1;
    }

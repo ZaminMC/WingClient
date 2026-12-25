@@ -5,6 +5,7 @@ import mc.*;
 import org.jetbrains.annotations.Nullable;
 
 class PQ implements Um<V> {
+   private final PP aGD;
    PQ(PP var1) {
       this.aGD = var1;
    }

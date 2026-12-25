@@ -3,6 +3,7 @@ import mc.*;
 
 
 class cO extends net.badlion.a.aug {
+   private final cN ceC;
    cO(cN var1) {
       this.ceC = var1;
    }

@@ -3,6 +3,7 @@ import mc.*;
 
 
 class QO implements Uk {
+   private final Qw aHM;
    QO(Qw var1) {
       this.aHM = var1;
    }

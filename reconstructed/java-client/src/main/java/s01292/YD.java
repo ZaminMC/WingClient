@@ -9,6 +9,8 @@ import java.util.zip.ZipEntry;
 import java.util.zip.ZipInputStream;
 
 class YD implements Runnable {
+   private final YC aRP;
+   private final String aRO;
    YD(YC var1, String var2) {
       this.aRP = var1;
       this.aRO = var2;

@@ -8,6 +8,7 @@ import com.google.common.collect.Iterators;
 import java.util.Iterator;
 
 class aOM implements Iterable<Ve> {
+   private final aOL cUw;
    aOM(aOL var1) {
       this.cUw = var1;
    }

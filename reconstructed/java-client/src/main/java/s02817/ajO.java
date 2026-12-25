@@ -3,6 +3,10 @@ import mc.*;
 
 
 class ajO implements Runnable {
+   private final ajI bpY;
+   private final adM bqe;
+   private final String bqf;
+   private final Runnable bqg;
    ajO(ajI var1, adM var2, String var3, Runnable var4) {
       this.bpY = var1;
       this.bqe = var2;

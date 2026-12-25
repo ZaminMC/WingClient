@@ -3,6 +3,7 @@ import mc.*;
 
 
 class yp implements At.a {
+   private final yo SV;
    yp(yo var1) {
       this.SV = var1;
    }

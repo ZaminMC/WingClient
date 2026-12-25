@@ -3,6 +3,9 @@ import mc.*;
 
 
 class adC implements adM<acx.a> {
+   private final adz aWM;
+   private final String aWN;
+   private final ady aWO;
    adC(adz var1, String var2, ady var3) {
       this.aWM = var1;
       this.aWN = var2;

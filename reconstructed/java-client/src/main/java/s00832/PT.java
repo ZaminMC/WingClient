@@ -5,6 +5,8 @@ import mc.*;
 import org.jetbrains.annotations.Nullable;
 
 class PT implements Um<Float> {
+   private final PP aGD;
+   private final String aGE;
    PT(PP var1, String var2) {
       this.aGD = var1;
       this.aGE = var2;

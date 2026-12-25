@@ -3,6 +3,7 @@ import mc.*;
 
 
 class avT implements net.badlion.clientcommon.util.cx<awa> {
+   private final avQ cjs;
    avT(avQ var1) {
       this.cjs = var1;
    }

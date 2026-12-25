@@ -3,6 +3,11 @@ import mc.*;
 
 
 class LP implements Runnable {
+   private final LJ atq;
+   private final yM atr;
+   private final boolean att;
+   private final boolean atu;
+   private final boolean atv;
    LP(LJ var1, yM var2, boolean var3, boolean var4, boolean var5) {
       this.atq = var1;
       this.atr = var2;

@@ -3,6 +3,7 @@ import mc.*;
 
 
 class le implements At.a {
+   private final kW Dx;
    le(kW var1) {
       this.Dx = var1;
    }

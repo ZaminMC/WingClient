@@ -6,6 +6,7 @@ import java.util.Comparator;
 import java.util.Map.Entry;
 
 class adB implements Comparator<Entry<String, ady>> {
+   private final adz aWM;
    adB(adz var1) {
       this.aWM = var1;
    }

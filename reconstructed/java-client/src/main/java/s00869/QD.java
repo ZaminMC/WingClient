@@ -3,6 +3,7 @@ import mc.*;
 
 
 class QD implements Ui<Double> {
+   private final Qw aHM;
    QD(Qw var1) {
       this.aHM = var1;
    }

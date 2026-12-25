@@ -3,6 +3,7 @@ import mc.*;
 
 
 class ut implements Iq.a {
+   private final un Pl;
    ut(un var1) {
       this.Pl = var1;
    }

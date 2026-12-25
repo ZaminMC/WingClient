@@ -4,6 +4,8 @@ import mc.awx;
 
 
 class aOm implements awx {
+   private final aOl cTT;
+   private final Xh cTS;
    aOm(aOl var1, Xh var2) {
       this.cTT = var1;
       this.cTS = var2;

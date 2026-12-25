@@ -5,6 +5,9 @@ import mc.*;
 import org.jetbrains.annotations.Nullable;
 
 class QI implements Um<Float> {
+   private final Qw aHM;
+   private final String aHS;
+   private final String aHT;
    QI(Qw var1, String var2, String var3) {
       this.aHM = var1;
       this.aHS = var2;

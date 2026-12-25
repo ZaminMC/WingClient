@@ -5,6 +5,7 @@ import mc.*;
 import net.badlion.a.gp;
 
 class de implements net.badlion.clientcommon.util.cx<String> {
+   private final db ceO;
    de(db var1) {
       this.ceO = var1;
    }

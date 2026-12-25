@@ -3,6 +3,8 @@ import mc.*;
 
 
 class Li implements Runnable {
+   private final KV aqT;
+   private final String arc;
    Li(KV var1, String var2) {
       this.aqT = var1;
       this.arc = var2;

@@ -3,6 +3,8 @@ import mc.*;
 
 
 class Ek implements At.a {
+   private final Ej ady;
+   private final Class UU;
    Ek(Ej var1, Class var2) {
       this.ady = var1;
       this.UU = var2;

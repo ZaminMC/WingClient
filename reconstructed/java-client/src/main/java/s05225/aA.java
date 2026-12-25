@@ -7,6 +7,7 @@ import java.util.HashMap;
 import java.util.List;
 
 class aA extends TypeToken<HashMap<String, List<String>>> {
+   private final az bLH;
    aA(az var1) {
       this.bLH = var1;
    }

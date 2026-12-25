@@ -3,6 +3,8 @@ import mc.*;
 
 
 class kg implements At.a {
+   private final kb Cr;
+   private final aNH Cs;
    kg(kb var1, aNH var2) {
       this.Cr = var1;
       this.Cs = var2;

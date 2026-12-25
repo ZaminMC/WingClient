@@ -3,6 +3,8 @@ import mc.*;
 
 
 class arW extends arV.b {
+   private final arV bVI;
+   private final int LC;
    arW(arV var1, int var2, int var3) {
       super(var2);
       this.bVI = var1;

@@ -3,6 +3,7 @@ import mc.*;
 
 
 class xR implements At.a {
+   private final xO So;
    xR(xO var1) {
       this.So = var1;
    }

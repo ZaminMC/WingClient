@@ -3,6 +3,8 @@ import mc.*;
 
 
 class FE implements At.a {
+   private final FC agq;
+   private final aHf agp;
    FE(FC var1, aHf var2) {
       this.agq = var1;
       this.agp = var2;

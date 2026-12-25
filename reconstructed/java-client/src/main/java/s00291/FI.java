@@ -3,6 +3,9 @@ import mc.*;
 
 
 class FI implements Iq.a {
+   private final FH agG;
+   private final Iq.a agE;
+   private final Iv agF;
    FI(FH var1, Iq.a var2, Iv var3) {
       this.agG = var1;
       this.agE = var2;
