@@ -6,7 +6,7 @@ import com.mojang.authlib.minecraft.MinecraftProfileTexture.Type;
 import java.util.Map;
 
 class bnp$1 extends CacheLoader<GameProfile, Map<Type, MinecraftProfileTexture>> {
-   private final bnp this$0;
+   final bnp this$0;
    bnp$1(bnp var1) {
       this.this$0 = var1;
    }

@@ -10,9 +10,6 @@ class aLE implements net.badlion.clientcommon.util.co<aLD.a> {
 
 
 
-   public a get() {
-      return this.bFJ();
-   }
 
    private final aLD cOb;
    aLE(aLD var1) {

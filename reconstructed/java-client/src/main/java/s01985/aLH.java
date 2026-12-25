@@ -10,9 +10,6 @@ class aLH implements net.badlion.clientcommon.util.co<net.badlion.clientcommon.u
 
 
 
-   public U get() {
-      return this.bFK();
-   }
 
    private final aLD cOb;
    aLH(aLD var1) {

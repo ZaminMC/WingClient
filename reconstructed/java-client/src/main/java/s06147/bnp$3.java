@@ -7,11 +7,11 @@ import net.badlion.a.aij;
 import net.badlion.a.db;
 
 class bnp$3 implements Runnable {
-   private final bnp.a val$skinAvailableCallback;
+   final bnp.a val$skinAvailableCallback;
    private final boolean val$forceUpdateIfEmpty;
    private final boolean val$requireSecure;
    private final GameProfile val$profile;
-   private final bnp this$0;
+   final bnp this$0;
    bnp$3(bnp var1, GameProfile var2, boolean var3, boolean var4, bnp.a var5) {
       this.this$0 = var1;
       this.val$profile = var2;

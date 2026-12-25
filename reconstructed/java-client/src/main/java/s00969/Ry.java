@@ -16,6 +16,6 @@ class Ry implements Ui<Integer> {
    }
 
    public void j(Integer var1) {
-      this.aHF.k(Rq.a.access$000(Rq.a.CHUNK_UPDATES), var1);
+      this.aHF.k(Rq.a.access$000((net.badlion.a.Rq.a)RqNames.CHUNK_UPDATES), var1);
    }
 }

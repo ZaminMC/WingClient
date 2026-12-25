@@ -21,7 +21,7 @@ class Ru implements Ui<String> {
 
    public void dx(@Nullable String var1) {
       boolean var2 = this.aHN.equals(var1);
-      this.aHF.k(Rq.a.access$000(Rq.a.SMART_ANIMATIONS), var2);
+      this.aHF.k(Rq.a.access$000((net.badlion.a.Rq.a)RqNames.SMART_ANIMATIONS), var2);
       aNx.update(var2);
       db.minecraft.Vg();
    }

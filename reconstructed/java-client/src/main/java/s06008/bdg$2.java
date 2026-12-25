@@ -6,8 +6,8 @@ import io.netty.channel.ChannelInitializer;
 import io.netty.channel.ChannelOption;
 
 class bdg$2 extends ChannelInitializer<Channel> {
-   private final bde val$server;
-   private final bdd val$serveraddress;
+   final bde val$server;
+   final bdd val$serveraddress;
    private final bdg this$0;
    bdg$2(bdg var1, bdd var2, bde var3) {
       this.this$0 = var1;

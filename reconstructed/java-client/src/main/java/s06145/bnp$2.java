@@ -7,9 +7,9 @@ class bnp$2 implements bfm {
    private final MinecraftProfileTexture val$profileTexture;
    private final jy val$resourcelocation;
    private final Type val$localvar_loadSkin_1;
-   private final bnp.a val$skinAvailableCallback;
+   final bnp.a val$skinAvailableCallback;
    private final bfm val$iimagebuffer;
-   private final bnp this$0;
+   final bnp this$0;
    bnp$2(bnp var1, bfm var2, bnp.a var3, Type var4, jy var5, MinecraftProfileTexture var6) {
       this.this$0 = var1;
       this.val$iimagebuffer = var2;

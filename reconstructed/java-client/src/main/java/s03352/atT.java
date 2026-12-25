@@ -341,7 +341,7 @@ public abstract class atT {
       private static atT.c cgh;
       private atT.a cgi;
       private long cgj = -1L;
-      private atT.c cgk = atT.c.NONE;
+      private atT.c cgk = (net.badlion.a.atT.c)atTNames.NONE;
 
       public f(atT.a var1) {
          this.cgi = var1;
@@ -349,14 +349,14 @@ public abstract class atT {
 
       public atT.c bhs() {
          if (this.cgj + cgf < System.currentTimeMillis()) {
-            this.cgk = atT.c.NONE;
+            this.cgk = (net.badlion.a.atT.c)atTNames.NONE;
          }
 
          if (this.cgk != atT.c.values()[atT.c.values().length - 1]) {
             this.cgk = atT.c.values()[this.cgk.ordinal() + 1];
          }
 
-         if (this.cgk != atT.c.NONE && this.cgk != atT.c.KILL && this.cgi.aLx().equals(db.minecraft.lT().getPlayerUUID())) {
+         if (this.cgk != (net.badlion.a.atT.c)atTNames.NONE && this.cgk != (net.badlion.a.atT.c)atTNames.KILL && this.cgi.aLx().equals(db.minecraft.lT().getPlayerUUID())) {
             this.a(this.cgk);
          }
 

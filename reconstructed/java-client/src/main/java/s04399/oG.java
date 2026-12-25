@@ -179,77 +179,77 @@ public class oG extends yM {
                         new Io(Vl.PAPER, "-header")
                            .bT("sba-profile-viewer-item-button-left")
                            .f(() -> this.a(oG.c.PLAYER_STATS, false))
-                           .d(new zu[]{new II(LC.b("Player Stats & Skills")).a(IJ.a.DOWN)})
+                           .d(new zu[]{new II(LC.b("Player Stats & Skills")).a((net.badlion.a.IJ.a)IJNames.DOWN)})
                            .r(() -> this.Is == oG.c.PLAYER_STATS),
                         new Io(Vl.ENCHANTED_BOOK, "-header")
                            .bT("sba-profile-viewer-item-button-middle")
                            .f(() -> this.a(oG.c.LEVEL_STATS, false))
-                           .d(new zu[]{new II(LC.b("Skyblock Level Stats")).a(IJ.a.DOWN)})
+                           .d(new zu[]{new II(LC.b("Skyblock Level Stats")).a((net.badlion.a.IJ.a)IJNames.DOWN)})
                            .r(() -> this.Is == oG.c.LEVEL_STATS),
                         new Io(Vl.IRON_SWORD, "-header")
                            .bT("sba-profile-viewer-item-button-middle")
                            .f(() -> this.a(oG.c.SLAYER_STATS, false))
-                           .d(new zu[]{new II(LC.b("Slayer Stats")).a(IJ.a.DOWN)})
+                           .d(new zu[]{new II(LC.b("Slayer Stats")).a((net.badlion.a.IJ.a)IJNames.DOWN)})
                            .r(() -> this.Is == oG.c.SLAYER_STATS),
                         new Io(Vl.GLOWSTONE_DUST, "-header")
                            .bT("sba-profile-viewer-item-button-middle")
                            .f(() -> this.a(oG.c.HOTM_STATS, false))
-                           .d(new zu[]{new II(LC.b("HOTM Stats")).a(IJ.a.DOWN)})
+                           .d(new zu[]{new II(LC.b("HOTM Stats")).a((net.badlion.a.IJ.a)IJNames.DOWN)})
                            .r(() -> this.Is == oG.c.HOTM_STATS),
                         new Io(db.getInstance().fr().is1_14AndUp() ? UX.DEAD_BUSH : UX.DEADBUSH, "-header")
                            .bT("sba-profile-viewer-item-button-middle")
                            .f(() -> this.a(oG.c.DUNGEON_STATS, false))
-                           .d(new zu[]{new II(LC.b("Catacombs Stats")).a(IJ.a.DOWN)})
+                           .d(new zu[]{new II(LC.b("Catacombs Stats")).a((net.badlion.a.IJ.a)IJNames.DOWN)})
                            .r(() -> this.Is == oG.c.DUNGEON_STATS),
                         new Io(Vl.BOOK, "-header")
                            .bT("sba-profile-viewer-item-button-middle")
                            .f(() -> this.a(oG.c.OVERALL_STATS, false))
-                           .d(new zu[]{new II(LC.b("Overall Stats")).a(IJ.a.DOWN)})
+                           .d(new zu[]{new II(LC.b("Overall Stats")).a((net.badlion.a.IJ.a)IJNames.DOWN)})
                            .r(() -> this.Is == oG.c.OVERALL_STATS),
                         new Io(UX.ENDER_CHEST, "-header")
                            .bT("sba-profile-viewer-item-button-middle")
                            .f(() -> this.a(oG.c.INVENTORY_VIEW, false))
-                           .d(new zu[]{new II(LC.b("Inventory View")).a(IJ.a.DOWN)})
+                           .d(new zu[]{new II(LC.b("Inventory View")).a((net.badlion.a.IJ.a)IJNames.DOWN)})
                            .r(() -> this.Is == oG.c.INVENTORY_VIEW),
                         new Io(Vl.PAINTING, "-header")
                            .bT("sba-profile-viewer-item-button-middle")
                            .f(() -> this.a(oG.c.COLLECTION_INFO, false))
-                           .d(new zu[]{new II(LC.b("Collections & Minions")).a(IJ.a.DOWN)})
+                           .d(new zu[]{new II(LC.b("Collections & Minions")).a((net.badlion.a.IJ.a)IJNames.DOWN)})
                            .r(() -> this.Is == oG.c.COLLECTION_INFO),
                         new Io(Vl.BONE, "-header")
                            .bT("sba-profile-viewer-item-button-middle")
                            .f(() -> this.a(oG.c.PETS, false))
-                           .d(new zu[]{new II(LC.b("Pets")).a(IJ.a.DOWN)})
+                           .d(new zu[]{new II(LC.b("Pets")).a((net.badlion.a.IJ.a)IJNames.DOWN)})
                            .r(() -> this.Is == oG.c.PETS),
                         new Io(Vl.GOLDEN_APPLE, "-header")
                            .bT("sba-profile-viewer-item-button-middle")
                            .f(() -> this.a(oG.c.BINGO, false))
-                           .d(new zu[]{new II(LC.b("Bingo")).a(IJ.a.DOWN)})
+                           .d(new zu[]{new II(LC.b("Bingo")).a((net.badlion.a.IJ.a)IJNames.DOWN)})
                            .r(() -> this.Is == oG.c.BINGO),
                         new Io(Vl.ARMOR_STAND, "-header")
                            .bT("sba-profile-viewer-item-button-middle")
                            .f(() -> this.a(oG.c.MUSEUM, false))
-                           .d(new zu[]{new II(LC.b("Museum")).a(IJ.a.DOWN)})
+                           .d(new zu[]{new II(LC.b("Museum")).a((net.badlion.a.IJ.a)IJNames.DOWN)})
                            .r(() -> this.Is == oG.c.MUSEUM),
                         new Io(asp.i("", UUID.randomUUID().toString(), "c3687e25c632bce8aa61e0d64c24e694c3eea629ea944f4cf30dcfb4fbce071"), "-header")
                            .bT("sba-profile-viewer-item-button-middle")
                            .f(() -> this.a(oG.c.CRIMSON_ISLE, false))
-                           .d(new zu[]{new II(LC.b("Crimson Isle")).a(IJ.a.DOWN)})
+                           .d(new zu[]{new II(LC.b("Crimson Isle")).a((net.badlion.a.IJ.a)IJNames.DOWN)})
                            .r(() -> this.Is == oG.c.CRIMSON_ISLE),
                         new Io(asp.i("", "c7c2dffa-ec33-40eb-8f93-784ed14462d1", "961a918c0c49ba8d053e522cb91abc74689367b4d8aa06bfc1ba9154730985ff"), "-header")
                            .bT("sba-profile-viewer-item-button-middle")
                            .f(() -> this.a(oG.c.THAUMATURGY, false))
-                           .d(new zu[]{new II(LC.b("Thaumaturgy")).a(IJ.a.DOWN)})
+                           .d(new zu[]{new II(LC.b("Thaumaturgy")).a((net.badlion.a.IJ.a)IJNames.DOWN)})
                            .r(() -> this.Is == oG.c.THAUMATURGY),
                         new Io(Vl.LEATHER, "-header")
                            .bT("sba-profile-viewer-item-button-right")
                            .f(() -> this.a(oG.c.BESTIARY, false))
-                           .d(new zu[]{new II(LC.b("Bestiary")).a(IJ.a.DOWN)})
+                           .d(new zu[]{new II(LC.b("Bestiary")).a((net.badlion.a.IJ.a)IJNames.DOWN)})
                            .r(() -> this.Is == oG.c.BESTIARY),
                         this.Ir = new Io(UX.REDSTONE_TORCH, "-header")
                            .bT("sba-profile-viewer-item-button-notice")
                            .bj(true)
-                           .d(new zu[]{new II("", "sba-profile-viewer").a(IJ.a.UP)}),
+                           .d(new zu[]{new II("", "sba-profile-viewer").a((net.badlion.a.IJ.a)IJNames.UP)}),
                         new AB("sba-profile-viewer").f(this::close)
                      }
                   ),
@@ -2205,7 +2205,7 @@ public class oG extends yM {
       if (var1 != null && var1.bzC() != null && var1.bzC().ej("i")) {
          var12 = var1.bzC().n("i", 10);
          if (var12.adA() > var3) {
-            var13 = new Ii(Ii.a.BELOW, null, var3, "-inventory").bT("sba-profile-viewer-page-inventory");
+            var13 = new Ii((net.badlion.a.Ii.a)IiNames.BELOW, null, var3, "-inventory").bT("sba-profile-viewer-page-inventory");
             var3 = var12.adA();
          } else {
             var3 = Math.min(var3, var12.adA());
@@ -2282,7 +2282,7 @@ public class oG extends yM {
       }
 
       var2.getChildren().clear();
-      Ii var13 = new Ii(Ii.a.BELOW, null, 45, "-inventory").bT("sba-profile-viewer-page-inventory");
+      Ii var13 = new Ii((net.badlion.a.Ii.a)IiNames.BELOW, null, 45, "-inventory").bT("sba-profile-viewer-page-inventory");
       this.IB = new ArrayList<>();
 
       for (aIR.l var5 : var1) {
@@ -2381,7 +2381,7 @@ public class oG extends yM {
                   }
 
                   this.AP.Bl();
-               }).d(new zu[]{new II(LC.translate(var7.name)).a(IJ.a.DOWN)}).r(() -> this.It.equals(var7.name)));
+               }).d(new zu[]{new II(LC.translate(var7.name)).a((net.badlion.a.IJ.a)IJNames.DOWN)}).r(() -> this.It.equals(var7.name)));
             }
          }
 
@@ -2525,7 +2525,7 @@ public class oG extends yM {
                         .bT("sba-profile-viewer-text-header"),
                      new Ip((float)var15.progress)
                         .bT("sba-profile-viewer-collection-item")
-                        .d(new zu[]{new zI(var7).bT("sba-profile-viewer-collection-item").d(new zu[]{new II(var7.getDisplayName()).a(IJ.a.UP)})}),
+                        .d(new zu[]{new zI(var7).bT("sba-profile-viewer-collection-item").d(new zu[]{new II(var7.getDisplayName()).a((net.badlion.a.IJ.a)IJNames.UP)})}),
                      new zt()
                         .y(new Ah(WY.GRAY + net.badlion.clientcommon.util.bv.aJ(var15.amount)).bT("sba-profile-viewer-collection-text"))
                         .bT("sba-profile-viewer-text-footer")
@@ -2546,7 +2546,7 @@ public class oG extends yM {
                         .bT("sba-profile-viewer-text-header"),
                      new Ip((float)var16.progress)
                         .bT("sba-profile-viewer-collection-item")
-                        .d(new zu[]{new zI(var17).bT("sba-profile-viewer-collection-item").d(new zu[]{new II(var16.name).a(IJ.a.UP)})})
+                        .d(new zu[]{new zI(var17).bT("sba-profile-viewer-collection-item").d(new zu[]{new II(var16.name).a((net.badlion.a.IJ.a)IJNames.UP)})})
                   }
                )
          );
@@ -2566,7 +2566,7 @@ public class oG extends yM {
             var3 = new Ab().bT("sba-profile-viewer-container-25")
          );
          boolean var5 = false;
-         Ii var6 = new Ii(Ii.a.ABOVE, WY.DARK_PURPLE + LC.b("Pets"), 20).bT("sba-profile-viewer-page");
+         Ii var6 = new Ii((net.badlion.a.Ii.a)IiNames.ABOVE, WY.DARK_PURPLE + LC.b("Pets"), 20).bT("sba-profile-viewer-page");
 
          for (aIR.u var8 : this.Iw.petsStats.pets) {
             Im var9 = new Im(asp.i(var8.display, UUID.randomUUID().toString(), var8.texture)).bT("sba-profile-viewer-pet-item").m(() -> {
@@ -2719,7 +2719,7 @@ public class oG extends yM {
                   }
                )
          );
-         Ii var20 = new Ii(Ii.a.ABOVE, null, 2).bT("sba-profile-viewer-page");
+         Ii var20 = new Ii((net.badlion.a.Ii.a)IiNames.ABOVE, null, 2).bT("sba-profile-viewer-page");
 
          for (aiw.b var7 : this.bingoStats.grids) {
             int var8 = var7.id == 0 ? 11 : (var7.id - 1) % 12;
@@ -3019,7 +3019,7 @@ public class oG extends yM {
             .d(
                new zu[]{
                   new zt().bT("sba-profile-viewer-title-wrapper").d(new zu[]{new Ah(WY.AQUA + LC.b("Tuning")).bT("sba-profile-viewer-title")}),
-                  var2 = new Ii(Ii.a.ABOVE, LC.b("Default slot"), 1, "-tuning", var0 -> var0 == 0 ? LC.b("Default slot") : LC.b("Slot #{0}", var0))
+                  var2 = new Ii((net.badlion.a.Ii.a)IiNames.ABOVE, LC.b("Default slot"), 1, "-tuning", var0 -> var0 == 0 ? LC.b("Default slot") : LC.b("Slot #{0}", var0))
                      .bT("sba-profile-viewer-page-tuning")
                }
             )

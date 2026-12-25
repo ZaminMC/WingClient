@@ -3,7 +3,7 @@ import com.google.common.util.concurrent.Futures;
 import mc.iu.a;
 
 class bcy$3$1 implements awx {
-   private final bcy$3 this$1;
+   final bcy$3 this$1;
    bcy$3$1(bcy$3 var1) {
       this.this$1 = var1;
    }

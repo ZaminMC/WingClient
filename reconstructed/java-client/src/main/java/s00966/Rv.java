@@ -20,6 +20,6 @@ class Rv implements Ui<String> {
    }
 
    public void dx(@Nullable String var1) {
-      this.aHF.k(Rq.a.access$000(Rq.a.FAST_MATH), this.aHN.equals(var1));
+      this.aHF.k(Rq.a.access$000((net.badlion.a.Rq.a)RqNames.FAST_MATH), this.aHN.equals(var1));
    }
 }

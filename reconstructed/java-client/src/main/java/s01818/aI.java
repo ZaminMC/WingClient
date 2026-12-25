@@ -14,9 +14,6 @@ public class aI extends TypeAdapter<bgm.c> {
       return this.p(var1);
    }
 
-   public c read(JsonReader var1) {
-      return this.p(var1);
-   }
 
    public void a(JsonWriter var1, bgm.c var2) {
       throw new UnsupportedOperationException("Not implemented");

@@ -13,9 +13,6 @@ class Xr implements Iterator<Xl.a> {
 
 
 
-   public a next() {
-      return this.ajH();
-   }
 
    private final Xl aNK;
    private final Iterator aNW;
