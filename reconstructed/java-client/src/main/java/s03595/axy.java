@@ -7,6 +7,14 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class axy {
+   static int a(axy var0) {
+      return var0.cmC;
+   }
+
+   static void a(axy var0, String var1) {
+      var0.kY(var1);
+   }
+
    private static final Logger LOGGER = LogManager.getLogger(axy.class);
    private int cmC = 0;
    private Random random = new Random();

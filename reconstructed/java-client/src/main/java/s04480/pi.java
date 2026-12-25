@@ -3,6 +3,18 @@ import mc.*;
 
 
 public class pi extends qH {
+   static EI a(pi var0) {
+      return var0.JN;
+   }
+
+   static EI b(pi var0) {
+      return var0.JO;
+   }
+
+   static EI c(pi var0) {
+      return var0.Cw;
+   }
+
    private final EI<?> JN;
    private final EI<?> JO;
    private final EI<?> Cw;

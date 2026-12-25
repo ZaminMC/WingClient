@@ -40,6 +40,18 @@ import net.badlion.clientcommon.event.Event;
 import org.apache.commons.lang3.mutable.MutableBoolean;
 
 public class g extends Ys {
+   static List a(g var0) {
+      return var0.entries;
+   }
+
+   static List b(g var0) {
+      return var0.actionEntries;
+   }
+
+   static List c(g var0) {
+      return var0.bZq;
+   }
+
    @aBP
    private final List<g.c> entries = new ArrayList<>();
    @aBP

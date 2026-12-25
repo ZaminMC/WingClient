@@ -10,6 +10,16 @@ import org.apache.commons.lang3.mutable.MutableBoolean;
 import org.apache.commons.lang3.mutable.MutableDouble;
 
 public class abF extends Ys {
+   static abF.b a(abF var0, abF.b var1) {
+      var0.blcIconPosition = var1;
+      return var1;
+   }
+
+   static abF.a a(abF var0, abF.a var1) {
+      var0.scale = var1;
+      return var1;
+   }
+
    private static final Xl.c aUW = new abG();
    private static final aCN DEFAULT_COLOR = new aCN(Integer.MIN_VALUE);
    @aBP

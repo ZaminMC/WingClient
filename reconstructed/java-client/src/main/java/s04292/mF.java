@@ -6,6 +6,18 @@ import java.util.HashMap;
 import java.util.Map;
 
 public class mF extends yM {
+   static aue a(mF var0) {
+      return var0.customModText;
+   }
+
+   static Ah b(mF var0) {
+      return var0.FT;
+   }
+
+   static boolean a(mF var0, aud var1, Da var2, Da var3, CY var4) {
+      return var0.a(var1, var2, var3, var4);
+   }
+
    private final net.badlion.clientcommon.mods.render.bF FQ;
    private final aue customModText;
    private final Ab<?> FR;

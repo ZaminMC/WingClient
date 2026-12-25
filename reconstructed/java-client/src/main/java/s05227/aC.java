@@ -24,6 +24,22 @@ import net.badlion.clientcommon.util.cx;
 import org.apache.commons.lang3.mutable.MutableInt;
 
 public class aC extends ait {
+   static int a(aC var0) {
+      return var0.bGG;
+   }
+
+   static int b(aC var0) {
+      return var0.bGH;
+   }
+
+   static f c(aC var0) {
+      return var0.defaultBox;
+   }
+
+   static f d(aC var0) {
+      return var0.defaultBox;
+   }
+
    private final transient MutableInt[] bHL = new MutableInt[5];
    private final transient cx bLI = new aD(this);
    private transient int adj = 0;

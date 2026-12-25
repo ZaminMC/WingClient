@@ -25,6 +25,10 @@ import org.apache.logging.log4j.Logger;
 import org.jetbrains.annotations.Nullable;
 
 public class aKv extends Ys {
+   static aKv.b a(aKv var0) {
+      return var0.cKF;
+   }
+
    private static final Logger LOGGER = LogManager.getLogger(aKv.class);
    private static final Map<String, aeU> cKA = new HashMap<>();
    public static final String cKB = "^(?:.*\\.)?hypixel\\.(?:net|io|net\\.cn)\\.?$";

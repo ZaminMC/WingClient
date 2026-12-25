@@ -6,6 +6,10 @@ import java.text.SimpleDateFormat;
 import java.util.Date;
 
 public class Hv extends Ab<Hv> {
+   static aIM a(Hv var0) {
+      return var0.ajo;
+   }
+
    private final Fj<?> ajn;
    private final aIM ajo;
 

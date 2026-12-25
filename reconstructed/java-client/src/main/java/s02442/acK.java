@@ -13,6 +13,18 @@ import java.util.concurrent.ConcurrentLinkedQueue;
 import org.apache.commons.lang3.StringUtils;
 
 public class acK {
+   static void a(acK var0) {
+      var0.atD();
+   }
+
+   static void b(acK var0) {
+      var0.atE();
+   }
+
+   static void c(acK var0) {
+      var0.atF();
+   }
+
    private final acB aVZ;
    private final acQ aWt;
    private final Queue<acm.a> aWu = new ConcurrentLinkedQueue<>();

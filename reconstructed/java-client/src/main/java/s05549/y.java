@@ -39,6 +39,14 @@ import org.apache.commons.lang3.mutable.MutableInt;
    bpW = "3.6.2"
 )
 public class y extends bF {
+   static MutableBoolean a(y var0) {
+      return var0.effectNames;
+   }
+
+   static MutableBoolean b(y var0) {
+      return var0.romanNumerals;
+   }
+
    private static final ImmutableMap<String, y.b> bZL = ImmutableMap.builder()
       .put(y.b.SHARPENED_SWORDS.upgradeName, y.b.SHARPENED_SWORDS)
       .put(y.b.REINFORCED_ARMOR.upgradeName, y.b.REINFORCED_ARMOR)

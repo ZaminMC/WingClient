@@ -30,6 +30,11 @@ import org.apache.commons.lang3.mutable.MutableBoolean;
 import org.apache.commons.lang3.mutable.MutableInt;
 
 public class cr extends bF {
+   static cr.a a(cr var0, cr.a var1) {
+      var0.button = var1;
+      return var1;
+   }
+
    @aBP
    private cr.a button = cr.a.LMB;
    @aBP

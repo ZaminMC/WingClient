@@ -37,6 +37,40 @@ import org.apache.logging.log4j.Logger;
 import org.jetbrains.annotations.NotNull;
 
 public class ajI extends aiP {
+   static Map a(ajI var0) {
+      return var0.bpm;
+   }
+
+   static Set b(ajI var0) {
+      return var0.bpo;
+   }
+
+   static void a(ajI var0, Set var1) {
+      var0.f(var1);
+   }
+
+   static LinkedList c(ajI var0) {
+      return var0.bpv;
+   }
+
+   static LinkedList a(ajI var0, LinkedList var1) {
+      var0.bpv = var1;
+      return var1;
+   }
+
+   static long d(ajI var0) {
+      return var0.bpE;
+   }
+
+   static long a(ajI var0, long var1) {
+      var0.bpE = var1;
+      return var1;
+   }
+
+   static void a(ajI var0, JsonObject var1) {
+      var0.k(var1);
+   }
+
    private static final Logger LOGGER = LogManager.getLogger(ajI.class);
    private static final String bph = "BLClient-Skyblock/auctions.json";
    private static final String[] bpi = new String[]{

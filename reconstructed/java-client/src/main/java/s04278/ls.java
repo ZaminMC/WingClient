@@ -3,6 +3,43 @@ import mc.*;
 
 
 public class ls extends yM implements lC {
+   static boolean a(ls var0, boolean var1) {
+      var0.sz = var1;
+      return var1;
+   }
+
+   static boolean a(ls var0) {
+      return var0.sz;
+   }
+
+   static zu b(ls var0) {
+      return var0.DL;
+   }
+
+   static zu c(ls var0) {
+      return var0.DK;
+   }
+
+   static zq d(ls var0) {
+      return var0.DI;
+   }
+
+   static dF e(ls var0) {
+      return var0.betterframesConfig;
+   }
+
+   static II f(ls var0) {
+      return var0.DG;
+   }
+
+   static II g(ls var0) {
+      return var0.DH;
+   }
+
+   static zu h(ls var0) {
+      return var0.DM;
+   }
+
    private final II DG;
    private final II DH;
    private final net.badlion.a.zq DI;

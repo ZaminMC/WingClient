@@ -6,6 +6,10 @@ import com.google.common.base.Joiner;
 import java.util.ArrayList;
 
 public class Fm extends Ab<Fm> {
+   static yM a(Fm var0) {
+      return var0.Hv;
+   }
+
    public Fm(Yq var1) {
       ArrayList var2 = new ArrayList();
 

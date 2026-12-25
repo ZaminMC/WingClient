@@ -3,6 +3,10 @@ import mc.*;
 
 
 public class DT extends DP {
+   static void a(DT var0) {
+      var0.DG();
+   }
+
    private final im adf;
    private final aGa adi;
    private int adj = 0;

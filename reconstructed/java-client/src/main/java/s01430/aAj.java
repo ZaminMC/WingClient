@@ -24,6 +24,22 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class aAj {
+   static BlockingQueue a(aAj var0) {
+      return var0.cqb;
+   }
+
+   static Cache b(aAj var0) {
+      return var0.cpZ;
+   }
+
+   static Set c(aAj var0) {
+      return var0.cqa;
+   }
+
+   static AtomicBoolean d(aAj var0) {
+      return var0.cqc;
+   }
+
    private static final Logger LOGGER = LogManager.getLogger(aAj.class);
    private final Cache<Integer, WJ> cpZ = Caffeine.newBuilder().expireAfterAccess(3L, TimeUnit.MINUTES).build();
    private final Set<Integer> cqa = new ConcurrentSkipListSet<>();

@@ -13,6 +13,30 @@ import net.badlion.clientcommon.main.Launch;
 import org.apache.commons.lang3.time.DateUtils;
 
 public class iE extends yM {
+   static void a(iE var0, aBZ var1) {
+      var0.a(var1);
+   }
+
+   static void a(iE var0) {
+      var0.pI();
+   }
+
+   static void b(iE var0) {
+      var0.pK();
+   }
+
+   static void c(iE var0) {
+      var0.pL();
+   }
+
+   static void d(iE var0) {
+      var0.sendMessage();
+   }
+
+   static void a(iE var0, gL.a var1) {
+      var0.c(var1);
+   }
+
    private final zt Bm;
    private final zt Bn;
    private final Ab<?> Bo;

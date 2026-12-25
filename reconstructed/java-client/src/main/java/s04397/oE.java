@@ -8,6 +8,15 @@ import java.util.Map.Entry;
 import org.apache.commons.lang3.mutable.MutableBoolean;
 
 public class oE extends yM {
+   static boolean a(oE var0) {
+      return var0.Ib;
+   }
+
+   static Long a(oE var0, Long var1) {
+      var0.Ie = var1;
+      return var1;
+   }
+
    private static apt Ia;
    private boolean Ib = false;
    private final MutableBoolean Ic = new MutableBoolean(false);

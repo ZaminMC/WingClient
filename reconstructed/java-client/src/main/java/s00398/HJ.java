@@ -6,6 +6,10 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class HJ extends zT<HJ> {
+   static At.a a(HJ var0) {
+      return var0.ajG;
+   }
+
    private final List<HM> Ea = new ArrayList<>();
    private final At.a ajG;
    private final zt ajH;

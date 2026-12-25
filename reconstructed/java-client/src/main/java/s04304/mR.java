@@ -8,6 +8,15 @@ import java.util.HashSet;
 import java.util.LinkedHashSet;
 
 public class mR extends yM {
+   static Yv a(mR var0, Yv var1) {
+      var0.Gc = var1;
+      return var1;
+   }
+
+   static zV a(mR var0) {
+      return var0.Gb;
+   }
+
    private final net.badlion.a.gz DP = new net.badlion.a.gz();
    private final EA<?> Ga;
    private final zV Gb;

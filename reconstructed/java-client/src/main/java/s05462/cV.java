@@ -30,6 +30,33 @@ import org.apache.commons.lang3.mutable.MutableInt;
    bpW = "3.6"
 )
 public class cV extends bF {
+   static MutableBoolean a(cV var0) {
+      return var0.average;
+   }
+
+   static MutableDouble b(cV var0) {
+      return var0.frequencyTimer;
+   }
+
+   static double a(cV var0, double var1) {
+      var0.ceI = var1;
+      return var1;
+   }
+
+   static double b(cV var0, double var1) {
+      var0.ceJ = var1;
+      return var1;
+   }
+
+   static String a(cV var0, String var1) {
+      var0.ceH = var1;
+      return var1;
+   }
+
+   static String c(cV var0) {
+      return var0.bgr();
+   }
+
    private final transient gp bYX = new gp(LC.cW("Speed"), true);
    private final transient gp ceD = new gp(LC.cW("AVG"), true);
    private final transient auh aUF = new auh(this);

@@ -6,6 +6,10 @@ import java.util.HashSet;
 import java.util.Set;
 
 public class aLv {
+   static Set a(aLv var0) {
+      return var0.cNy;
+   }
+
    public static final aMo<aLv> cNx = new aLw();
    private final Set<WJ> cNy = new HashSet<>();
 

@@ -6,6 +6,11 @@ import java.util.Collections;
 import java.util.List;
 
 public class qk extends qH {
+   static boolean a(qk var0, boolean var1) {
+      var0.Lo = var1;
+      return var1;
+   }
+
    private net.badlion.clientcommon.util.cx<Boolean> Ln;
    private boolean Lo = false;
 

@@ -3,6 +3,14 @@ import mc.*;
 
 
 public class xB extends qH {
+   static cx a(xB var0) {
+      return var0.Ln;
+   }
+
+   static EI b(xB var0) {
+      return var0.Bp;
+   }
+
    private final EI<?> Bp;
    private final net.badlion.clientcommon.util.cx<Boolean> Ln;
 

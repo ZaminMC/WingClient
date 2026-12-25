@@ -8,6 +8,14 @@ import java.util.Arrays;
 import java.util.List;
 
 public class Ew<T extends Ew<?>> extends zO<T> {
+   static yM a(Ew var0) {
+      return var0.Hv;
+   }
+
+   static yM b(Ew var0) {
+      return var0.Hv;
+   }
+
    protected Ab<?> adI;
    protected EN<?> BI;
    protected Ah<?> adJ;

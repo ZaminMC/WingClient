@@ -9,6 +9,14 @@ import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 
 public class aLO extends aMd {
+   static aMe a(aLO var0) {
+      return var0.cPn;
+   }
+
+   static Map a(aLO var0, aMb.a var1) {
+      return var0.b(var1);
+   }
+
    private final aMe<aLS.a> cPn = new aMe<>();
    private final aMe<Map<WJ, WJ>> cPo = new aMe<>();
    private final aMe<aMl> cPp = new aMe<>();

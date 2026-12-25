@@ -13,6 +13,32 @@ import org.apache.commons.lang3.mutable.MutableDouble;
 import org.apache.commons.lang3.mutable.MutableInt;
 
 public class ava extends net.badlion.clientcommon.mods.render.aO<net.badlion.a.avo> {
+   static LinkedList a(ava var0) {
+      return var0.childMods;
+   }
+
+   static boolean b(ava var0) {
+      return var0.cis;
+   }
+
+   static LinkedList c(ava var0) {
+      return var0.childMods;
+   }
+
+   static ava.a a(ava var0, ava.a var1) {
+      var0.selectedCPSMode = var1;
+      return var1;
+   }
+
+   static LinkedList d(ava var0) {
+      return var0.childMods;
+   }
+
+   static ava.b a(ava var0, ava.b var1) {
+      var0.selectedDirectionIndicator = var1;
+      return var1;
+   }
+
    @aBP
    public int childCounter;
    @aBP

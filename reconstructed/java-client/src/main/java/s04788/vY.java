@@ -8,6 +8,24 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class vY extends yM {
+   static awJ a(vY var0, awJ var1) {
+      var0.QH = var1;
+      return var1;
+   }
+
+   static String a(vY var0) {
+      return var0.fileName;
+   }
+
+   static String a(vY var0, String var1) {
+      var0.fileName = var1;
+      return var1;
+   }
+
+   static List b(vY var0) {
+      return var0.QI;
+   }
+
    private static final Logger LOGGER = LogManager.getLogger(vY.class);
    @aBV
    public static final String QF = LC.b("Materials");

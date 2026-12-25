@@ -13,6 +13,18 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class aIv {
+   static AtomicReference a(aIv var0) {
+      return var0.cBw;
+   }
+
+   static AtomicReference b(aIv var0) {
+      return var0.cBx;
+   }
+
+   static void a(aIv var0, List var1) {
+      var0.aN(var1);
+   }
+
    private static final Logger LOGGER = LogManager.getLogger(aIv.class);
    public static Integer cBv = 1;
    private final AtomicReference<net.badlion.clientcommon.util.cx<List<String>>> cBw = new AtomicReference<>(null);

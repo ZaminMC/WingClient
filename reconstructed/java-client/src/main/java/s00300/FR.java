@@ -3,6 +3,18 @@ import mc.*;
 
 
 public class FR extends Ab<FR> {
+   static auc a(FR var0) {
+      return var0.agW;
+   }
+
+   static aud b(FR var0) {
+      return var0.agV;
+   }
+
+   static mF c(FR var0) {
+      return var0.agU;
+   }
+
    private final mF agU;
    private final aud agV;
    private final auc agW;

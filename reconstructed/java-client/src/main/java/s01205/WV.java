@@ -6,6 +6,10 @@ import java.util.ArrayDeque;
 import java.util.Queue;
 
 public class WV {
+   static void a(WV var0) {
+      var0.aiZ();
+   }
+
    private static final Queue<WV> aNu = new ArrayDeque<>();
    public final WV.a<Boolean> aNv = new WV.a<>();
    public final WV.a<Integer> aNw = new WV.a<>();

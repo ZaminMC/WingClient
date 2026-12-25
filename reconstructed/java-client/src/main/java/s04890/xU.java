@@ -5,6 +5,11 @@ import mc.*;
 import org.apache.commons.lang3.mutable.MutableBoolean;
 
 public class xU extends yM {
+   static IR a(xU var0, IR var1) {
+      var0.TW = var1;
+      return var1;
+   }
+
    public static boolean Sp = false;
    protected final Dm Sq;
    protected Fa Sr;

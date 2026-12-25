@@ -11,6 +11,54 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class xa extends yM {
+   static xa.a a(xa var0) {
+      return var0.RR;
+   }
+
+   static xa.a a(xa var0, xa.a var1) {
+      var0.RR = var1;
+      return var1;
+   }
+
+   static void a(xa var0, String var1) {
+      var0.bz(var1);
+   }
+
+   static Set b(xa var0) {
+      return var0.RP;
+   }
+
+   static Set a(xa var0, Set var1) {
+      var0.RP = var1;
+      return var1;
+   }
+
+   static Future c(xa var0) {
+      return var0.RM;
+   }
+
+   static aAn d(xa var0) {
+      return var0.RQ;
+   }
+
+   static aAn a(xa var0, aAn var1) {
+      var0.RQ = var1;
+      return var1;
+   }
+
+   static Future e(xa var0) {
+      return var0.RO;
+   }
+
+   static BW f(xa var0) {
+      return var0.BZ;
+   }
+
+   static xo a(xa var0, xo var1) {
+      var0.RT = var1;
+      return var1;
+   }
+
    @aBV
    public static final String RK = LC.b("Skin Changer");
    private static final Logger LOGGER = LogManager.getLogger(xa.class);

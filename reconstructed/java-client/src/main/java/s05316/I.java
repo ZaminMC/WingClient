@@ -74,6 +74,14 @@ import org.apache.http.client.methods.CloseableHttpResponse;
 import org.apache.http.client.methods.HttpGet;
 
 public class I extends Ys {
+   static Xl a(I var0, String var1, Xl var2) {
+      return var0.e(var1, var2);
+   }
+
+   static MutableBoolean a(I var0) {
+      return var0.imagePreviewFullscreenAnimation;
+   }
+
    private static final long cak = 1000L;
    private static final Pattern cal = Pattern.compile("^(.)\\1\\1\\1\\1\\1+");
    public static boolean cam = false;

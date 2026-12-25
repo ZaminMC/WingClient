@@ -22,6 +22,20 @@ import net.badlion.clientcommon.event.Event;
 import org.apache.commons.lang3.mutable.MutableInt;
 
 public class cC extends bF {
+   static String a(cC var0, String var1) {
+      var0.textModPrefix = var1;
+      return var1;
+   }
+
+   static gp a(cC var0, gp var1) {
+      var0.bYX = var1;
+      return var1;
+   }
+
+   static void a(cC var0, boolean var1) {
+      var0.gs(var1);
+   }
+
    @aBP
    private final net.badlion.clientcommon.util.az reversed = new net.badlion.clientcommon.util.az(true);
    @aBP

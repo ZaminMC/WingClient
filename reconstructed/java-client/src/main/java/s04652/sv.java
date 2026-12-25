@@ -3,6 +3,19 @@ import mc.*;
 
 
 public class sv extends yM {
+   static Ho a(sv var0) {
+      return var0.Nu;
+   }
+
+   static agB b(sv var0) {
+      return var0.Np;
+   }
+
+   static boolean a(sv var0, boolean var1) {
+      var0.Nv = var1;
+      return var1;
+   }
+
    public static boolean No;
    private final agB Np;
    private final Hy<?> Nq;

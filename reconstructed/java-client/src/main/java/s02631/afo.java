@@ -20,6 +20,10 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class afo {
+   static String a(afo var0, String var1) {
+      return var0.fT(var1);
+   }
+
    private static final Logger LOGGER = LogManager.getLogger(afo.class);
    private static final Pattern bbm = Pattern.compile("We've generated a random username for you: \\s*(?<nick>\\S+)");
    private final List<afm> bbn = new ArrayList<>();

@@ -7,6 +7,27 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class Ck extends Cq {
+   static int a(Ck var0, int var1) {
+      var0.aav = var1;
+      return var1;
+   }
+
+   static void a(Ck var0) {
+      var0.CN();
+   }
+
+   static dP b(Ck var0) {
+      return var0.Cy;
+   }
+
+   static List c(Ck var0) {
+      return var0.aau;
+   }
+
+   static cx d(Ck var0) {
+      return var0.aaw;
+   }
+
    private final boolean aar;
    private final GE aas;
    private final dP Cy;

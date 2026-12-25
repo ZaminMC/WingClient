@@ -12,6 +12,31 @@ import org.apache.logging.log4j.Logger;
 import org.lwjgl.opengl.GL11;
 
 public class sZ extends qH {
+   static agf a(sZ var0) {
+      return var0.wD();
+   }
+
+   static String a(sZ var0, String var1) {
+      var0.NX = var1;
+      return var1;
+   }
+
+   static DJ b(sZ var0) {
+      return var0.NQ;
+   }
+
+   static Executor c(sZ var0) {
+      return var0.NO;
+   }
+
+   static void d(sZ var0) {
+      var0.reset();
+   }
+
+   static void e(sZ var0) {
+      var0.wC();
+   }
+
    private static final Logger LOGGER = LogManager.getLogger(sZ.class);
    private final int NN;
    private final Executor NO = Executors.newSingleThreadExecutor(new ThreadFactoryBuilder().setNameFormat("Replay Popup Thread").build());

@@ -3,6 +3,10 @@ import mc.*;
 
 
 public class Az extends AC<Az> {
+   static boolean a(Az var0) {
+      return var0.Yy;
+   }
+
    private final II SL;
    private boolean Yy = false;
    private String Yz = LC.b("Double click to confirm");

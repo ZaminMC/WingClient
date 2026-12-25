@@ -12,6 +12,15 @@ import net.badlion.clientcommon.util.Pair;
 import org.jetbrains.annotations.NotNull;
 
 public class ash extends aiP {
+   static ash.b a(ash var0, ash.b var1) {
+      var0.bWl = var1;
+      return var1;
+   }
+
+   static long a(ash var0) {
+      return var0.bWo;
+   }
+
    private static final float[] bWe = new float[]{
       0.0F,
       50.0F,

@@ -15,6 +15,26 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class KV {
+   static boolean a(KV var0) {
+      return var0.initialized;
+   }
+
+   static void a(KV var0, aJd var1) {
+      var0.a(var1);
+   }
+
+   static aGa b(KV var0) {
+      return var0.aqR;
+   }
+
+   static aGd c(KV var0) {
+      return var0.aqS;
+   }
+
+   static void a(KV var0, boolean var1, boolean var2) {
+      var0.i(var1, var2);
+   }
+
    private static final Logger LOGGER = LogManager.getLogger(KV.class);
    public static final int aqH = 1000;
    public static final aGe[] aqI = new aGe[]{aGe.ONLINE, aGe.IDLE, aGe.DO_NOT_DISTURB, aGe.INVISIBLE};

@@ -19,6 +19,10 @@ import org.apache.logging.log4j.Logger;
 import org.jetbrains.annotations.NotNull;
 
 public class agW {
+   static void f(agW var0) {
+      var0.aAG();
+   }
+
 
    static aio a(agW var0) {
       return var0.bdr;

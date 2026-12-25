@@ -14,6 +14,10 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class aAa {
+   static void a(aAa var0, String var1) {
+      var0.lo(var1);
+   }
+
    private static final Logger LOGGER = LogManager.getLogger(aAa.class);
 
    public void a(aAe var1) {

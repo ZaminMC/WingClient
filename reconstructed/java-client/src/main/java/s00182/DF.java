@@ -5,6 +5,18 @@ import mc.*;
 import java.io.File;
 
 public class DF extends Ab<DF> {
+   static void a(DF var0) {
+      var0.DC();
+   }
+
+   static Av b(DF var0) {
+      return var0.acR;
+   }
+
+   static cx c(DF var0) {
+      return var0.acQ;
+   }
+
    private final File file;
    private final net.badlion.clientcommon.util.cx<File> acQ;
    private Av acR;

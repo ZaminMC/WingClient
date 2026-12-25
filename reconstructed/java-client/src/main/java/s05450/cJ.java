@@ -40,6 +40,10 @@ import org.apache.commons.lang3.mutable.MutableDouble;
 import org.apache.commons.lang3.mutable.MutableInt;
 
 public class cJ extends bF {
+   static int a(cJ var0) {
+      return var0.bgi();
+   }
+
    public static final WJ cep = net.badlion.a.db.jd.dY("blc/textures/slideout/mods/white_ping.png");
    private static Executor Qz;
    @aBP

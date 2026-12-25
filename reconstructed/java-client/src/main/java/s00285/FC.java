@@ -10,6 +10,18 @@ import net.badlion.clientcommon.util.Pair;
 import org.apache.commons.lang3.mutable.MutableBoolean;
 
 public class FC extends zu<FC> implements zV.b {
+   static void a(FC var0, aHf var1) {
+      var0.a(var1);
+   }
+
+   static void b(FC var0, aHf var1) {
+      var0.b(var1);
+   }
+
+   static void a(FC var0) {
+      var0.EC();
+   }
+
    private final Yq GR;
    private final List<? extends aHf> Ea;
    private final net.badlion.clientcommon.util.cx<aHf> agl;

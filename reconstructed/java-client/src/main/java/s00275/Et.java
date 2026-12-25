@@ -8,6 +8,10 @@ import java.util.Arrays;
 import org.apache.commons.lang3.mutable.MutableBoolean;
 
 public class Et<T extends Et<?>> extends Es<T> {
+   static aHj a(Et var0) {
+      return var0.GQ;
+   }
+
    private Ab<?> GP;
    private final EN<?> BI;
    private Ah<?> adF;

@@ -3,6 +3,20 @@ import mc.*;
 
 
 public class py extends yM implements pG {
+   static long a(py var0, long var1) {
+      var0.Kp = var1;
+      return var1;
+   }
+
+   static VJ a(py var0, VJ var1) {
+      var0.Kl = var1;
+      return var1;
+   }
+
+   static EI a(py var0) {
+      return var0.Kn;
+   }
+
    private static final long Kk = 1000L;
    private VJ Kl;
    private final Go<?> Km;

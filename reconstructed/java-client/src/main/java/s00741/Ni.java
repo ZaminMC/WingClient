@@ -19,6 +19,14 @@ import org.lwjgl.opengl.GL20;
 import org.lwjgl.opengl.GL30;
 
 public class Ni {
+   static boolean a(Ni var0) {
+      return var0.aAv;
+   }
+
+   static PN b(Ni var0) {
+      return var0.jN;
+   }
+
    private static final Logger LOGGER = LogManager.getLogger(Ni.class);
    private final PN jN = new PN(9, 9);
    public boolean aAr;

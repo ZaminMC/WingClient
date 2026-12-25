@@ -5,6 +5,34 @@ import mc.*;
 import java.util.List;
 
 public class kW extends yM {
+   static void a(kW var0) {
+      var0.qM();
+   }
+
+   static boolean a(kW var0, UD var1) {
+      return var0.c(var1);
+   }
+
+   static void b(kW var0, UD var1) {
+      var0.d(var1);
+   }
+
+   static void c(kW var0, UD var1) {
+      var0.e(var1);
+   }
+
+   static void d(kW var0, UD var1) {
+      var0.f(var1);
+   }
+
+   static void e(kW var0, UD var1) {
+      var0.g(var1);
+   }
+
+   static CN b(kW var0) {
+      return var0.Dr;
+   }
+
    private final Object Dq = new Object();
    private final CN Dr;
    private final CL Ds;

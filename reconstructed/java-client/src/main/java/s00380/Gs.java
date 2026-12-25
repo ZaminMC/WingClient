@@ -5,6 +5,10 @@ import mc.*;
 import java.util.Collection;
 
 public class Gs extends Gv<Gs> {
+   static cx a(Gs var0) {
+      return var0.aic;
+   }
+
    private final Ah<?> CG;
    private final zu<?> aia;
    private final zu<?> aib;

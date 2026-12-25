@@ -5,6 +5,14 @@ import mc.*;
 import com.google.common.base.Function;
 
 public class AE<K, T extends AE<?, ?>> extends AC<T> {
+   static void a(AE var0, int var1, int var2) {
+      var0.T(var1, var2);
+   }
+
+   static cx a(AE var0) {
+      return var0.Pk;
+   }
+
    private final K[] values;
    private final net.badlion.clientcommon.util.cx<K> Pk;
    private final Function<K, String> YD;

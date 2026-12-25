@@ -14,6 +14,44 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class GU extends Ab<GU> {
+   static void a(GU var0) {
+      var0.Fo();
+   }
+
+   static void b(GU var0) {
+      var0.update();
+   }
+
+   static void c(GU var0) {
+      var0.delete();
+   }
+
+   static String d(GU var0) {
+      return var0.abq;
+   }
+
+   static YB e(GU var0) {
+      return var0.Mi;
+   }
+
+   static Ae f(GU var0) {
+      return var0.aiE;
+   }
+
+   static Future a(GU var0, Future var1) {
+      var0.aiI = var1;
+      return var1;
+   }
+
+   static boolean g(GU var0) {
+      return var0.aiF;
+   }
+
+   static boolean a(GU var0, boolean var1) {
+      var0.aiF = var1;
+      return var1;
+   }
+
    private static final Logger LOGGER = LogManager.getLogger(GU.class);
    private static final ExecutorService aiC = Executors.newSingleThreadExecutor(new GV());
    private static final DateFormat aiD = new SimpleDateFormat("MM/dd/yyyy");

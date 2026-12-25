@@ -11,6 +11,18 @@ import java.util.Set;
 import net.badlion.clientcommon.util.Pair;
 
 public class aMF extends aMd {
+   static aMe a(aMF var0) {
+      return var0.cMO;
+   }
+
+   static aMe b(aMF var0) {
+      return var0.cMP;
+   }
+
+   static aMe c(aMF var0) {
+      return var0.cOn;
+   }
+
    private static final Function<Map<Integer, Set<String>>, Map<Integer, Set<String>>> cQV = new aMG();
    public final aMe<Map<Integer, aMj>> cQW = new aMe<>();
    public final aMe<Map<Integer, aMj>> cQX = new aMe<>();

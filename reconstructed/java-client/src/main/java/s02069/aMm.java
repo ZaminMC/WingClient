@@ -8,6 +8,10 @@ import java.util.List;
 import net.badlion.clientcommon.util.Pair;
 
 public class aMm {
+   static List a(aMm var0) {
+      return var0.ranges;
+   }
+
    public static final aMo<aMm> cNx = new aMn();
    private final List<Pair<aMj, Boolean>> ranges = new ArrayList<>();
 

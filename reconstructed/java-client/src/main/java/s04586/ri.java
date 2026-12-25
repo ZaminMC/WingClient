@@ -8,6 +8,27 @@ import java.util.List;
 import java.util.Map;
 
 public class ri extends yM {
+   static YB a(ri var0) {
+      return var0.Mb;
+   }
+
+   static void a(ri var0, YB var1) {
+      var0.c(var1);
+   }
+
+   static YB b(ri var0, YB var1) {
+      var0.Mb = var1;
+      return var1;
+   }
+
+   static Gw b(ri var0) {
+      return var0.LY;
+   }
+
+   static void c(ri var0, YB var1) {
+      var0.d(var1);
+   }
+
    private static final Map<String, gN> LW = ImmutableMap.builder()
       .put("Default", gP.zs)
       .put("Survival", gP.zt)

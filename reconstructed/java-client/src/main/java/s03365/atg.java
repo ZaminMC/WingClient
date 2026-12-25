@@ -17,6 +17,19 @@ import org.joml.Vector3i;
 import org.joml.Vector3ic;
 
 public class atg extends Ys {
+   static boolean a(atg var0, boolean var1) {
+      var0.Cj = var1;
+      return var1;
+   }
+
+   static MutableFloat a(atg var0) {
+      return var0.lineThickness;
+   }
+
+   static MutableFloat b(atg var0) {
+      return var0.markerOutlineOffset;
+   }
+
    private static final Logger LOGGER = LogManager.getLogger(atg.class);
    @aBP
    private final MutableFloat lineThickness = new MutableFloat(1.0F);

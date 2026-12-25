@@ -5,6 +5,18 @@ import mc.*;
 import org.apache.commons.lang3.SystemUtils;
 
 public class CL extends Ab<CL> {
+   static EC a(CL var0) {
+      return var0.Zq;
+   }
+
+   static UD b(CL var0) {
+      return var0.abz;
+   }
+
+   static zt c(CL var0) {
+      return var0.abw;
+   }
+
    private final Ah<?> abu;
    private final Ah<?> abv;
    private final zt abw;

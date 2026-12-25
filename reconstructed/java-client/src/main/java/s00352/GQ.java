@@ -3,6 +3,14 @@ import mc.*;
 
 
 public class GQ extends GK {
+   static int a(GQ var0) {
+      return var0.Bm();
+   }
+
+   static int b(GQ var0) {
+      return var0.Bn();
+   }
+
    private final aHW aiA;
 
    public GQ(aHW var1, boolean var2) {

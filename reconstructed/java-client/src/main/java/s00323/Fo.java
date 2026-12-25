@@ -10,6 +10,10 @@ import java.util.Locale;
 import org.jetbrains.annotations.NotNull;
 
 public class Fo extends Ab<Fo> {
+   static yM a(Fo var0) {
+      return var0.Hv;
+   }
+
    private final List<String> tags = new ArrayList<>();
    private Collection<Yq> afY;
    @NotNull

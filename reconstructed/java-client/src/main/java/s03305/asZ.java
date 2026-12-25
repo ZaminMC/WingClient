@@ -12,6 +12,18 @@ import java.util.Map;
 import net.badlion.clientcommon.event.Event;
 
 public class asZ {
+   static int a(asZ var0, aeN var1) {
+      return var0.f(var1);
+   }
+
+   static Collection a(asZ var0) {
+      return var0.bbZ();
+   }
+
+   static asY b(asZ var0, aeN var1) {
+      return var0.g(var1);
+   }
+
    private static final int bYq = 255141457;
    private asQ survival;
 

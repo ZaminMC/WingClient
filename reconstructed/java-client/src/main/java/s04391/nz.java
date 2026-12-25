@@ -6,6 +6,18 @@ import java.util.ArrayList;
 import java.util.Collection;
 
 public class nz extends yM {
+   static zu a(nz var0) {
+      return var0.ET;
+   }
+
+   static void b(nz var0) {
+      var0.ru();
+   }
+
+   static Collection a(nz var0, String var1) {
+      return var0.aO(var1);
+   }
+
    private final zu<?> ET;
    private final EN<?> EU;
 

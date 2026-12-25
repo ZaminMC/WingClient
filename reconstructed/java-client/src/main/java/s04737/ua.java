@@ -7,6 +7,11 @@ import java.util.Arrays;
 import java.util.Collection;
 
 public class ua extends ug<ahC> {
+   static String a(ua var0, String var1) {
+      var0.Oz = var1;
+      return var1;
+   }
+
    private final float Ow;
    private Hr Ox;
    private Hr Oy;

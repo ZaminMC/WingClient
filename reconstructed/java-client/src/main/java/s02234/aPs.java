@@ -21,6 +21,18 @@ import org.apache.commons.lang3.Validate;
 import org.apache.logging.log4j.LogManager;
 
 public class aPs implements VK {
+   static bdg a(aPs var0) {
+      return var0.cTL;
+   }
+
+   static AtomicBoolean b(aPs var0) {
+      return var0.cVz;
+   }
+
+   static bde c(aPs var0) {
+      return var0.cVy;
+   }
+
    private static final ThreadPoolExecutor cVs = new ScheduledThreadPoolExecutor(
       10, new ThreadFactoryBuilder().setNameFormat("Server Pinger #%d").setDaemon(true).build()
    );

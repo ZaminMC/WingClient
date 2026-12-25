@@ -22,6 +22,10 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class b extends Ys {
+   static void a(b var0) {
+      var0.aSY();
+   }
+
    private static final Logger LOGGER = LogManager.getLogger(net.badlion.clientcommon.mods.misc.skyblockaddons.mods.b.class);
    private static final String bFS = "blc/skyblock/skyblockadblock.json";
    private transient List<String[]> bFT = Collections.emptyList();

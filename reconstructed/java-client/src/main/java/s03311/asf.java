@@ -11,6 +11,10 @@ import net.badlion.clientcommon.util.Pair;
 import org.apache.commons.lang3.mutable.MutableBoolean;
 
 public class asf extends ait {
+   static void a(asf var0) {
+      var0.bak();
+   }
+
    private static final aCN bIq = new aCN(-1);
    private final transient net.badlion.clientcommon.util.bU bRo = new net.badlion.clientcommon.util.bU(50);
    private final transient auh bFM = new auh(this);

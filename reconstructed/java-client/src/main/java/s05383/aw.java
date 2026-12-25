@@ -32,6 +32,19 @@ import org.apache.logging.log4j.Logger;
    bpW = "3.6"
 )
 public class aw extends Ys {
+   static boolean a(aw var0, boolean var1) {
+      var0.cbt = var1;
+      return var1;
+   }
+
+   static MutableDouble a(aw var0) {
+      return var0.intensity;
+   }
+
+   static MutableDouble b(aw var0) {
+      return var0.volume;
+   }
+
    private static final Logger LOGGER = LogManager.getLogger(aw.class);
    public static final WJ cbr = net.badlion.a.db.jd.dY("minecraft:blc/damagetint/vignette.png");
    @Deprecated

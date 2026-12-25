@@ -3,6 +3,31 @@ import mc.*;
 
 
 public class wf extends yM {
+   static wf.a a(wf var0, wf.a var1) {
+      var0.QS = var1;
+      return var1;
+   }
+
+   static EJ a(wf var0) {
+      return var0.QN;
+   }
+
+   static EJ b(wf var0) {
+      return var0.QO;
+   }
+
+   static EJ c(wf var0) {
+      return var0.QP;
+   }
+
+   static AO d(wf var0) {
+      return var0.QR;
+   }
+
+   static AO e(wf var0) {
+      return var0.QQ;
+   }
+
    @aBV
    public static final String QL = LC.translate("Move Schematic");
    @aBV

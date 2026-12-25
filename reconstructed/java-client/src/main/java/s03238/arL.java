@@ -8,6 +8,10 @@ import org.joml.Vector3dc;
 import org.lwjgl.opengl.GL11;
 
 public class arL {
+   static boolean a(arL var0) {
+      return var0.bUg;
+   }
+
    private transient ArrayList<UI> bUf = new ArrayList<>();
    private transient boolean bUg = true;
    private transient boolean bUh = false;

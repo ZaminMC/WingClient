@@ -12,6 +12,29 @@ import net.badlion.clientcommon.event.Event;
 import org.apache.commons.lang3.mutable.MutableBoolean;
 
 public class atE extends net.badlion.clientcommon.mods.render.aO<atO> {
+   static LinkedList a(atE var0) {
+      return var0.childMods;
+   }
+
+   static atE.a a(atE var0, atE.a var1) {
+      var0.armorMode = var1;
+      return var1;
+   }
+
+   static aui a(atE var0, aui var1) {
+      var0.armorOrientation = var1;
+      return var1;
+   }
+
+   static auj a(atE var0, auj var1) {
+      var0.durabilityTextPosition = var1;
+      return var1;
+   }
+
+   static dO b(atE var0) {
+      return var0.graphicModeSettings;
+   }
+
    @aBP
    private atE.a armorMode = atE.a.BOTH;
    @aBP

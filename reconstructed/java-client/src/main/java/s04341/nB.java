@@ -6,6 +6,18 @@ import java.text.DateFormat;
 import java.text.SimpleDateFormat;
 
 public class nB extends qH {
+   static String a(nB var0) {
+      return var0.Hh;
+   }
+
+   static void a(nB var0, String var1) {
+      var0.aY(var1);
+   }
+
+   static zu b(nB var0) {
+      return var0.Hg;
+   }
+
    private static final DateFormat Hf = new SimpleDateFormat("MMM dd, yyyy HH:mm:ss");
    private final zu<?> Hg;
    private String Hh;

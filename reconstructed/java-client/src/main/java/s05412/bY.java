@@ -32,6 +32,25 @@ import org.apache.commons.lang3.mutable.MutableDouble;
 import org.apache.commons.lang3.mutable.MutableInt;
 
 public class bY extends bF {
+   static WJ a(bY var0) {
+      return var0.WC;
+   }
+
+   static bY.b a(bY var0, bY.b var1) {
+      var0.packDisplayOrder = var1;
+      return var1;
+   }
+
+   static bY.a a(bY var0, bY.a var1) {
+      var0.titleColorDisplayOption = var1;
+      return var1;
+   }
+
+   static bY.a b(bY var0, bY.a var1) {
+      var0.descriptionColorDisplayOption = var1;
+      return var1;
+   }
+
    private static final int cdn = 15;
    private static final int cdo = 11;
    private static final int cdp = 20;

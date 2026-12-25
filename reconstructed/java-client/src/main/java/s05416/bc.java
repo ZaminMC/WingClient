@@ -39,6 +39,11 @@ import net.badlion.clientcommon.util.Pair;
 import org.apache.commons.lang3.mutable.MutableBoolean;
 
 public class bc extends bF {
+   static String a(bc var0, String var1) {
+      var0.displayValue = var1;
+      return var1;
+   }
+
    @aBP
    private final MutableBoolean showSelf = new MutableBoolean(true);
    @aBP

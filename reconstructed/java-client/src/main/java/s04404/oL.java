@@ -11,6 +11,38 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class oL extends yM {
+   static List a(oL var0) {
+      return var0.Jp;
+   }
+
+   static List a(oL var0, Map var1, amQ var2) {
+      return var0.a(var1, var2);
+   }
+
+   static List a(oL var0, Map var1) {
+      return var0.f(var1);
+   }
+
+   static Ab b(oL var0) {
+      return var0.Jk;
+   }
+
+   static List c(oL var0) {
+      return var0.Jj;
+   }
+
+   static List a(oL var0, amQ var1, List var2) {
+      return var0.a(var1, var2);
+   }
+
+   static Ab d(oL var0) {
+      return var0.Jl;
+   }
+
+   static Ab e(oL var0) {
+      return var0.Jm;
+   }
+
    private static final Logger LOGGER = LogManager.getLogger(oL.class);
    private final List<Ab<?>> Jj = new ArrayList<>();
    private final Ab<?> Jk;

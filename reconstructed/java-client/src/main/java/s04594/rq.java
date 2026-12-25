@@ -12,6 +12,30 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class rq extends rD {
+   static void a(rq var0) {
+      var0.vT();
+   }
+
+   static void b(rq var0) {
+      var0.vU();
+   }
+
+   static List c(rq var0) {
+      return var0.tags;
+   }
+
+   static YB d(rq var0) {
+      return var0.Mi;
+   }
+
+   static Ae e(rq var0) {
+      return var0.Mj;
+   }
+
+   static Hc f(rq var0) {
+      return var0.Mh;
+   }
+
    private static final Logger LOGGER = LogManager.getLogger(rq.class);
    @aBV
    public static final String Mf = LC.b("Edit Profile");

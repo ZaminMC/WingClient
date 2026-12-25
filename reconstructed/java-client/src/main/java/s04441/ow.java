@@ -8,6 +8,10 @@ import java.util.Locale;
 import java.util.Map.Entry;
 
 public class ow extends yM {
+   static void a(ow var0, boolean var1) {
+      var0.ap(var1);
+   }
+
    public ow() {
       this.g(oA.class);
       this.aM(true);

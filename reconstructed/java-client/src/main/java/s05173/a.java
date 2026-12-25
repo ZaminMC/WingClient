@@ -26,6 +26,10 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class a extends ait {
+   static HashMap a(a var0) {
+      return var0.bzO;
+   }
+
    private static final Logger LOGGER = LogManager.getLogger(a.class);
    private final transient MutableInt[] bzG = new MutableInt[]{new MutableInt(-1), new MutableInt(-1), new MutableInt(-1)};
    private transient String[] bzH = new String[]{"", "", ""};

@@ -17,6 +17,14 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class bF {
+   static AtomicLong a(bF var0) {
+      return var0.cIr;
+   }
+
+   static AtomicBoolean b(bF var0) {
+      return var0.cIq;
+   }
+
    private static final Logger LOGGER = LogManager.getLogger(bF.class);
    private static final bF cIp = new bF();
    private final AtomicBoolean cIq = new AtomicBoolean(false);

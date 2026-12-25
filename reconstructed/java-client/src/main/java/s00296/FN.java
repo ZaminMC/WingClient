@@ -6,6 +6,14 @@ import java.util.Map;
 import java.util.Map.Entry;
 
 public class FN extends zt implements zV.b {
+   static Ah a(FN var0) {
+      return var0.CG;
+   }
+
+   static aND b(FN var0) {
+      return var0.Yv;
+   }
+
    private final Ys agJ;
    private final zV agK;
    private final StringBuilder agL = new StringBuilder();

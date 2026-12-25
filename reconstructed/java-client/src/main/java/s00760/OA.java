@@ -8,6 +8,10 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class OA {
+   static OG a(OA var0) {
+      return var0.kq;
+   }
+
    private static final Logger LOGGER = LogManager.getLogger(OA.class);
    private final OG kq;
    private boolean aDw = false;

@@ -31,6 +31,11 @@ import org.lwjgl.opengl.GL20;
 import org.lwjgl.opengl.GL30;
 
 public class T extends Ys {
+   static float a(T var0, float var1) {
+      var0.saturation = var1;
+      return var1;
+   }
+
    private static final Logger LOGGER = LogManager.getLogger(T.class);
    public static final String caM;
    @aBP

@@ -8,6 +8,15 @@ import org.apache.commons.lang3.mutable.MutableBoolean;
 import org.apache.commons.lang3.mutable.MutableDouble;
 
 public class abU extends Ys {
+   static MutableDouble a(abU var0) {
+      return var0.weatherEnum;
+   }
+
+   static abU.a a(abU var0, abU.a var1) {
+      var0.aVJ = var1;
+      return var1;
+   }
+
    private static final aCN DEFAULT_COLOR = new aCN(-1);
    @aBP
    private final MutableDouble weatherEnum = new MutableDouble(0.0);

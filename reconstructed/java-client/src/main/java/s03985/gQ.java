@@ -10,6 +10,26 @@ import java.util.TreeMap;
 import java.util.Map.Entry;
 
 public class gQ extends yM {
+   static String a(gQ var0, boolean var1) {
+      return var0.W(var1);
+   }
+
+   static Ah a(gQ var0) {
+      return var0.Ac;
+   }
+
+   static String a(gQ var0, float var1) {
+      return var0.ac(var1);
+   }
+
+   static Ah b(gQ var0) {
+      return var0.Ad;
+   }
+
+   static String a(gQ var0, double var1) {
+      return var0.g(var1);
+   }
+
    @aBV
    public static final String Ab = LC.b("Controls");
    @aBV

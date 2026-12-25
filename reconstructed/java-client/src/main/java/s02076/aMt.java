@@ -6,6 +6,10 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class aMt {
+   static List a(aMt var0) {
+      return var0.qp;
+   }
+
    public static final aMo<aMt> cNx = new aMu();
    private final List<Integer> qp = new ArrayList<>();
    private int[] cQG;

@@ -19,6 +19,40 @@ import org.apache.logging.log4j.Logger;
 import org.jetbrains.annotations.NotNull;
 
 public class sg extends yM {
+   static sg.a a(sg var0) {
+      return var0.MQ;
+   }
+
+   static void b(sg var0) {
+      var0.wj();
+   }
+
+   static void c(sg var0) {
+      var0.wk();
+   }
+
+   static void a(sg var0, boolean var1) {
+      var0.av(var1);
+   }
+
+   static List d(sg var0) {
+      return var0.MP;
+   }
+
+   static File e(sg var0) {
+      return var0.MO;
+   }
+
+   static boolean b(sg var0, boolean var1) {
+      var0.MR = var1;
+      return var1;
+   }
+
+   static sg.a a(sg var0, sg.a var1) {
+      var0.MQ = var1;
+      return var1;
+   }
+
    private static final Logger LOGGER = LogManager.getLogger(sg.class);
    private static final DateFormat Hf = new SimpleDateFormat("dd/MM/yyyy HH:mm");
    private static final String MM = LC.b("Loading ...");

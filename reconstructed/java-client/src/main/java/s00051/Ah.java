@@ -12,6 +12,10 @@ import java.util.Objects;
 import org.apache.commons.lang3.mutable.MutableInt;
 
 public class Ah<T extends Ah<?>> extends zu<T> implements zd {
+   static float a(Ah var0, String var1, float var2, Jm var3) {
+      return var0.a(var1, var2, var3);
+   }
+
    protected static final Splitter XF = Splitter.on('\n');
    protected final List<String> XG = new ArrayList<>();
    protected final List<Xl> XH = new ArrayList<>();

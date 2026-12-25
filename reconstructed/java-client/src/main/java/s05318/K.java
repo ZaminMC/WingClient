@@ -29,6 +29,10 @@ import org.joml.Vector3f;
 import org.lwjgl.opengl.GL11;
 
 public class K extends Ys {
+   static MutableBoolean a(K var0) {
+      return var0.showBorders;
+   }
+
    @aBP
    private final Xv.a toggleKey = Xv.a.KEY_UNKNOWN;
    @aBP

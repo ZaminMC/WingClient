@@ -34,6 +34,10 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class s extends aiP {
+   static HashSet a(s var0) {
+      return var0.aFs();
+   }
+
    private static final Logger LOGGER = LogManager.getLogger(s.class);
    private static final HashSet<String> blv = new HashSet<>();
    private static Pattern blw = Pattern.compile("^§r§r(?<name>[\\w §]+) (?<level>[IVX]+)§r§r§r(?: §r§f(?<time>\\d+ ?\\w+)§r)?$");

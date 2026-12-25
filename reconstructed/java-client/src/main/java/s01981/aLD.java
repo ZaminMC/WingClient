@@ -11,6 +11,14 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class aLD extends aMd {
+   static aMe a(aLD var0) {
+      return var0.cNU;
+   }
+
+   static int b(aLD var0) {
+      return var0.width;
+   }
+
    private static final Logger LOGGER = LogManager.getLogger(aLD.class);
    private static final Xz cNT = db.jd.abT();
    private final aMe<aLD.a> cNU = new aMe<>();

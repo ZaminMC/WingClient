@@ -9,6 +9,10 @@ import java.util.Set;
 import net.badlion.clientcommon.mods.render.crosshair.Preset;
 
 public class CF extends zt {
+   static yM a(CF var0) {
+      return var0.Hv;
+   }
+
    public CF(net.badlion.clientcommon.mods.render.aq var1, float var2, Set<Preset> var3, List<Preset> var4, net.badlion.clientcommon.util.cx<Preset> var5) {
       this.bT("preset-container-element").h(var2 - 20.0F, 1.0F, var2, Float.MAX_VALUE);
       ArrayList var6 = new ArrayList(var4);

@@ -8,6 +8,18 @@ import java.util.Collection;
 import java.util.Locale;
 
 public class mh extends Ab<mh> {
+   static void a(mh var0) {
+      var0.ru();
+   }
+
+   static Collection a(mh var0, String var1) {
+      return var0.aO(var1);
+   }
+
+   static zu b(mh var0) {
+      return var0.ET;
+   }
+
    private final zu<?> ET;
    private final EN<?> EU;
    private final Collection<aeN> EV;

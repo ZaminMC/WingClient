@@ -14,6 +14,55 @@ import org.joml.Matrix4f;
 import org.joml.Vector4f;
 
 public class bV {
+   static float a(bV var0) {
+      return var0.azI;
+   }
+
+   static float b(bV var0) {
+      return var0.azG;
+   }
+
+   static float c(bV var0) {
+      return var0.azJ;
+   }
+
+   static float d(bV var0) {
+      return var0.azH;
+   }
+
+   static float e(bV var0) {
+      return var0.azK;
+   }
+
+   static int f(bV var0) {
+      return var0.azL;
+   }
+
+   static int a(bV var0, int var1) {
+      var0.azL = var1;
+      return var1;
+   }
+
+   static void a(bV var0, double var1, double var2, int var3, boolean var4, aCN var5) {
+      var0.b(var1, var2, var3, var4, var5);
+   }
+
+   static void b(bV var0, double var1, double var2, int var3, boolean var4, aCN var5) {
+      var0.a(var1, var2, var3, var4, var5);
+   }
+
+   static float a(bV var0, String var1, int var2, float var3, float var4, int var5) {
+      return var0.a(var1, var2, var3, var4, var5);
+   }
+
+   static float a(bV var0, int var1, int var2, boolean var3, float var4, int var5, aCN var6, float var7, boolean var8) {
+      return var0.a(var1, var2, var3, var4, var5, var6, var7, var8);
+   }
+
+   static float a(bV var0, int var1, int var2, boolean var3, float var4, int var5, aCN var6, float var7) {
+      return var0.a(var1, var2, var3, var4, var5, var6, var7);
+   }
+
    private static final Xg<bV> aBx = QH();
    private static final Xg<bV> aBy = QI();
    static final Random aBD = new Random();

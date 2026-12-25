@@ -10,6 +10,27 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class HE extends HA {
+   static String a(HE var0) {
+      return var0.FV();
+   }
+
+   static AtomicReference b(HE var0) {
+      return var0.ajz;
+   }
+
+   static boolean a(HE var0, boolean var1) {
+      var0.ajC = var1;
+      return var1;
+   }
+
+   static boolean c(HE var0) {
+      return var0.ajC;
+   }
+
+   static File d(HE var0) {
+      return var0.ajA;
+   }
+
    private static final Logger LOGGER = LogManager.getLogger(HE.class);
    private final String ajy = LC.b("Loading");
    private final AtomicReference<String> ajz = new AtomicReference<>(this.ajy);

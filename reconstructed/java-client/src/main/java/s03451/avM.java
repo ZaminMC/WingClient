@@ -17,6 +17,18 @@ import org.joml.Vector3dc;
 import org.lwjgl.opengl.GL11;
 
 public class avM extends Ys {
+   static boolean a(avM var0) {
+      return var0.bjy();
+   }
+
+   static void b(avM var0) {
+      var0.bjx();
+   }
+
+   static AtomicBoolean c(avM var0) {
+      return var0.ciP;
+   }
+
    private static final Logger LOGGER = LogManager.getLogger(avM.class);
    @aBP
    private final MutableDouble lightSensitivity = new MutableDouble(db.getInstance().fr().is1_18AndUp() ? 0.0 : 7.0);

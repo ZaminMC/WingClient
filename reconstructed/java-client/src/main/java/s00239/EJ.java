@@ -3,6 +3,14 @@ import mc.*;
 
 
 public class EJ extends Ab<EJ> {
+   static Integer a(EJ var0) {
+      return var0.aeZ;
+   }
+
+   static Integer b(EJ var0) {
+      return var0.afa;
+   }
+
    private final EC aeW;
    private final Ab<?> aeX;
    private final Ab<?> aeY;

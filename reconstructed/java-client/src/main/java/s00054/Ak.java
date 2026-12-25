@@ -8,6 +8,14 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class Ak extends Db<VL, Ak> {
+   static void a(Ak var0, VL var1) {
+      var0.a(var1);
+   }
+
+   static zB a(Ak var0) {
+      return var0.Ya;
+   }
+
    private static final Logger LOGGER = LogManager.getLogger(Ak.class);
    private final String XZ;
    private final zB Ya;

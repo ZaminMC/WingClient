@@ -12,6 +12,31 @@ import java.util.concurrent.ThreadLocalRandom;
 import org.apache.commons.lang3.mutable.MutableBoolean;
 
 public class hm extends yM {
+   static void a(hm var0) {
+      var0.oV();
+   }
+
+   static boolean b(hm var0) {
+      return var0.confirmDisconnect;
+   }
+
+   static AO c(hm var0) {
+      return var0.Ak;
+   }
+
+   static boolean a(hm var0, boolean var1) {
+      var0.confirmDisconnect = var1;
+      return var1;
+   }
+
+   static afR d(hm var0) {
+      return var0.jC;
+   }
+
+   static II e(hm var0) {
+      return var0.Aj;
+   }
+
    private final afR jC;
    private II Aj;
    private boolean confirmDisconnect;

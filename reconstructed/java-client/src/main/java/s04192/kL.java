@@ -7,6 +7,26 @@ import java.util.ArrayList;
 import java.util.Date;
 
 public class kL extends yM {
+   static AO a(kL var0) {
+      return var0.Dk;
+   }
+
+   static AO b(kL var0) {
+      return var0.Dj;
+   }
+
+   static Ah c(kL var0) {
+      return var0.Dh;
+   }
+
+   static Ah d(kL var0) {
+      return var0.Di;
+   }
+
+   static AO e(kL var0) {
+      return var0.Dg;
+   }
+
    private final AO<?> Dg;
    private final Ah<?> Dh;
    private final Ah<?> Di;

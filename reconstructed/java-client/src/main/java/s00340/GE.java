@@ -6,6 +6,14 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class GE extends Ab<GE> {
+   static int a(GE var0) {
+      return var0.ais;
+   }
+
+   static int b(GE var0) {
+      return var0.ait;
+   }
+
    private final List<Gy> buttons = new ArrayList<>();
    private final boolean aiq;
    private final int air;

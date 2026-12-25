@@ -6,6 +6,10 @@ import org.apache.commons.lang3.mutable.MutableBoolean;
 import org.apache.commons.lang3.mutable.MutableDouble;
 
 public class xG extends xU {
+   static IR a(xG var0) {
+      return var0.TW;
+   }
+
    private zu<?> a(IR var1, String var2, aCN var3, aCN var4) {
       IS var5 = db.getInstance().fI().zX();
       aCN var6 = this.TW.Hx() ? null : aCN.afV.brk();

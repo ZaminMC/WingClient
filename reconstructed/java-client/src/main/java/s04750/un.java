@@ -9,6 +9,14 @@ import java.util.Arrays;
 import java.util.Collection;
 
 public class un extends uv<aib> {
+   static Hr a(un var0) {
+      return var0.Pb;
+   }
+
+   static DateFormat b(un var0) {
+      return var0.OZ;
+   }
+
    private long currentTime;
    private long Oe;
    private DateFormat OZ = new SimpleDateFormat("mm:ss");

@@ -15,6 +15,10 @@ import org.lwjgl.opengl.GL30;
 import org.lwjgl.opengl.GL31;
 
 public class g {
+   static int a(g var0) {
+      return var0.asN;
+   }
+
    private static final ExecutorService atd = Executors.newSingleThreadExecutor();
    private static int ate = 0;
    private final int id = ate++;

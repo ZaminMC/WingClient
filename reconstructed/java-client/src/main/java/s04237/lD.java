@@ -3,6 +3,10 @@ import mc.*;
 
 
 public class lD extends yM implements lC {
+   static zq a(lD var0) {
+      return var0.DI;
+   }
+
    private final net.badlion.a.gz DP = new net.badlion.a.gz();
    private final net.badlion.a.zq DI;
    private final zt DJ;

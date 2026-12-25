@@ -14,6 +14,18 @@ import net.badlion.clientcommon.emotes.emotes.Emote;
 import net.badlion.clientcommon.util.Pair;
 
 public class lQ extends yM {
+   static void a(lQ var0, String var1) {
+      var0.aK(var1);
+   }
+
+   static List a(lQ var0) {
+      return var0.Ea;
+   }
+
+   static IR b(lQ var0) {
+      return var0.TW;
+   }
+
    public static final float DX = 1000.0F;
    public static final float DY = 1000.0F;
    private static final Map<Class<? extends yM>, Pair<String, String>> DZ = new LinkedHashMap<>();

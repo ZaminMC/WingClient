@@ -9,6 +9,51 @@ import org.apache.commons.lang3.mutable.MutableDouble;
 import org.apache.commons.lang3.mutable.MutableInt;
 
 public class atn extends net.badlion.clientcommon.mods.render.bF {
+   static boolean a(atn var0, boolean var1) {
+      var0.bZd = var1;
+      return var1;
+   }
+
+   static atn.a a(atn var0, atn.a var1) {
+      var0.toggleSneakRenderMode = var1;
+      return var1;
+   }
+
+   static MutableBoolean b(atn var0) {
+      return var0.indicator;
+   }
+
+   static cx c(atn var0) {
+      return var0.bZe;
+   }
+
+   static String a(atn var0, String var1) {
+      var0.sprintingText = var1;
+      return var1;
+   }
+
+   static MutableBoolean d(atn var0) {
+      return var0.flyIndicator;
+   }
+
+   static String b(atn var0, String var1) {
+      var0.flyingText = var1;
+      return var1;
+   }
+
+   static boolean e(atn var0) {
+      return var0.warned;
+   }
+
+   static boolean b(atn var0, boolean var1) {
+      var0.warned = var1;
+      return var1;
+   }
+
+   static MutableDouble f(atn var0) {
+      return var0.flyModifier;
+   }
+
 
    static atm a(atn var0) {
       return var0.getToggleSneak();

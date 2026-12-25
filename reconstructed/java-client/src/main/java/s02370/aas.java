@@ -9,6 +9,10 @@ import net.badlion.clientcommon.event.Event;
 import org.apache.commons.lang3.mutable.MutableBoolean;
 
 public class aas extends Ys {
+   static List a(aas var0) {
+      return var0.blockList;
+   }
+
    private static final List<String> aTb = new ArrayList<>();
    private static final List<aas.b> aTc = new ArrayList<>();
    private static boolean aTd = false;

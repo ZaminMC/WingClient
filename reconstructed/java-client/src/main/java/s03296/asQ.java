@@ -27,6 +27,14 @@ import org.apache.logging.log4j.Logger;
    bpW = "3.9"
 )
 public class asQ extends Ys implements Yt {
+   static Set a(asQ var0) {
+      return var0.lockedSlots;
+   }
+
+   static asU b(asQ var0) {
+      return var0.survivalDeathCounter;
+   }
+
    private static final Logger LOGGER = LogManager.getLogger(asQ.class);
    private static Xl bXQ;
    private static Xl bXR;

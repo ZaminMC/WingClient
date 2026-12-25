@@ -5,6 +5,39 @@ import mc.*;
 import java.util.List;
 
 public class BY extends Bk {
+   static aCU a(BY var0) {
+      return var0.aah;
+   }
+
+   static int b(BY var0) {
+      return var0.aaj;
+   }
+
+   static int c(BY var0) {
+      return var0.aaj;
+   }
+
+   static int a(BY var0, int var1) {
+      var0.aaj = var1;
+      return var1;
+   }
+
+   static List d(BY var0) {
+      return var0.aai;
+   }
+
+   static void a(BY var0, aCU var1) {
+      var0.F(var1);
+   }
+
+   static zt e(BY var0) {
+      return var0.CL();
+   }
+
+   static int f(BY var0) {
+      return var0.aaj;
+   }
+
    private zu<?> ZW;
    private final aCU aah;
    private final List<aCU> aai;

@@ -14,6 +14,15 @@ import java.util.Set;
 import net.badlion.clientcommon.event.Event;
 
 public class aro extends ait {
+   static aro.a a(aro var0) {
+      return var0.bSK;
+   }
+
+   static aro.a a(aro var0, aro.a var1) {
+      var0.bSK = var1;
+      return var1;
+   }
+
    private static final aCN bSB = new aCN(1.0F, 0.0F, 0.0F, 1.0F);
    private static final aCN bSC = new aCN(Integer.MIN_VALUE);
    private static final aRe bSD = new aRe().id(true).ie(false);

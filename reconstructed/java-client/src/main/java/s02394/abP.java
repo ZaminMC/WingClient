@@ -22,6 +22,23 @@ import org.joml.Vector3d;
    bpW = "3.11.1"
 )
 public class abP extends Ys implements Yt {
+   static double a(abP var0, abP.b var1) {
+      return var0.a(var1);
+   }
+
+   static MutableDouble a(abP var0) {
+      return var0.iconSize;
+   }
+
+   static String b(abP var0) {
+      return var0.textureKey;
+   }
+
+   static String a(abP var0, String var1) {
+      var0.textureKey = var1;
+      return var1;
+   }
+
    private static final Logger LOGGER = LogManager.getLogger(abP.class);
    private static final Map<UUID, abP.b> aUZ = new ConcurrentHashMap<>();
    private static final List<abP.b> aqj = new ArrayList<>();

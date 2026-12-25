@@ -17,6 +17,14 @@ import net.badlion.a.zt;
 import net.badlion.a.zu;
 
 public class Q extends qH {
+   static void a(Q var0) {
+      var0.save();
+   }
+
+   static void b(Q var0) {
+      var0.Cd();
+   }
+
    private P.a bII;
    private EN bIJ;
    private EN bIK;

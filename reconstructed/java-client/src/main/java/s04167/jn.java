@@ -16,11 +16,6 @@ import org.apache.logging.log4j.Logger;
 import org.jetbrains.annotations.NotNull;
 
 public class jn extends yM {
-
-   static Set<String> b(jn var0) {
-      return var0.BQ;
-   }
-
    static jn.a a(jn var0) {
       return var0.BM;
    }
@@ -28,6 +23,10 @@ public class jn extends yM {
    static jn.a a(jn var0, jn.a var1) {
       var0.BM = var1;
       return var1;
+   }
+
+   static Set<String> b(jn var0) {
+      return var0.BQ;
    }
 
    private static final Logger LOGGER = LogManager.getLogger(jn.class);

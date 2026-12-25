@@ -23,6 +23,10 @@ import org.apache.commons.lang3.mutable.MutableInt;
 import org.apache.commons.lang3.time.FastDateFormat;
 
 public class M extends bF {
+   static void a(M var0, boolean var1, boolean var2) {
+      var0.q(var1, var2);
+   }
+
    private static final FastDateFormat caG = FastDateFormat.getInstance("hh");
    private static final FastDateFormat caH = FastDateFormat.getInstance("HH");
    private static final FastDateFormat caI = FastDateFormat.getInstance("mm");

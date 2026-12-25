@@ -3,6 +3,37 @@ import mc.*;
 
 
 public class pr extends yM {
+   static String a(pr var0, String var1) {
+      var0.name = var1;
+      return var1;
+   }
+
+   static String b(pr var0, String var1) {
+      var0.ip = var1;
+      return var1;
+   }
+
+   static VJ.b a(pr var0, VJ.b var1) {
+      var0.Kg = var1;
+      return var1;
+   }
+
+   static String a(pr var0) {
+      return var0.ip;
+   }
+
+   static boolean b(pr var0) {
+      return var0.Kh;
+   }
+
+   static String c(pr var0) {
+      return var0.name;
+   }
+
+   static VJ.b d(pr var0) {
+      return var0.Kg;
+   }
+
    private final VJ Kf;
    private String name;
    private String ip;

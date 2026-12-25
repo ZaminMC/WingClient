@@ -5,6 +5,14 @@ import mc.*;
 import net.badlion.clientcommon.main.Launch;
 
 public class pL extends yM {
+   static EN a(pL var0) {
+      return var0.BY;
+   }
+
+   static OG b(pL var0) {
+      return var0.kq;
+   }
+
    @aBV
    public static final String KJ = LC.b("Your Party");
    private final OG kq = db.getInstance().fl();

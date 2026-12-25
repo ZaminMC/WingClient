@@ -3,6 +3,10 @@ import mc.*;
 
 
 public class DR extends zt implements zV.b {
+   static void a(DR var0) {
+      var0.toggle();
+   }
+
    private final im adf;
    private final String title;
    private final KV ko;

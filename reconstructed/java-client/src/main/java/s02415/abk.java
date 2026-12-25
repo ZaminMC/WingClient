@@ -8,6 +8,10 @@ import net.badlion.clientcommon.event.Event;
 import org.apache.commons.lang3.mutable.MutableBoolean;
 
 public class abk extends Ys {
+   static void a(abk var0) {
+      var0.aqQ();
+   }
+
    @aBP
    private Xv.a openMenuKeybind = Xv.a.KEY_SEMICOLON;
    @aBP

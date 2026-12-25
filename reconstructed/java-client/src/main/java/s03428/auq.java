@@ -21,6 +21,19 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class auq extends net.badlion.clientcommon.mods.render.bF {
+   static MutableBoolean a(auq var0) {
+      return var0.separateBoxes;
+   }
+
+   static b b(auq var0) {
+      return var0.sessionBox;
+   }
+
+   static boolean a(auq var0, boolean var1) {
+      var0.chA = var1;
+      return var1;
+   }
+
    private static final JsonParser chp = new JsonParser();
    private static final Logger LOGGER = LogManager.getLogger(auq.class);
    private static final gN chq = gO.c("hystats", "minecraft", "blc/textures/mod/icon/hystats.png").oN();

@@ -38,6 +38,14 @@ import org.apache.commons.lang3.mutable.MutableInt;
 import org.joml.Vector3dc;
 
 public class D extends bF {
+   static int a(D var0) {
+      return var0.cag;
+   }
+
+   static int b(D var0) {
+      return var0.cah;
+   }
+
    @aBP
    private final MutableBoolean alwaysShow = new MutableBoolean(false);
    @aBP

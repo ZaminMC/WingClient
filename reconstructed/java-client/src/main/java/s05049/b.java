@@ -33,6 +33,10 @@ import org.cef.network.CefCookieManager;
 import sun.awt.FwDispatcher;
 
 public class b {
+   static CefApp a(b var0) {
+      return var0.mZ;
+   }
+
    private static volatile boolean mV = false;
    private static volatile boolean mW = false;
    private static final Logger LOGGER = LogManager.getLogger(net.badlion.clientcommon.cef.b.class);

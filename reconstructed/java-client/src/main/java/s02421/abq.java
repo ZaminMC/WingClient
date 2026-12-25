@@ -17,6 +17,34 @@ import org.apache.commons.lang3.mutable.MutableDouble;
 import org.jetbrains.annotations.NotNull;
 
 public class abq extends Ys {
+   static az a(abq var0) {
+      return var0.customSky;
+   }
+
+   static MutableDouble b(abq var0) {
+      return var0.waterOpacity;
+   }
+
+   static MutableBoolean c(abq var0) {
+      return var0.biggerUhcItems;
+   }
+
+   static List d(abq var0) {
+      return var0.itemEntries;
+   }
+
+   static String a(abq var0, String var1) {
+      return var0.fo(var1);
+   }
+
+   static String a(abq var0, Vg var1) {
+      return var0.p(var1);
+   }
+
+   static MutableDouble e(abq var0) {
+      return var0.fishingRodLineWidth;
+   }
+
    public static final String aUQ = "pt_barrier_outline";
    public static final int aUR = 64;
    public static Object aUS = null;

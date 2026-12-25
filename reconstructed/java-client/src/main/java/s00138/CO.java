@@ -3,6 +3,10 @@ import mc.*;
 
 
 public class CO extends zu<CR> {
+   static aCN a(CO var0, Jm var1) {
+      return var0.e(var1);
+   }
+
    private final UD abD;
    private final aND Yv = new aND(0.0F, 10.0F);
    private boolean Yl = false;

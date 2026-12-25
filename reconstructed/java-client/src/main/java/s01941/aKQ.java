@@ -24,6 +24,10 @@ import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 
 public class aKQ {
+   static void a(aKQ var0) {
+      var0.clearCaches();
+   }
+
    private static final Logger LOGGER = LogManager.getLogger(aKQ.class);
    private static final Comparator<aKP> COMPARATOR = new aKR();
    private volatile boolean active = false;

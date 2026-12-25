@@ -5,6 +5,10 @@ import mc.*;
 import java.util.Iterator;
 
 public class f<E> implements Iterable<f.b<E>> {
+   static f.b a(f var0) {
+      return var0.asV;
+   }
+
    private f.b<E> asV = null;
    private f.b<E> asW = null;
    private int size = 0;

@@ -26,6 +26,14 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class LJ {
+   static boolean a(LJ var0) {
+      return var0.initialized;
+   }
+
+   static void a(LJ var0, LR var1) {
+      var0.a(var1);
+   }
+
    private static final Logger LOGGER = LogManager.getLogger(LJ.class);
    private final Map<aBZ, Queue<aCd>> atn = new ConcurrentHashMap<>();
    private final Map<UUID, String> blockedUsers = new HashMap<>();

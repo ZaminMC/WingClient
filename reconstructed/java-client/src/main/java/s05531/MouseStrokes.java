@@ -39,6 +39,33 @@ import org.apache.commons.lang3.mutable.MutableDouble;
    bpW = "3.6"
 )
 public class MouseStrokes extends aO<net.badlion.clientcommon.mods.render.mousestrokes.a> {
+   static f a(MouseStrokes var0) {
+      return var0.box;
+   }
+
+   static f a(MouseStrokes var0, f var1) {
+      var0.ckM = var1;
+      return var1;
+   }
+
+   static f b(MouseStrokes var0, f var1) {
+      var0.box = var1;
+      return var1;
+   }
+
+   static f b(MouseStrokes var0) {
+      return var0.box;
+   }
+
+   static MouseStrokes.DotType a(MouseStrokes var0, MouseStrokes.DotType var1) {
+      var0.dotType = var1;
+      return var1;
+   }
+
+   static dO c(MouseStrokes var0) {
+      return var0.graphicModeSettings;
+   }
+
    @aBP
    private final MutableDouble sensitivity = new MutableDouble(7.0);
    @aBP

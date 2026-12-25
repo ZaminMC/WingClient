@@ -6,6 +6,10 @@ import com.google.common.base.Joiner;
 import java.util.ArrayList;
 
 public class CJ extends Ay<CJ> {
+   static String a(CJ var0) {
+      return var0.abq;
+   }
+
    private final String abq;
    private final aFS abr;
 

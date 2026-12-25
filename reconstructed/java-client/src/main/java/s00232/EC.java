@@ -14,6 +14,107 @@ import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 
 public class EC extends Ah<EC> {
+   static EC.g a(EC var0) {
+      return var0.adZ;
+   }
+
+   static EC.g a(EC var0, EC.g var1) {
+      var0.adZ = var1;
+      return var1;
+   }
+
+   static float b(EC var0) {
+      return var0.aed;
+   }
+
+   static int a(EC var0, int var1, EC.f var2, float var3) {
+      return var0.a(var1, var2, var3);
+   }
+
+   static int a(EC var0, int var1) {
+      return var0.ba(var1);
+   }
+
+   static int b(EC var0, int var1) {
+      return var0.bb(var1);
+   }
+
+   static StringBuilder c(EC var0) {
+      return var0.adQ;
+   }
+
+   static void a(EC var0, int var1, int var2) {
+      var0.W(var1, var2);
+   }
+
+   static boolean d(EC var0) {
+      return var0.adS;
+   }
+
+   static int c(EC var0, int var1) {
+      return var0.bc(var1);
+   }
+
+   static void a(EC var0, EX var1) {
+      var0.a(var1);
+   }
+
+   static int e(EC var0) {
+      return var0.aeb;
+   }
+
+   static int d(EC var0, int var1) {
+      return var0.be(var1);
+   }
+
+   static void g(EC var0) {
+      var0.DP();
+   }
+
+   static int a(EC var0, int var1, int var2, boolean var3) {
+      return var0.f(var1, var2, var3);
+   }
+
+   static float a(EC var0, float var1) {
+      var0.aec = var1;
+      return var1;
+   }
+
+   static float b(EC var0, int var1, int var2) {
+      return var0.X(var1, var2);
+   }
+
+   static float b(EC var0, float var1) {
+      var0.aed = var1;
+      return var1;
+   }
+
+   static float h(EC var0) {
+      return var0.aec;
+   }
+
+   static float a(EC var0, float var1, Jm var2) {
+      return var0.a(var1, var2);
+   }
+
+   static float i(EC var0) {
+      return var0.XJ;
+   }
+
+   static float c(EC var0, float var1) {
+      var0.aee = var1;
+      return var1;
+   }
+
+   static long a(EC var0, long var1) {
+      var0.aet = var1;
+      return var1;
+   }
+
+   static int j(EC var0) {
+      return var0.DO();
+   }
+
    private static final int adM = 500;
    private static final float adN = 0.2F;
    private static final int adO = 500;

@@ -24,6 +24,18 @@ import org.joml.Vector3dc;
 import org.lwjgl.opengl.GL11;
 
 public class agf extends net.badlion.clientcommon.mods.render.bF {
+   static void a(agf var0) {
+      var0.azt();
+   }
+
+   static MutableBoolean b(agf var0) {
+      return var0.showPath;
+   }
+
+   static MutableBoolean c(agf var0) {
+      return var0.showPathDirection;
+   }
+
    public static final String bdv = LC.cW("ReplayMod");
    private static final WJ bdw = db.jd.dY("blc/textures/slideout/replay/world-marker.png");
    private static final WJ bdx = db.jd.dY("blc/textures/slideout/replay/recording.png");

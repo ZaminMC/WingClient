@@ -12,6 +12,39 @@ import java.util.Map.Entry;
 import org.joml.Vector3d;
 
 public class sA extends yM {
+   static He a(sA var0) {
+      return var0.NB;
+   }
+
+   static He a(sA var0, He var1) {
+      var0.NB = var1;
+      return var1;
+   }
+
+   static String a(sA var0, agC.a var1) {
+      return var0.a(var1);
+   }
+
+   static boolean b(sA var0) {
+      return var0.ND;
+   }
+
+   static agw c(sA var0) {
+      return var0.wt();
+   }
+
+   static Hq d(sA var0) {
+      return var0.Nx;
+   }
+
+   static List e(sA var0) {
+      return var0.Ny;
+   }
+
+   static void f(sA var0) {
+      var0.wu();
+   }
+
    private final Hq Nx;
    private final List<He> Ny = new ArrayList<>();
    private final zt Nz;

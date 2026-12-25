@@ -29,6 +29,15 @@ import org.apache.logging.log4j.Logger;
 import org.jetbrains.annotations.Nullable;
 
 public class db {
+   static boolean a(db var0, boolean var1) {
+      var0.kI = var1;
+      return var1;
+   }
+
+   static aBS a(db var0) {
+      return var0.mcVersion;
+   }
+
    public static final String iO = "4.4";
    public static final String iP = "4.4.4";
    public static final Gson iQ;

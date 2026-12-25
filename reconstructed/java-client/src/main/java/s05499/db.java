@@ -28,6 +28,20 @@ import org.apache.commons.lang3.mutable.MutableBoolean;
 import org.apache.commons.lang3.mutable.MutableInt;
 
 public class db extends bF {
+   static MutableBoolean a(db var0) {
+      return var0.activated;
+   }
+
+   static String a(db var0, String var1) {
+      var0.textModPrefix = var1;
+      return var1;
+   }
+
+   static gp a(db var0, gp var1) {
+      var0.bYX = var1;
+      return var1;
+   }
+
    private final transient DecimalFormat ccF = new DecimalFormat("0.00");
    @aBP
    private String textModPrefix = "Time";

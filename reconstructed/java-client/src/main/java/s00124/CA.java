@@ -5,6 +5,43 @@ import mc.*;
 import net.badlion.clientcommon.mods.render.crosshair.Preset;
 
 class CA extends Ay<CA> {
+   static CA.a a(CA var0) {
+      return var0.abf;
+   }
+
+   static int b(CA var0) {
+      return var0.Bm();
+   }
+
+   static int c(CA var0) {
+      return var0.Bn();
+   }
+
+   static yM d(CA var0) {
+      return var0.Hv;
+   }
+
+   static HJ e(CA var0) {
+      return var0.Dw;
+   }
+
+   static yM f(CA var0) {
+      return var0.Hv;
+   }
+
+   static HJ a(CA var0, HJ var1) {
+      var0.Dw = var1;
+      return var1;
+   }
+
+   static void g(CA var0) {
+      var0.Dc();
+   }
+
+   static boolean h(CA var0) {
+      return var0.Yl;
+   }
+
    private final Preset preset;
    private final net.badlion.clientcommon.mods.render.aq crosshair;
    private HJ Dw;

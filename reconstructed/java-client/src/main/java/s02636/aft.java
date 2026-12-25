@@ -10,6 +10,14 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 class aft {
+   static AtomicReference a(aft var0) {
+      return var0.bbB;
+   }
+
+   static void b(aft var0) {
+      var0.axu();
+   }
+
    private static final String bbA = "https://assets.badlion.net/mods/nickhider-words.json";
    private static final Logger LOGGER = LogManager.getLogger(aft.class);
    private final AtomicReference<List<String>> bbB;

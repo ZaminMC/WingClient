@@ -20,6 +20,33 @@ import org.apache.commons.lang3.mutable.MutableInt;
 import org.jetbrains.annotations.NotNull;
 
 public class avQ extends net.badlion.clientcommon.mods.render.bF {
+   static avQ.a a(avQ var0, avQ.a var1) {
+      var0.displayType = var1;
+      return var1;
+   }
+
+   static awa a(avQ var0, awa var1) {
+      var0.cursorType = var1;
+      return var1;
+   }
+
+   static awb a(avQ var0) {
+      return var0.fullMapSettings;
+   }
+
+   static boolean a(avQ var0, boolean var1) {
+      var0.azE = var1;
+      return var1;
+   }
+
+   static MutableDouble b(avQ var0) {
+      return var0.waterOpacity;
+   }
+
+   static MutableDouble c(avQ var0) {
+      return var0.waterDepth;
+   }
+
    private static final WJ ciU = db.jd.dY("blc/textures/map/background.png");
    private static final WJ ciV = db.jd.dY("blc/textures/map/background2.png");
    private static final WJ ciW = db.jd.dY("blc/textures/map/flat2.png");

@@ -6,6 +6,14 @@ import java.util.Collection;
 import java.util.Collections;
 
 public class tv extends tq {
+   static long a(tv var0) {
+      return var0.currentTime;
+   }
+
+   static long b(tv var0) {
+      return var0.Oe;
+   }
+
    private final long currentTime;
    private final long Oe;
 

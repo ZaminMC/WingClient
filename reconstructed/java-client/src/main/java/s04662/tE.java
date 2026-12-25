@@ -3,6 +3,10 @@ import mc.*;
 
 
 public class tE extends tN {
+   static void a(tE var0, Yq var1) {
+      var0.q(var1);
+   }
+
    private final tx Ol;
 
    public tE(tx var1) {

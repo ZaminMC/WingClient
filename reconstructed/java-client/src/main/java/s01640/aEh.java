@@ -9,6 +9,22 @@ import java.util.HashSet;
 import java.util.UUID;
 
 public class aEh {
+   static int a(aEh var0, BufferedImage var1) {
+      return var0.q(var1);
+   }
+
+   static int b(aEh var0, BufferedImage var1) {
+      return var0.r(var1);
+   }
+
+   static HashMap a(aEh var0) {
+      return var0.cxo;
+   }
+
+   static HashSet b(aEh var0) {
+      return var0.cxp;
+   }
+
    private HashMap<UUID, aEh.a> cxo = new HashMap<>();
    private HashSet<UUID> cxp = new HashSet<>();
    public static aEh cxq = new aEh();

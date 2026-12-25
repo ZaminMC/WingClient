@@ -9,6 +9,10 @@ import java.util.Collections;
 import java.util.Map;
 
 public class aPi implements VA {
+   static Map a(aPi var0, MinecraftProfileTexture var1) {
+      return var0.a(var1);
+   }
+
    private static final Field cUW;
    private final bnp cUX;
 

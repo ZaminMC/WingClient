@@ -28,6 +28,10 @@ import org.apache.logging.log4j.Logger;
 import org.jetbrains.annotations.NotNull;
 
 public class axJ extends Ys implements Yt {
+   static List b(axJ var0) {
+      return var0.newWaypoints;
+   }
+
    private static final Pattern cmM = Pattern.compile(".*?(BLCWP:[-A-Za-z0-9+/]*={0,3};).*");
    private static final Logger LOGGER = LogManager.getLogger(axJ.class);
    @aBP

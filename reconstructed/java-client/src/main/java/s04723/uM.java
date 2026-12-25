@@ -8,6 +8,28 @@ import java.util.Collections;
 import java.util.List;
 
 public class uM extends yM {
+   static void a(uM var0, aID var1) {
+      var0.a(var1);
+   }
+
+   static String a(uM var0, String var1) {
+      var0.Px = var1;
+      return var1;
+   }
+
+   static void a(uM var0, aIC var1) {
+      var0.a(var1);
+   }
+
+   static void a(uM var0, aID var1, int var2, List var3) {
+      var0.a(var1, var2, var3);
+   }
+
+   static List a(uM var0, List var1) {
+      var0.Pw = var1;
+      return var1;
+   }
+
    private static String Ps = db.jl.ad("debug-pack-icon", "blc/textures/gui/modprofile/default_icon.png");
    private static final int Pt = 9;
    private static final int Pu = 9;

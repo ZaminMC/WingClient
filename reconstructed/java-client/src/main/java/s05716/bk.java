@@ -22,6 +22,10 @@ import org.lwjgl.opengl.GL20;
 import org.lwjgl.opengl.GL30;
 
 public class bk {
+   static Map a(bk var0) {
+      return var0.aAu;
+   }
+
    private static final Logger LOGGER = LogManager.getLogger(bk.class);
    public static final char cGT = '❘';
    private final Map<bk.b, bk.a> aAu = new EnumMap<>(bk.b.class);

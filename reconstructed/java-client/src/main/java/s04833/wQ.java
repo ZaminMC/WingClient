@@ -12,6 +12,18 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class wQ extends yM {
+   static Executor b(wQ var0) {
+      return var0.NO;
+   }
+
+   static zu d(wQ var0) {
+      return var0.RC;
+   }
+
+   static List e(wQ var0) {
+      return var0.RE;
+   }
+
 
    static EI c(wQ var0) {
       return var0.RB;

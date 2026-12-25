@@ -9,6 +9,14 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class HT extends Ab<HT> {
+   static aAi c(HT var0) {
+      return var0.ajU;
+   }
+
+   static wQ d(HT var0) {
+      return var0.ajV;
+   }
+
    private static final Logger LOGGER = LogManager.getLogger(HT.class);
    private final wQ ajV;
    private final aAi ajU;

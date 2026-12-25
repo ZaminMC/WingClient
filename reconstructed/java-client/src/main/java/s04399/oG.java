@@ -33,6 +33,74 @@ import org.apache.logging.log4j.Logger;
 import org.jetbrains.annotations.NotNull;
 
 public class oG extends yM {
+   static aIR a(oG var0) {
+      return var0.Iw;
+   }
+
+   static List b(oG var0) {
+      return var0.tN();
+   }
+
+   static List c(oG var0) {
+      return var0.tM();
+   }
+
+   static List d(oG var0) {
+      return var0.tL();
+   }
+
+   static List e(oG var0) {
+      return var0.tK();
+   }
+
+   static List f(oG var0) {
+      return var0.tJ();
+   }
+
+   static List g(oG var0) {
+      return var0.tI();
+   }
+
+   static List h(oG var0) {
+      return var0.tH();
+   }
+
+   static List i(oG var0) {
+      return var0.tG();
+   }
+
+   static List j(oG var0) {
+      return var0.tF();
+   }
+
+   static List k(oG var0) {
+      return var0.tC();
+   }
+
+   static List l(oG var0) {
+      return var0.tE();
+   }
+
+   static List m(oG var0) {
+      return var0.tD();
+   }
+
+   static List n(oG var0) {
+      return var0.tO();
+   }
+
+   static List o(oG var0) {
+      return var0.tB();
+   }
+
+   static List p(oG var0) {
+      return var0.tA();
+   }
+
+   static List q(oG var0) {
+      return var0.tz();
+   }
+
    private static final Logger LOGGER = LogManager.getLogger(oG.class);
    private static final Map<String, Object> Ih = new oH();
    private static final String[] Ii = new String[]{

@@ -5,6 +5,19 @@ import mc.*;
 import java.util.List;
 
 public class Ik extends zu<Ik> {
+   static int a(Ik var0) {
+      return var0.page;
+   }
+
+   static int a(Ik var0, int var1) {
+      var0.page = var1;
+      return var1;
+   }
+
+   static cx b(Ik var0) {
+      return var0.aiu;
+   }
+
    private final List<List<zu<?>>> elements;
    private final net.badlion.clientcommon.util.cx<Integer> aiu;
    private final Ik.b akB;

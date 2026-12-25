@@ -10,6 +10,38 @@ import org.apache.commons.lang3.mutable.MutableInt;
    bpW = "3.7"
 )
 public class aaW extends Ys {
+   static int a(aaW var0, b var1) {
+      return var0.c(var1);
+   }
+
+   static MutableInt a(aaW var0) {
+      return var0.hotbarScale;
+   }
+
+   static MutableInt b(aaW var0) {
+      return var0.crosshairScale;
+   }
+
+   static MutableInt c(aaW var0) {
+      return var0.inventoryScale;
+   }
+
+   static MutableInt d(aaW var0) {
+      return var0.miscInventoryScale;
+   }
+
+   static MutableInt e(aaW var0) {
+      return var0.chestScale;
+   }
+
+   static MutableInt f(aaW var0) {
+      return var0.craftingTableScale;
+   }
+
+   static MutableInt g(aaW var0) {
+      return var0.miscContainerScale;
+   }
+
    private static final boolean aUw = db.getInstance().fr().is1_17AndUp();
    private static final aaW.b aUx = new aaW.b();
    public static aaW.c aUy = null;

@@ -42,6 +42,15 @@ import org.apache.commons.lang3.mutable.MutableInt;
 import org.apache.commons.lang3.text.WordUtils;
 
 public class aQ extends bF implements Yt {
+   static Map a(aQ var0, Map var1) {
+      var0.cbE = var1;
+      return var1;
+   }
+
+   static MutableDouble a(aQ var0) {
+      return var0.gradientHeight;
+   }
+
    private static final String link = "https://assets.badlion.net/mods/blockheightv3.json";
    private static final WJ cbD = net.badlion.a.db.jd.dY("minecraft:blc/heightoverlay/barrier.png");
    private transient Map<String, Map<String, Integer>> cbE = new HashMap<>();

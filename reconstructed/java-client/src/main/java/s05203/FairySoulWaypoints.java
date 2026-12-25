@@ -33,6 +33,11 @@ import org.apache.logging.log4j.Logger;
 import org.joml.Vector3d;
 
 public class FairySoulWaypoints extends Ys {
+   static Map a(FairySoulWaypoints var0, Map var1) {
+      var0.bHS = var1;
+      return var1;
+   }
+
    private static final Logger LOGGER = LogManager.getLogger(FairySoulWaypoints.class);
    private static final WJ bnJ = db.jd.dY("textures/entity/beacon_beam.png");
    private static final String bHO = "https://assets.badlion.net/mods/fairysouls.json";

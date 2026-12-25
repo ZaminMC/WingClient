@@ -3,6 +3,10 @@ import mc.*;
 
 
 public class zq extends zt {
+   static void a(zq var0, int var1) {
+      var0.aG(var1);
+   }
+
    private final Ay<?>[] VO;
    private net.badlion.clientcommon.mods.render.aY horizontalAlignment;
    private net.badlion.clientcommon.mods.render.dq verticalAlignment;

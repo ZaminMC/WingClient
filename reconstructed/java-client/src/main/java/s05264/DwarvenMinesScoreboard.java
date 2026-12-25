@@ -53,6 +53,18 @@ import org.apache.logging.log4j.Logger;
    bpW = "3.5"
 )
 public class DwarvenMinesScoreboard extends bF {
+   static String a(DwarvenMinesScoreboard var0) {
+      return var0.bNd;
+   }
+
+   static DwarvenMinesScoreboard.DrillDisplayMode b(DwarvenMinesScoreboard var0) {
+      return var0.drillDisplayMode;
+   }
+
+   static List c(DwarvenMinesScoreboard var0) {
+      return var0.bRt;
+   }
+
    private static final Logger LOGGER = LogManager.getLogger(DwarvenMinesScoreboard.class);
    private static final aCN bIq = new aCN(-1);
    private static final String bRl = "https://assets.badlion.net/mods/mining_commissions.json";

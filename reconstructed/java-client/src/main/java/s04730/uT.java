@@ -23,6 +23,67 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class uT extends yM {
+   static LinkedHashSet a(uT var0) {
+      return var0.PQ;
+   }
+
+   static void a(uT var0, File var1) {
+      var0.f(var1);
+   }
+
+   static String a(uT var0, String var1) {
+      var0.PS = var1;
+      return var1;
+   }
+
+   static CY b(uT var0) {
+      return var0.PH;
+   }
+
+   static void c(uT var0) {
+      var0.xj();
+   }
+
+   static List d(uT var0) {
+      return var0.PX;
+   }
+
+   static void a(uT var0, Da var1, Da var2, CY var3) {
+      var0.i(var1, var2, var3);
+   }
+
+   static void e(uT var0) {
+      var0.wY();
+   }
+
+   static Dw f(uT var0) {
+      return var0.PJ;
+   }
+
+   static void g(uT var0) {
+      var0.xi();
+   }
+
+   static void h(uT var0) {
+      var0.xe();
+   }
+
+   static Map i(uT var0) {
+      return var0.PM;
+   }
+
+   static void b(uT var0, String var1) {
+      var0.bu(var1);
+   }
+
+   static void j(uT var0) {
+      var0.wZ();
+   }
+
+   static void a(uT var0, int var1, int var2, HE var3) {
+      var0.a(var1, var2, var3);
+   }
+
    private static final Logger LOGGER = LogManager.getLogger(uT.class);
    @aBV
    public static final String PC = LC.b("Resource Packs");

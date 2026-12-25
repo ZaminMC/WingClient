@@ -3,6 +3,10 @@ import mc.*;
 
 
 public class tO extends tN {
+   static void a(tO var0, tx var1) {
+      var0.a(var1);
+   }
+
    public tO() {
       this.p(this.wH());
       this.init();

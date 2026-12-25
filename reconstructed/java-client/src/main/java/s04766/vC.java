@@ -6,6 +6,64 @@ import java.io.File;
 import java.util.Iterator;
 
 public class vC extends yM {
+   static EJ a(vC var0) {
+      return var0.Qi;
+   }
+
+   static EJ b(vC var0) {
+      return var0.Qj;
+   }
+
+   static EJ c(vC var0) {
+      return var0.Qk;
+   }
+
+   static EJ d(vC var0) {
+      return var0.Ql;
+   }
+
+   static EJ e(vC var0) {
+      return var0.Qm;
+   }
+
+   static EJ f(vC var0) {
+      return var0.Qn;
+   }
+
+   static String a(vC var0, String var1) {
+      var0.format = var1;
+      return var1;
+   }
+
+   static String g(vC var0) {
+      return var0.xp();
+   }
+
+   static String h(vC var0) {
+      return var0.format;
+   }
+
+   static AO i(vC var0) {
+      return var0.Qp;
+   }
+
+   static String b(vC var0, String var1) {
+      var0.filename = var1;
+      return var1;
+   }
+
+   static AO j(vC var0) {
+      return var0.Qo;
+   }
+
+   static String k(vC var0) {
+      return var0.filename;
+   }
+
+   static EI l(vC var0) {
+      return var0.Qq;
+   }
+
    public static final File Qf = new File(db.minecraft.UE() + "/schematics");
    @aBV
    public static final String Qg = LC.b("Export Schematic");

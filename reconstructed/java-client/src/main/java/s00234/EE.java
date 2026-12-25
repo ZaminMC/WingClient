@@ -3,6 +3,26 @@ import mc.*;
 
 
 public class EE<T extends EE<?>> extends Ab<T> {
+   static float a(EE var0) {
+      return var0.aeQ;
+   }
+
+   static EC b(EE var0) {
+      return var0.aeP;
+   }
+
+   static float c(EE var0) {
+      return var0.aeR;
+   }
+
+   static float d(EE var0) {
+      return var0.aeS;
+   }
+
+   static void a(EE var0, float var1) {
+      var0.aA(var1);
+   }
+
    private final EC aeP;
    private float aeQ = -Float.MAX_VALUE;
    private float aeR = Float.MAX_VALUE;

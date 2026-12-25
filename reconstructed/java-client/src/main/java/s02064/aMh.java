@@ -7,6 +7,10 @@ import java.util.Iterator;
 import java.util.List;
 
 public class aMh {
+   static List a(aMh var0) {
+      return var0.entries;
+   }
+
    public static final aMo<aMh> cNx = new aMi();
    private final List<aMh.a> entries = new ArrayList<>();
 

@@ -6,6 +6,14 @@ import java.util.Collections;
 import java.util.Comparator;
 
 public class CR extends zu<CR> {
+   static aCN a(CR var0, Jm var1) {
+      return var0.e(var1);
+   }
+
+   static void a(CR var0, boolean var1) {
+      var0.bI(var1);
+   }
+
    public static final Comparator<UD> COMPARATOR = new CS();
    private final UD abz;
    private final AJ<?> abH;

@@ -16,6 +16,14 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class amC extends aiP {
+   static XS a(amC var0) {
+      return var0.bxQ;
+   }
+
+   static Optional a(amC var0, XS var1) {
+      return var0.b(var1);
+   }
+
    private static final Logger LOGGER = LogManager.getLogger(amC.class);
    private static final String bxM = "blc/skyblock/CropMilestones.json";
    private static final Pattern bxN = Pattern.compile(" (?<crop>[\\w ]+) (?<level>\\d+): (?<percent>\\d+(?:.\\d+)?)%");

@@ -8,6 +8,29 @@ import java.util.List;
 import java.util.Locale;
 
 public class AZ extends Ab<AZ> implements Bb {
+   static EC a(AZ var0) {
+      return var0.Zq;
+   }
+
+   static float a(AZ var0, float var1) {
+      var0.Zh = var1;
+      return var1;
+   }
+
+   static float b(AZ var0, float var1) {
+      var0.saturation = var1;
+      return var1;
+   }
+
+   static float c(AZ var0, float var1) {
+      var0.Zi = var1;
+      return var1;
+   }
+
+   static void b(AZ var0) {
+      var0.Cr();
+   }
+
    private final zt Zf;
    private final zt Zg;
    private final aCN color;

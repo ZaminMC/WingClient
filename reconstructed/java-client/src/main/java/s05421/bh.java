@@ -20,6 +20,11 @@ import net.badlion.clientcommon.event.Event;
 import org.apache.commons.lang3.mutable.MutableInt;
 
 public class bh extends bF {
+   static bh.a a(bh var0, bh.a var1) {
+      var0.displayType = var1;
+      return var1;
+   }
+
    @aBP
    private bh.a displayType = bh.a.PERCENT;
    private final transient auh aUF;

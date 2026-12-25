@@ -14,6 +14,10 @@ import org.lwjgl.opengl.GL11;
 import org.lwjgl.opengl.GLContext;
 
 public class cC extends net.badlion.clientcommon.util.j {
+   static Map a(cC var0) {
+      return var0.ic;
+   }
+
    private final Map<WJ, cv> ic = new ConcurrentHashMap<>();
    private long ie = 0L;
 

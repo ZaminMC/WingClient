@@ -6,6 +6,10 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class aMr {
+   static List a(aMr var0) {
+      return var0.entries;
+   }
+
    public static final aMo<aMr> cNx = new aMs();
    private final List<aMr.a> entries = new ArrayList<>();
 

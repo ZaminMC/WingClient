@@ -9,6 +9,24 @@ import net.badlion.clientcommon.util.Pair;
 import org.apache.commons.lang3.mutable.MutableBoolean;
 
 public class afa extends Ys {
+   static boolean a(afa var0, boolean var1) {
+      var0.baV = var1;
+      return var1;
+   }
+
+   static boolean a(afa var0) {
+      return var0.baV;
+   }
+
+   static boolean b(afa var0, boolean var1) {
+      var0.baW = var1;
+      return var1;
+   }
+
+   static boolean b(afa var0) {
+      return var0.baW;
+   }
+
    private static final aCN baT = new aCN(1073741824);
    @aBP
    private final MutableBoolean showInF5 = new MutableBoolean(false);

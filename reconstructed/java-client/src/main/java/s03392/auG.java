@@ -7,6 +7,30 @@ import java.util.List;
 import java.util.Map;
 
 public class auG extends net.badlion.clientcommon.mods.render.aO<auV> {
+   static dO a(auG var0) {
+      return var0.graphicModeSettings;
+   }
+
+   static LinkedList b(auG var0) {
+      return var0.childMods;
+   }
+
+   static void a(auG var0, auV var1) {
+      var0.a(var1);
+   }
+
+   static LinkedList c(auG var0) {
+      return var0.childMods;
+   }
+
+   static void d(auG var0) {
+      var0.biJ();
+   }
+
+   static LinkedList e(auG var0) {
+      return var0.childMods;
+   }
+
    private static final int cia = 20;
    private static final int cib = 60;
    private static final int cic = 96;

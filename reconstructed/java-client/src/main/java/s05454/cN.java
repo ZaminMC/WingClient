@@ -26,6 +26,39 @@ import org.apache.commons.lang3.mutable.MutableBoolean;
 import org.apache.commons.lang3.mutable.MutableInt;
 
 public class cN extends bF {
+   static String a(cN var0) {
+      return var0.ceB;
+   }
+
+   static String a(cN var0, String var1) {
+      var0.textModPrefix = var1;
+      return var1;
+   }
+
+   static gp a(cN var0, gp var1) {
+      var0.bYX = var1;
+      return var1;
+   }
+
+   static void a(cN var0, boolean var1) {
+      var0.gs(var1);
+   }
+
+   static WY a(cN var0, WY var1) {
+      var0.noLagMCColor = var1;
+      return var1;
+   }
+
+   static WY b(cN var0, WY var1) {
+      var0.mediumLagMCColor = var1;
+      return var1;
+   }
+
+   static WY c(cN var0, WY var1) {
+      var0.highLagMCColor = var1;
+      return var1;
+   }
+
    @aBP
    private final net.badlion.clientcommon.util.az reversed = new net.badlion.clientcommon.util.az(true);
    @aBP

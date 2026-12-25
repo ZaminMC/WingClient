@@ -9,6 +9,10 @@ import java.util.List;
 import org.jetbrains.annotations.NotNull;
 
 public class aOH implements Vd {
+   static og a(aOH var0) {
+      return var0.cUr;
+   }
+
    private final og cUr;
 
    protected aOH(og var1) {

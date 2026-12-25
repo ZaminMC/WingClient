@@ -35,6 +35,10 @@ import org.apache.commons.lang3.mutable.MutableInt;
 import org.joml.Vector3dc;
 
 public class a extends ait {
+   static void a(a var0) {
+      var0.aXL();
+   }
+
    public static final ast[] bQW = new ast[]{
       ast.CONTROL_SWITCH, ast.FTX_3070, ast.ELECTRON_TRANSMITTER, ast.ROBOTRON_REFLECTOR, ast.SYNTHETIC_HEART, ast.SUPERLITE_MOTOR
    };

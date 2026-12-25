@@ -7,6 +7,10 @@ import mc.axu;
 import org.jetbrains.annotations.Nullable;
 
 public class av extends axu implements PO {
+   static boolean a(av var0) {
+      return var0.eP;
+   }
+
    private boolean eK;
    private String title;
    private Uk eL;

@@ -9,6 +9,10 @@ import java.util.Iterator;
 import java.util.List;
 
 public class Gz extends Ab<Gz> {
+   static void a(Gz var0) {
+      var0.Fg();
+   }
+
    private final List<zu<?>> Jj = new ArrayList<>();
    private final zu<?> AG;
    private final zt aii;

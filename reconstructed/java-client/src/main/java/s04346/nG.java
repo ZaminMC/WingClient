@@ -8,6 +8,10 @@ import java.util.Map;
 import java.util.Set;
 
 public class nG extends qH {
+   static String a(nG var0) {
+      return var0.Hm;
+   }
+
    public static final int WIDTH = 800;
    public static final int HEIGHT = 950;
    private final String Hm;

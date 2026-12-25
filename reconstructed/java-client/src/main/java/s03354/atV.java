@@ -20,6 +20,10 @@ import net.badlion.clientcommon.util.Pair;
 import org.lwjgl.opengl.GL11;
 
 public class atV extends net.badlion.clientcommon.mods.render.bF {
+   static atT a(atV var0) {
+      return var0.cgo;
+   }
+
    private static final ExecutorService cgl = aBu.newFixedThreadPool(4, new ThreadFactoryBuilder().setNameFormat("Map Choose Thread #%d").build());
    private static final ConcurrentLinkedQueue<Pair<atV.b, BufferedImage>> cgm = new ConcurrentLinkedQueue<>();
    private transient Class<? extends atT> cgn;

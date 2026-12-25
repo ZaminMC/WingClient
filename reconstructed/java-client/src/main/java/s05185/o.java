@@ -35,6 +35,18 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class o extends aiP {
+   static AtomicBoolean a(o var0) {
+      return var0.blj;
+   }
+
+   static Runnable b(o var0) {
+      return var0.blh;
+   }
+
+   static Xl.b c(o var0) {
+      return var0.blg;
+   }
+
    private static final Logger LOGGER = LogManager.getLogger(o.class);
    private final Cache<Long, o.c.a.aR> blb = Caffeine.newBuilder().expireAfterAccess(15L, TimeUnit.MINUTES).build();
    private final Cache<Integer, Long> blc = Caffeine.newBuilder().expireAfterWrite(10L, TimeUnit.MINUTES).build();

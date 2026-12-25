@@ -15,6 +15,38 @@ import org.apache.logging.log4j.Logger;
 import org.jetbrains.annotations.Nullable;
 
 public class SZ {
+   static int a(SZ var0) {
+      return var0.maxY;
+   }
+
+   static PP b(SZ var0) {
+      return var0.aJI;
+   }
+
+   static String a(SZ var0, String var1, String var2, Uh var3) {
+      return var0.a(var1, var2, var3);
+   }
+
+   static aMQ c(SZ var0) {
+      return var0.aJG;
+   }
+
+   static AtomicReference d(SZ var0) {
+      return var0.aJH;
+   }
+
+   static void a(SZ var0, Qa var1, PP.a var2, aMR var3, boolean var4, Uh var5) {
+      var0.a(var1, var2, var3, var4, var5);
+   }
+
+   static void a(SZ var0, Qa var1, PP.a var2, String var3, String[] var4, Ui var5) {
+      var0.a(var1, var2, var3, var4, var5);
+   }
+
+   static String a(SZ var0, String var1, String var2, Uh var3, PP.a var4, boolean var5) {
+      return var0.a(var1, var2, var3, var4, var5);
+   }
+
    private static final Logger LOGGER = LogManager.getLogger(SZ.class);
    private final aMQ aJG;
    private final AtomicReference<Wr> aJH = new AtomicReference<>();

@@ -14,6 +14,11 @@ import net.badlion.a.aBP;
 import net.badlion.a.zu;
 
 public class as extends Ys {
+   static String a(as var0, String var1) {
+      var0.currentMCFont = var1;
+      return var1;
+   }
+
    @aBP
    private String currentMCFont = "Default";
 

@@ -11,6 +11,42 @@ import java.util.Map.Entry;
 import java.util.concurrent.atomic.AtomicReference;
 
 public class rQ extends yM {
+   static void a(rQ var0) {
+      var0.wd();
+   }
+
+   static void b(rQ var0) {
+      var0.save();
+   }
+
+   static void c(rQ var0) {
+      var0.we();
+   }
+
+   static void d(rQ var0) {
+      var0.delete();
+   }
+
+   static void e(rQ var0) {
+      var0.wf();
+   }
+
+   static AtomicReference f(rQ var0) {
+      return var0.MG;
+   }
+
+   static AtomicReference g(rQ var0) {
+      return var0.MF;
+   }
+
+   static void h(rQ var0) {
+      var0.wh();
+   }
+
+   static void a(rQ var0, String var1, cx var2) {
+      var0.b(var1, var2);
+   }
+
    private final zu<?> ME;
    private final AtomicReference<List<rQ.a>> MF = new AtomicReference<>();
    private final AtomicReference<rQ.a> MG = new AtomicReference<>();

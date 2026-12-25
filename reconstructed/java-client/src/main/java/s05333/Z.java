@@ -35,6 +35,66 @@ import org.apache.commons.lang3.StringUtils;
 import org.apache.commons.lang3.mutable.MutableInt;
 
 public class Z extends bF {
+   static void a(Z var0) {
+      var0.bdW();
+   }
+
+   static void b(Z var0) {
+      var0.bak();
+   }
+
+   static boolean a(Z var0, boolean var1) {
+      var0.caZ = var1;
+      return var1;
+   }
+
+   static void c(Z var0) {
+      var0.bdV();
+   }
+
+   static MutableInt d(Z var0) {
+      return var0.textModDecimal;
+   }
+
+   static cx e(Z var0) {
+      return var0.aTQ;
+   }
+
+   static aui a(Z var0, aui var1) {
+      var0.modOrientation = var1;
+      return var1;
+   }
+
+   static String a(Z var0, String var1) {
+      var0.textModX = var1;
+      return var1;
+   }
+
+   static String b(Z var0, String var1) {
+      var0.textModY = var1;
+      return var1;
+   }
+
+   static String c(Z var0, String var1) {
+      var0.textModZ = var1;
+      return var1;
+   }
+
+   static String d(Z var0, String var1) {
+      var0.textModF = var1;
+      return var1;
+   }
+
+   static String e(Z var0, String var1) {
+      var0.textModBiome = var1;
+      return var1;
+   }
+
+   static String f(Z var0, String var1) {
+      var0.textModChunk = var1;
+      return var1;
+   }
+
    @aBP
    private aCN primaryColor = new aCN(-1);
    @aBP

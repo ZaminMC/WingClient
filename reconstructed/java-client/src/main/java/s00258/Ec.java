@@ -8,6 +8,14 @@ import java.util.Locale;
 import java.util.concurrent.Executors;
 
 public class Ec<T extends Ec<?>> extends Ab<T> {
+   static List a(Ec var0) {
+      return var0.Ea;
+   }
+
+   static yM b(Ec var0) {
+      return var0.Hv;
+   }
+
    private final List<Ei<?>> Ea = new ArrayList<>();
    private String CU = "";
 

@@ -6,6 +6,10 @@ import java.util.List;
 import org.jetbrains.annotations.Nullable;
 
 public class zJ extends zt {
+   static aeN a(zJ var0) {
+      return var0.WS;
+   }
+
    private static final aCN WR = new aCN(1895825407);
    private final aeN WS;
    private boolean Hx;

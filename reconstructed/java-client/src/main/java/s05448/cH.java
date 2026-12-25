@@ -30,6 +30,10 @@ import org.apache.commons.lang3.mutable.MutableBoolean;
 import org.apache.commons.lang3.mutable.MutableInt;
 
 public class cH extends bF {
+   static String a(cH var0) {
+      return var0.getText();
+   }
+
    @aBP
    @aBX(
       bpW = "4.4"

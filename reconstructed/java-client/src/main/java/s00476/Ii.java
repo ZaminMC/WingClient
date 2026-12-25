@@ -7,6 +7,23 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class Ii extends zu<Ii> {
+   static int a(Ii var0) {
+      return var0.page;
+   }
+
+   static int a(Ii var0, int var1) {
+      var0.page = var1;
+      return var1;
+   }
+
+   static void b(Ii var0) {
+      var0.refresh();
+   }
+
+   static zu c(Ii var0) {
+      return var0.akx;
+   }
+
    private final int count;
    private final Function<Integer, String> akt;
    private final List<zu<?>> elements;

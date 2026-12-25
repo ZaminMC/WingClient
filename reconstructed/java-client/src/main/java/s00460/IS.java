@@ -19,6 +19,22 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class IS {
+   static Map a(IS var0) {
+      return var0.amc;
+   }
+
+   static IR b(IS var0) {
+      return var0.amb;
+   }
+
+   static File c(IS var0) {
+      return var0.ama;
+   }
+
+   static boolean a(IS var0, IR var1, File var2) {
+      return var0.a(var1, var2);
+   }
+
    private static final Logger LOGGER = LogManager.getLogger(IS.class);
    private final Executor alZ = aBu.newSingleThreadExecutor(new IT(this));
    private final File ama;

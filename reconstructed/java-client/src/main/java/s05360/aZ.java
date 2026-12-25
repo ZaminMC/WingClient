@@ -28,6 +28,10 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class aZ extends Ys {
+   static MutableDouble a(aZ var0) {
+      return var0.blurAmount;
+   }
+
    private static final Logger LOGGER = LogManager.getLogger(aZ.class);
    public static final List<String> cbS = new ArrayList<>();
    @aBP

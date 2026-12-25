@@ -9,6 +9,18 @@ import java.util.Locale;
 import org.apache.commons.lang3.mutable.MutableBoolean;
 
 public class FH extends zu<FH> {
+   static Ah a(FH var0) {
+      return var0.agu;
+   }
+
+   static Ah b(FH var0) {
+      return var0.agw;
+   }
+
+   static aND c(FH var0) {
+      return var0.agv;
+   }
+
    private Ah<?> agu = null;
    private final aND agv = new aND(0.0F, 20.0F);
    private boolean Yl = false;

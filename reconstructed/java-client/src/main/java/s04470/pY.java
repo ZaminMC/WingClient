@@ -3,6 +3,50 @@ import mc.*;
 
 
 public class pY extends qH {
+   static boolean a(pY var0) {
+      return var0.La;
+   }
+
+   static boolean b(pY var0) {
+      return var0.Lb;
+   }
+
+   static boolean a(pY var0, boolean var1) {
+      var0.La = var1;
+      return var1;
+   }
+
+   static void c(pY var0) {
+      var0.vF();
+   }
+
+   static String d(pY var0) {
+      return var0.text;
+   }
+
+   static String e(pY var0) {
+      return var0.password;
+   }
+
+   static void a(pY var0, String var1, String var2) {
+      var0.g(var1, var2);
+   }
+
+   static boolean b(pY var0, boolean var1) {
+      var0.Lb = var1;
+      return var1;
+   }
+
+   static String a(pY var0, String var1) {
+      var0.text = var1;
+      return var1;
+   }
+
+   static String b(pY var0, String var1) {
+      var0.password = var1;
+      return var1;
+   }
+
    private final Ak KV;
    private final Ab<?> KW;
    private final AI<?> KX;

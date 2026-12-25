@@ -48,6 +48,15 @@ import org.apache.commons.lang3.mutable.MutableDouble;
 import org.apache.commons.lang3.mutable.MutableInt;
 
 public class bs extends bF {
+   static bs.a a(bs var0) {
+      return var0.potionStatusType;
+   }
+
+   static bs.a a(bs var0, bs.a var1) {
+      var0.potionStatusType = var1;
+      return var1;
+   }
+
    protected static final WJ cco = net.badlion.a.db.jd.dY("textures/gui/container/inventory.png");
    protected static final WJ ccp = net.badlion.a.db.jd.dY("textures/atlas/mob_effects.png");
    protected static final WJ ccq = net.badlion.a.db.jd.dY("textures/atlas/gui.png");

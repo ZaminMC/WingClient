@@ -8,6 +8,33 @@ import org.apache.commons.lang3.mutable.MutableBoolean;
 import org.apache.commons.lang3.mutable.MutableDouble;
 
 public class abW extends Ys {
+   static MutableBoolean a(abW var0) {
+      return var0.zoomKeybindToggle;
+   }
+
+   static boolean a(abW var0, boolean var1) {
+      var0.aVT = var1;
+      return var1;
+   }
+
+   static boolean b(abW var0) {
+      return var0.aVT;
+   }
+
+   static int a(abW var0, int var1) {
+      var0.aVP = var1;
+      return var1;
+   }
+
+   static boolean b(abW var0, boolean var1) {
+      var0.aVM = var1;
+      return var1;
+   }
+
+   static MutableDouble c(abW var0) {
+      return var0.defaultZoomFactor;
+   }
+
    private static boolean aVL = false;
    private transient boolean aVM = false;
    private transient boolean aVN = false;

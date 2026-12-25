@@ -7,6 +7,22 @@ import org.jetbrains.annotations.NotNull;
 import org.joml.Vector3i;
 
 public class Ms<T> implements Iterable<T> {
+   static int b(Ms var0) {
+      return var0.awv;
+   }
+
+   static int c(Ms var0) {
+      return var0.aws;
+   }
+
+   static int d(Ms var0) {
+      return var0.awt;
+   }
+
+   static int e(Ms var0) {
+      return var0.awu;
+   }
+
    private int aws;
    private int awt;
    private int awu;

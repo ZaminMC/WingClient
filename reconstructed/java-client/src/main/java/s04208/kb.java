@@ -7,6 +7,18 @@ import java.util.Locale;
 import org.apache.commons.lang3.mutable.MutableDouble;
 
 public class kb extends qH {
+   static MutableDouble a(kb var0) {
+      return var0.Cl;
+   }
+
+   static Ah b(kb var0) {
+      return var0.Ck;
+   }
+
+   static JsonObject c(kb var0) {
+      return var0.globalData;
+   }
+
    private final aCU Cf;
    private final JsonObject globalData;
    private final Ah<?> Ck;

@@ -6,6 +6,14 @@ import java.util.regex.Pattern;
 import org.apache.commons.lang3.mutable.MutableDouble;
 
 public class ty extends zu<ty> {
+   static long a(ty var0, String var1) {
+      return var0.bt(var1);
+   }
+
+   static agS a(ty var0) {
+      return var0.Oh;
+   }
+
    private static final Pattern PATTERN = Pattern.compile("[0-9]{1,2}:[0-9]{1,2}");
    private static final EW Og = new EW(PATTERN.toString(), new tz());
    private final agS Oh;

@@ -11,6 +11,18 @@ import java.util.Locale;
 import java.util.Set;
 
 public class qM extends qH {
+   static void a(qM var0, boolean var1) {
+      var0.as(var1);
+   }
+
+   static Set a(qM var0) {
+      return var0.LH;
+   }
+
+   static Ax b(qM var0) {
+      return var0.LI;
+   }
+
    public static boolean LF = false;
    private static final Set<qM.a> LG = EnumSet.allOf(qM.a.class);
    private final Set<qM.a> LH = EnumSet.noneOf(qM.a.class);

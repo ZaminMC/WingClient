@@ -26,6 +26,23 @@ import net.badlion.a.zu;
 import org.apache.commons.lang3.mutable.MutableDouble;
 
 public class aL extends Ys {
+   static MutableDouble a(aL var0) {
+      return var0.brightness;
+   }
+
+   static void b(aL var0) {
+      var0.bex();
+   }
+
+   static boolean c(aL var0) {
+      return var0.toggled;
+   }
+
+   static boolean a(aL var0, boolean var1) {
+      var0.toggled = var1;
+      return var1;
+   }
+
    private static WG cbz;
    @aBP
    @aBX(

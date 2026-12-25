@@ -9,6 +9,14 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class OG {
+   static boolean a(OG var0) {
+      return var0.loadedSettings;
+   }
+
+   static OD b(OG var0) {
+      return var0.aDR;
+   }
+
    private static final Logger LOGGER = LogManager.getLogger(OG.class);
    private final OA aDQ;
    private final OD aDR;

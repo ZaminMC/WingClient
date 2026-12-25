@@ -26,6 +26,11 @@ import net.badlion.a.zu;
 import org.apache.commons.lang3.mutable.MutableInt;
 
 public class cz extends bF {
+   static cz.b a(cz var0, cz.b var1) {
+      var0.directionType = var1;
+      return var1;
+   }
+
    private static final WJ cdU = net.badlion.a.db.jd.dY("blc/textures/gui/compass_with_background.png");
    private static final WJ cdV = net.badlion.a.db.jd.dY("blc/textures/gui/compass_with_background.png");
    private static final WJ cdW = net.badlion.a.db.jd.dY("blc/textures/gui/compass_triangle.png");

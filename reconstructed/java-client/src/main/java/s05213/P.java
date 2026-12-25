@@ -28,6 +28,19 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class P extends yM {
+   static boolean a(P var0) {
+      return var0.bIt;
+   }
+
+   static int b(P var0) {
+      return var0.bIv;
+   }
+
+   static int a(P var0, int var1) {
+      var0.bIv = var1;
+      return var1;
+   }
+
    private static final Logger LOGGER = LogManager.getLogger(P.class);
    private final P.c[] bIs = new P.c[]{
       new P.c(this, 0.0, -93.0, P.d.AROUND_INVENTORY, P.b.HORIZONTAL_CENTER, 7, 0),

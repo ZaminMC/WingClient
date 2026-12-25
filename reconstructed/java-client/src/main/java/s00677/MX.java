@@ -12,6 +12,18 @@ import org.lwjgl.opengl.GL20;
 import org.lwjgl.opengl.GL30;
 
 public class MX {
+   static int b(MX var0) {
+      return var0.aqp;
+   }
+
+   static boolean c(MX var0) {
+      return var0.aqx;
+   }
+
+   static int d(MX var0) {
+      return var0.aqy;
+   }
+
    private final Map<MutableInt, MU> aqs = new HashMap<>();
    private final List<MutableInt> aqt = new ArrayList<>();
    private final List<MutableInt> aqu = new ArrayList<>();

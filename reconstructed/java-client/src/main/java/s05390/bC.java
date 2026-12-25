@@ -32,6 +32,10 @@ import org.apache.commons.lang3.mutable.MutableInt;
 import org.joml.Vector3dc;
 
 public class bC extends bF {
+   static String a(bC var0) {
+      return var0.ccG;
+   }
+
    private transient double ccC = 0.0;
    private transient long ccD = 0L;
    private transient bC.a ccE = bC.a.HAS_NOT_ATTACKED;

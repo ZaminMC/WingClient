@@ -29,6 +29,10 @@ import org.joml.Vector3d;
 import org.joml.Vector3dc;
 
 public class ay extends ait {
+   static eh a(ay var0) {
+      return var0.textModeSettings;
+   }
+
    private static final Ve bGY = db.minecraft.UW().b(UX.CHEST).kC();
    private transient HashSet<ay.a> bLw = new HashSet<>();
    private transient ay.a bLx;

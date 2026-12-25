@@ -6,6 +6,10 @@ import com.google.common.collect.Lists;
 import java.util.Collection;
 
 public class ts extends tq {
+   static sA a(ts var0) {
+      return var0.Oc;
+   }
+
    private final sA Oc;
 
    public ts(sA var1) {

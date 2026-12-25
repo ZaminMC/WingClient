@@ -12,6 +12,22 @@ import org.apache.commons.lang3.mutable.MutableBoolean;
 import org.apache.commons.lang3.mutable.MutableInt;
 
 public class asd extends ait {
+   static int a(asd var0) {
+      return var0.bGG;
+   }
+
+   static int b(asd var0) {
+      return var0.bGH;
+   }
+
+   static f c(asd var0) {
+      return var0.defaultBox;
+   }
+
+   static f d(asd var0) {
+      return var0.defaultBox;
+   }
+
    private static final aCN bIq = new aCN(-1);
    private final transient MutableInt[] bHL = new MutableInt[20];
    private final transient auh bFM = new auh(this);

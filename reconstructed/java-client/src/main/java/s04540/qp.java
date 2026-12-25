@@ -3,6 +3,15 @@ import mc.*;
 
 
 public class qp extends qH {
+   static String a(qp var0) {
+      return var0.text;
+   }
+
+   static String a(qp var0, String var1) {
+      var0.text = var1;
+      return var1;
+   }
+
    private final EI<?> Lr;
    private String text;
 

@@ -6,6 +6,18 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class sr extends qH {
+   static Ar a(sr var0) {
+      return var0.Ni;
+   }
+
+   static List b(sr var0) {
+      return var0.Nk;
+   }
+
+   static Ar c(sr var0) {
+      return var0.Nj;
+   }
+
    public static final int WIDTH = 1500;
    public static final int HEIGHT = 1234;
    private final ahV Nh;

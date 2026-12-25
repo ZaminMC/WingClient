@@ -3,6 +3,10 @@ import mc.*;
 
 
 public class EL<T extends EL<?>> extends Ab<T> {
+   static EC a(EL var0) {
+      return var0.afc;
+   }
+
    private final EC afc;
 
    public EL() {

@@ -7,6 +7,34 @@ import java.util.List;
 import net.badlion.clientcommon.main.Launch;
 
 public class im extends yM {
+   static KV a(im var0) {
+      return var0.ko;
+   }
+
+   static void b(im var0) {
+      var0.pn();
+   }
+
+   static im.a c(im var0) {
+      return var0.Ba;
+   }
+
+   static DR d(im var0) {
+      return var0.AV;
+   }
+
+   static DR e(im var0) {
+      return var0.AU;
+   }
+
+   static zt f(im var0) {
+      return var0.AX;
+   }
+
+   static zV g(im var0) {
+      return var0.AW;
+   }
+
    @aBV
    public static final String AN = LC.b("Friends");
    @aBV

@@ -17,6 +17,10 @@ import org.apache.logging.log4j.Logger;
 import org.joml.Vector3d;
 
 public class aga {
+   static void b(aga var0) {
+      var0.ayR();
+   }
+
    private static final Logger LOGGER = LogManager.getLogger(aga.class);
    public final ReentrantLock bcJ = new ReentrantLock(true);
    protected final Object bcK = new Object();

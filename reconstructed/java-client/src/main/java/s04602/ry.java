@@ -9,6 +9,19 @@ import java.util.Collections;
 import java.util.List;
 
 public class ry extends rD {
+   static YB a(ry var0) {
+      return var0.Mr;
+   }
+
+   static void a(ry var0, YB var1) {
+      var0.f(var1);
+   }
+
+   static YB b(ry var0, YB var1) {
+      var0.Mr = var1;
+      return var1;
+   }
+
    @aBV
    public static final String Mq = LC.b("Profile Presets");
    private YB Mr;

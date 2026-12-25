@@ -3,6 +3,18 @@ import mc.*;
 
 
 public class uw extends qH {
+   static String a(uw var0) {
+      return var0.Pn;
+   }
+
+   static uT b(uw var0) {
+      return var0.Po;
+   }
+
+   static EI c(uw var0) {
+      return var0.Bp;
+   }
+
    private final String Pn;
    private final uT Po;
    private final EI<?> Bp;

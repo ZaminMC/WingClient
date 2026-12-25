@@ -14,6 +14,24 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class aaz extends Ys {
+   static List a(aaz var0, List var1) {
+      var0.aTl = var1;
+      return var1;
+   }
+
+   static aaz.b a(aaz var0, aaz.b var1) {
+      var0.orderType = var1;
+      return var1;
+   }
+
+   static List a(aaz var0) {
+      return var0.customMessages;
+   }
+
+   static cx b(aaz var0) {
+      return var0.refreshSettings;
+   }
+
    private static final String aTi = "https://assets.badlion.net/mods/autogg-triggers.json";
    private static final Logger LOGGER = LogManager.getLogger(aaz.class);
    private static final Pattern aTj = Pattern.compile(" +(?:Sumo|Bow Spleef) (?:Duel)? ?- \\d+:\\d+");

@@ -15,6 +15,14 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class aDu {
+   static File a(aDu var0) {
+      return var0.cuY;
+   }
+
+   static boolean a(aDu var0, aDt var1, File var2) {
+      return var0.a(var1, var2);
+   }
+
    private static final Logger LOGGER = LogManager.getLogger(aDu.class);
    private final Executor alZ = aBu.newSingleThreadExecutor(new ThreadFactoryBuilder().setNameFormat("Cosmetic Outfit Saving Thread").build());
    private final File cuY;

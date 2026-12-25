@@ -16,6 +16,10 @@ import java.util.concurrent.ThreadFactory;
 import java.util.concurrent.TimeUnit;
 
 public class acQ {
+   static Map a(acQ var0) {
+      return var0.aWE;
+   }
+
    private final ExecutorService executor = aBu.newFixedThreadPool(5, this.fx("AutotipThread"));
    private final ScheduledExecutorService arP = Executors.newScheduledThreadPool(3, this.fx("AutotipScheduler"));
    private final Map<acQ.a, Future<?>> aWE = new ConcurrentHashMap<>();

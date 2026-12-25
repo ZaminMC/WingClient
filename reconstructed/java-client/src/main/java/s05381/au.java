@@ -10,6 +10,10 @@ import net.badlion.a.gb;
 import net.badlion.clientcommon.event.Event;
 
 public class au extends bF {
+   static String a(au var0) {
+      return var0.cbp;
+   }
+
    private transient auh aUF = new auh(this);
    private int cbo = 0;
    private String cbp = "Example";

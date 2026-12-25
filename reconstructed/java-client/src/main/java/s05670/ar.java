@@ -10,6 +10,10 @@ import java.util.HashMap;
 import java.util.Locale;
 
 public class ar implements TypeAdapterFactory {
+   static String a(ar var0, Object var1) {
+      return var0.P(var1);
+   }
+
    public <T> TypeAdapter<T> create(Gson var1, TypeToken<T> var2) {
       Class var3 = var2.getRawType();
       if (!var3.isEnum()) {

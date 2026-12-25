@@ -16,6 +16,19 @@ import java.util.Map;
 import java.util.Map.Entry;
 
 public class pJ extends yM implements pG {
+   static String a(pJ var0, String var1) {
+      var0.KH = var1;
+      return var1;
+   }
+
+   static dE d(pJ var0) {
+      return var0.badlionSettings;
+   }
+
+   static zV e(pJ var0) {
+      return var0.KE;
+   }
+
    private static final pI Ky = new pI();
    private final Map<String, List<Go<?>>> Kz = new HashMap<>();
    private final Map<VJ, Gj> KA = new LinkedHashMap<>();

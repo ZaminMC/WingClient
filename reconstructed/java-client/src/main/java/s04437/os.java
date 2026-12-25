@@ -6,6 +6,10 @@ import java.util.ArrayList;
 import java.util.Collection;
 
 public class os extends yM {
+   static CY a(os var0) {
+      return var0.HS;
+   }
+
    private final CY HS;
 
    public os() {

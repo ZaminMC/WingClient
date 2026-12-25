@@ -11,6 +11,14 @@ import org.apache.commons.lang3.mutable.MutableBoolean;
 import org.apache.commons.lang3.mutable.MutableDouble;
 
 public class aaP extends net.badlion.clientcommon.mods.render.bF {
+   static void a(aaP var0) {
+      var0.apM();
+   }
+
+   static int b(aaP var0) {
+      return var0.apG();
+   }
+
    @aBP
    private final MutableBoolean showBossBar = new MutableBoolean(true);
    @aBP

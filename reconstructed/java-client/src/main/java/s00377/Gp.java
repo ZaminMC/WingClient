@@ -5,6 +5,10 @@ import mc.*;
 import net.badlion.clientcommon.util.Pair;
 
 public class Gp extends Ab<Gp> {
+   static void b(Gp var0) {
+      var0.EY();
+   }
+
    private final aHH ahT;
    private final aND ahU = new aND(0.0F, 10.0F);
    private Long ahV;

@@ -10,6 +10,28 @@ import java.util.PriorityQueue;
 import net.badlion.a.db;
 
 public class X {
+   static PriorityQueue a(X var0) {
+      return var0.cEo;
+   }
+
+   static int b(X var0) {
+      return var0.bAY();
+   }
+
+   static long a(X var0, long var1) {
+      var0.cEl = var1;
+      return var1;
+   }
+
+   static int c(X var0) {
+      return var0.cEn;
+   }
+
+   static boolean a(X var0, boolean var1) {
+      var0.running = var1;
+      return var1;
+   }
+
    private final int cEh;
    private final int cEi;
    private final int cEj;

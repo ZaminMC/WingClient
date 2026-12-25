@@ -10,6 +10,33 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class kB extends yM {
+   static String a(kB var0, String var1) {
+      var0.CT = var1;
+      return var1;
+   }
+
+   static long a(kB var0, long var1) {
+      var0.CZ = var1;
+      return var1;
+   }
+
+   static Set a(kB var0) {
+      return var0.CV;
+   }
+
+   static Set b(kB var0) {
+      return var0.CX;
+   }
+
+   static String c(kB var0) {
+      return var0.CT;
+   }
+
+   static List a(kB var0, List var1) {
+      var0.Db = var1;
+      return var1;
+   }
+
    private static final Logger LOGGER = LogManager.getLogger(kB.class);
    private String CT = "";
    private String CU = "";

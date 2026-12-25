@@ -19,6 +19,34 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class amy extends aiP {
+   static String a(amy var0) {
+      return var0.bxF;
+   }
+
+   static long a(amy var0, long var1) {
+      var0.bxI = var1;
+      return var1;
+   }
+
+   static String a(amy var0, String var1) {
+      var0.bxF = var1;
+      return var1;
+   }
+
+   static String b(amy var0, String var1) {
+      var0.bxG = var1;
+      return var1;
+   }
+
+   static Set a(amy var0, Set var1) {
+      var0.bxH = var1;
+      return var1;
+   }
+
+   static AtomicBoolean b(amy var0) {
+      return var0.bxD;
+   }
+
    private static final Logger LOGGER = LogManager.getLogger(net.badlion.a.amy.class);
    private final AtomicBoolean bxD = new AtomicBoolean(false);
    private long bxE = 0L;

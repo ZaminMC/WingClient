@@ -14,6 +14,10 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class agc {
+   static afR a(agc var0) {
+      return var0.jC;
+   }
+
    private static final Logger LOGGER = LogManager.getLogger(agc.class);
    private final afR jC;
    private final BlockingQueue<ain> bdj = new ArrayBlockingQueue<>(1000);

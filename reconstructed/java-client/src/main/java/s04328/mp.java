@@ -5,6 +5,22 @@ import mc.*;
 import org.joml.Vector2i;
 
 public class mp extends yM {
+   static mo a(mp var0) {
+      return var0.FD;
+   }
+
+   static Ah b(mp var0) {
+      return var0.FB;
+   }
+
+   static zt c(mp var0) {
+      return var0.FC;
+   }
+
+   static awk d(mp var0) {
+      return var0.Fw;
+   }
+
    private static final aCN Fz = new aCN(1.0F, 1.0F, 1.0F, 0.2F);
    private static final aCN FA = new aCN(1.0F, 1.0F, 1.0F, 1.0F);
    private final awk Fw;

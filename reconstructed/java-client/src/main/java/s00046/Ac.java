@@ -3,6 +3,10 @@ import mc.*;
 
 
 public class Ac<T extends Ac<?>> extends Ab<T> {
+   static boolean a(Ac var0) {
+      return var0.GO;
+   }
+
    private final AB<?> Xu;
    private boolean GO = false;
 

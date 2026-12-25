@@ -26,6 +26,10 @@ import org.apache.logging.log4j.Logger;
 import org.jetbrains.annotations.NotNull;
 
 public class O extends bF {
+   static void a(O var0, aIV var1, String var2) {
+      var0.a(var1, var2);
+   }
+
    private static final Logger LOGGER = LogManager.getLogger(O.class);
 
    public O() {

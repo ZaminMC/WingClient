@@ -10,6 +10,27 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class qt extends yM {
+   static AC a(qt var0) {
+      return var0.Lv;
+   }
+
+   static Gw b(qt var0) {
+      return var0.Fr;
+   }
+
+   static boolean a(qt var0, boolean var1) {
+      var0.Ly = var1;
+      return var1;
+   }
+
+   static List c(qt var0) {
+      return var0.Ft;
+   }
+
+   static AC d(qt var0) {
+      return var0.Lw;
+   }
+
    private static final Logger LOGGER = LogManager.getLogger(qt.class);
    private final List<String> Ft = new ArrayList<>();
    private final Gw<?> Fr;

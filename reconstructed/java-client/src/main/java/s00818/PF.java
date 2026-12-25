@@ -35,6 +35,10 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class PF {
+   static void a(PF var0) {
+      var0.SZ();
+   }
+
    private static final Logger LOGGER = LogManager.getLogger(PF.class);
    private static final Pair<PI, List<PJ>> aFP = Pair.of(null, null);
    private final Map<String, String> aFQ = new HashMap<>(5);

@@ -9,6 +9,11 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class qh extends yM {
+   static boolean a(qh var0, boolean var1) {
+      var0.Lj = var1;
+      return var1;
+   }
+
    private static final Logger LOGGER = LogManager.getLogger(qh.class);
    private final Gs Lh;
    private final List<String> Li = new ArrayList<>();

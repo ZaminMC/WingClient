@@ -8,6 +8,14 @@ import org.apache.logging.log4j.Logger;
 import org.lwjgl.opengl.GL11;
 
 public class Tr {
+   static PP a(Tr var0) {
+      return var0.aJI;
+   }
+
+   static void a(Tr var0, Qd var1) {
+      var0.b(var1);
+   }
+
    private static final Logger LOGGER = LogManager.getLogger(Tr.class);
    private static final Um<Integer> aJZ = new Ts();
    private static final Um<Boolean> aKa = new TD();

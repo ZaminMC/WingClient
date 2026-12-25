@@ -5,6 +5,18 @@ import mc.*;
 import java.util.ArrayList;
 
 public class xw extends qH {
+   static cx a(xw var0) {
+      return var0.Ln;
+   }
+
+   static EI b(xw var0) {
+      return var0.Bp;
+   }
+
+   static Dz c(xw var0) {
+      return var0.Iq;
+   }
+
    private final EI<?> Bp;
    private final Dz<String> Iq;
    private final net.badlion.clientcommon.util.cx<Boolean> Ln;

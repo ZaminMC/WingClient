@@ -3,6 +3,14 @@ import mc.*;
 
 
 public class AP extends Ay<AP> {
+   static void a(AP var0) {
+      var0.Cg();
+   }
+
+   static void b(AP var0) {
+      var0.Cf();
+   }
+
    private final iE YN;
    private final aCd YO;
    protected Ah<?> YP;

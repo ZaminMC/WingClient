@@ -3,6 +3,10 @@ import mc.*;
 
 
 public class Qm extends ST {
+   static void a(Qm var0, boolean var1) {
+      var0.ds(var1);
+   }
+
    public Qm(Wr var1) {
       Uh var2 = PP.aGA;
       PP var3 = db.jd.abS().Tn().dw(var2.translate("of.options.animationsTitle"));

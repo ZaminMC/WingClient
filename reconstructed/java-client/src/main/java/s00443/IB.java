@@ -5,6 +5,10 @@ import mc.*;
 import com.google.common.base.Function;
 
 public class IB<V, T extends IB<V, ?>> extends zu<IB<V, T>> {
+   static int a(IB var0) {
+      return var0.index;
+   }
+
    private final Ah<?> alh;
    private final V[] values;
    private final Function<V, String> ali;

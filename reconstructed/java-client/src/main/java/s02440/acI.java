@@ -13,6 +13,10 @@ import java.util.HashSet;
 import org.apache.commons.io.FileUtils;
 
 public class acI {
+   static adO a(acI var0) {
+      return var0.aWq;
+   }
+
    private static final SimpleDateFormat aWp = new SimpleDateFormat("dd-MM-yyyy");
    private final adO aWq = aaN.aTw;
    private final File aWr = this.aWq.fB("upgrade-date.at");

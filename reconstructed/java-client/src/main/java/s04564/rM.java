@@ -8,6 +8,18 @@ import java.util.Collection;
 import java.util.List;
 
 public class rM extends rD {
+   static List a(rM var0) {
+      return var0.tags;
+   }
+
+   static EN b(rM var0) {
+      return var0.BI;
+   }
+
+   static void a(rM var0, String var1) {
+      var0.bq(var1);
+   }
+
    @aBV
    public static final String My = LC.b("Search Online Profiles");
    private zu<?> Mz;

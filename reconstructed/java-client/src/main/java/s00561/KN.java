@@ -39,6 +39,10 @@ import org.lwjgl.opengl.GL20;
 import org.lwjgl.opengl.GL30;
 
 public class KN {
+   static Map a(KN var0) {
+      return var0.aqn;
+   }
+
    private static final List<Library> aqa = new ArrayList<>();
    private static final Logger LOGGER = LogManager.getLogger(KN.class);
    public static final MZ aqb = new MZ(null, 0, 0, 0, 0, 0, 0, 0.0F, false);

@@ -40,6 +40,14 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class D extends Ys {
+   static AtomicReference a(D var0) {
+      return var0.bHI;
+   }
+
+   static void b(D var0) {
+      var0.axu();
+   }
+
    private static final Logger LOGGER = LogManager.getLogger(D.class);
    private static final String bHH = "blc/skyblock/skyblockMinions.json";
    private final transient AtomicReference<arA> bHI;
