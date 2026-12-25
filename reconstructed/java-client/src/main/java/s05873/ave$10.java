@@ -30,20 +30,20 @@ class ave$10 {
       } catch (NoSuchFieldError var4) {
       }
 
-      $SwitchMap$net$minecraft$util$MovingObjectPosition$MovingObjectType = new int[auh.values().length];
+      int[] $SwitchMap$net$minecraft$util$MovingObjectPosition$MovingObjectType = new int[auhNames.values().length];
 
       try {
-         $SwitchMap$net$minecraft$util$MovingObjectPosition$MovingObjectType[auh.a.c.ordinal()] = 1;
+         $SwitchMap$net$minecraft$util$MovingObjectPosition$MovingObjectType[auhNames.C.ordinal()] = 1;
       } catch (NoSuchFieldError var3) {
       }
 
       try {
-         $SwitchMap$net$minecraft$util$MovingObjectPosition$MovingObjectType[auh.a.b.ordinal()] = 2;
+         $SwitchMap$net$minecraft$util$MovingObjectPosition$MovingObjectType[auhNames.B.ordinal()] = 2;
       } catch (NoSuchFieldError var2) {
       }
 
       try {
-         $SwitchMap$net$minecraft$util$MovingObjectPosition$MovingObjectType[auh.a.a.ordinal()] = 3;
+         $SwitchMap$net$minecraft$util$MovingObjectPosition$MovingObjectType[auhNames.A.ordinal()] = 3;
       } catch (NoSuchFieldError var1) {
       }
    }

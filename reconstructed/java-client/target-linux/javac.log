@@ -8,12 +8,6 @@
                                              ^
   symbol:   class Lp$b
   location: package net.badlion.a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00487/It.java:12: error: method o(a) is already defined in class It
-   public It o(At.a var1) {
-             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00493/Iz.java:11: error: method o(a) is already defined in class Iz
-   public Iz o(At.a var1) {
-             ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00556/KI.java:22: error: method c(Supplier) is already defined in class KI
    public KB c(java.util.function.Supplier var0) {
              ^
@@ -32,54 +26,6 @@
                ^
   symbol:   class adm
   location: class mc
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01988/aLK.java:11: error: method parse(String,a) is already defined in class aLK
-   public Map<K, V> parse(String var1, aMb.a var2) {
-                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01993/aLP.java:12: error: method parse(String,a) is already defined in class aLP
-   public List parse(String var1, aMb.a var2) {
-               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01994/aLQ.java:11: error: method parse(String,a) is already defined in class aLQ
-   public Map<WJ, WJ> parse(String var1, aMb.a var2) {
-                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02026/aLw.java:9: error: method parse(String,a) is already defined in class aLw
-   public aLv parse(String var1, aMb.a var2) {
-              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02063/aMg.java:13: error: method parse(String,a) is already defined in class aMg
-   public aMf parse(String var1, aMb.a var2) {
-              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02065/aMi.java:9: error: method parse(String,a) is already defined in class aMi
-   public aMh parse(String var1, aMb.a var2) {
-              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02067/aMk.java:11: error: method parse(String,a) is already defined in class aMk
-   public aMj parse(String var1, aMb.a var2) {
-              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02070/aMn.java:11: error: method parse(String,a) is already defined in class aMn
-   public aMm parse(String var1, aMb.a var2) {
-              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02073/aMq.java:11: error: method parse(String,a) is already defined in class aMq
-   public aMx parse(String var1, aMb.a var2) {
-              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02075/aMs.java:9: error: method parse(String,a) is already defined in class aMs
-   public aMr parse(String var1, aMb.a var2) {
-              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02077/aMu.java:9: error: method parse(String,a) is already defined in class aMu
-   public aMt parse(String var1, aMb.a var2) {
-              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02079/aMw.java:9: error: method parse(String,a) is already defined in class aMw
-   public aMv parse(String var1, aMb.a var2) {
-              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02121/aNl.java:12: error: method parse(String,a) is already defined in class aNl
-   public aNk parse(String var1, aMb.a var2) {
-              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02124/aNo.java:11: error: method parse(String,a) is already defined in class aNo
-   public aNn parse(String var1, aMb.a var2) {
-              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02126/aNq.java:9: error: method parse(String,a) is already defined in class aNq
-   public aNp parse(String var1, aMb.a var2) {
-              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02129/aNt.java:9: error: method parse(String,a) is already defined in class aNt
-   public aNs parse(String var1, aMb.a var2) {
-              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03465/ava.java:16: error: cannot find symbol
    static LinkedList a(ava var0) {
           ^
@@ -3431,7 +3377,7 @@ class aLH implements net.badlion.clientcommon.util.co<net.badlion.clientcommon.u
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01985/aLH.java:7: error: incompatible types: net.badlion.clientcommon.util.U cannot be converted to net.badlion.a.U
       return this.bFK();
                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01993/aLP.java:24: error: no suitable method found for a(aLO,net.badlion.a.aLS.a)
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01993/aLP.java:20: error: no suitable method found for a(aLO,net.badlion.a.aLS.a)
       aLS.b[] var5 = aLO.a(this.cPA, (aLS.a)aLO.a(this.cPA).get());
                         ^
     method aMd.<V>a(String,aMe<V>,aMo<V>) is not applicable
@@ -3450,13 +3396,13 @@ final class aMK implements Comparator<aMQ> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02055/aMY.java:161: error: incompatible types: Object[] cannot be converted to String[]
                var23 = var34.toArray(new String[0]);
                                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02065/aMi.java:17: error: constructor a in class net.badlion.a.aMh.a cannot be applied to given types;
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02065/aMi.java:13: error: constructor a in class net.badlion.a.aMh.a cannot be applied to given types;
          aMh.a(var3).add(new aMh.a(UK.a.byName(var5), null));
                          ^
   required: net.badlion.a.UK.a
   found:    net.badlion.a.UK.a,<null>
   reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02075/aMs.java:25: error: a has private access in aMr
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02075/aMs.java:21: error: a has private access in aMr
          aMr.a(var3).add(new aMr.a(UM.a.byName(var6), var7, null));
                                 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02086/aNC.java:7: error: aNC is not abstract and does not override abstract method setTarget(Quaternionf) in aNE
@@ -9177,40 +9123,6 @@ class amy$3 implements Callable<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05866/aum$1.java:4: error: aum$1 is not abstract and does not override abstract method compare(aum,aum) in Comparator
 final class aum$1 implements Comparator<aum> {
       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05873/ave$10.java:33: error: cannot find symbol
-      $SwitchMap$net$minecraft$util$MovingObjectPosition$MovingObjectType = new int[auh.values().length];
-      ^
-  symbol:   variable $SwitchMap$net$minecraft$util$MovingObjectPosition$MovingObjectType
-  location: class ave$10
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05873/ave$10.java:33: error: cannot find symbol
-      $SwitchMap$net$minecraft$util$MovingObjectPosition$MovingObjectType = new int[auh.values().length];
-                                                                                       ^
-  symbol:   method values()
-  location: class auh
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05873/ave$10.java:36: error: cannot find symbol
-         $SwitchMap$net$minecraft$util$MovingObjectPosition$MovingObjectType[auh.a.c.ordinal()] = 1;
-         ^
-  symbol:   variable $SwitchMap$net$minecraft$util$MovingObjectPosition$MovingObjectType
-  location: class ave$10
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05873/ave$10.java:36: error: non-static variable a cannot be referenced from a static context
-         $SwitchMap$net$minecraft$util$MovingObjectPosition$MovingObjectType[auh.a.c.ordinal()] = 1;
-                                                                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05873/ave$10.java:41: error: cannot find symbol
-         $SwitchMap$net$minecraft$util$MovingObjectPosition$MovingObjectType[auh.a.b.ordinal()] = 2;
-         ^
-  symbol:   variable $SwitchMap$net$minecraft$util$MovingObjectPosition$MovingObjectType
-  location: class ave$10
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05873/ave$10.java:41: error: non-static variable a cannot be referenced from a static context
-         $SwitchMap$net$minecraft$util$MovingObjectPosition$MovingObjectType[auh.a.b.ordinal()] = 2;
-                                                                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05873/ave$10.java:46: error: cannot find symbol
-         $SwitchMap$net$minecraft$util$MovingObjectPosition$MovingObjectType[auh.a.a.ordinal()] = 3;
-         ^
-  symbol:   variable $SwitchMap$net$minecraft$util$MovingObjectPosition$MovingObjectType
-  location: class ave$10
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05873/ave$10.java:46: error: non-static variable a cannot be referenced from a static context
-         $SwitchMap$net$minecraft$util$MovingObjectPosition$MovingObjectType[auh.a.a.ordinal()] = 3;
-                                                                                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05875/ave$12.java:4: error: ave$12 is not abstract and does not override abstract method call() in Callable
 class ave$12 implements Callable<String> {
 ^
@@ -13077,5 +12989,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-2785 errors
+2759 errors
 14 warnings

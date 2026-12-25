@@ -9,10 +9,6 @@ final class aNl implements aMo<aNk> {
    public aNk parse(String var1, net.badlion.a.aMb.a var2) {
       return this.D(var1, var2);
    }
-   public aNk parse(String var1, aMb.a var2) {
-      return this.D(var1, var2);
-   }
-
    public aNk D(String var1, aMb.a var2) {
       var1 = var1.toLowerCase(Locale.ROOT);
       String[] var3 = var1.split("\\s+");

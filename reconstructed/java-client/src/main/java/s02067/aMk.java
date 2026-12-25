@@ -8,10 +8,6 @@ final class aMk implements aMo<aMj> {
    public aMj parse(String var1, net.badlion.a.aMb.a var2) {
       return this.m(var1, var2);
    }
-   public aMj parse(String var1, aMb.a var2) {
-      return this.m(var1, var2);
-   }
-
    public aMj m(String var1, aMb.a var2) {
       aMj var3 = new aMj();
 

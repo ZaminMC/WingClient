@@ -8,10 +8,6 @@ final class aNo implements aMo<aNn> {
    public aNn parse(String var1, net.badlion.a.aMb.a var2) {
       return this.F(var1, var2);
    }
-   public aNn parse(String var1, aMb.a var2) {
-      return this.F(var1, var2);
-   }
-
    public aNn F(String var1, aMb.a var2) {
       Map var3 = var2.getProperties();
       aNn var4 = new aNn();

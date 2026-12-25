@@ -10,10 +10,6 @@ final class aMg implements aMo<aMf> {
    public aMf parse(String var1, net.badlion.a.aMb.a var2) {
       return this.k(var1, var2);
    }
-   public aMf parse(String var1, aMb.a var2) {
-      return this.k(var1, var2);
-   }
-
    public aMf k(String var1, aMb.a var2) {
       String[] var3 = var1.split(":");
       byte var5 = -1;

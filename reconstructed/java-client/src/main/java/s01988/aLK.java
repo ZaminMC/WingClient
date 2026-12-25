@@ -8,10 +8,6 @@ class aLK implements aMo<Map<K, V>> {
    public Map<K, V> parse(String var1, net.badlion.a.aMb.a var2) {
       return this.g(var1, var2);
    }
-   public Map<K, V> parse(String var1, aMb.a var2) {
-      return this.g(var1, var2);
-   }
-
    private final aLJ cOE;
    private final aMo cOC;
    private final aMo cOD;

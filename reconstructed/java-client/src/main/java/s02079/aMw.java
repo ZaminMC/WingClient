@@ -6,10 +6,6 @@ final class aMw implements aMo<aMv> {
    public aMv parse(String var1, net.badlion.a.aMb.a var2) {
       return this.A(var1, var2);
    }
-   public aMv parse(String var1, aMb.a var2) {
-      return this.A(var1, var2);
-   }
-
    public aMv A(String var1, aMb.a var2) {
       aMv var3 = new aMv();
 

@@ -6,10 +6,6 @@ final class aLw implements aMo<aLv> {
    public aLv parse(String var1, net.badlion.a.aMb.a var2) {
       return this.e(var1, var2);
    }
-   public aLv parse(String var1, aMb.a var2) {
-      return this.e(var1, var2);
-   }
-
    public aLv e(String var1, aMb.a var2) {
       aLv var3 = new aLv();
 
