@@ -83,7 +83,7 @@ public class aja implements Vq.a {
                var21.sort((var0, var1x) -> Double.compare(var1x.cZh, var0.cZh));
                StringBuilder var12 = new StringBuilder();
 
-               for (aRh.a var23 : (Iterable<a>)(var21)) {
+               for (aRh.a var23 : (Iterable<aRh.a>)(var21)) {
                   if (var12.length() > 0) {
                      var12.append("\n");
                   }

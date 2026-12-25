@@ -132,7 +132,7 @@ public class auG extends net.badlion.clientcommon.mods.render.aO<auV> {
          float var3 = 1.0F / var1.size();
          float var4 = 0.0F;
 
-         for (net.badlion.clientcommon.mods.render.bF var6 : var1) {
+         for (net.badlion.clientcommon.mods.render.bF var6 : (Iterable<net.badlion.clientcommon.mods.render.bF>)(var1)) {
             i var7 = new i(var4, 0.0F, var3, 1.0F);
             var7.setIdentifier(var6.getBoxId());
             var2.add(var7);

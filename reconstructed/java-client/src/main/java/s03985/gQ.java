@@ -75,7 +75,7 @@ public class gQ extends yM {
       for (Entry var4 : (Iterable<Entry>) var2.entrySet()) {
          var1.add(new zt().bT("controls-menu-button-category").y(new Ah(LC.translate((String)var4.getKey())).bT("controls-menu-button-category-label")));
 
-         for (WD var6 : (Iterable<WD>)((ArrayList)var4.getValue())) {
+                  for (WD var6:  (Iterable<WD>)((ArrayList)var4.getValue())) {
             var1.add(
                new zt()
                   .bT("controls-menu-button-row")
@@ -122,7 +122,7 @@ public class gQ extends yM {
                )
          );
 
-         for (gn var15 : (Iterable<gn>)((ArrayList)var12.getValue())) {
+                  for (gn var15:  (Iterable<gn>)((ArrayList)var12.getValue())) {
             var1.add(
                new zt()
                   .bT("controls-menu-button-row")

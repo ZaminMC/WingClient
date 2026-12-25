@@ -196,7 +196,7 @@ public class ajt implements ajg {
             );
             int var29 = 0;
 
-            for (amq.a var36 : (Iterable<a>)(var6)) {
+            for (amq.a var36 : (Iterable<amq.a>)(var6)) {
                var25.s(net.badlion.clientcommon.util.ab.mr(String.format("\n    %s: ", WY.GRAY.toString() + var29)));
                var25.s(aje.a(var36));
                var25.s(net.badlion.clientcommon.util.ab.mp(" "));

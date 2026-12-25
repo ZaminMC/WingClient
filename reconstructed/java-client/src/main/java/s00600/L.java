@@ -29,7 +29,7 @@ public class L {
    public static void x(pk var0) {
       List var1 = var0.H().c();
       if (var1 != null) {
-         for (pz.a var3 : (Iterable<a>)(var1)) {
+         for (pz.a var3 : (Iterable<pz.a>)(var1)) {
             Object var4 = var3.b();
             byte var5;
             if (var4 instanceof Byte) {

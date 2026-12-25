@@ -137,7 +137,7 @@ public class aBr {
          if (var0[var31] != null) {
             List var11 = a(var3[var31], var1, var2, var27);
 
-            for (Vector4f var14 : (Iterable<Vector4f>)(a(var11, var1, var2))) {
+                        for (Vector4f var14:  (Iterable<Vector4f>)(a(var11, var1, var2))) {
                Vector4f var15 = e(var14);
                var14.y = 16.0F - var14.y;
                var14.w = 16.0F - var14.w;
@@ -158,7 +158,7 @@ public class aBr {
             for (Entry var37 : (Iterable<Entry>) var33.entrySet()) {
                UA var39 = (UA)var37.getKey();
 
-               for (Vector2i var19 : (Iterable<Vector2i>)((Set)var37.getValue())) {
+                              for (Vector2i var19:  (Iterable<Vector2i>)((Set)var37.getValue())) {
                   float var20;
                   float var21;
                   float var22;

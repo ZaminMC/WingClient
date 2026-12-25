@@ -189,7 +189,7 @@ public class aip extends ahj {
          cq var7 = var4.c.f();
          cj var8 = var4.f.b(var4.a() - 1);
 
-         for (cq.b var12 : cq.b.values()) {
+                  for (cq.b var12:  (Iterable<cq.b>)(cq.b.values())) {
             amd.b var13 = new amd.b(var7.c() == var12 ? var8 : var8.a(var4.c, var4.b() - 1), cq.a(var12, var3), cq.b, var5, var4.b(), var4.a(), 1);
 
             for (int var14 = 0; var14 < var4.b(); var14++) {
@@ -204,7 +204,7 @@ public class aip extends ahj {
 
          cq.b var17 = cq.b.a;
 
-         for (cq.b var21 : cq.b.values()) {
+                  for (cq.b var21:  (Iterable<cq.b>)(cq.b.values())) {
             if (var6[var21.ordinal()] < var6[var17.ordinal()]) {
                var17 = var21;
             }

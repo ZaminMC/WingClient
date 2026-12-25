@@ -133,7 +133,7 @@ public class aLL {
       var12.addAll(aMb.a("colormap/custom", true, null));
       var12.addAll(aMb.a("colormap/blocks", true, null));
 
-      for (aMb.a var15 : (Iterable<a>)(var12)) {
+      for (aMb.a var15 : (Iterable<aMb.a>)(var12)) {
          aLD var17 = aMb.a(var15, aLD.class);
          this.c(var17);
       }

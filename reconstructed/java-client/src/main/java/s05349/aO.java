@@ -166,7 +166,7 @@ public abstract class aO<T extends bF> extends Ys {
          List<b> var3 = net.badlion.a.g.a(var1);
          this.updateBoxes(var3);
 
-         for (net.badlion.a.b var5 : var3) {
+         for (net.badlion.a.b var5 : (Iterable<net.badlion.a.b>)(var3)) {
             var2.registerBox(var5);
          }
 

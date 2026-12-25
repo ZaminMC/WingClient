@@ -38,7 +38,7 @@ public class aac implements ZS {
          }
       }
 
-      for (net.badlion.clientcommon.mods.render.aO var16 : (Iterable<aO>)(var4)) {
+      for (net.badlion.clientcommon.mods.render.aO var16 : (Iterable<net.badlion.clientcommon.mods.render.aO>)(var4)) {
          ArrayList var19 = new ArrayList();
 
          try {
@@ -66,7 +66,7 @@ public class aac implements ZS {
 
       HashMap var15 = new HashMap();
 
-      for (net.badlion.clientcommon.mods.render.bF var20 : (Iterable<bF>)(var5)) {
+      for (net.badlion.clientcommon.mods.render.bF var20 : (Iterable<net.badlion.clientcommon.mods.render.bF>)(var5)) {
          if (var20.mz() == null && var20.bfu() != null && var20.bfv() != null) {
             int var22 = (int)Math.round(var20.gW(var2));
             int var25 = (int)Math.round(var20.gX(var3));

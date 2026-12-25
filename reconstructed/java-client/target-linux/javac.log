@@ -493,12 +493,6 @@ import sun.misc.Unsafe;
                            ^
   required: array or java.lang.Iterable
   found:    Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02035/aME.java:117: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.aMb.a
-         for (aMb.a var4 : (Iterable<a>)(var1)) {
-                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01989/aLL.java:136: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.aMb.a
-      for (aMb.a var15 : (Iterable<a>)(var12)) {
-                         ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01989/aLL.java:172: error: incompatible types: Object[] cannot be converted to Integer[]
       Integer[] var2 = var1.keySet().toArray(new Integer[0]);
                                             ^
@@ -558,9 +552,6 @@ import sun.misc.Unsafe;
       required: no arguments
       found:    Object
       reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03899/ek.java:97: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.eF.a
-            for (eF.a var86 : (Iterable<a>)(var10)) {
-                              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05133/c.java:53: error: cannot find symbol
          var4.forEach(var0 -> var0.steps.forEach(var0x -> var0x.resource_type = var0x.resourceType.ordinal()));
                                   ^
@@ -2092,9 +2083,6 @@ public class KI extends Kx<KI> implements KB {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00566/KS.java:17: error: aqz has private access in KR
       this.aqE.aqz.clearCache();
               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00600/L.java:32: error: incompatible types: net.badlion.a.a cannot be converted to mc.pz.a
-         for (pz.a var3 : (Iterable<a>)(var1)) {
-                          ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00601/LA.java:16: error: cannot find symbol
          Ly.a.a(var1, Ly.a.a(var1).call());
                           ^
@@ -2930,9 +2918,9 @@ public class Px extends Pk<FloatBuffer> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05349/aO.java:167: error: incompatible types: List<b> cannot be converted to List<? extends f>
          this.updateBoxes(var3);
                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05349/aO.java:169: error: incompatible types: net.badlion.clientcommon.mods.render.b cannot be converted to net.badlion.a.b
-         for (net.badlion.a.b var5 : var3) {
-                                     ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05349/aO.java:169: error: incompatible types: List<net.badlion.clientcommon.mods.render.b> cannot be converted to Iterable<net.badlion.a.b>
+         for (net.badlion.a.b var5 : (Iterable<net.badlion.a.b>)(var3)) {
+                                                                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03576/axf.java:51: error: reference to k is ambiguous
                db.minecraft.k(null);
                            ^
@@ -5551,12 +5539,6 @@ class aaZ implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.m
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02351/aaZ.java:21: error: incompatible types: net.badlion.clientcommon.mods.render.crosshair.b cannot be converted to net.badlion.a.aaW.b
       aaW.c(this.aUA).setValue(aaW.a(this.aUA, var1));
                                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02354/aac.java:41: error: incompatible types: net.badlion.a.aO cannot be converted to net.badlion.clientcommon.mods.render.aO
-      for (net.badlion.clientcommon.mods.render.aO var16 : (Iterable<aO>)(var4)) {
-                                                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02354/aac.java:69: error: incompatible types: net.badlion.a.bF cannot be converted to net.badlion.clientcommon.mods.render.bF
-      for (net.badlion.clientcommon.mods.render.bF var20 : (Iterable<bF>)(var5)) {
-                                                           ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02363/aal.java:8: error: name clash: class aal has two methods with the same erasure, yet neither overrides the other
    public void update(MutableBoolean var1) {
                ^
@@ -5645,9 +5627,6 @@ class aaZ implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.m
             ^
   symbol:   method eD(boolean)
   location: class aas
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02375/aax.java:25: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.a.aas.b
-         for (aas.b var6 : (Iterable<b>)(new ArrayList(var1))) {
-                           ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02375/aax.java:29: error: cannot find symbol
          aas.eD(false);
             ^
@@ -5775,9 +5754,6 @@ class abK implements Function<abF.a, String> {   public String apply(Object var1
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02391/abM.java:11: error: name clash: update(Object) in abM and update(MutableBoolean) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02394/abP.java:271: error: incompatible types: abP.b cannot be converted to net.badlion.clientcommon.util.bm.b
-            for (net.badlion.clientcommon.util.bm.b var6 : (Iterable<b>)(var3)) {
-                                                           ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02395/abQ.java:8: error: name clash: class abQ has two methods with the same erasure, yet neither overrides the other
    public Float apply(aHF var1) {
                 ^
@@ -6563,9 +6539,6 @@ class afu implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.u
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02657/agN.java:9: error: name clash: E(Object) in agN and E(agu) in ahN have the same erasure, yet neither overrides the other
    public double E(Object var1) {
                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02675/agf.java:348: error: incompatible types: net.badlion.a.co cannot be converted to net.badlion.clientcommon.util.co
-            for (net.badlion.clientcommon.util.co var6 : (Iterable<co>)(var4)) {
-                                                         ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02676/agg.java:8: error: name clash: class agg has two methods with the same erasure, yet neither overrides the other
    public Boolean apply(Boolean var1) {
                   ^
@@ -6750,9 +6723,6 @@ class afu implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.u
                                                                          ^
   symbol:   variable cZh
   location: variable var0 of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02829/aja.java:86: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.aRh.a
-               for (aRh.a var23 : (Iterable<a>)(var21)) {
-                                  ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02832/ajd.java:6: error: name clash: class ajd has two methods with the same erasure, yet neither overrides the other
    public void update(String[] var1) {
                ^
@@ -6761,9 +6731,6 @@ class afu implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.u
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02832/ajd.java:9: error: name clash: update(Object) in ajd and update(String[]) in cx have the same erasure, yet neither overrides the other
    public void update(Object var1) {
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02848/ajt.java:199: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.amq.a
-            for (amq.a var36 : (Iterable<a>)(var6)) {
-                               ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02854/ajz.java:7: error: a has private access in ajy
    static final int[] bjc = new int[ajy.a.values().length];
                                        ^
@@ -7387,9 +7354,9 @@ class atK implements net.badlion.clientcommon.util.cx<atE.a> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03392/auG.java:130: error: incompatible types: List<auV> cannot be converted to List<bF>
          List<bF> var1 = this.biH();
                                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03392/auG.java:135: error: incompatible types: net.badlion.a.bF cannot be converted to net.badlion.clientcommon.mods.render.bF
-         for (net.badlion.clientcommon.mods.render.bF var6 : var1) {
-                                                             ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03392/auG.java:135: error: incompatible types: List<net.badlion.a.bF> cannot be converted to Iterable<net.badlion.clientcommon.mods.render.bF>
+         for (net.badlion.clientcommon.mods.render.bF var6 : (Iterable<net.badlion.clientcommon.mods.render.bF>)(var1)) {
+                                                                                                                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03394/auI.java:8: error: name clash: class auI has two methods with the same erasure, yet neither overrides the other
    public void update(MutableBoolean var1) {
                ^
@@ -10157,9 +10124,6 @@ public class nx extends ns {
                                                     ^
   first type:  WY
   second type: Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04399/oG.java:3175: error: incompatible types: net.badlion.a.oG.a cannot be converted to net.badlion.a.aIR.a
-         for (aIR.a var23 : (Iterable<a>)(var20)) {
-                            ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04399/oG.java:3249: error: bad operand types for binary operator '+'
                      .d(new zu[]{new zt().bT("sba-profile-viewer-title-wrapper").d(new zu[]{new Ah(WY.AQUA + var14).bT("sba-profile-viewer-title")})}),
                                                                                                            ^
@@ -10173,9 +10137,6 @@ public class nx extends ns {
                                                                                           ^
   first type:  WY
   second type: Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04399/oG.java:3300: error: incompatible types: net.badlion.a.oG.a cannot be converted to net.badlion.a.aIR.a
-            for (aIR.a var11 : (Iterable<a>)(var8)) {
-                               ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04399/oG.java:3317: error: incompatible types: Pair<String,zu> cannot be converted to Pair<String,? extends zu<?>>
          return new Pair<>(var5, var3);
                 ^
@@ -14140,15 +14101,15 @@ class adm$4 implements Callable<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05846/aip.java:182: error: incompatible types: cq cannot be converted to a
          var4 = new aip.a(var1, var2, cq.a.c);
                                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05846/aip.java:192: error: incompatible types: cq cannot be converted to b
-         for (cq.b var12 : cq.b.values()) {
-                                      ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05846/aip.java:192: error: incompatible types: cq[] cannot be converted to Iterable<b>
+                  for (cq.b var12:  (Iterable<cq.b>)(cq.b.values())) {
+                                                    ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05846/aip.java:205: error: incompatible types: cq cannot be converted to b
          cq.b var17 = cq.b.a;
                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05846/aip.java:207: error: incompatible types: cq cannot be converted to b
-         for (cq.b var21 : cq.b.values()) {
-                                      ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05846/aip.java:207: error: incompatible types: cq[] cannot be converted to Iterable<b>
+                  for (cq.b var21:  (Iterable<cq.b>)(cq.b.values())) {
+                                                    ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05846/aip.java:230: error: incomparable types: a and cq
          if (var3 == cq.a.a) {
                   ^
@@ -18846,5 +18807,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-4084 errors
+4071 errors
 14 warnings

@@ -348,7 +348,7 @@ public class pJ extends yM implements pG {
 
    private Go<?> vk() {
       for (Entry var2 : this.Kz.entrySet()) {
-         for (Go var4 : (Iterable<Go>)((List)var2.getValue())) {
+                  for (Go var4:  (Iterable<Go>)((List)var2.getValue())) {
             if (var4.isSelected()) {
                return var4;
             }

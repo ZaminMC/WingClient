@@ -114,7 +114,7 @@ public class aME {
          var1.addAll(aMb.a("mob", true, null));
          HashMap var2 = new HashMap();
 
-         for (aMb.a var4 : (Iterable<a>)(var1)) {
+         for (aMb.a var4 : (Iterable<aMb.a>)(var1)) {
             aMF var5 = aMb.a(var4, aMF.class);
             if (var5 != null) {
                String var6 = var4.bGp() + var4.getFileName();

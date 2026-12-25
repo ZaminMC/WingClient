@@ -3172,7 +3172,7 @@ public class oG extends yM {
       long var17 = 0L;
 
       for (List var20 : var1.entries.values()) {
-         for (aIR.a var23 : (Iterable<a>)(var20)) {
+         for (aIR.a var23 : (Iterable<aIR.a>)(var20)) {
             var16 += var23.totalKills;
             var17 += var23.level;
          }
@@ -3297,7 +3297,7 @@ public class oG extends yM {
 
             zu var9 = new zt().bT("sba-profile-viewer-container-sub-50-sub");
 
-            for (aIR.a var11 : (Iterable<a>)(var8)) {
+            for (aIR.a var11 : (Iterable<aIR.a>)(var8)) {
                var9.d(
                   new zt()
                      .bT("sba-profile-viewer-text-wrapper-50")

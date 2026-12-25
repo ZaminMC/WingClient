@@ -345,7 +345,7 @@ public class agf extends net.badlion.clientcommon.mods.render.bF {
       afR var2 = db.getInstance().fC();
       if (var2.ayv() && var2.dH()) {
          for (List var4 : bdC.values()) {
-            for (net.badlion.clientcommon.util.co var6 : (Iterable<co>)(var4)) {
+            for (net.badlion.clientcommon.util.co var6 : (Iterable<net.badlion.clientcommon.util.co>)(var4)) {
                Yq var7 = (Yq)var6.get();
                if (var7 != null && var7.isEnabled() && !var7.isForceDisabled() && var7.isEventRegistered(var1.getEventType())) {
                   dt.w("mod-" + var7.getDescriptor() + "_replay");

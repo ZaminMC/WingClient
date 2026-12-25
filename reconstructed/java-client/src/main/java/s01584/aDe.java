@@ -46,7 +46,7 @@ public class aDe {
          if (var3 == null) {
             LOGGER.info("ERROR: Null cosmetic type for model, verify models json file. Model data dump: {}", var2);
          } else {
-            for (Entry var5 : (Iterable<Entry>)(((Map)var2.getValue()).entrySet())) {
+                        for (Entry var5:  (Iterable<Entry>)(((Map)var2.getValue()).entrySet())) {
                aNZ var6 = (aNZ)var5.getValue();
                aDl var7 = new aDl(var6);
                Map var8 = this.cuy.computeIfAbsent(var3, var0 -> new HashMap<>());
