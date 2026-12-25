@@ -529,7 +529,7 @@ public abstract class wn extends pr {
    private Collection<auk> e(pk var1) {
       aul var2 = this.cp().h(this.e_());
       if (var2 != null) {
-         int var3 = var2.l().b();
+         int var3 = var2.b0();
          if (var3 >= 0 && var3 < auu.i.length) {
             for (auk var5 : this.cp().a(auu.i[var3])) {
                aum var6 = this.cp().c(var1.e_(), var5);
@@ -540,7 +540,7 @@ public abstract class wn extends pr {
 
       aul var7 = this.cp().h(var1.e_());
       if (var7 != null) {
-         int var8 = var7.l().b();
+         int var8 = var7.b0();
          if (var8 >= 0 && var8 < auu.h.length) {
             return this.cp().a(auu.h[var8]);
          }

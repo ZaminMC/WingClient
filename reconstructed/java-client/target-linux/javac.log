@@ -110,16 +110,6 @@ import sun.misc.Unsafe;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06237/wn.java:514: error: incompatible types: Collection<auk> cannot be converted to List<auk>
       List<auk> var3 = this.cp().a(auu.f);
                                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06237/wn.java:532: error: cannot find symbol
-         int var3 = var2.l().b();
-                            ^
-  symbol:   method b()
-  location: class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06237/wn.java:543: error: cannot find symbol
-         int var8 = var7.l().b();
-                            ^
-  symbol:   method b()
-  location: class a
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06237/wn.java:1671: error: adm.Q() is defined in an inaccessible class or interface
       return MinecraftServer.N().d[0].Q().b("sendCommandFeedback");
                                      ^
@@ -230,16 +220,6 @@ import sun.misc.Unsafe;
                       ^
   symbol:   method b(String)
   location: variable a of type Map<String,auk>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05865/aul.java:20: error: cannot find symbol
-   private a k = a.v;
-                  ^
-  symbol:   variable v
-  location: variable a of type auo
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05865/aul.java:136: error: cannot find symbol
-         this.k = a.v;
-                   ^
-  symbol:   variable v
-  location: variable a of type auo
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05975/b.java:80: error: cannot find symbol
       if (var3.getMessage() == null) {
               ^
@@ -406,6 +386,6 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-70 errors
+66 errors
 5 warnings
-printing javac parameters to: /home/z/work/extract/WingClient/javac.20261224_070256.args
+printing javac parameters to: /home/z/work/extract/WingClient/javac.20261225_003608.args

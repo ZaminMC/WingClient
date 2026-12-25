@@ -1,6 +1,6 @@
 package mc;
 
-final class ANames {
+public final class ANames {
    private ANames() {
    }
 
@@ -45,5 +45,17 @@ final class ANames {
 
    static String sa(String var0) {
       return a.a(var0);
+   }
+
+   static String chName(a var0) {
+      return var0.e();
+   }
+
+   static a chFromName(String var0) {
+      return a.valueOf(var0);
+   }
+
+   static int bInt(a var0) {
+      return var0.b();
    }
 }

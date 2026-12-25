@@ -1,10 +1,10 @@
 {
   "java_sources": 6332,
-  "source_files_with_errors": 33,
-  "source_files_clean": 6299,
+  "source_files_with_errors": 32,
+  "source_files_clean": 6300,
   "classpath_entries": 55,
   "javac_exit": 4,
-  "error_lines": 70,
+  "error_lines": 66,
   "failed_files": {
     "s03808/cz.java": 1,
     "s04392/o.java": 3,
@@ -14,7 +14,6 @@
     "s05852/akw.java": 1,
     "s05855/aln.java": 1,
     "s05862/amy.java": 3,
-    "s05865/aul.java": 2,
     "s05868/auo.java": 2,
     "s05890/ave.java": 4,
     "s05908/avv.java": 2,
@@ -37,7 +36,7 @@
     "s06228/pk.java": 2,
     "s06230/pr.java": 1,
     "s06232/ur.java": 1,
-    "s06237/wn.java": 4,
+    "s06237/wn.java": 2,
     "s06263/zx.java": 3
   }
 }

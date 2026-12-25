@@ -1,5 +1,6 @@
 package net.badlion.a;
 import mc.*;
+import mc.ANames;
 import mc.aul;
 import mc.auq;
 
@@ -38,7 +39,7 @@ public class aQa implements Wz {
 
    @Override
    public WY getColor() {
-      return WY.fromMinecraftEnum(((aul)this.cWo).l());
+      return WY.fromMinecraftEnum(ANames.chFromName(((aul)this.cWo).lName()));
    }
 
    @Override

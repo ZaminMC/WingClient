@@ -1,6 +1,5 @@
 package mc;
 
-import mc.auq.a;
 import com.google.common.collect.Sets;
 import java.util.Collection;
 import java.util.Objects;
@@ -15,9 +14,9 @@ public class aul extends auq {
    private String f = "";
    private boolean g = true;
    private boolean h = true;
-   private a i = auq.a.a;
-   private a j = auq.a.a;
-   private a k = a.v;
+   private auq.a i = auq.a.a;
+   private auq.a j = auq.a.a;
+   private String k = null;
 
    public aul(auo var1, String var2) {
       this.a = var1;
@@ -131,15 +130,15 @@ public class aul extends auq {
       this.b((var1 & 2) > 0);
    }
 
-   public void a(a var1) {
-      if (var1 == null) {
-         this.k = a.v;
-      } else {
-         this.k = var1;
-      }
+   public void c(int var1) {
+      this.k = ANames.chName(ANames.aByInt(var1));
    }
 
-   public a l() {
-      return this.k;
+   public String lName() {
+      return this.k == null ? ANames.chName(ANames.vEnum()) : this.k;
+   }
+
+   public int b0() {
+      return ANames.bInt(this.k == null ? ANames.vEnum() : ANames.chFromName(this.k));
    }
 }
