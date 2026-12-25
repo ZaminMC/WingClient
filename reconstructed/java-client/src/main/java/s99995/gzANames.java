@@ -1,6 +1,6 @@
 package mc;
 
-class gzANames {
+public class gzANames {
    public static final gz.a a = java.lang.Enum.valueOf(gz.a.class, "a");
    public static final gz.a b = java.lang.Enum.valueOf(gz.a.class, "b");
    public static final gz.a c = java.lang.Enum.valueOf(gz.a.class, "c");

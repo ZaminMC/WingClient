@@ -1,7 +1,7 @@
 package mc;
 // $VF: synthetic class
 class bgo$1 {
-   static final int[] $SwitchMap$net$minecraft$util$EnumFacing$Axis = new int[cq.a.values().length];
+   static final int[] $SwitchMap$net$minecraft$util$EnumFacing$Axis = new int[mc.cqNames.values().length];
    static {
       try {
          $SwitchMap$net$minecraft$util$EnumFacing$Axis[cqNames.A.ordinal()] = 1;
@@ -18,7 +18,7 @@ class bgo$1 {
       } catch (NoSuchFieldError var7) {
       }
 
-      $SwitchMap$net$minecraft$util$EnumFacing = new int[cq.values().length];
+      int[] $SwitchMap$net$minecraft$util$EnumFacing = new int[cq.values().length];
 
       try {
          $SwitchMap$net$minecraft$util$EnumFacing[cq.a.ordinal()] = 1;

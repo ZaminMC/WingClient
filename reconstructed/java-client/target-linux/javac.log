@@ -400,6 +400,55 @@ import sun.misc.Unsafe;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06048/bgd.java:63: error: incompatible types: c cannot be converted to boq
          c.a(var7, var2, var1.c(), var1.c().c(var1));
              ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:1079: error: method a in class fh cannot be applied to given types;
+      fh.a(var1, this, this.f);
+        ^
+  required: ff<T>,T,od
+  found:    hv,bcy,ave
+  reason: cannot infer type-variable(s) T
+    (argument mismatch; hv cannot be converted to ff<T>)
+  where T is a type-variable:
+    T extends ep declared in method <T>a(ff<T>,T,od)
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:1080: error: cannot find symbol
+      hv.a var2 = var1.a();
+                      ^
+  symbol:   method a()
+  location: variable var1 of type hv
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:1083: error: cannot find symbol
+      String var5 = var1.b() != null ? var1.b().d() : "";
+                        ^
+  symbol:   method b()
+  location: variable var1 of type hv
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:1083: error: cannot find symbol
+      String var5 = var1.b() != null ? var1.b().d() : "";
+                                           ^
+  symbol:   method b()
+  location: variable var1 of type hv
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:1098: error: cannot find symbol
+      db.getInstance().getWrapper().getActiveModProfile().passEvent(new fU(var1.b() == null ? null : new aQu(var1.b()), fU.a.valueOf(var2.name())));
+                                                                               ^
+  symbol:   method b()
+  location: variable var1 of type hv
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:1098: error: cannot find symbol
+      db.getInstance().getWrapper().getActiveModProfile().passEvent(new fU(var1.b() == null ? null : new aQu(var1.b()), fU.a.valueOf(var2.name())));
+                                                                                                                 ^
+  symbol:   method b()
+  location: variable var1 of type hv
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:1099: error: cannot find symbol
+      this.f.q.a(var3, var4, var1.c(), var1.d(), var1.e());
+                                 ^
+  symbol:   method c()
+  location: variable var1 of type hv
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:1099: error: cannot find symbol
+      this.f.q.a(var3, var4, var1.c(), var1.d(), var1.e());
+                                           ^
+  symbol:   method d()
+  location: variable var1 of type hv
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:1099: error: cannot find symbol
+      this.f.q.a(var3, var4, var1.c(), var1.d(), var1.e());
+                                                     ^
+  symbol:   method e()
+  location: variable var1 of type hv
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06199/hr.java:35: error: cannot find symbol
          if (var1.l() != null) {
                  ^
@@ -11013,26 +11062,6 @@ class b$7 implements Callable<String> {
   required: no arguments
   found:    bcy
   reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05991/bcy$4.java:28: error: cannot find symbol
-      $SwitchMap$net$minecraft$network$play$server$S45PacketTitle$Type = new int[a.values().length];
-      ^
-  symbol:   variable $SwitchMap$net$minecraft$network$play$server$S45PacketTitle$Type
-  location: class bcy$4
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05991/bcy$4.java:31: error: cannot find symbol
-         $SwitchMap$net$minecraft$network$play$server$S45PacketTitle$Type[a.a.ordinal()] = 1;
-         ^
-  symbol:   variable $SwitchMap$net$minecraft$network$play$server$S45PacketTitle$Type
-  location: class bcy$4
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05991/bcy$4.java:36: error: cannot find symbol
-         $SwitchMap$net$minecraft$network$play$server$S45PacketTitle$Type[a.b.ordinal()] = 2;
-         ^
-  symbol:   variable $SwitchMap$net$minecraft$network$play$server$S45PacketTitle$Type
-  location: class bcy$4
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05991/bcy$4.java:41: error: cannot find symbol
-         $SwitchMap$net$minecraft$network$play$server$S45PacketTitle$Type[a.e.ordinal()] = 3;
-         ^
-  symbol:   variable $SwitchMap$net$minecraft$network$play$server$S45PacketTitle$Type
-  location: class bcy$4
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05995/bdb$1.java:4: error: bdb$1 is not abstract and does not override abstract method call() in Callable
 class bdb$1 implements Callable<String> {
 ^
@@ -11433,41 +11462,11 @@ class bfk$4 implements Callable<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06039/bfr$1.java:4: error: bfr$1 is not abstract and does not override abstract method call() in Callable
 class bfr$1 implements Callable<String> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06055/bgo$1.java:21: error: cannot find symbol
-      $SwitchMap$net$minecraft$util$EnumFacing = new int[cq.values().length];
-      ^
-  symbol:   variable $SwitchMap$net$minecraft$util$EnumFacing
-  location: class bgo$1
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06055/bgo$1.java:24: error: cannot find symbol
-         $SwitchMap$net$minecraft$util$EnumFacing[cq.a.ordinal()] = 1;
-         ^
-  symbol:   variable $SwitchMap$net$minecraft$util$EnumFacing
-  location: class bgo$1
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06055/bgo$1.java:29: error: cannot find symbol
-         $SwitchMap$net$minecraft$util$EnumFacing[cq.b.ordinal()] = 2;
-         ^
-  symbol:   variable $SwitchMap$net$minecraft$util$EnumFacing
-  location: class bgo$1
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06055/bgo$1.java:34: error: cannot find symbol
-         $SwitchMap$net$minecraft$util$EnumFacing[cq.c.ordinal()] = 3;
-         ^
-  symbol:   variable $SwitchMap$net$minecraft$util$EnumFacing
-  location: class bgo$1
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06055/bgo$1.java:39: error: cannot find symbol
-         $SwitchMap$net$minecraft$util$EnumFacing[cq.d.ordinal()] = 4;
-         ^
-  symbol:   variable $SwitchMap$net$minecraft$util$EnumFacing
-  location: class bgo$1
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06055/bgo$1.java:44: error: cannot find symbol
-         $SwitchMap$net$minecraft$util$EnumFacing[cq.e.ordinal()] = 5;
-         ^
-  symbol:   variable $SwitchMap$net$minecraft$util$EnumFacing
-  location: class bgo$1
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06055/bgo$1.java:49: error: cannot find symbol
-         $SwitchMap$net$minecraft$util$EnumFacing[cq.f.ordinal()] = 6;
-         ^
-  symbol:   variable $SwitchMap$net$minecraft$util$EnumFacing
-  location: class bgo$1
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06055/bgo$1.java:4: error: cannot find symbol
+   static final int[] $SwitchMap$net$minecraft$util$EnumFacing$Axis = new int[mc.cqNames.values().length];
+                                                                                ^
+  symbol:   variable cqNames
+  location: class mc
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06060/bgv.java:34: error: cannot find symbol
                   var1.putAll(var5.a(var4));
                                   ^
@@ -11719,61 +11718,21 @@ class bpz$2 implements bqb<bpw> {
              ^
   where T is a type-variable:
     T extends Object declared in class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06169/cq$1.java:16: error: cannot find symbol
-      $SwitchMap$net$minecraft$util$EnumFacing = new int[cq.values().length];
-      ^
-  symbol:   variable $SwitchMap$net$minecraft$util$EnumFacing
-  location: class cq$1
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06169/cq$1.java:19: error: cannot find symbol
-         $SwitchMap$net$minecraft$util$EnumFacing[cq.c.ordinal()] = 1;
-         ^
-  symbol:   variable $SwitchMap$net$minecraft$util$EnumFacing
-  location: class cq$1
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06169/cq$1.java:24: error: cannot find symbol
-         $SwitchMap$net$minecraft$util$EnumFacing[cq.f.ordinal()] = 2;
-         ^
-  symbol:   variable $SwitchMap$net$minecraft$util$EnumFacing
-  location: class cq$1
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06169/cq$1.java:29: error: cannot find symbol
-         $SwitchMap$net$minecraft$util$EnumFacing[cq.d.ordinal()] = 3;
-         ^
-  symbol:   variable $SwitchMap$net$minecraft$util$EnumFacing
-  location: class cq$1
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06169/cq$1.java:34: error: cannot find symbol
-         $SwitchMap$net$minecraft$util$EnumFacing[cq.e.ordinal()] = 4;
-         ^
-  symbol:   variable $SwitchMap$net$minecraft$util$EnumFacing
-  location: class cq$1
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06169/cq$1.java:39: error: cannot find symbol
-         $SwitchMap$net$minecraft$util$EnumFacing[cq.b.ordinal()] = 5;
-         ^
-  symbol:   variable $SwitchMap$net$minecraft$util$EnumFacing
-  location: class cq$1
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06169/cq$1.java:44: error: cannot find symbol
-         $SwitchMap$net$minecraft$util$EnumFacing[cq.a.ordinal()] = 6;
-         ^
-  symbol:   variable $SwitchMap$net$minecraft$util$EnumFacing
-  location: class cq$1
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06169/cq$1.java:48: error: cannot find symbol
-      $SwitchMap$net$minecraft$util$EnumFacing$Axis = new int[cq.values().length];
-      ^
-  symbol:   variable $SwitchMap$net$minecraft$util$EnumFacing$Axis
-  location: class cq$1
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06169/cq$1.java:51: error: cannot find symbol
-         $SwitchMap$net$minecraft$util$EnumFacing$Axis[cqNames.A.ordinal()] = 1;
-         ^
-  symbol:   variable $SwitchMap$net$minecraft$util$EnumFacing$Axis
-  location: class cq$1
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06169/cq$1.java:56: error: cannot find symbol
-         $SwitchMap$net$minecraft$util$EnumFacing$Axis[cqNames.B.ordinal()] = 2;
-         ^
-  symbol:   variable $SwitchMap$net$minecraft$util$EnumFacing$Axis
-  location: class cq$1
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06169/cq$1.java:61: error: cannot find symbol
-         $SwitchMap$net$minecraft$util$EnumFacing$Axis[cqNames.C.ordinal()] = 3;
-         ^
-  symbol:   variable $SwitchMap$net$minecraft$util$EnumFacing$Axis
-  location: class cq$1
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06169/cq$1.java:4: error: cannot find symbol
+   static final int[] $SwitchMap$net$minecraft$util$EnumFacing$Plane = new int[mc.cqNames.pvalues().length];
+                                                                                 ^
+  symbol:   variable cqNames
+  location: class mc
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06169/cq$1.java:7: error: cannot find symbol
+         $SwitchMap$net$minecraft$util$EnumFacing$Plane[mc.cqNames.PA.ordinal()] = 1;
+                                                          ^
+  symbol:   variable cqNames
+  location: class mc
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06169/cq$1.java:12: error: cannot find symbol
+         $SwitchMap$net$minecraft$util$EnumFacing$Plane[mc.cqNames.PB.ordinal()] = 2;
+                                                          ^
+  symbol:   variable cqNames
+  location: class mc
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06171/dn$1.java:4: error: dn$1 is not abstract and does not override abstract method call() in Callable
 class dn$1 implements Callable<String> {
 ^
@@ -12989,5 +12948,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-2759 errors
+2750 errors
 14 warnings

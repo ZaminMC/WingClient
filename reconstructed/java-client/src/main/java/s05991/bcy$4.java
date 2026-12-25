@@ -1,5 +1,5 @@
 package mc;
-import mc.hv.a;
+import mc.hv;
 
 // $VF: synthetic class
 class bcy$4 {
@@ -25,20 +25,20 @@ class bcy$4 {
       } catch (NoSuchFieldError var4) {
       }
 
-      $SwitchMap$net$minecraft$network$play$server$S45PacketTitle$Type = new int[a.values().length];
+      int[] $SwitchMap$net$minecraft$network$play$server$S45PacketTitle$Type = new int[hvNames.values().length];
 
       try {
-         $SwitchMap$net$minecraft$network$play$server$S45PacketTitle$Type[a.a.ordinal()] = 1;
+         $SwitchMap$net$minecraft$network$play$server$S45PacketTitle$Type[hvNames.A.ordinal()] = 1;
       } catch (NoSuchFieldError var3) {
       }
 
       try {
-         $SwitchMap$net$minecraft$network$play$server$S45PacketTitle$Type[a.b.ordinal()] = 2;
+         $SwitchMap$net$minecraft$network$play$server$S45PacketTitle$Type[hvNames.B.ordinal()] = 2;
       } catch (NoSuchFieldError var2) {
       }
 
       try {
-         $SwitchMap$net$minecraft$network$play$server$S45PacketTitle$Type[a.e.ordinal()] = 3;
+         $SwitchMap$net$minecraft$network$play$server$S45PacketTitle$Type[hvNames.E.ordinal()] = 3;
       } catch (NoSuchFieldError var1) {
       }
    }
