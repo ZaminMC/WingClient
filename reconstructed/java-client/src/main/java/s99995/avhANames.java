@@ -1,6 +1,6 @@
 package mc;
 
-class avhANames {
+public class avhANames {
    public static final avh.a a = java.lang.Enum.valueOf(avh.a.class, "a");
    public static final avh.a b = java.lang.Enum.valueOf(avh.a.class, "b");
    public static final avh.a c = java.lang.Enum.valueOf(avh.a.class, "c");
@@ -47,4 +47,14 @@ class avhANames {
    public static final avh.a R = java.lang.Enum.valueOf(avh.a.class, "R");
    public static final avh.a S = java.lang.Enum.valueOf(avh.a.class, "S");
    public static avh.a[] values() { return (avh.a[])avh.a.class.getEnumConstants(); }
+   public static final avh.a LAGOMETER = java.lang.Enum.valueOf(avh.a.class, "aT");
+   public static final avh.a PROFILER = java.lang.Enum.valueOf(avh.a.class, "aU");
+   public static final avh.a SHOW_FPS = java.lang.Enum.valueOf(avh.a.class, "aV");
+   public static final avh.a ADVANCED_TOOLTIPS = java.lang.Enum.valueOf(avh.a.class, "aW");
+   public static final avh.a WEATHER = java.lang.Enum.valueOf(avh.a.class, "aX");
+   public static final avh.a TIME = java.lang.Enum.valueOf(avh.a.class, "aY");
+   public static final avh.a FULLSCREEN_MODE = java.lang.Enum.valueOf(avh.a.class, "aZ");
+   public static final avh.a AUTOSAVE_TICKS = java.lang.Enum.valueOf(avh.a.class, "bA");
+   public static final avh.a SCREENSHOT_SIZE = java.lang.Enum.valueOf(avh.a.class, "bB");
+   public static final avh.a SHOW_GL_ERRORS = java.lang.Enum.valueOf(avh.a.class, "bC");
 }

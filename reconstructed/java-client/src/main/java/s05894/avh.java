@@ -1274,7 +1274,17 @@ public class avh {
       P("options.blockAlternatives", false, true),
       Q("options.reducedDebugInfo", false, true),
       R("options.entityShadows", false, true),
-      S("options.realmsNotifications", false, true);
+      S("options.realmsNotifications", false, true),
+      aT("of.options.LAGOMETER", false, false),
+      aU("of.options.PROFILER", false, false),
+      aV("of.options.SHOW_FPS", false, false),
+      aW("of.options.ADVANCED_TOOLTIPS", false, false),
+      aX("of.options.WEATHER", false, false),
+      aY("of.options.TIME", false, false),
+      aZ("of.options.FULLSCREEN_MODE", false, false),
+      bA("of.options.AUTOSAVE_TICKS", true, false, 0.0F, 1000.0F, 250.0F),
+      bB("of.options.SCREENSHOT_SIZE", false, false),
+      bC("of.options.SHOW_GL_ERRORS", false, false);
 
       private final boolean T;
       private final boolean U;

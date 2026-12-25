@@ -3878,16 +3878,6 @@ class aQM extends adm {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02270/aQb.java:19: error: incompatible types: pk cannot be converted to mc.pk
          pk var3 = var2.a(var1);
                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02271/aQc.java:105: error: cannot find symbol
-      this.cWq.a(avhANames.i, (float)var1);
-                 ^
-  symbol:   variable avhANames
-  location: class aQc
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02271/aQc.java:863: error: cannot find symbol
-      return this.cWq.b(avhANames.E);
-                        ^
-  symbol:   variable avhANames
-  location: class aQc
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02272/aQd.java:6: error: aQd is not abstract and does not override abstract method update(Boolean) in cx
 class aQd implements net.badlion.clientcommon.util.cx<Boolean> {
 ^
@@ -5689,35 +5679,35 @@ class bt implements bh {
    @Override
    ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03749/bt.java:23: error: cannot find symbol
-         if ((var4 != aiw.a.d || var6.k() == cqNames.A) && (var4 != aiw.a.c || var6.k() == cqNames.B) && (var4 != aiw.a.e || var6.k() == cqNames.C)) {
+         if ((var4 != aiw.a.d || var6.k() == mc.cqNames.A) && (var4 != aiw.a.c || var6.k() == mc.cqNames.B) && (var4 != aiw.a.e || var6.k() == mc.cqNames.C)) {
                            ^
   symbol:   variable d
   location: variable a of type amm<a>
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03749/bt.java:23: error: cannot find symbol
-         if ((var4 != aiw.a.d || var6.k() == cqNames.A) && (var4 != aiw.a.c || var6.k() == cqNames.B) && (var4 != aiw.a.e || var6.k() == cqNames.C)) {
-                                             ^
+         if ((var4 != aiw.a.d || var6.k() == mc.cqNames.A) && (var4 != aiw.a.c || var6.k() == mc.cqNames.B) && (var4 != aiw.a.e || var6.k() == mc.cqNames.C)) {
+                                               ^
   symbol:   variable cqNames
-  location: class bt
+  location: class mc
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03749/bt.java:23: error: cannot find symbol
-         if ((var4 != aiw.a.d || var6.k() == cqNames.A) && (var4 != aiw.a.c || var6.k() == cqNames.B) && (var4 != aiw.a.e || var6.k() == cqNames.C)) {
-                                                                         ^
+         if ((var4 != aiw.a.d || var6.k() == mc.cqNames.A) && (var4 != aiw.a.c || var6.k() == mc.cqNames.B) && (var4 != aiw.a.e || var6.k() == mc.cqNames.C)) {
+                                                                            ^
   symbol:   variable c
   location: variable a of type amm<a>
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03749/bt.java:23: error: cannot find symbol
-         if ((var4 != aiw.a.d || var6.k() == cqNames.A) && (var4 != aiw.a.c || var6.k() == cqNames.B) && (var4 != aiw.a.e || var6.k() == cqNames.C)) {
-                                                                                           ^
+         if ((var4 != aiw.a.d || var6.k() == mc.cqNames.A) && (var4 != aiw.a.c || var6.k() == mc.cqNames.B) && (var4 != aiw.a.e || var6.k() == mc.cqNames.C)) {
+                                                                                                ^
   symbol:   variable cqNames
-  location: class bt
+  location: class mc
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03749/bt.java:23: error: cannot find symbol
-         if ((var4 != aiw.a.d || var6.k() == cqNames.A) && (var4 != aiw.a.c || var6.k() == cqNames.B) && (var4 != aiw.a.e || var6.k() == cqNames.C)) {
-                                                                                                                       ^
+         if ((var4 != aiw.a.d || var6.k() == mc.cqNames.A) && (var4 != aiw.a.c || var6.k() == mc.cqNames.B) && (var4 != aiw.a.e || var6.k() == mc.cqNames.C)) {
+                                                                                                                             ^
   symbol:   variable e
   location: variable a of type amm<a>
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03749/bt.java:23: error: cannot find symbol
-         if ((var4 != aiw.a.d || var6.k() == cqNames.A) && (var4 != aiw.a.c || var6.k() == cqNames.B) && (var4 != aiw.a.e || var6.k() == cqNames.C)) {
-                                                                                                                                         ^
+         if ((var4 != aiw.a.d || var6.k() == mc.cqNames.A) && (var4 != aiw.a.c || var6.k() == mc.cqNames.B) && (var4 != aiw.a.e || var6.k() == mc.cqNames.C)) {
+                                                                                                                                                 ^
   symbol:   variable cqNames
-  location: class bt
+  location: class mc
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03750/bu.java:7: error: bu is not abstract and does not override abstract method d(alz) in bf
 class bu implements bf {
 ^
@@ -5875,78 +5865,26 @@ final class cY extends AbstractIterator<cj.a> {
     T#2 extends Enum<T#2>,nw declared in method <T#2>a(String,Class<T#2>,Predicate<T#2>)
     T#3 extends Enum<T#3>,nw declared in method <T#3>a(String,Class<T#3>,T#3...)
     T#4 extends Enum<T#4>,nw declared in method <T#4>a(String,Class<T#4>,Collection<T#4>)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:224: error: package cqNames does not exist
-      gM[cqNames.A.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.e, aiw.a.d, aiw.a.c};
-                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:224: error: a has private access in amm
-      gM[cqNames.A.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.e, aiw.a.d, aiw.a.c};
-                                                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:224: error: b has private access in amm
-      gM[cqNames.A.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.e, aiw.a.d, aiw.a.c};
-                                                          ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:26: error: cannot find symbol
+   private static final aiw.a[][] gM = new aiw.a[mc.cqNames.values().length][];
+                                                   ^
+  symbol:   variable cqNames
+  location: class mc
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:224: error: cannot find symbol
-      gM[cqNames.A.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.e, aiw.a.d, aiw.a.c};
-                                                                   ^
-  symbol:   variable e
-  location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:224: error: cannot find symbol
-      gM[cqNames.A.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.e, aiw.a.d, aiw.a.c};
-                                                                            ^
-  symbol:   variable d
-  location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:224: error: cannot find symbol
-      gM[cqNames.A.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.e, aiw.a.d, aiw.a.c};
-                                                                                     ^
-  symbol:   variable c
-  location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:225: error: package cqNames does not exist
-      gM[cqNames.B.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.c, aiw.a.e, aiw.a.d};
-                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:225: error: a has private access in amm
-      gM[cqNames.B.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.c, aiw.a.e, aiw.a.d};
-                                                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:225: error: b has private access in amm
-      gM[cqNames.B.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.c, aiw.a.e, aiw.a.d};
-                                                          ^
+      gM[mc.cqNames.A.ordinal()] = new aiw.a[]{aiwNames.A, aiwNames.B, aiwNames.E, aiwNames.D, aiwNames.C};
+           ^
+  symbol:   variable cqNames
+  location: class mc
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:225: error: cannot find symbol
-      gM[cqNames.B.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.c, aiw.a.e, aiw.a.d};
-                                                                   ^
-  symbol:   variable c
-  location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:225: error: cannot find symbol
-      gM[cqNames.B.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.c, aiw.a.e, aiw.a.d};
-                                                                            ^
-  symbol:   variable e
-  location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:225: error: cannot find symbol
-      gM[cqNames.B.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.c, aiw.a.e, aiw.a.d};
-                                                                                     ^
-  symbol:   variable d
-  location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:226: error: package cqNames does not exist
-      gM[cqNames.C.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.d, aiw.a.c, aiw.a.e};
-                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:226: error: a has private access in amm
-      gM[cqNames.C.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.d, aiw.a.c, aiw.a.e};
-                                                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:226: error: b has private access in amm
-      gM[cqNames.C.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.d, aiw.a.c, aiw.a.e};
-                                                          ^
+      gM[mc.cqNames.B.ordinal()] = new aiw.a[]{aiwNames.A, aiwNames.B, aiwNames.C, aiwNames.E, aiwNames.D};
+           ^
+  symbol:   variable cqNames
+  location: class mc
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:226: error: cannot find symbol
-      gM[cqNames.C.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.d, aiw.a.c, aiw.a.e};
-                                                                   ^
-  symbol:   variable d
-  location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:226: error: cannot find symbol
-      gM[cqNames.C.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.d, aiw.a.c, aiw.a.e};
-                                                                            ^
-  symbol:   variable c
-  location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:226: error: cannot find symbol
-      gM[cqNames.C.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.d, aiw.a.c, aiw.a.e};
-                                                                                     ^
-  symbol:   variable e
-  location: variable a of type amm<a>
+      gM[mc.cqNames.C.ordinal()] = new aiw.a[]{aiwNames.A, aiwNames.B, aiwNames.D, aiwNames.C, aiwNames.E};
+           ^
+  symbol:   variable cqNames
+  location: class mc
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03788/cf.java:46: error: a(cj) in cf cannot implement a(cj) in amv
    public amy a(cj var1) {
               ^
@@ -8993,15 +8931,12 @@ class t implements net.badlion.clientcommon.util.cx<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05545/u.java:7: error: u is not abstract and does not override abstract method compare(c,c) in Comparator
 class u implements Comparator<g.c> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05545/u.java:11: error: name clash: compare(Object,Object) in u and compare(c,c) in Comparator have the same erasure, yet neither overrides the other
-   public int compare(Object var1, Object var2) {
-              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05545/u.java:17: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05545/u.java:14: error: cannot find symbol
       return g.c.d(var1).compareTo(g.c.d(var2));
                 ^
   symbol:   method d(c)
   location: class c
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05545/u.java:17: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05545/u.java:14: error: cannot find symbol
       return g.c.d(var1).compareTo(g.c.d(var2));
                                       ^
   symbol:   method d(c)
@@ -12610,9 +12545,9 @@ public class aRv implements Ut {
        ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06267/aRv.java:15: error: cannot find symbol
       ave.A().t.a(avhANames.FAST_RENDER, 0);
-                  ^
-  symbol:   variable avhANames
-  location: class aRv
+                           ^
+  symbol:   variable FAST_RENDER
+  location: class avhANames
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06269/aRx.java:14: error: incompatible types: net.badlion.a.jy cannot be converted to mc.jy
       db.jp.l(new aRy(var2, var1, var4, var0, var7, var5, var3, var6));
                                   ^
@@ -13075,97 +13010,32 @@ public class aRv implements Ut {
   required: String
   found:    String,String
   reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:13: error: cannot find symbol
-      avhANames.LAGOMETER,
-      ^
-  symbol:   variable avhANames
-  location: class GuiOtherSettingsOF
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:14: error: cannot find symbol
-      avhANames.PROFILER,
-      ^
-  symbol:   variable avhANames
-  location: class GuiOtherSettingsOF
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:15: error: cannot find symbol
-      avhANames.SHOW_FPS,
-      ^
-  symbol:   variable avhANames
-  location: class GuiOtherSettingsOF
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:16: error: cannot find symbol
-      avhANames.ADVANCED_TOOLTIPS,
-      ^
-  symbol:   variable avhANames
-  location: class GuiOtherSettingsOF
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:17: error: cannot find symbol
-      avhANames.WEATHER,
-      ^
-  symbol:   variable avhANames
-  location: class GuiOtherSettingsOF
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:18: error: cannot find symbol
-      avhANames.TIME,
-      ^
-  symbol:   variable avhANames
-  location: class GuiOtherSettingsOF
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:19: error: cannot find symbol
-      avhANames.v,
-      ^
-  symbol:   variable avhANames
-  location: class GuiOtherSettingsOF
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:20: error: cannot find symbol
-      avhANames.FULLSCREEN_MODE,
-      ^
-  symbol:   variable avhANames
-  location: class GuiOtherSettingsOF
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:21: error: cannot find symbol
-      avhANames.h,
-      ^
-  symbol:   variable avhANames
-  location: class GuiOtherSettingsOF
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:22: error: cannot find symbol
-      avhANames.AUTOSAVE_TICKS,
-      ^
-  symbol:   variable avhANames
-  location: class GuiOtherSettingsOF
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:23: error: cannot find symbol
-      avhANames.SCREENSHOT_SIZE,
-      ^
-  symbol:   variable avhANames
-  location: class GuiOtherSettingsOF
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:24: error: cannot find symbol
-      avhANames.SHOW_GL_ERRORS
-      ^
-  symbol:   variable avhANames
-  location: class GuiOtherSettingsOF
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:26: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:27: error: cannot find symbol
    private TooltipManager tooltipManager = new TooltipManager(this, new TooltipProviderOptions());
                                                                         ^
   symbol:   class TooltipProviderOptions
   location: class GuiOtherSettingsOF
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:44: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:45: error: cannot find symbol
             GuiOptionButtonOF var5 = new GuiOptionButtonOF(var2.c(), var3, var4, var2, this.settings.c(var2));
             ^
   symbol:   class GuiOptionButtonOF
   location: class GuiOtherSettingsOF
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:44: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:45: error: cannot find symbol
             GuiOptionButtonOF var5 = new GuiOptionButtonOF(var2.c(), var3, var4, var2, this.settings.c(var2));
                                          ^
   symbol:   class GuiOptionButtonOF
   location: class GuiOtherSettingsOF
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:45: error: cannot find symbol
-            if (var2 == avhANames.v && ave.a) {
-                        ^
-  symbol:   variable avhANames
-  location: class GuiOtherSettingsOF
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:52: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:53: error: cannot find symbol
             this.n.add(new GuiOptionSliderOF(var2.c(), var3, var4, var2));
                            ^
   symbol:   class GuiOptionSliderOF
   location: class GuiOtherSettingsOF
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:64: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:65: error: cannot find symbol
             var1.j = this.settings.c(avhANames.a(var1.k));
-                                     ^
-  symbol:   variable avhANames
-  location: class GuiOtherSettingsOF
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:82: error: cannot find symbol
+                                              ^
+  symbol:   method a(int)
+  location: class avhANames
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:83: error: cannot find symbol
          this.j.t.resetSettings();
                  ^
   symbol:   method resetSettings()
@@ -13552,5 +13422,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-2894 errors
+2864 errors
 14 warnings

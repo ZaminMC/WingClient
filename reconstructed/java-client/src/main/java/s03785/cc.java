@@ -23,7 +23,7 @@ public class cc {
    public static final cc gI = new cc();
    private static final cq[][] gJ = new cq[cq.n.length][];
    private static final ahw.a[][] gL = new ahw.a[CqANames.size()][];
-   private static final aiw.a[][] gM = new aiw.a[cq.a.values().length][];
+   private static final aiw.a[][] gM = new aiw.a[mc.cqNames.values().length][];
 
    public boolean b(awP var1, cq var2, boolean var3) {
       if (var1 == null) {
@@ -221,9 +221,9 @@ public class cc {
       gL[0] = new ahw.a[]{CqANames.ahwC(0), CqANames.ahwC(2), CqANames.ahwC(1), CqANames.ahwC(3)};
       gL[1] = new ahw.a[]{CqANames.ahwC(2), CqANames.ahwC(1), CqANames.ahwC(0), CqANames.ahwC(3)};
       gL[2] = new ahw.a[]{CqANames.ahwC(1), CqANames.ahwC(0), CqANames.ahwC(2), CqANames.ahwC(3)};
-      gM[cqNames.A.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.e, aiw.a.d, aiw.a.c};
-      gM[cqNames.B.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.c, aiw.a.e, aiw.a.d};
-      gM[cqNames.C.ordinal()] = new aiw.a[]{aiw.a.a, aiw.a.b, aiw.a.d, aiw.a.c, aiw.a.e};
+      gM[mc.cqNames.A.ordinal()] = new aiw.a[]{aiwNames.A, aiwNames.B, aiwNames.E, aiwNames.D, aiwNames.C};
+      gM[mc.cqNames.B.ordinal()] = new aiw.a[]{aiwNames.A, aiwNames.B, aiwNames.C, aiwNames.E, aiwNames.D};
+      gM[mc.cqNames.C.ordinal()] = new aiw.a[]{aiwNames.A, aiwNames.B, aiwNames.D, aiwNames.C, aiwNames.E};
    }
 
    public static class a extends Exception {

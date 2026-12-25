@@ -1,5 +1,6 @@
 package net.optifine.gui;
 import mc.*;
+import mc.avhANames;
 
 
 import net.badlion.a.Up;
