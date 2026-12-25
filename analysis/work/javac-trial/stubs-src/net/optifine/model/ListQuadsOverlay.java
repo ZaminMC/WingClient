@@ -1,6 +1,7 @@
 package net.optifine.model;
 
 public class ListQuadsOverlay {
-   public void addQuad(Object quad) {}
+   public boolean addQuad(Object quad) { return true; }
    public boolean isDouble() { return false; }
+   public int size() { return 0; }
 }

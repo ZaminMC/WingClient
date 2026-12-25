@@ -14,4 +14,8 @@ public class AudioDeviceList {
       public String getName() { return this.name; }
       @Override public String toString() { return this.name; }
    }
+
+   public java.util.List<AudioDevice> getInputDevices() { return new java.util.ArrayList<AudioDevice>(); }
+   public java.util.List<AudioDevice> getOutputDevices() { return new java.util.ArrayList<AudioDevice>(); }
+
 }

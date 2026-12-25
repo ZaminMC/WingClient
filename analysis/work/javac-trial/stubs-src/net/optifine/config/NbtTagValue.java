@@ -6,4 +6,7 @@ public class NbtTagValue {
    public NbtTagValue(String type, String value) { this.type = type; this.value = value; }
    public String getType() { return this.type; }
    public String getValue() { return this.value; }
+
+   public boolean matches(Object nbt) { return false; }
+
 }

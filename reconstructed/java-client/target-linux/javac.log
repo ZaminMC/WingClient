@@ -5579,33 +5579,23 @@ class ay implements net.badlion.clientcommon.util.ac<Qe> {
   location: variable var0 of type Object
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03677/aza.java:390: error: cannot find symbol
          bnx().bod().getInputDevices().stream().map(var0 -> new ayY(var0.getDeviceName())).forEach(var1::add);
-                    ^
-  symbol:   method getInputDevices()
-  location: class AudioDeviceList
+                                                                        ^
+  symbol:   method getDeviceName()
+  location: variable var0 of type AudioDevice
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03677/aza.java:393: error: incompatible types: Object[] cannot be converted to ayY[]
       return var1.toArray(new ayY[0]);
                          ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03677/aza.java:400: error: cannot find symbol
          bnx().bod().getOutputDevices().stream().map(var0 -> new ayY(var0.getDeviceName())).forEach(var1::add);
-                    ^
-  symbol:   method getOutputDevices()
-  location: class AudioDeviceList
+                                                                         ^
+  symbol:   method getDeviceName()
+  location: variable var0 of type AudioDevice
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03677/aza.java:403: error: incompatible types: Object[] cannot be converted to ayY[]
       return var1.toArray(new ayY[0]);
                          ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03685/azi.java:90: error: incompatible types: long cannot be converted to String
          boolean var3 = this.coX.LeaveRoom(var1);
                                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03685/azi.java:185: error: cannot find symbol
-                     List var4 = var3.getInputDevices();
-                                     ^
-  symbol:   method getInputDevices()
-  location: variable var3 of type AudioDeviceList
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03685/azi.java:186: error: cannot find symbol
-                     List var5 = var3.getOutputDevices();
-                                     ^
-  symbol:   method getOutputDevices()
-  location: variable var3 of type AudioDeviceList
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03685/azi.java:232: error: cannot find symbol
                         boolean var10 = this.coX.SetAudioDevice(true, ((AudioDevice)var8.get()).getDeviceId());
                                                                                                ^
@@ -8389,29 +8379,14 @@ class yj implements net.badlion.clientcommon.util.cx<Boolean> {
                                 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05049/b.java:57: error: cannot find symbol
          var1.getCefSettings().windowless_rendering_enabled = true;
-             ^
-  symbol:   method getCefSettings()
-  location: variable var1 of type CefAppBuilder
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05049/b.java:58: error: cannot find symbol
-         var1.addJcefArgs(new String[]{"--disable-in-process-stack-traces"});
-             ^
-  symbol:   method addJcefArgs(String[])
-  location: variable var1 of type CefAppBuilder
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05049/b.java:59: error: cannot find symbol
-         var1.addJcefArgs(new String[]{"--no-sandbox"});
-             ^
-  symbol:   method addJcefArgs(String[])
-  location: variable var1 of type CefAppBuilder
+                              ^
+  symbol:   variable windowless_rendering_enabled
+  location: class Object
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05049/b.java:60: error: cannot find symbol
          var1.getCefSettings().cache_path = Paths.get("").resolveSibling("web-cache").toAbsolutePath().toString();
-             ^
-  symbol:   method getCefSettings()
-  location: variable var1 of type CefAppBuilder
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05049/b.java:65: error: cannot find symbol
-         var1.setAppHandler(new d(this));
-             ^
-  symbol:   method setAppHandler(d)
-  location: variable var1 of type CefAppBuilder
+                              ^
+  symbol:   variable cache_path
+  location: class Object
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05049/b.java:85: warning: FwDispatcher is internal proprietary API and may be removed in a future release
          Method var17 = EventQueue.class.getDeclaredMethod("setFwDispatcher", FwDispatcher.class);
                                                                               ^
@@ -13051,54 +13026,12 @@ final class zw$9 implements Function<zx, String> {
   required: Object
   found:    no arguments
   reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06265/bms.java:40: error: cannot find symbol
-         if (Attributes_DEFAULT_BAKED_FORMAT.exists()) {
-                                            ^
-  symbol:   method exists()
-  location: variable Attributes_DEFAULT_BAKED_FORMAT of type ReflectorField
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06265/bms.java:46: error: cannot find symbol
-         if (Attributes_DEFAULT_BAKED_FORMAT.exists()) {
-                                            ^
-  symbol:   method exists()
-  location: variable Attributes_DEFAULT_BAKED_FORMAT of type ReflectorField
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06265/bms.java:54: error: cannot find symbol
-         Field var1 = var0.getTargetField();
-                          ^
-  symbol:   method getTargetField()
-  location: variable var0 of type ReflectorField
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06266/Config.java:141: error: method startup in class Shaders cannot be applied to given types;
       Shaders.startup(ave.A());
              ^
   required: no arguments
   found:    ave
   reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06266/Config.java:232: error: cannot find symbol
-      return "" + var0.getMajor() + "." + var0.getMinor() + "." + var0.getRelease();
-                      ^
-  symbol:   method getMajor()
-  location: variable var0 of type GlVersion
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06266/Config.java:232: error: cannot find symbol
-      return "" + var0.getMajor() + "." + var0.getMinor() + "." + var0.getRelease();
-                                              ^
-  symbol:   method getMinor()
-  location: variable var0 of type GlVersion
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06266/Config.java:232: error: cannot find symbol
-      return "" + var0.getMajor() + "." + var0.getMinor() + "." + var0.getRelease();
-                                                                      ^
-  symbol:   method getRelease()
-  location: variable var0 of type GlVersion
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06266/Config.java:313: error: no suitable constructor found for GlVersion(int,int,int,String)
-               return new GlVersion(var4, var5, var6, var7);
-                      ^
-    constructor GlVersion.GlVersion(int,int) is not applicable
-      (actual and formal argument lists differ in length)
-    constructor GlVersion.GlVersion(int,int,int) is not applicable
-      (actual and formal argument lists differ in length)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06266/Config.java:333: error: cannot find symbol
-         if (var0.getMajor() >= 3) {
-                 ^
-  symbol:   method getMajor()
-  location: variable var0 of type GlVersion
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06266/Config.java:463: error: incompatible types: boolean cannot be converted to float
       return gameSettings.ofFogStart;
                          ^
@@ -13305,26 +13238,6 @@ public class aRv implements Ut {
                                   ^
   symbol:   method cleanup()
   location: class CapeImageBuffer
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:63: error: cannot find symbol
-         return var4.getArrayQuadsCtm(var3);
-                    ^
-  symbol:   method getArrayQuadsCtm(bgg)
-  location: variable var4 of type RenderEnv
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:68: error: cannot find symbol
-            return var4.getArrayQuadsCtm(var3);
-                       ^
-  symbol:   method getArrayQuadsCtm(bgg)
-  location: variable var4 of type RenderEnv
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:141: error: cannot find symbol
-         return var2.getArrayQuadsCtm(var1);
-                    ^
-  symbol:   method getArrayQuadsCtm(bgg)
-  location: variable var2 of type RenderEnv
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:144: error: cannot find symbol
-         return var2.getArrayQuadsCtm(var3);
-                    ^
-  symbol:   method getArrayQuadsCtm(bgg)
-  location: variable var2 of type RenderEnv
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:152: error: cannot find symbol
          int var2 = var0.getIndexInMap();
                         ^
@@ -13351,25 +13264,18 @@ public class aRv implements Ut {
                          ^
   symbol:   method getSpriteV16(float)
   location: variable var2 of type bmi
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:230: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:230: error: incompatible types: bgg[][] cannot be converted to List
          List var7 = var5.getListQuadsCtmMultipass(var6);
-                         ^
-  symbol:   method getListQuadsCtmMultipass(bgg[])
-  location: variable var5 of type RenderEnv
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:259: error: cannot find symbol
-         return var7.getArrayQuadsCtm(var4);
-                    ^
-  symbol:   method getArrayQuadsCtm(bgg)
-  location: variable var7 of type RenderEnv
+                                                  ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:264: error: cannot find symbol
             int var11 = var10.getIndexInMap();
                              ^
   symbol:   method getIndexInMap()
   location: variable var10 of type bmi
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:303: error: cannot find symbol
-         return var7.getArrayQuadsCtm(var4);
-                    ^
-  symbol:   method getArrayQuadsCtm(bgg)
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:284: error: cannot find symbol
+            int var17 = var7.getBlockId();
+                            ^
+  symbol:   method getBlockId()
   location: variable var7 of type RenderEnv
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:356: error: cannot find symbol
          if (var0.getMetadataMax() <= 3) {
@@ -13430,16 +13336,6 @@ public class aRv implements Ut {
              ^
   symbol:   variable ConnectedTexturesCompact
   location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:618: error: cannot find symbol
-         boolean[] var11 = var8.getBorderFlags();
-                               ^
-  symbol:   method getBorderFlags()
-  location: variable var8 of type RenderEnv
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:624: error: cannot find symbol
-         ListQuadsOverlay var22 = var8.getListQuadsOverlay(var0.layer);
-                                      ^
-  symbol:   method getListQuadsOverlay(int)
-  location: variable var8 of type RenderEnv
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:630: error: method addQuad in class ListQuadsOverlay cannot be applied to given types;
                   var22.addQuad(getQuadFull((bmi)var0.tileIcons[5], var6, var0.tintIndex), var0.tintBlockState);
                        ^
@@ -13464,11 +13360,6 @@ public class aRv implements Ut {
   required: Object
   found:    bgg,Object
   reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:654: error: cannot find symbol
-               boolean[] var15 = var8.getBorderFlags2();
-                                     ^
-  symbol:   method getBorderFlags2()
-  location: variable var8 of type RenderEnv
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:661: error: method addQuad in class ListQuadsOverlay cannot be applied to given types;
                   var22.addQuad(getQuadFull((bmi)var0.tileIcons[3], var6, var0.tintIndex), var0.tintBlockState);
                        ^
@@ -13517,11 +13408,6 @@ public class aRv implements Ut {
   required: Object
   found:    bgg,Object
   reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:700: error: cannot find symbol
-               boolean[] var31 = var8.getBorderFlags3();
-                                     ^
-  symbol:   method getBorderFlags3()
-  location: variable var8 of type RenderEnv
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:707: error: method addQuad in class ListQuadsOverlay cannot be applied to given types;
                   var22.addQuad(getQuadFull((bmi)var0.tileIcons[9], var6, var0.tintIndex), var0.tintBlockState);
                        ^
@@ -13576,105 +13462,30 @@ public class aRv implements Ut {
   required: Object
   found:    bgg,Object
   reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:745: error: cannot find symbol
-            if (var22.size() > 0) {
-                     ^
-  symbol:   method size()
-  location: variable var22 of type ListQuadsOverlay
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:746: error: cannot find symbol
-               var8.setOverlaysRendered(true);
-                   ^
-  symbol:   method setOverlaysRendered(boolean)
-  location: variable var8 of type RenderEnv
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:758: error: cannot find symbol
-         ListQuadsOverlay var3 = var2.getListQuadsOverlay(var0.layer);
-                                     ^
-  symbol:   method getListQuadsOverlay(int)
-  location: variable var2 of type RenderEnv
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:764: error: method addQuad in class ListQuadsOverlay cannot be applied to given types;
                var3.addQuad(getQuadFull(var5, var1, var0.tintIndex), var0.tintBlockState);
                    ^
   required: Object
   found:    bgg,Object
   reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:769: error: cannot find symbol
-            if (var3.size() > 0) {
-                    ^
-  symbol:   method size()
-  location: variable var3 of type ListQuadsOverlay
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:770: error: cannot find symbol
-               var2.setOverlaysRendered(true);
-                   ^
-  symbol:   method setOverlaysRendered(boolean)
-  location: variable var2 of type RenderEnv
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:782: error: cannot find symbol
-         ListQuadsOverlay var7 = var6.getListQuadsOverlay(var0.layer);
-                                     ^
-  symbol:   method getListQuadsOverlay(int)
-  location: variable var6 of type RenderEnv
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:788: error: method addQuad in class ListQuadsOverlay cannot be applied to given types;
                var7.addQuad(getQuadFull(var9, var5, var0.tintIndex), var0.tintBlockState);
                    ^
   required: Object
   found:    bgg,Object
   reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:793: error: cannot find symbol
-            if (var7.size() > 0) {
-                    ^
-  symbol:   method size()
-  location: variable var7 of type ListQuadsOverlay
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:794: error: cannot find symbol
-               var6.setOverlaysRendered(true);
-                   ^
-  symbol:   method setOverlaysRendered(boolean)
-  location: variable var6 of type RenderEnv
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:806: error: cannot find symbol
-         ListQuadsOverlay var5 = var4.getListQuadsOverlay(var0.layer);
-                                     ^
-  symbol:   method getListQuadsOverlay(int)
-  location: variable var4 of type RenderEnv
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:812: error: method addQuad in class ListQuadsOverlay cannot be applied to given types;
                var5.addQuad(getQuadFull(var7, var3, var0.tintIndex), var0.tintBlockState);
                    ^
   required: Object
   found:    bgg,Object
   reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:817: error: cannot find symbol
-            if (var5.size() > 0) {
-                    ^
-  symbol:   method size()
-  location: variable var5 of type ListQuadsOverlay
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:818: error: cannot find symbol
-               var4.setOverlaysRendered(true);
-                   ^
-  symbol:   method setOverlaysRendered(boolean)
-  location: variable var4 of type RenderEnv
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:832: error: cannot find symbol
-         ListQuadsOverlay var9 = var8.getListQuadsOverlay(var0.layer);
-                                     ^
-  symbol:   method getListQuadsOverlay(int)
-  location: variable var8 of type RenderEnv
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:838: error: method addQuad in class ListQuadsOverlay cannot be applied to given types;
                var9.addQuad(getQuadFull(var11, var6, var0.tintIndex), var0.tintBlockState);
                    ^
   required: Object
   found:    bgg,Object
   reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:843: error: cannot find symbol
-            if (var9.size() > 0) {
-                    ^
-  symbol:   method size()
-  location: variable var9 of type ListQuadsOverlay
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:844: error: cannot find symbol
-               var8.setOverlaysRendered(true);
-                   ^
-  symbol:   method setOverlaysRendered(boolean)
-  location: variable var8 of type RenderEnv
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:911: error: cannot find symbol
-      boolean[] var9 = var8.getBorderFlags();
-                           ^
-  symbol:   method getBorderFlags()
-  location: variable var8 of type RenderEnv
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:1211: error: incompatible types: Object cannot be converted to String
             if (!Matches.block(var8.getBlockId(), var8.getMetadata(), var0.connectBlocks)) {
                                                                           ^
@@ -13877,11 +13688,6 @@ public class aRv implements Ut {
                                       ^
   symbol:   variable nbtTagValues
   location: variable var0 of type CustomItemProperties
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:601: error: cannot find symbol
-               if (!var9.matches(var8)) {
-                        ^
-  symbol:   method matches(dn)
-  location: variable var9 of type NbtTagValue
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:607: error: bad operand types for binary operator '!='
          if (var0.hand != 0) {
                        ^
@@ -14119,16 +13925,6 @@ public class aRv implements Ut {
          ^
   symbol:   class HttpPipelineRequest
   location: class HttpPipelineReceiver
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06278/HttpPipelineReceiver.java:43: error: cannot find symbol
-            var1 = this.httpPipelineConnection.getNextRequestReceive();
-                                              ^
-  symbol:   method getNextRequestReceive()
-  location: variable httpPipelineConnection of type HttpPipelineConnection
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06278/HttpPipelineReceiver.java:44: error: cannot find symbol
-            InputStream var2 = this.httpPipelineConnection.getInputStream();
-                                                          ^
-  symbol:   method getInputStream()
-  location: variable httpPipelineConnection of type HttpPipelineConnection
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06278/HttpPipelineReceiver.java:84: error: constructor HttpResponse in class HttpResponse cannot be applied to given types;
                return new HttpResponse(var5, var2, var7, var12);
                       ^
@@ -14140,36 +13936,6 @@ public class aRv implements Ut {
       ^
   symbol:   class HttpPipelineRequest
   location: class HttpPipelineSender
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06279/HttpPipelineSender.java:44: error: cannot find symbol
-            var1 = this.httpPipelineConnection.getNextRequestSend();
-                                              ^
-  symbol:   method getNextRequestSend()
-  location: variable httpPipelineConnection of type HttpPipelineConnection
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06279/HttpPipelineSender.java:46: error: cannot find symbol
-            OutputStream var3 = this.httpPipelineConnection.getOutputStream();
-                                                           ^
-  symbol:   method getOutputStream()
-  location: variable httpPipelineConnection of type HttpPipelineConnection
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06279/HttpPipelineSender.java:58: error: cannot find symbol
-      String var1 = this.httpPipelineConnection.getHost();
-                                               ^
-  symbol:   method getHost()
-  location: variable httpPipelineConnection of type HttpPipelineConnection
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06279/HttpPipelineSender.java:59: error: cannot find symbol
-      int var2 = this.httpPipelineConnection.getPort();
-                                            ^
-  symbol:   method getPort()
-  location: variable httpPipelineConnection of type HttpPipelineConnection
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06279/HttpPipelineSender.java:60: error: cannot find symbol
-      Proxy var3 = this.httpPipelineConnection.getProxy();
-                                              ^
-  symbol:   method getProxy()
-  location: variable httpPipelineConnection of type HttpPipelineConnection
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06279/HttpPipelineSender.java:70: error: cannot find symbol
-      this.httpPipelineConnection.setSocket(var4);
-                                 ^
-  symbol:   method setSocket(Socket)
-  location: variable httpPipelineConnection of type HttpPipelineConnection
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06279/HttpPipelineSender.java:78: error: cannot find symbol
          String var6 = (String)var1.getHeaders().get(var5);
                                                 ^
@@ -14606,5 +14372,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-3153 errors
+3107 errors
 14 warnings
