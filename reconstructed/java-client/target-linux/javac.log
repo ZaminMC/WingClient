@@ -12112,14 +12112,12 @@ public class aRv implements Ut {
                                   ^
   symbol:   method cleanup()
   location: class CapeImageBuffer
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:230: error: incompatible types: bgg[][] cannot be converted to List
-         List var7 = var5.getListQuadsCtmMultipass(var6);
-                                                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:1721: error: cannot find symbol
-            int var3 = var0.matchBlocks[var2].getBlockId();
-                                             ^
-  symbol:   method getBlockId()
-  location: class Object
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06274/RenderEnv.java:25: error: incompatible types: bgg[][] cannot be converted to List
+      return this.arrayQuadsCtmMultipass;
+                 ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06274/RenderEnv.java:29: error: incompatible types: List cannot be converted to bgg[][]
+      this.arrayQuadsCtmMultipass = var1;
+                                    ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:99: error: incompatible types: Object[] cannot be converted to String[]
          String[] var4 = var3.toArray(new String[var3.size()]);
                                      ^

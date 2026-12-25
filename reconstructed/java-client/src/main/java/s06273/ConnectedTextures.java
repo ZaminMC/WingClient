@@ -1718,7 +1718,7 @@ public class ConnectedTextures {
    private static void addToBlockList(ConnectedProperties var0, List var1) {
       if (var0.matchBlocks != null) {
          for (int var2 = 0; var2 < var0.matchBlocks.length; var2++) {
-            int var3 = var0.matchBlocks[var2].getBlockId();
+            int var3 = var0.matchBlocks[var2];
             if (var3 < 0) {
                Config.warn("Invalid block ID: " + var3);
             } else {

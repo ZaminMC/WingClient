@@ -4,7 +4,7 @@ import mc.bmi;
 
 public class ConnectedProperties {
    public String name = null;
-   public Object[] matchBlocks = null;
+   public int[] matchBlocks = null;
    public int[] metadata = null;
    public String[] biomes = null;
    public int[] matchTileIconsType = null;

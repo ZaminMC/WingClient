@@ -21,11 +21,11 @@ public class RenderEnv {
       this.arrayQuadsCtm = var1;
    }
 
-   public bgg[][] getListQuadsCtmMultipass(bgg[] var1) {
+   public java.util.List getListQuadsCtmMultipass(bgg[] var1) {
       return this.arrayQuadsCtmMultipass;
    }
 
-   public void setListQuadsCtmMultipass(bgg[][] var1) {
+   public void setListQuadsCtmMultipass(java.util.List var1) {
       this.arrayQuadsCtmMultipass = var1;
    }
 
