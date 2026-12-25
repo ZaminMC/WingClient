@@ -7,27 +7,27 @@ final class BfjNames {
    }
 
    static int ca() {
-      return a.a.a();
+      return a.a;
    }
 
    static int cb() {
-      return a.b.a();
+      return a.b;
    }
 
    static int cc() {
-      return a.c.a();
+      return a.c;
    }
 
    static int cd() {
-      return a.d.a();
+      return a.d;
    }
 
    static int ce() {
-      return a.e.a();
+      return a.e;
    }
 
    static int cf() {
-      return a.f.a();
+      return a.f;
    }
 
    static a ra() {

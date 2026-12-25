@@ -330,11 +330,11 @@ public class oG extends yM {
    }
 
    private List<? extends zu<?>> tz() {
-      return Collections.singletonList(new Ah(LC.b("Loading...")).bT("sba-profile-viewer-loading-text"));
+      return (List<zu>)Collections.singletonList(new Ah(LC.b("Loading...")).bT("sba-profile-viewer-loading-text"));
    }
 
    private List<? extends zu<?>> tA() {
-      return Collections.singletonList(new Ah(LC.b("No Data found.")).bT("sba-profile-viewer-loading-text"));
+      return (List<zu>)Collections.singletonList(new Ah(LC.b("No Data found.")).bT("sba-profile-viewer-loading-text"));
    }
 
    private List<? extends zu<?>> tB() {
@@ -364,13 +364,13 @@ public class oG extends yM {
 
          long var11 = var20 - var6;
          if (var20 > var11) {
-            var18 = var18 + WY.GRAY + LC.b("{0}Online For {1}", "\n", net.badlion.clientcommon.util.ct.aO(var11));
+            var18 = var18 + (WY.GRAY + LC.b("{0}Online For {1}", "\n", net.badlion.clientcommon.util.ct.aO(var11)));
          }
       } else {
          var18 = WY.RED + LC.b("Offline");
          long var21 = var20 - var8;
          if (var20 > var21) {
-            var18 = var18 + WY.GRAY + LC.b("{0}Offline For {1}", "\n", net.badlion.clientcommon.util.ct.aO(var21));
+            var18 = var18 + (WY.GRAY + LC.b("{0}Offline For {1}", "\n", net.badlion.clientcommon.util.ct.aO(var21)));
          }
       }
 
@@ -386,7 +386,7 @@ public class oG extends yM {
          }
       }
 
-      return Arrays.asList(
+      return (List<Ab>)Arrays.asList(
          (Ab)((Ab)new Ab().bT("sba-profile-viewer-container-25"))
             .d(
                new zu[]{
@@ -1594,7 +1594,7 @@ public class oG extends yM {
                   )
             }
          );
-      return Arrays.asList(
+      return (List<Ab>)Arrays.asList(
          (Ab)((Ab)new Ab().bT("sba-profile-viewer-slayer-container")).d(new zu[]{var1}),
          (Ab)((Ab)new Ab().bT("sba-profile-viewer-slayer-container")).d(new zu[]{var11}),
          (Ab)((Ab)new Ab().bT("sba-profile-viewer-slayer-container")).d(new zu[]{var13})
@@ -2675,7 +2675,7 @@ public class oG extends yM {
    }
 
    private List<? extends zu<?>> tJ() {
-      return Collections.singletonList(new Ah(LC.b("No Pets found.")).bT("sba-profile-viewer-loading-text"));
+      return (List<zu>)Collections.singletonList(new Ah(LC.b("No Pets found.")).bT("sba-profile-viewer-loading-text"));
    }
 
    private List<? extends zu<?>> tK() {
@@ -2766,7 +2766,7 @@ public class oG extends yM {
          var18.y(var20);
          return var19;
       } else {
-         return Collections.singletonList(new Ah(LC.b("No Data found.")).bT("sba-profile-viewer-loading-text"));
+         return (List<zu>)Collections.singletonList(new Ah(LC.b("No Data found.")).bT("sba-profile-viewer-loading-text"));
       }
    }
 
@@ -2793,7 +2793,7 @@ public class oG extends yM {
          }
 
          var7 = var7.skip(this.Iv * var2).limit(var2);
-         List var8 = var7.<Ab>map(var2x -> {
+         List<Ab> var8 = var7.map(var2x -> {
             Ab var3 = (Ab)new Ab().bT("sba-profile-viewer-inventory-small");
             if (var2x.getB() != null) {
                VO var10 = ((aiA.a)var2x.getB()).items.bzC().n("i", 10);
@@ -3183,7 +3183,7 @@ public class oG extends yM {
       Pair var13 = this.ar(1);
       Object var14 = var13 == null ? LC.b("No Data Found") : LC.b("{0} Entries", var13.getA());
       zu var15 = var13 == null ? null : (zu)var13.getB();
-      return Arrays.asList(
+      return (List<Ab>)Arrays.asList(
          (Ab)((Ab)new Ab().bT("sba-profile-viewer-bestiary-container"))
             .d(
                new zu[]{
@@ -3347,7 +3347,7 @@ public class oG extends yM {
       Pair var14 = this.at(1);
       Object var15 = var14 == null ? LC.b("No Data Found") : LC.b("Leveling Tasks {0}", var14.getA());
       zu var16 = var14 == null ? null : (zu)var14.getB();
-      return Arrays.asList(
+      return (List<Ab>)Arrays.asList(
          (Ab)((Ab)new Ab().bT("sba-profile-viewer-bestiary-container"))
             .d(
                new zu[]{

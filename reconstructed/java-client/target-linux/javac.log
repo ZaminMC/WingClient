@@ -6695,33 +6695,23 @@ class oF implements net.badlion.clientcommon.util.cx<MutableBoolean> {
     T#1 extends gH<?> declared in class gH
     T#2 extends Object declared in class Dz
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04399/oG.java:333: error: incompatible types: List<zu> cannot be converted to List<? extends zu<?>>
-      return Collections.singletonList(new Ah(LC.b("Loading...")).bT("sba-profile-viewer-loading-text"));
-                                      ^
+      return (List<zu>)Collections.singletonList(new Ah(LC.b("Loading...")).bT("sba-profile-viewer-loading-text"));
+             ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04399/oG.java:337: error: incompatible types: List<zu> cannot be converted to List<? extends zu<?>>
-      return Collections.singletonList(new Ah(LC.b("No Data found.")).bT("sba-profile-viewer-loading-text"));
-                                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04399/oG.java:367: error: bad operand types for binary operator '+'
-            var18 = var18 + WY.GRAY + LC.b("{0}Online For {1}", "\n", net.badlion.clientcommon.util.ct.aO(var11));
-                          ^
-  first type:  Object
-  second type: WY
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04399/oG.java:373: error: bad operand types for binary operator '+'
-            var18 = var18 + WY.GRAY + LC.b("{0}Offline For {1}", "\n", net.badlion.clientcommon.util.ct.aO(var21));
-                          ^
-  first type:  Object
-  second type: WY
+      return (List<zu>)Collections.singletonList(new Ah(LC.b("No Data found.")).bT("sba-profile-viewer-loading-text"));
+             ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04399/oG.java:389: error: incompatible types: List<Ab> cannot be converted to List<? extends zu<?>>
-      return Arrays.asList(
-                          ^
+      return (List<Ab>)Arrays.asList(
+             ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04399/oG.java:1597: error: incompatible types: List<Ab> cannot be converted to List<? extends zu<?>>
-      return Arrays.asList(
-                          ^
+      return (List<Ab>)Arrays.asList(
+             ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04399/oG.java:2678: error: incompatible types: List<zu> cannot be converted to List<? extends zu<?>>
-      return Collections.singletonList(new Ah(LC.b("No Pets found.")).bT("sba-profile-viewer-loading-text"));
-                                      ^
+      return (List<zu>)Collections.singletonList(new Ah(LC.b("No Pets found.")).bT("sba-profile-viewer-loading-text"));
+             ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04399/oG.java:2769: error: incompatible types: List<zu> cannot be converted to List<? extends zu<?>>
-         return Collections.singletonList(new Ah(LC.b("No Data found.")).bT("sba-profile-viewer-loading-text"));
-                                         ^
+         return (List<zu>)Collections.singletonList(new Ah(LC.b("No Data found.")).bT("sba-profile-viewer-loading-text"));
+                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04399/oG.java:2798: error: cannot find symbol
             if (var2x.getB() != null) {
                      ^
@@ -6767,7 +6757,7 @@ class oF implements net.badlion.clientcommon.util.cx<MutableBoolean> {
                                                                                                                      ^
   symbol:   method inverse()
   location: variable var7x of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04399/oG.java:2857: error: incompatible types: Object cannot be converted to List
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04399/oG.java:2857: error: incompatible types: Object cannot be converted to List<Ab>
          }).collect(Collectors.toList());
                    ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04399/oG.java:3036: error: bad operand types for binary operator '+'
@@ -6791,8 +6781,8 @@ class oF implements net.badlion.clientcommon.util.cx<MutableBoolean> {
   first type:  WY
   second type: Object
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04399/oG.java:3186: error: incompatible types: List<Ab> cannot be converted to List<? extends zu<?>>
-      return Arrays.asList(
-                          ^
+      return (List<Ab>)Arrays.asList(
+             ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04399/oG.java:3272: error: bad operand types for binary operator '+'
       this.IO.d(new zt().bT("sba-profile-viewer-title-wrapper").d(new zu[]{new Ah(WY.AQUA + var8).bT("sba-profile-viewer-title")}));
                                                                                           ^
@@ -6807,8 +6797,8 @@ class oF implements net.badlion.clientcommon.util.cx<MutableBoolean> {
   first type:  WY
   second type: Object
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04399/oG.java:3350: error: incompatible types: List<Ab> cannot be converted to List<? extends zu<?>>
-      return Arrays.asList(
-                          ^
+      return (List<Ab>)Arrays.asList(
+             ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04399/oG.java:3413: error: bad operand types for binary operator '+'
       this.IQ.d(new zt().bT("sba-profile-viewer-title-wrapper").d(new zu[]{new Ah(WY.AQUA + var8).bT("sba-profile-viewer-title")}));
                                                                                           ^
@@ -12418,9 +12408,6 @@ public class aRv implements Ut {
                                       ^
   symbol:   variable spawnPosition
   location: variable var2 of type pz
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06276/RandomEntities.java:59: error: incompatible types: Object cannot be converted to pk
-      pk var2 = IntegratedServerUtils.getEntity(var0);
-                                               ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06276/RandomEntities.java:64: error: cannot find symbol
          int var5 = Reflector.getFieldValueInt(var3, Reflector.EntityVillager_careerId, 0);
                                                               ^
@@ -12785,24 +12772,6 @@ public class aRv implements Ut {
                 ^
   symbol:   method a()
   location: variable g of type b
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9993/BfjNames.java:10: error: int cannot be dereferenced
-      return a.a.a();
-                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9993/BfjNames.java:14: error: int cannot be dereferenced
-      return a.b.a();
-                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9993/BfjNames.java:18: error: int cannot be dereferenced
-      return a.c.a();
-                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9993/BfjNames.java:22: error: int cannot be dereferenced
-      return a.d.a();
-                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9993/BfjNames.java:26: error: int cannot be dereferenced
-      return a.e.a();
-                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9993/BfjNames.java:30: error: int cannot be dereferenced
-      return a.f.a();
-                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9993/BfjNames.java:34: error: incompatible types: int cannot be converted to a
       return a.a;
               ^
@@ -12893,5 +12862,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-2739 errors
+2730 errors
 14 warnings

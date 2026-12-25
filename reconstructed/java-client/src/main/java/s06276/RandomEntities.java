@@ -56,7 +56,7 @@ public class RandomEntities {
    }
 
    private static void updateEntityVillager(UUID var0, wi var1) {
-      pk var2 = IntegratedServerUtils.getEntity(var0);
+      pk var2 = (pk)(IntegratedServerUtils.getEntity(var0));
       if (var2 instanceof wi) {
          wi var3 = (wi)var2;
          int var4 = var3.cl();
