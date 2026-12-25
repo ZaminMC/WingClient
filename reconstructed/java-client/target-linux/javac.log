@@ -11802,106 +11802,6 @@ final class zw$9 implements Function<zx, String> {
   required: Object
   found:    no arguments
   reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06266/Config.java:561: error: cannot find symbol
-      return minecraft.ag().modelManager;
-                           ^
-  symbol:   variable modelManager
-  location: class bjh
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06266/Config.java:828: error: incompatible types: Object[] cannot be converted to bnk[]
-      return var2.toArray(new bnk[var2.size()]);
-                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06266/Config.java:853: error: cannot find symbol
-         defaultResourcePackLazy = (bna)Reflector.getFieldValue(var0, Reflector.Minecraft_defaultResourcePack);
-                                                                               ^
-  symbol:   variable Minecraft_defaultResourcePack
-  location: class Reflector
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06266/Config.java:963: error: incompatible types: boolean cannot be converted to int
-      return gameSettings.ofAfLevel;
-                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06266/Config.java:1085: error: incompatible types: Object[] cannot be converted to String[]
-      return var3.toArray(new String[var3.size()]);
-                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06266/Config.java:1107: error: incompatible types: Object[] cannot be converted to DisplayMode[]
-            DisplayMode[] var8 = var2.toArray(new DisplayMode[var2.size()]);
-                                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06266/Config.java:1155: error: incompatible types: Object[] cannot be converted to DisplayMode[]
-      return var2.toArray(new DisplayMode[var2.size()]);
-                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06266/Config.java:1220: error: cannot find symbol
-         int var1 = bfl.glGetError();
-                       ^
-  symbol:   method glGetError()
-  location: class bfl
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06266/Config.java:1225: error: method isActive in class TimedEvent cannot be applied to given types;
-            if (isShowGlErrors() && TimedEvent.isActive("ShowGlError", 10000L)) {
-                                              ^
-  required: long
-  found:    String,long
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06266/Config.java:1294: error: incompatible types: Object[] cannot be converted to String[]
-            return var1.toArray(new String[var1.size()]);
-                               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06266/Config.java:1638: error: cannot find symbol
-         gameSettings.saveOfOptions();
-                     ^
-  symbol:   method saveOfOptions()
-  location: variable gameSettings of type avh
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06266/Config.java:1712: error: cannot find symbol
-      int var2 = minecraft.g.getCountActiveRenderers();
-                            ^
-  symbol:   method getCountActiveRenderers()
-  location: variable g of type bfr
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06266/Config.java:1713: error: cannot find symbol
-      int var3 = minecraft.g.getCountEntitiesRendered();
-                            ^
-  symbol:   method getCountEntitiesRendered()
-  location: variable g of type bfr
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06266/Config.java:1714: error: cannot find symbol
-      int var4 = minecraft.g.getCountTileEntitiesRendered();
-                            ^
-  symbol:   method getCountTileEntitiesRendered()
-  location: variable g of type bfr
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06266/Config.java:1798: error: constructor GuiMessage in class GuiMessage cannot be applied to given types;
-      GuiMessage var2 = new GuiMessage(minecraft.m, var0, var1);
-                        ^
-  required: String,String
-  found:    axu,String,String
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06266/Config.java:1799: error: no suitable method found for a(GuiMessage)
-      minecraft.a(var2);
-               ^
-    method ave.a(b) is not applicable
-      (argument mismatch; GuiMessage cannot be converted to b)
-    method ave.a(InputStream) is not applicable
-      (argument mismatch; GuiMessage cannot be converted to InputStream)
-    method ave.a(bmj) is not applicable
-      (argument mismatch; GuiMessage cannot be converted to bmj)
-    method ave.a(axu) is not applicable
-      (argument mismatch; GuiMessage cannot be converted to axu)
-    method ave.a(long) is not applicable
-      (argument mismatch; GuiMessage cannot be converted to long)
-    method ave.a(bdb) is not applicable
-      (argument mismatch; GuiMessage cannot be converted to bdb)
-    method ave.a(int) is not applicable
-      (argument mismatch; GuiMessage cannot be converted to int)
-    method ave.a(or) is not applicable
-      (argument mismatch; GuiMessage cannot be converted to or)
-    method ave.a(bde) is not applicable
-      (argument mismatch; GuiMessage cannot be converted to bde)
-    method ave.a(pk) is not applicable
-      (argument mismatch; GuiMessage cannot be converted to pk)
-    method ave.<V>a(Callable<V>) is not applicable
-      (cannot infer type-variable(s) V
-        (argument mismatch; GuiMessage cannot be converted to Callable<V>))
-    method ave.a(Runnable) is not applicable
-      (argument mismatch; GuiMessage cannot be converted to Runnable)
-    method ave.a(boolean) is not applicable
-      (argument mismatch; GuiMessage cannot be converted to boolean)
-  where V is a type-variable:
-    V extends Object declared in method <V>a(Callable<V>)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06266/Config.java:1875: error: incompatible types: boolean cannot be converted to int
-      return gameSettings.ofScreenshotSize;
-                         ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06267/aRv.java:11: error: aRv is not abstract and does not override abstract method Wg() in Ut
 public class aRv implements Ut {
        ^
@@ -12437,5 +12337,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-2633 errors
+2616 errors
 14 warnings

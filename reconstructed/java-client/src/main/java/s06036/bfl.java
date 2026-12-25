@@ -651,4 +651,8 @@ public class bfl {
       r() {
       }
    }
+
+   public static int glGetError() {
+      return GL11.glGetError();
+   }
 }

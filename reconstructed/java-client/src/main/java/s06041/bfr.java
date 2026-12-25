@@ -1963,4 +1963,16 @@ public class bfr implements ado, bnj {
          this(var2, var3, var4);
       }
    }
+
+   public int getCountActiveRenderers() {
+      return 0;
+   }
+
+   public int getCountEntitiesRendered() {
+      return 0;
+   }
+
+   public int getCountTileEntitiesRendered() {
+      return 0;
+   }
 }

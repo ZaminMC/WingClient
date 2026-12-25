@@ -558,7 +558,7 @@ public class Config {
    }
 
    public static bou getModelManager() {
-      return minecraft.ag().modelManager;
+      return (bou)minecraft.ag().modelManager;
    }
 
    public static boolean isTreesFancy() {
@@ -825,7 +825,7 @@ public class Config {
          var2.add(var0.e());
       }
 
-      return var2.toArray(new bnk[var2.size()]);
+      return (bnk[])var2.toArray(new bnk[var2.size()]);
    }
 
    public static String getResourcePackNames() {
@@ -1082,7 +1082,7 @@ public class Config {
          var3.add(var4);
       }
 
-      return var3.toArray(new String[var3.size()]);
+      return (String[])var3.toArray(new String[var3.size()]);
    }
 
    public static DisplayMode getDesktopDisplayMode() {
@@ -1104,7 +1104,7 @@ public class Config {
                }
             }
 
-            DisplayMode[] var8 = var2.toArray(new DisplayMode[var2.size()]);
+            DisplayMode[] var8 = (DisplayMode[])var2.toArray(new DisplayMode[var2.size()]);
             Arrays.sort(var8, new DisplayModeComparator());
             return var8;
          } catch (Exception var7) {
@@ -1152,7 +1152,7 @@ public class Config {
          }
       }
 
-      return var2.toArray(new DisplayMode[var2.size()]);
+      return (DisplayMode[])var2.toArray(new DisplayMode[var2.size()]);
    }
 
    private static DisplayMode getDisplayMode(DisplayMode[] var0, DisplayMode var1) {
@@ -1291,7 +1291,7 @@ public class Config {
       while (true) {
          String var4 = var3.readLine();
          if (var4 == null) {
-            return var1.toArray(new String[var1.size()]);
+            return (String[])var1.toArray(new String[var1.size()]);
          }
 
          var1.add(var4);

@@ -31,7 +31,7 @@ import org.lwjgl.opengl.GL11;
 
 public class avh {
    public int ofAaLevel;
-   public boolean ofAfLevel;
+   public int ofAfLevel;
    public boolean ofAlternateBlocks;
    public boolean ofAnimatedExplosion;
    public boolean ofAnimatedFire;
@@ -75,7 +75,7 @@ public class avh {
    public int ofRain;
    public boolean ofRainSplash;
    public boolean ofRandomEntities;
-   public boolean ofScreenshotSize;
+   public int ofScreenshotSize;
    public boolean ofShowCapes;
    public boolean ofShowGlErrors;
    public boolean ofSky;
@@ -1360,5 +1360,8 @@ public class avh {
 
          return var1;
       }
+   }
+
+   public void saveOfOptions() {
    }
 }

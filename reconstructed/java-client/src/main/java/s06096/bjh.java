@@ -911,4 +911,6 @@ public class bjh implements bnj {
    public void a(bni var1) {
       this.d.b();
    }
+
+   public Object modelManager;
 }
