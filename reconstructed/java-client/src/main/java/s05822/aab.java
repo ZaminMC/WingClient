@@ -46,7 +46,7 @@ public class aab extends yy {
          int var7 = ns.c(var2.s - var5) / var4 + 64;
          int var8 = ns.c(var2.u - var6) / var4 + 64;
          int var9 = 128 / var4 / 2;
-         a var10 = var3.a((wn)var2);
+         atg.a var10 = var3.a((wn)var2);
          var10.b++;
          boolean var11 = false;
 
@@ -73,9 +73,9 @@ public class aab extends yy {
                            int var28 = var19 + var20 * 231871;
                            var28 = var28 * var28 * 31287121 + var28 * 11;
                            if ((var28 >> 20 & 1) == 0) {
-                              var21.add(afi.d.g(afi.d.Q().a(agf.a, agf.a.a)), 10);
+                              var21.add(afi.d.g((alz)null), 10);
                            } else {
-                              var21.add(afi.b.g(afi.b.Q().a(ajy.a, ajy.a.a)), 100);
+                              var21.add(afi.b.g((alz)null), 100);
                            }
 
                            var26 = 100.0;
@@ -162,7 +162,7 @@ public class aab extends yy {
             var9 /= 2;
          }
 
-         a var10 = var3.a((wn)var2);
+         atg.a var10 = var3.a((wn)var2);
          var10.b++;
          boolean var11 = false;
 
@@ -189,9 +189,9 @@ public class aab extends yy {
                            int var28 = var19 + var20 * 231871;
                            var28 = var28 * var28 * 31287121 + var28 * 11;
                            if ((var28 >> 20 & 1) == 0) {
-                              var21.add(afi.d.g(afi.d.Q().a(agf.a, agf.a.a)), 10);
+                              var21.add(afi.d.g((alz)null), 10);
                            } else {
-                              var21.add(afi.b.g(afi.b.Q().a(ajy.a, ajy.a.a)), 100);
+                              var21.add(afi.b.g((alz)null), 100);
                            }
 
                            var26 = 100.0;

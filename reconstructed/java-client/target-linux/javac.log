@@ -8799,102 +8799,6 @@ final class y extends aY<CloseableHttpClient> {
                                             ^
   symbol:   method bAy()
   location: class x
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05822/aab.java:49: error: incompatible types: atg.a cannot be converted to mc.zw.a
-         a var10 = var3.a((wn)var2);
-                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05822/aab.java:50: error: cannot assign a value to static final variable b
-         var10.b++;
-              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05822/aab.java:50: error: bad operand type a for unary operator '++'
-         var10.b++;
-                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05822/aab.java:54: error: bad operand types for binary operator '&'
-            if ((var12 & 15) == (var10.b & 15) || var11) {
-                                         ^
-  first type:  a
-  second type: int
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05822/aab.java:76: error: a has private access in amm
-                              var21.add(afi.d.g(afi.d.Q().a(agf.a, agf.a.a)), 10);
-                                                                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05822/aab.java:76: error: no suitable method found for a(amm<a>,ImmutableSet<a>)
-                              var21.add(afi.d.g(afi.d.Q().a(agf.a, agf.a.a)), 10);
-                                                         ^
-    method alz.<T#1,V>a(amo<T#1>,V) is not applicable
-      (inference variable T#1 has incompatible bounds
-        equality constraints: a
-        lower bounds: V,ImmutableSet<a>)
-    method alz.<T#2>a(amo<T#2>) is not applicable
-      (cannot infer type-variable(s) T#2
-        (actual and formal argument lists differ in length))
-  where T#1,V,T#2 are type-variables:
-    T#1 extends Comparable<T#1> declared in method <T#1,V>a(amo<T#1>,V)
-    V extends T#1 declared in method <T#1,V>a(amo<T#1>,V)
-    T#2 extends Comparable<T#2> declared in method <T#2>a(amo<T#2>)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05822/aab.java:78: error: a has private access in amm
-                              var21.add(afi.b.g(afi.b.Q().a(ajy.a, ajy.a.a)), 100);
-                                                                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05822/aab.java:78: error: no suitable method found for a(amm<a>,ImmutableSet<a>)
-                              var21.add(afi.b.g(afi.b.Q().a(ajy.a, ajy.a.a)), 100);
-                                                         ^
-    method alz.<T#1,V>a(amo<T#1>,V) is not applicable
-      (inference variable T#1 has incompatible bounds
-        equality constraints: a
-        lower bounds: V,ImmutableSet<a>)
-    method alz.<T#2>a(amo<T#2>) is not applicable
-      (cannot infer type-variable(s) T#2
-        (actual and formal argument lists differ in length))
-  where T#1,V,T#2 are type-variables:
-    T#1 extends Comparable<T#1> declared in method <T#1,V>a(amo<T#1>,V)
-    V extends T#1 declared in method <T#1,V>a(amo<T#1>,V)
-    T#2 extends Comparable<T#2> declared in method <T#2>a(amo<T#2>)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05822/aab.java:165: error: incompatible types: atg.a cannot be converted to mc.zw.a
-         a var10 = var3.a((wn)var2);
-                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05822/aab.java:166: error: cannot assign a value to static final variable b
-         var10.b++;
-              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05822/aab.java:166: error: bad operand type a for unary operator '++'
-         var10.b++;
-                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05822/aab.java:170: error: bad operand types for binary operator '&'
-            if ((var12 & 15) == (var10.b & 15) || var11) {
-                                         ^
-  first type:  a
-  second type: int
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05822/aab.java:192: error: a has private access in amm
-                              var21.add(afi.d.g(afi.d.Q().a(agf.a, agf.a.a)), 10);
-                                                                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05822/aab.java:192: error: no suitable method found for a(amm<a>,ImmutableSet<a>)
-                              var21.add(afi.d.g(afi.d.Q().a(agf.a, agf.a.a)), 10);
-                                                         ^
-    method alz.<T#1,V>a(amo<T#1>,V) is not applicable
-      (inference variable T#1 has incompatible bounds
-        equality constraints: a
-        lower bounds: V,ImmutableSet<a>)
-    method alz.<T#2>a(amo<T#2>) is not applicable
-      (cannot infer type-variable(s) T#2
-        (actual and formal argument lists differ in length))
-  where T#1,V,T#2 are type-variables:
-    T#1 extends Comparable<T#1> declared in method <T#1,V>a(amo<T#1>,V)
-    V extends T#1 declared in method <T#1,V>a(amo<T#1>,V)
-    T#2 extends Comparable<T#2> declared in method <T#2>a(amo<T#2>)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05822/aab.java:194: error: a has private access in amm
-                              var21.add(afi.b.g(afi.b.Q().a(ajy.a, ajy.a.a)), 100);
-                                                                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05822/aab.java:194: error: no suitable method found for a(amm<a>,ImmutableSet<a>)
-                              var21.add(afi.b.g(afi.b.Q().a(ajy.a, ajy.a.a)), 100);
-                                                         ^
-    method alz.<T#1,V>a(amo<T#1>,V) is not applicable
-      (inference variable T#1 has incompatible bounds
-        equality constraints: a
-        lower bounds: V,ImmutableSet<a>)
-    method alz.<T#2>a(amo<T#2>) is not applicable
-      (cannot infer type-variable(s) T#2
-        (actual and formal argument lists differ in length))
-  where T#1,V,T#2 are type-variables:
-    T#1 extends Comparable<T#1> declared in method <T#1,V>a(amo<T#1>,V)
-    V extends T#1 declared in method <T#1,V>a(amo<T#1>,V)
-    T#2 extends Comparable<T#2> declared in method <T#2>a(amo<T#2>)
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05826/adm$1.java:4: error: adm$1 is not abstract and does not override abstract method call() in Callable
 class adm$1 implements Callable<String> {
 ^
@@ -12337,5 +12241,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-2616 errors
+2600 errors
 14 warnings
