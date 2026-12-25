@@ -8,6 +8,7 @@ import io.netty.channel.ChannelHandlerContext;
 import io.netty.channel.SimpleChannelInboundHandler;
 
 class bdg$2$1 extends SimpleChannelInboundHandler<ByteBuf> {
+   private final bdg$2 this$1;
    bdg$2$1(bdg$2 var1) {
       this.this$1 = var1;
    }

@@ -5,6 +5,10 @@ import java.io.File;
 import net.badlion.a.db;
 
 class bnm$3 implements FutureCallback<Object> {
+   private final SettableFuture val$settablefuture;
+   private final String val$hash;
+   private final File val$file1;
+   private final bnm this$0;
    bnm$3(bnm var1, File var2, String var3, SettableFuture var4) {
       this.this$0 = var1;
       this.val$file1 = var2;

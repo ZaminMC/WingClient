@@ -1,5 +1,6 @@
 package mc;
 class bjx$1 extends bkx {
+   private final bjx this$0;
    bjx$1(bjx var1, bjl var2) {
       super(var2);
       this.this$0 = var1;

@@ -1208,10 +1208,6 @@ public class PK implements Comparator<PJ> {
     V#3 extends Object declared in method <V#3>b(Qa,a,V#3[],Um<V#3>,Ui<V#3>)
     V#4 extends Object declared in method <V#4>b(String,Qa,a,V#4[],Ui<V#4>)
     V#5 extends Object declared in method <V#5>b(Ui<V#5>)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00001/b$8.java:9: error: cannot find symbol
-      this.this$0 = var1;
-          ^
-  symbol: variable this$0
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00018/AA.java:4: error: AA is not abstract and does not override abstract method get() in co
 class AA implements net.badlion.clientcommon.util.co<aCN> {
 ^
@@ -5697,30 +5693,24 @@ class afJ implements Function<Boolean, Boolean> {
                   ^
   symbol:   method c(afR)
   location: class afR
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02610/afT.java:13: error: cannot find symbol
-      this.val$hash = var2;
-          ^
-  symbol: variable val$hash
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02610/afT.java:14: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02610/afT.java:15: error: cannot find symbol
       this.bcD = var3;
           ^
   symbol: variable bcD
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02610/afT.java:25: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02610/afT.java:26: error: cannot find symbol
       if (!var1.containsValue(this.val$hash)) {
-                                  ^
-  symbol: variable val$hash
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02610/afT.java:26: error: cannot find symbol
-         this.bcC.bcp.aAD().c(this.val$hash, this.bcD);
-                                  ^
-  symbol: variable val$hash
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02610/afT.java:26: error: cannot find symbol
+               ^
+  symbol:   method containsValue(String)
+  location: variable var1 of type Object
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02610/afT.java:27: error: cannot find symbol
          this.bcC.bcp.aAD().c(this.val$hash, this.bcD);
                                                  ^
   symbol: variable bcD
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02610/afT.java:29: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02610/afT.java:30: error: cannot find symbol
       var1.put(this.bcE, this.val$hash);
-                             ^
-  symbol: variable val$hash
+          ^
+  symbol:   method put(int,String)
+  location: variable var1 of type Object
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02614/afX.java:8: error: constructor a in class a cannot be applied to given types;
    private static final afX.a bcG = new afX.a(null);
                                     ^
@@ -12333,14 +12323,6 @@ final class aum$1 implements Comparator<aum> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05873/ave$10.java:46: error: non-static variable a cannot be referenced from a static context
          $SwitchMap$net$minecraft$util$MovingObjectPosition$MovingObjectType[auh.a.a.ordinal()] = 3;
                                                                                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05874/ave$11.java:5: error: cannot find symbol
-      this.this$0 = var1;
-          ^
-  symbol: variable this$0
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05874/ave$11.java:10: error: cannot find symbol
-      while (this.this$0.B) {
-                 ^
-  symbol: variable this$0
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05875/ave$12.java:4: error: ave$12 is not abstract and does not override abstract method call() in Callable
 class ave$12 implements Callable<String> {
 ^
@@ -12568,120 +12550,54 @@ public class awf extends awd {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05915/awv.java:206: error: non-static variable a cannot be referenced from a static context
          if (this.j.s != null && this.j.s.a == auh.a.b) {
                                                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05916/awz$1.java:11: error: cannot find symbol
-      this.this$0 = var1;
-          ^
-  symbol: variable this$0
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05916/awz$1.java:12: error: cannot find symbol
-      this.val$handshakeAddress = var3;
-          ^
-  symbol: variable val$handshakeAddress
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05916/awz$1.java:13: error: cannot find symbol
-      this.val$ip = var4;
-          ^
-  symbol: variable val$ip
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05916/awz$1.java:14: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05916/awz$1.java:17: error: cannot find symbol
       this.val$port = var5;
           ^
   symbol: variable val$port
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05916/awz$1.java:22: error: cannot find symbol
-         if (this.this$0.h) {
-                 ^
-  symbol: variable this$0
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05916/awz$1.java:26: error: cannot find symbol
-         var1 = InetAddress.getByName(awz.access$000(this.this$0));
-                                                         ^
-  symbol: variable this$0
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05916/awz$1.java:27: error: cannot find symbol
-         ek var2 = ek.a(var1, awz.access$100(this.this$0), awz.access$200(this.this$0).t.f());
-                                                 ^
-  symbol: variable this$0
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05916/awz$1.java:27: error: cannot find symbol
-         ek var2 = ek.a(var1, awz.access$100(this.this$0), awz.access$200(this.this$0).t.f());
-                                                                              ^
-  symbol: variable this$0
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05916/awz$1.java:28: error: cannot find symbol
-         var2.a(new bcx(var2, awz.access$300(this.this$0), this.this$0.i));
-                                                               ^
-  symbol: variable this$0
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05916/awz$1.java:28: error: cannot find symbol
-         var2.a(new bcx(var2, awz.access$300(this.this$0), this.this$0.i));
-                                                 ^
-  symbol: variable this$0
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05916/awz$1.java:29: error: cannot find symbol
-         this.this$0.g = var2;
-             ^
-  symbol: variable this$0
+         var1 = InetAddress.getByName(awz.access$000(this.this$0));
+                                         ^
+  symbol:   method access$000(awz)
+  location: class awz
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05916/awz$1.java:30: error: cannot find symbol
-         ((aO)db.getInstance().fC().ayr()).a(this.this$0.g);
-                                                 ^
-  symbol: variable this$0
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05916/awz$1.java:36: error: cannot find symbol
-         this.this$0.g.a(new jc(47, this.val$handshakeAddress.a(), this.val$handshakeAddress.b(), el.d));
-                                        ^
-  symbol: variable val$handshakeAddress
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05916/awz$1.java:36: error: cannot find symbol
-         this.this$0.g.a(new jc(47, this.val$handshakeAddress.a(), this.val$handshakeAddress.b(), el.d));
-                                                                       ^
-  symbol: variable val$handshakeAddress
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05916/awz$1.java:36: error: cannot find symbol
-         this.this$0.g.a(new jc(47, this.val$handshakeAddress.a(), this.val$handshakeAddress.b(), el.d));
-             ^
-  symbol: variable this$0
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05916/awz$1.java:37: error: cannot find symbol
-         this.this$0.g.a(new jl(awz.access$400(this.this$0).L().e()));
-                                                   ^
-  symbol: variable this$0
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05916/awz$1.java:37: error: cannot find symbol
-         this.this$0.g.a(new jl(awz.access$400(this.this$0).L().e()));
-             ^
-  symbol: variable this$0
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05916/awz$1.java:38: error: cannot find symbol
-         Wrapper.getInstance().setCurrentConnection(var1.getHostAddress() + ":" + awz.access$100(this.this$0));
-                                                                                                     ^
-  symbol: variable this$0
+         ek var2 = ek.a(var1, awz.access$100(this.this$0), awz.access$200(this.this$0).t.f());
+                                 ^
+  symbol:   method access$100(awz)
+  location: class awz
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05916/awz$1.java:30: error: cannot find symbol
+         ek var2 = ek.a(var1, awz.access$100(this.this$0), awz.access$200(this.this$0).t.f());
+                                                              ^
+  symbol:   method access$200(awz)
+  location: class awz
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05916/awz$1.java:31: error: cannot find symbol
+         var2.a(new bcx(var2, awz.access$300(this.this$0), this.this$0.i));
+                                 ^
+  symbol:   method access$300(awz)
+  location: class awz
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05916/awz$1.java:40: error: cannot find symbol
-         if (this.this$0.h) {
-                 ^
-  symbol: variable this$0
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05916/awz$1.java:44: error: cannot find symbol
+         this.this$0.g.a(new jl(awz.access$400(this.this$0).L().e()));
+                                   ^
+  symbol:   method access$400(awz)
+  location: class awz
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05916/awz$1.java:41: error: cannot find symbol
+         Wrapper.getInstance().setCurrentConnection(var1.getHostAddress() + ":" + awz.access$100(this.this$0));
+                                                                                     ^
+  symbol:   method access$100(awz)
+  location: class awz
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05916/awz$1.java:47: error: cannot find symbol
          awz.access$500().error("Couldn't connect to server", var5);
             ^
   symbol:   method access$500()
   location: class awz
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05916/awz$1.java:45: error: cannot find symbol
-         this.this$0.setError(new axh(this.this$0.i, "connect.failed", new fb("disconnect.genericReason", "Unknown host")));
-                                          ^
-  symbol: variable this$0
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05916/awz$1.java:45: error: cannot find symbol
-         this.this$0.setError(new axh(this.this$0.i, "connect.failed", new fb("disconnect.genericReason", "Unknown host")));
-             ^
-  symbol: variable this$0
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05916/awz$1.java:47: error: cannot find symbol
-         if (this.this$0.h) {
-                 ^
-  symbol: variable this$0
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05916/awz$1.java:51: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05916/awz$1.java:54: error: cannot find symbol
          awz.access$500().error("Couldn't connect to server", var6);
             ^
   symbol:   method access$500()
   location: class awz
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05916/awz$1.java:54: error: cannot find symbol
-            String var4 = this.val$ip + ":" + this.val$port;
-                              ^
-  symbol: variable val$ip
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05916/awz$1.java:54: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05916/awz$1.java:57: error: cannot find symbol
             String var4 = this.val$ip + ":" + this.val$port;
                                                   ^
   symbol: variable val$port
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05916/awz$1.java:58: error: cannot find symbol
-         this.this$0.setError(new axh(this.this$0.i, "connect.failed", new fb("disconnect.genericReason", var3)));
-                                          ^
-  symbol: variable this$0
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05916/awz$1.java:58: error: cannot find symbol
-         this.this$0.setError(new axh(this.this$0.i, "connect.failed", new fb("disconnect.genericReason", var3)));
-             ^
-  symbol: variable this$0
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05919/axd$1.java:5: error: axd$1 is not abstract and does not override abstract method apply(String) in Predicate
 class axd$1 implements Predicate<String> {
 ^
@@ -12737,10 +12653,6 @@ class axi$1 implements Predicate<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05927/axl.java:96: error: float cannot be dereferenced
          axl.this.i.j = axl.this.g.c(avh.a.E);
                                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05928/axn$1.java:5: error: cannot find symbol
-      this.this$0 = var1;
-          ^
-  symbol: variable this$0
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05929/axn.java:10: error: non-static variable a cannot be referenced from a static context
    private static final avh.a[] f = new avh.a[]{avh.a.c};
                                                    ^
@@ -13177,77 +13089,331 @@ class b$5 implements Callable<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05973/b$6.java:7: error: b$6 is not abstract and does not override abstract method call() in Callable
 class b$6 implements Callable<String> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05973/b$6.java:9: error: cannot find symbol
-      this.this$0 = var1;
-          ^
-  symbol: variable this$0
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05973/b$6.java:18: error: incompatible types: Object cannot be converted to String
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05973/b$6.java:19: error: incompatible types: Object cannot be converted to String
       for (String var6 : var2) {
                          ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05974/b$7.java:4: error: b$7 is not abstract and does not override abstract method call() in Callable
 class b$7 implements Callable<String> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05984/bcx$1.java:8: error: cannot find symbol
-      this.this$0 = var1;
-          ^
-  symbol: variable this$0
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05984/bcx$1.java:9: error: cannot find symbol
-      this.val$secretkey = var2;
-          ^
-  symbol: variable val$secretkey
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05984/bcx$1.java:13: error: cannot find symbol
-      bcx.a(this.this$0).a(this.val$secretkey);
-                               ^
-  symbol: variable val$secretkey
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05984/bcx$1.java:13: error: cannot find symbol
-      bcx.a(this.this$0).a(this.val$secretkey);
-                ^
-  symbol: variable this$0
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05984/bcx$1.java:13: error: non-static method a(jj) cannot be referenced from a static context
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05984/bcx$1.java:15: error: no suitable method found for a(bcx)
       bcx.a(this.this$0).a(this.val$secretkey);
          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05986/bcy$1.java:9: error: cannot find symbol
-      this.this$0 = var1;
-          ^
-  symbol: variable this$0
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05986/bcy$1.java:10: error: cannot find symbol
-      this.val$file2 = var2;
-          ^
-  symbol: variable val$file2
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05986/bcy$1.java:11: error: cannot find symbol
-      this.val$s1 = var3;
-          ^
-  symbol: variable val$s1
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05986/bcy$1.java:15: error: cannot find symbol
-      db.getInstance().fC().b(this.val$file2, this.val$s1);
-                                  ^
-  symbol: variable val$file2
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05986/bcy$1.java:15: error: cannot find symbol
-      db.getInstance().fC().b(this.val$file2, this.val$s1);
-                                                  ^
-  symbol: variable val$s1
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05986/bcy$1.java:16: error: cannot find symbol
-      bcy.a(this.this$0).a(new iu(this.val$s1, a.a));
-                                      ^
-  symbol: variable val$s1
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05986/bcy$1.java:16: error: cannot find symbol
-      bcy.a(this.this$0).a(new iu(this.val$s1, a.a));
-                ^
-  symbol: variable this$0
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05986/bcy$1.java:16: error: non-static method a(UUID) cannot be referenced from a static context
+    method bcx.a(jh) is not applicable
+      (argument mismatch; bcx cannot be converted to jh)
+    method bcx.a(jg) is not applicable
+      (argument mismatch; bcx cannot be converted to jg)
+    method bcx.a(eu) is not applicable
+      (argument mismatch; bcx cannot be converted to eu)
+    method bcx.a(jj) is not applicable
+      (argument mismatch; bcx cannot be converted to jj)
+    method bcx.a(ji) is not applicable
+      (argument mismatch; bcx cannot be converted to ji)
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05986/bcy$1.java:19: error: no suitable method found for a(bcy)
       bcy.a(this.this$0).a(new iu(this.val$s1, a.a));
          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05986/bcy$1.java:20: error: cannot find symbol
-      bcy.a(this.this$0).a(new iu(this.val$s1, a.c));
-                                      ^
-  symbol: variable val$s1
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05986/bcy$1.java:20: error: cannot find symbol
-      bcy.a(this.this$0).a(new iu(this.val$s1, a.c));
-                ^
-  symbol: variable this$0
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05986/bcy$1.java:20: error: non-static method a(UUID) cannot be referenced from a static context
+    method bcy.a(gt) is not applicable
+      (argument mismatch; bcy cannot be converted to gt)
+    method bcy.a(fk) is not applicable
+      (argument mismatch; bcy cannot be converted to fk)
+    method bcy.a(fl) is not applicable
+      (argument mismatch; bcy cannot be converted to fl)
+    method bcy.a(fm) is not applicable
+      (argument mismatch; bcy cannot be converted to fm)
+    method bcy.a(fo) is not applicable
+      (argument mismatch; bcy cannot be converted to fo)
+    method bcy.a(hm) is not applicable
+      (argument mismatch; bcy cannot be converted to hm)
+    method bcy.a(hk) is not applicable
+      (argument mismatch; bcy cannot be converted to hk)
+    method bcy.a(fp) is not applicable
+      (argument mismatch; bcy cannot be converted to fp)
+    method bcy.a(hz) is not applicable
+      (argument mismatch; bcy cannot be converted to hz)
+    method bcy.a(hi) is not applicable
+      (argument mismatch; bcy cannot be converted to hi)
+    method bcy.a(gv) is not applicable
+      (argument mismatch; bcy cannot be converted to gv)
+    method bcy.a(hf) is not applicable
+      (argument mismatch; bcy cannot be converted to hf)
+    method bcy.a(hb) is not applicable
+      (argument mismatch; bcy cannot be converted to hb)
+    method bcy.a(fi) is not applicable
+      (argument mismatch; bcy cannot be converted to fi)
+    method bcy.a(fz) is not applicable
+      (argument mismatch; bcy cannot be converted to fz)
+    method bcy.a(go) is not applicable
+      (argument mismatch; bcy cannot be converted to go)
+    method bcy.a(fv) is not applicable
+      (argument mismatch; bcy cannot be converted to fv)
+    method bcy.a(gh) is not applicable
+      (argument mismatch; bcy cannot be converted to gh)
+    method bcy.a(eu) is not applicable
+      (argument mismatch; bcy cannot be converted to eu)
+    method bcy.a(ff) is not applicable
+      (argument mismatch; bcy cannot be converted to ff)
+    method bcy.a(hy) is not applicable
+      (argument mismatch; bcy cannot be converted to hy)
+    method bcy.a(fy) is not applicable
+      (argument mismatch; bcy cannot be converted to fy)
+    method bcy.a(fq) is not applicable
+      (argument mismatch; bcy cannot be converted to fq)
+    method bcy.a(ha) is not applicable
+      (argument mismatch; bcy cannot be converted to ha)
+    method bcy.a(fn) is not applicable
+      (argument mismatch; bcy cannot be converted to fn)
+    method bcy.a(hu) is not applicable
+      (argument mismatch; bcy cannot be converted to hu)
+    method bcy.a(ht) is not applicable
+      (argument mismatch; bcy cannot be converted to ht)
+    method bcy.a(hl) is not applicable
+      (argument mismatch; bcy cannot be converted to hl)
+    method bcy.a(gi) is not applicable
+      (argument mismatch; bcy cannot be converted to gi)
+    method bcy.a(hp) is not applicable
+      (argument mismatch; bcy cannot be converted to hp)
+    method bcy.a(ho) is not applicable
+      (argument mismatch; bcy cannot be converted to ho)
+    method bcy.a(he) is not applicable
+      (argument mismatch; bcy cannot be converted to he)
+    method bcy.a(gk) is not applicable
+      (argument mismatch; bcy cannot be converted to gk)
+    method bcy.a(gc) is not applicable
+      (argument mismatch; bcy cannot be converted to gc)
+    method bcy.a(gf) is not applicable
+      (argument mismatch; bcy cannot be converted to gf)
+    method bcy.a(ga) is not applicable
+      (argument mismatch; bcy cannot be converted to ga)
+    method bcy.a(gd) is not applicable
+      (argument mismatch; bcy cannot be converted to gd)
+    method bcy.a(gw) is not applicable
+      (argument mismatch; bcy cannot be converted to gw)
+    method bcy.a(hw) is not applicable
+      (argument mismatch; bcy cannot be converted to hw)
+    method bcy.a(ft) is not applicable
+      (argument mismatch; bcy cannot be converted to ft)
+    method bcy.a(ge) is not applicable
+      (argument mismatch; bcy cannot be converted to ge)
+    method bcy.a(hn) is not applicable
+      (argument mismatch; bcy cannot be converted to hn)
+    method bcy.a(gb) is not applicable
+      (argument mismatch; bcy cannot be converted to gb)
+    method bcy.a(fu) is not applicable
+      (argument mismatch; bcy cannot be converted to fu)
+    method bcy.a(fs) is not applicable
+      (argument mismatch; bcy cannot be converted to fs)
+    method bcy.a(gp) is not applicable
+      (argument mismatch; bcy cannot be converted to gp)
+    method bcy.a(gm) is not applicable
+      (argument mismatch; bcy cannot be converted to gm)
+    method bcy.a(gu) is not applicable
+      (argument mismatch; bcy cannot be converted to gu)
+    method bcy.a(gq) is not applicable
+      (argument mismatch; bcy cannot be converted to gq)
+    method bcy.a(fr) is not applicable
+      (argument mismatch; bcy cannot be converted to fr)
+    method bcy.a(ib) is not applicable
+      (argument mismatch; bcy cannot be converted to ib)
+    method bcy.a(gy) is not applicable
+      (argument mismatch; bcy cannot be converted to gy)
+    method bcy.a(fw) is not applicable
+      (argument mismatch; bcy cannot be converted to fw)
+    method bcy.a(hh) is not applicable
+      (argument mismatch; bcy cannot be converted to hh)
+    method bcy.a(hg) is not applicable
+      (argument mismatch; bcy cannot be converted to hg)
+    method bcy.a(hv) is not applicable
+      (argument mismatch; bcy cannot be converted to hv)
+    method bcy.a(gl) is not applicable
+      (argument mismatch; bcy cannot be converted to gl)
+    method bcy.a(hx) is not applicable
+      (argument mismatch; bcy cannot be converted to hx)
+    method bcy.a(hc) is not applicable
+      (argument mismatch; bcy cannot be converted to hc)
+    method bcy.a(gz) is not applicable
+      (argument mismatch; bcy cannot be converted to gz)
+    method bcy.a(gn) is not applicable
+      (argument mismatch; bcy cannot be converted to gn)
+    method bcy.a(gx) is not applicable
+      (argument mismatch; bcy cannot be converted to gx)
+    method bcy.a(fx) is not applicable
+      (argument mismatch; bcy cannot be converted to fx)
+    method bcy.a(gs) is not applicable
+      (argument mismatch; bcy cannot be converted to gs)
+    method bcy.a(hd) is not applicable
+      (argument mismatch; bcy cannot be converted to hd)
+    method bcy.a(gj) is not applicable
+      (argument mismatch; bcy cannot be converted to gj)
+    method bcy.a(gg) is not applicable
+      (argument mismatch; bcy cannot be converted to gg)
+    method bcy.a(hq) is not applicable
+      (argument mismatch; bcy cannot be converted to hq)
+    method bcy.a(hs) is not applicable
+      (argument mismatch; bcy cannot be converted to hs)
+    method bcy.a(hj) is not applicable
+      (argument mismatch; bcy cannot be converted to hj)
+    method bcy.a(hr) is not applicable
+      (argument mismatch; bcy cannot be converted to hr)
+    method bcy.a(gr) is not applicable
+      (argument mismatch; bcy cannot be converted to gr)
+    method bcy.a(ia) is not applicable
+      (argument mismatch; bcy cannot be converted to ia)
+    method bcy.a(UUID) is not applicable
+      (argument mismatch; bcy cannot be converted to UUID)
+    method bcy.a(String) is not applicable
+      (argument mismatch; bcy cannot be converted to String)
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05986/bcy$1.java:23: error: no suitable method found for a(bcy)
       bcy.a(this.this$0).a(new iu(this.val$s1, a.c));
          ^
+    method bcy.a(gt) is not applicable
+      (argument mismatch; bcy cannot be converted to gt)
+    method bcy.a(fk) is not applicable
+      (argument mismatch; bcy cannot be converted to fk)
+    method bcy.a(fl) is not applicable
+      (argument mismatch; bcy cannot be converted to fl)
+    method bcy.a(fm) is not applicable
+      (argument mismatch; bcy cannot be converted to fm)
+    method bcy.a(fo) is not applicable
+      (argument mismatch; bcy cannot be converted to fo)
+    method bcy.a(hm) is not applicable
+      (argument mismatch; bcy cannot be converted to hm)
+    method bcy.a(hk) is not applicable
+      (argument mismatch; bcy cannot be converted to hk)
+    method bcy.a(fp) is not applicable
+      (argument mismatch; bcy cannot be converted to fp)
+    method bcy.a(hz) is not applicable
+      (argument mismatch; bcy cannot be converted to hz)
+    method bcy.a(hi) is not applicable
+      (argument mismatch; bcy cannot be converted to hi)
+    method bcy.a(gv) is not applicable
+      (argument mismatch; bcy cannot be converted to gv)
+    method bcy.a(hf) is not applicable
+      (argument mismatch; bcy cannot be converted to hf)
+    method bcy.a(hb) is not applicable
+      (argument mismatch; bcy cannot be converted to hb)
+    method bcy.a(fi) is not applicable
+      (argument mismatch; bcy cannot be converted to fi)
+    method bcy.a(fz) is not applicable
+      (argument mismatch; bcy cannot be converted to fz)
+    method bcy.a(go) is not applicable
+      (argument mismatch; bcy cannot be converted to go)
+    method bcy.a(fv) is not applicable
+      (argument mismatch; bcy cannot be converted to fv)
+    method bcy.a(gh) is not applicable
+      (argument mismatch; bcy cannot be converted to gh)
+    method bcy.a(eu) is not applicable
+      (argument mismatch; bcy cannot be converted to eu)
+    method bcy.a(ff) is not applicable
+      (argument mismatch; bcy cannot be converted to ff)
+    method bcy.a(hy) is not applicable
+      (argument mismatch; bcy cannot be converted to hy)
+    method bcy.a(fy) is not applicable
+      (argument mismatch; bcy cannot be converted to fy)
+    method bcy.a(fq) is not applicable
+      (argument mismatch; bcy cannot be converted to fq)
+    method bcy.a(ha) is not applicable
+      (argument mismatch; bcy cannot be converted to ha)
+    method bcy.a(fn) is not applicable
+      (argument mismatch; bcy cannot be converted to fn)
+    method bcy.a(hu) is not applicable
+      (argument mismatch; bcy cannot be converted to hu)
+    method bcy.a(ht) is not applicable
+      (argument mismatch; bcy cannot be converted to ht)
+    method bcy.a(hl) is not applicable
+      (argument mismatch; bcy cannot be converted to hl)
+    method bcy.a(gi) is not applicable
+      (argument mismatch; bcy cannot be converted to gi)
+    method bcy.a(hp) is not applicable
+      (argument mismatch; bcy cannot be converted to hp)
+    method bcy.a(ho) is not applicable
+      (argument mismatch; bcy cannot be converted to ho)
+    method bcy.a(he) is not applicable
+      (argument mismatch; bcy cannot be converted to he)
+    method bcy.a(gk) is not applicable
+      (argument mismatch; bcy cannot be converted to gk)
+    method bcy.a(gc) is not applicable
+      (argument mismatch; bcy cannot be converted to gc)
+    method bcy.a(gf) is not applicable
+      (argument mismatch; bcy cannot be converted to gf)
+    method bcy.a(ga) is not applicable
+      (argument mismatch; bcy cannot be converted to ga)
+    method bcy.a(gd) is not applicable
+      (argument mismatch; bcy cannot be converted to gd)
+    method bcy.a(gw) is not applicable
+      (argument mismatch; bcy cannot be converted to gw)
+    method bcy.a(hw) is not applicable
+      (argument mismatch; bcy cannot be converted to hw)
+    method bcy.a(ft) is not applicable
+      (argument mismatch; bcy cannot be converted to ft)
+    method bcy.a(ge) is not applicable
+      (argument mismatch; bcy cannot be converted to ge)
+    method bcy.a(hn) is not applicable
+      (argument mismatch; bcy cannot be converted to hn)
+    method bcy.a(gb) is not applicable
+      (argument mismatch; bcy cannot be converted to gb)
+    method bcy.a(fu) is not applicable
+      (argument mismatch; bcy cannot be converted to fu)
+    method bcy.a(fs) is not applicable
+      (argument mismatch; bcy cannot be converted to fs)
+    method bcy.a(gp) is not applicable
+      (argument mismatch; bcy cannot be converted to gp)
+    method bcy.a(gm) is not applicable
+      (argument mismatch; bcy cannot be converted to gm)
+    method bcy.a(gu) is not applicable
+      (argument mismatch; bcy cannot be converted to gu)
+    method bcy.a(gq) is not applicable
+      (argument mismatch; bcy cannot be converted to gq)
+    method bcy.a(fr) is not applicable
+      (argument mismatch; bcy cannot be converted to fr)
+    method bcy.a(ib) is not applicable
+      (argument mismatch; bcy cannot be converted to ib)
+    method bcy.a(gy) is not applicable
+      (argument mismatch; bcy cannot be converted to gy)
+    method bcy.a(fw) is not applicable
+      (argument mismatch; bcy cannot be converted to fw)
+    method bcy.a(hh) is not applicable
+      (argument mismatch; bcy cannot be converted to hh)
+    method bcy.a(hg) is not applicable
+      (argument mismatch; bcy cannot be converted to hg)
+    method bcy.a(hv) is not applicable
+      (argument mismatch; bcy cannot be converted to hv)
+    method bcy.a(gl) is not applicable
+      (argument mismatch; bcy cannot be converted to gl)
+    method bcy.a(hx) is not applicable
+      (argument mismatch; bcy cannot be converted to hx)
+    method bcy.a(hc) is not applicable
+      (argument mismatch; bcy cannot be converted to hc)
+    method bcy.a(gz) is not applicable
+      (argument mismatch; bcy cannot be converted to gz)
+    method bcy.a(gn) is not applicable
+      (argument mismatch; bcy cannot be converted to gn)
+    method bcy.a(gx) is not applicable
+      (argument mismatch; bcy cannot be converted to gx)
+    method bcy.a(fx) is not applicable
+      (argument mismatch; bcy cannot be converted to fx)
+    method bcy.a(gs) is not applicable
+      (argument mismatch; bcy cannot be converted to gs)
+    method bcy.a(hd) is not applicable
+      (argument mismatch; bcy cannot be converted to hd)
+    method bcy.a(gj) is not applicable
+      (argument mismatch; bcy cannot be converted to gj)
+    method bcy.a(gg) is not applicable
+      (argument mismatch; bcy cannot be converted to gg)
+    method bcy.a(hq) is not applicable
+      (argument mismatch; bcy cannot be converted to hq)
+    method bcy.a(hs) is not applicable
+      (argument mismatch; bcy cannot be converted to hs)
+    method bcy.a(hj) is not applicable
+      (argument mismatch; bcy cannot be converted to hj)
+    method bcy.a(hr) is not applicable
+      (argument mismatch; bcy cannot be converted to hr)
+    method bcy.a(gr) is not applicable
+      (argument mismatch; bcy cannot be converted to gr)
+    method bcy.a(ia) is not applicable
+      (argument mismatch; bcy cannot be converted to ia)
+    method bcy.a(UUID) is not applicable
+      (argument mismatch; bcy cannot be converted to UUID)
+    method bcy.a(String) is not applicable
+      (argument mismatch; bcy cannot be converted to String)
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05987/bcy$2.java:14: error: no suitable method found for a(bcy)
       bcy.a(this.this$0).a(new iu(this.val$s1, a.a));
          ^
@@ -14699,199 +14865,115 @@ class bdb$4 implements Callable<String> {
       (argument mismatch; bdb cannot be converted to Collection<pk>)
     method adm.c(int) is not applicable
       (argument mismatch; bdb cannot be converted to int)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06000/bdc$1.java:7: error: cannot find symbol
-      this.this$0 = var1;
-          ^
-  symbol: variable this$0
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06000/bdc$1.java:16: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06000/bdc$1.java:17: error: no suitable method found for a(bdc,jy)
             bdc.a(this.this$0, var2);
-                      ^
-  symbol: variable this$0
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06000/bdc$1.java:17: error: cannot find symbol
+               ^
+    method bdc.a() is not applicable
+      (actual and formal argument lists differ in length)
+    method bdc.a(a) is not applicable
+      (actual and formal argument lists differ in length)
+    method bdc.a(int) is not applicable
+      (actual and formal argument lists differ in length)
+    method bdc.a(eu) is not applicable
+      (actual and formal argument lists differ in length)
+    method bdc.a(long) is not applicable
+      (actual and formal argument lists differ in length)
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06000/bdc$1.java:18: error: no suitable method found for a(bdc,String)
             bdc.a(this.this$0, var3.getMetadata("model"));
-                      ^
-  symbol: variable this$0
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06000/bdc$1.java:18: error: cannot find symbol
-            if (bdc.a(this.this$0) == null) {
-                          ^
-  symbol: variable this$0
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06000/bdc$1.java:18: error: non-static method a(eu) cannot be referenced from a static context
+               ^
+    method bdc.a() is not applicable
+      (actual and formal argument lists differ in length)
+    method bdc.a(a) is not applicable
+      (actual and formal argument lists differ in length)
+    method bdc.a(int) is not applicable
+      (actual and formal argument lists differ in length)
+    method bdc.a(eu) is not applicable
+      (actual and formal argument lists differ in length)
+    method bdc.a(long) is not applicable
+      (actual and formal argument lists differ in length)
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06000/bdc$1.java:19: error: no suitable method found for a(bdc)
             if (bdc.a(this.this$0) == null) {
                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06000/bdc$1.java:19: error: cannot find symbol
+    method bdc.a(a) is not applicable
+      (argument mismatch; bdc cannot be converted to a)
+    method bdc.a(int) is not applicable
+      (argument mismatch; bdc cannot be converted to int)
+    method bdc.a(eu) is not applicable
+      (argument mismatch; bdc cannot be converted to eu)
+    method bdc.a(long) is not applicable
+      (argument mismatch; bdc cannot be converted to long)
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06000/bdc$1.java:20: error: no suitable method found for a(bdc,String)
                bdc.a(this.this$0, "default");
-                         ^
-  symbol: variable this$0
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06000/bdc$1.java:23: error: cannot find symbol
+                  ^
+    method bdc.a() is not applicable
+      (actual and formal argument lists differ in length)
+    method bdc.a(a) is not applicable
+      (actual and formal argument lists differ in length)
+    method bdc.a(int) is not applicable
+      (actual and formal argument lists differ in length)
+    method bdc.a(eu) is not applicable
+      (actual and formal argument lists differ in length)
+    method bdc.a(long) is not applicable
+      (actual and formal argument lists differ in length)
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06000/bdc$1.java:24: error: no suitable method found for b(bdc,jy)
             bdc.b(this.this$0, var2);
-                      ^
-  symbol: variable this$0
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06006/bdg$1.java:11: error: cannot find symbol
-      this.this$0 = var1;
-          ^
-  symbol: variable this$0
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06006/bdg$1.java:12: error: cannot find symbol
-      this.val$networkmanager = var2;
-          ^
-  symbol: variable val$networkmanager
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06006/bdg$1.java:13: error: cannot find symbol
-      this.val$server = var3;
-          ^
-  symbol: variable val$server
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06006/bdg$1.java:21: error: cannot find symbol
-         this.val$networkmanager.a(new fa("Received unrequested status"));
-             ^
-  symbol: variable val$networkmanager
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06006/bdg$1.java:26: error: cannot find symbol
-            this.val$server.d = var2.a().d();
-                ^
-  symbol: variable val$server
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06006/bdg$1.java:28: error: cannot find symbol
-            this.val$server.d = "";
-                ^
-  symbol: variable val$server
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06006/bdg$1.java:32: error: cannot find symbol
-            this.val$server.g = var2.c().a();
-                ^
-  symbol: variable val$server
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06006/bdg$1.java:33: error: cannot find symbol
-            this.val$server.f = var2.c().b();
-                ^
-  symbol: variable val$server
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06006/bdg$1.java:35: error: cannot find symbol
-            this.val$server.g = "Old";
-                ^
-  symbol: variable val$server
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06006/bdg$1.java:36: error: cannot find symbol
-            this.val$server.f = 0;
-                ^
-  symbol: variable val$server
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06006/bdg$1.java:40: error: cannot find symbol
-            this.val$server.c = a.i + "???";
-                ^
-  symbol: variable val$server
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06006/bdg$1.java:42: error: cannot find symbol
-            this.val$server.c = var2.b().b() + "/" + var2.b().a();
-                ^
-  symbol: variable val$server
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06006/bdg$1.java:62: error: cannot find symbol
-               this.val$server.i = var3.toString();
-                   ^
-  symbol: variable val$server
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06006/bdg$1.java:69: error: cannot find symbol
-               this.val$server.a(var8.substring("data:image/png;base64,".length()));
-                   ^
-  symbol: variable val$server
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06006/bdg$1.java:71: error: cannot find symbol
+               ^
+    method bdc.b() is not applicable
+      (actual and formal argument lists differ in length)
+    method bdc.b(int) is not applicable
+      (actual and formal argument lists differ in length)
+    method bdc.b(long) is not applicable
+      (actual and formal argument lists differ in length)
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06006/bdg$1.java:74: error: cannot find symbol
                bdg.c().error("Invalid server icon (unknown format)");
                   ^
   symbol:   method c()
   location: class bdg
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06006/bdg$1.java:74: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06006/bdg$1.java:77: error: reference to a is ambiguous
             this.val$server.a(null);
-                ^
-  symbol: variable val$server
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06006/bdg$1.java:78: error: cannot find symbol
-         this.val$networkmanager.a(new ju(this.f));
-             ^
-  symbol: variable val$networkmanager
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06006/bdg$1.java:86: error: cannot find symbol
-      this.val$server.e = var4 - var2;
-          ^
-  symbol: variable val$server
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06006/bdg$1.java:87: error: cannot find symbol
-      this.val$networkmanager.a(new fa("Finished"));
-          ^
-  symbol: variable val$networkmanager
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06006/bdg$1.java:92: error: cannot find symbol
-         bdg.c().error("Can't ping " + this.val$server.b + ": " + var1.c());
-                                           ^
-  symbol: variable val$server
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06006/bdg$1.java:92: error: cannot find symbol
+                           ^
+  both method a(String) in bde and method a(bde) in bde match
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06006/bdg$1.java:95: error: cannot find symbol
          bdg.c().error("Can't ping " + this.val$server.b + ": " + var1.c());
             ^
   symbol:   method c()
   location: class bdg
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06006/bdg$1.java:93: error: cannot find symbol
-         this.val$server.d = a.e + "Can't connect to server.";
-             ^
-  symbol: variable val$server
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06006/bdg$1.java:94: error: cannot find symbol
-         this.val$server.c = "";
-             ^
-  symbol: variable val$server
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06006/bdg$1.java:95: error: cannot find symbol
-         this.val$server.e = -1L;
-             ^
-  symbol: variable val$server
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06006/bdg$1.java:96: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06006/bdg$1.java:99: error: no suitable method found for a(bdg,bde)
          bdg.a(this.this$0, this.val$server);
-                   ^
-  symbol: variable this$0
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06006/bdg$1.java:96: error: cannot find symbol
-         bdg.a(this.this$0, this.val$server);
-                                ^
-  symbol: variable val$server
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06006/bdg$1.java:97: error: cannot find symbol
-      } else if (this.val$server.e == -2L) {
-                     ^
-  symbol: variable val$server
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06006/bdg$1.java:98: error: cannot find symbol
-         this.val$server.e = -1L;
-             ^
-  symbol: variable val$server
+            ^
+    method bdg.a(bde) is not applicable
+      (actual and formal argument lists differ in length)
+    method bdg.a() is not applicable
+      (actual and formal argument lists differ in length)
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06007/bdg$2$1.java:10: error: bdg$2$1 is not abstract and does not override abstract method channelRead0(ChannelHandlerContext,ByteBuf) in SimpleChannelInboundHandler
 class bdg$2$1 extends SimpleChannelInboundHandler<ByteBuf> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06007/bdg$2$1.java:12: error: cannot find symbol
-      this.this$1 = var1;
-          ^
-  symbol: variable this$1
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06007/bdg$2$1.java:30: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06007/bdg$2$1.java:31: error: val$serveraddress has private access in bdg$2
          var2.writeShort(7 + 2 * this.this$1.val$serveraddress.a().length());
-                                     ^
-  symbol: variable this$1
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06007/bdg$2$1.java:32: error: cannot find symbol
+                                            ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06007/bdg$2$1.java:33: error: val$serveraddress has private access in bdg$2
          var3 = this.this$1.val$serveraddress.a().toCharArray();
-                    ^
-  symbol: variable this$1
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06007/bdg$2$1.java:39: error: cannot find symbol
-         var2.writeInt(this.this$1.val$serveraddress.b());
                            ^
-  symbol: variable this$1
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06007/bdg$2$1.java:50: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06007/bdg$2$1.java:40: error: val$serveraddress has private access in bdg$2
+         var2.writeInt(this.this$1.val$serveraddress.b());
+                                  ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06007/bdg$2$1.java:51: error: cannot find symbol
          String[] var5 = (String[])Iterables.toArray(bdg.d().split(var4), String.class);
                                                         ^
   symbol:   method d()
   location: class bdg
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06007/bdg$2$1.java:57: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06007/bdg$2$1.java:58: error: val$server has private access in bdg$2
             this.this$1.val$server.f = -1;
-                ^
-  symbol: variable this$1
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06007/bdg$2$1.java:58: error: cannot find symbol
+                       ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06007/bdg$2$1.java:59: error: val$server has private access in bdg$2
             this.this$1.val$server.g = var6;
-                ^
-  symbol: variable this$1
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06007/bdg$2$1.java:59: error: cannot find symbol
+                       ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06007/bdg$2$1.java:60: error: val$server has private access in bdg$2
             this.this$1.val$server.d = var7;
-                ^
-  symbol: variable this$1
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06007/bdg$2$1.java:60: error: cannot find symbol
+                       ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06007/bdg$2$1.java:61: error: val$server has private access in bdg$2
             this.this$1.val$server.c = var8 + "/" + var9;
-                ^
-  symbol: variable this$1
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06008/bdg$2.java:10: error: cannot find symbol
-      this.this$0 = var1;
-          ^
-  symbol: variable this$0
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06008/bdg$2.java:11: error: cannot find symbol
-      this.val$serveraddress = var2;
-          ^
-  symbol: variable val$serveraddress
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06008/bdg$2.java:12: error: cannot find symbol
-      this.val$server = var3;
-          ^
-  symbol: variable val$server
+                       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06012/bec$1.java:4: error: bec$1 is not abstract and does not override abstract method call() in Callable
 class bec$1 implements Callable<String> {
 ^
@@ -15155,10 +15237,6 @@ public class bhl extends bhd<alp> {
       (argument mismatch; bho cannot be converted to bht)
     method bho.a(bfg) is not applicable
       (argument mismatch; bho cannot be converted to bfg)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06077/big$1.java:5: error: cannot find symbol
-      this.this$0 = var1;
-          ^
-  symbol: variable this$0
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06109/bky.java:40: error: float cannot be dereferenced
          var11.ah().a(var1, var9, bgr.b.b);
                                        ^
@@ -15189,10 +15267,6 @@ class bjh$3 implements Callable<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06090/bjh$4.java:4: error: bjh$4 is not abstract and does not override abstract method call() in Callable
 class bjh$4 implements Callable<String> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06099/bjx$1.java:5: error: cannot find symbol
-      this.this$0 = var1;
-          ^
-  symbol: variable this$0
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06100/bjx.java:11: error: a(wa,float) in bjx cannot override a(T,float) in bjo
    protected void a(wa var1, float var2) {
                   ^
@@ -15202,10 +15276,6 @@ class bjh$4 implements Callable<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06101/bkc.java:33: error: float cannot be dereferenced
       this.e.a(var12, bgr.b.f);
                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06102/bkm$1.java:5: error: cannot find symbol
-      this.this$0 = var1;
-          ^
-  symbol: variable this$0
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06103/bkm.java:41: error: b(we) in bkm cannot override b(T) in bjo
    public void b(we var1) {
                ^
@@ -15239,217 +15309,33 @@ class bmj$1 implements Callable<String> {
          for (File var6 : var2.listFiles(DirectoryFileFilter.DIRECTORY)) {
                               ^
   both method listFiles(FilenameFilter) in File and method listFiles(FileFilter) in File match
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06139/bnm$3.java:9: error: cannot find symbol
-      this.this$0 = var1;
-          ^
-  symbol: variable this$0
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06139/bnm$3.java:10: error: cannot find symbol
-      this.val$file1 = var2;
-          ^
-  symbol: variable val$file1
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06139/bnm$3.java:11: error: cannot find symbol
-      this.val$hash = var3;
-          ^
-  symbol: variable val$hash
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06139/bnm$3.java:12: error: cannot find symbol
-      this.val$settablefuture = var4;
-          ^
-  symbol: variable val$settablefuture
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06139/bnm$3.java:16: error: cannot find symbol
-      db.getInstance().fC().b(this.val$file1, this.val$hash);
-                                  ^
-  symbol: variable val$file1
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06139/bnm$3.java:16: error: cannot find symbol
-      db.getInstance().fC().b(this.val$file1, this.val$hash);
-                                                  ^
-  symbol: variable val$hash
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06139/bnm$3.java:17: error: cannot find symbol
-      this.this$0.a(this.val$file1);
-                        ^
-  symbol: variable val$file1
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06139/bnm$3.java:17: error: cannot find symbol
-      this.this$0.a(this.val$file1);
-          ^
-  symbol: variable this$0
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06139/bnm$3.java:18: error: cannot find symbol
-      this.val$settablefuture.set(null);
-          ^
-  symbol: variable val$settablefuture
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06139/bnm$3.java:22: error: cannot find symbol
-      this.val$settablefuture.setException(var1);
-          ^
-  symbol: variable val$settablefuture
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06141/bnn$1.java:4: error: bnn$1 is not abstract and does not override abstract method apply(bnk) in Function
 class bnn$1 implements Function<bnk, String> {
 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06144/bnp$1.java:8: error: bnp$1 is not abstract and does not override abstract method load(GameProfile) in CacheLoader
 class bnp$1 extends CacheLoader<GameProfile, Map<Type, MinecraftProfileTexture>> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06144/bnp$1.java:10: error: cannot find symbol
-      this.this$0 = var1;
-          ^
-  symbol: variable this$0
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06145/bnp$2.java:8: error: cannot find symbol
-      this.this$0 = var1;
-          ^
-  symbol: variable this$0
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06145/bnp$2.java:9: error: cannot find symbol
-      this.val$iimagebuffer = var2;
-          ^
-  symbol: variable val$iimagebuffer
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06145/bnp$2.java:10: error: cannot find symbol
-      this.val$skinAvailableCallback = var3;
-          ^
-  symbol: variable val$skinAvailableCallback
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06145/bnp$2.java:11: error: cannot find symbol
-      this.val$localvar_loadSkin_1 = var4;
-          ^
-  symbol: variable val$localvar_loadSkin_1
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06145/bnp$2.java:12: error: cannot find symbol
-      this.val$resourcelocation = var5;
-          ^
-  symbol: variable val$resourcelocation
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06145/bnp$2.java:13: error: cannot find symbol
-      this.val$profileTexture = var6;
-          ^
-  symbol: variable val$profileTexture
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06145/bnp$2.java:17: error: cannot find symbol
-      if (this.val$iimagebuffer != null) {
-              ^
-  symbol: variable val$iimagebuffer
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06145/bnp$2.java:18: error: cannot find symbol
-         var1 = this.val$iimagebuffer.a(var1);
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06146/bnp$3$1.java:17: error: val$skinAvailableCallback has private access in bnp$3
+         this.this$1.this$0.a((MinecraftProfileTexture)this.val$map.get(Type.SKIN), Type.SKIN, this.this$1.val$skinAvailableCallback);
+                                                                                                          ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06146/bnp$3$1.java:17: error: this$0 has private access in bnp$3
+         this.this$1.this$0.a((MinecraftProfileTexture)this.val$map.get(Type.SKIN), Type.SKIN, this.this$1.val$skinAvailableCallback);
                     ^
-  symbol: variable val$iimagebuffer
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06145/bnp$2.java:25: error: cannot find symbol
-      if (this.val$iimagebuffer != null) {
-              ^
-  symbol: variable val$iimagebuffer
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06145/bnp$2.java:26: error: cannot find symbol
-         this.val$iimagebuffer.a();
-             ^
-  symbol: variable val$iimagebuffer
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06145/bnp$2.java:29: error: cannot find symbol
-      if (this.val$skinAvailableCallback != null) {
-              ^
-  symbol: variable val$skinAvailableCallback
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06145/bnp$2.java:30: error: cannot find symbol
-         this.val$skinAvailableCallback.a(this.val$localvar_loadSkin_1, this.val$resourcelocation, this.val$profileTexture);
-                                              ^
-  symbol: variable val$localvar_loadSkin_1
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06145/bnp$2.java:30: error: cannot find symbol
-         this.val$skinAvailableCallback.a(this.val$localvar_loadSkin_1, this.val$resourcelocation, this.val$profileTexture);
-                                                                            ^
-  symbol: variable val$resourcelocation
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06145/bnp$2.java:30: error: cannot find symbol
-         this.val$skinAvailableCallback.a(this.val$localvar_loadSkin_1, this.val$resourcelocation, this.val$profileTexture);
-                                                                                                       ^
-  symbol: variable val$profileTexture
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06145/bnp$2.java:30: error: cannot find symbol
-         this.val$skinAvailableCallback.a(this.val$localvar_loadSkin_1, this.val$resourcelocation, this.val$profileTexture);
-             ^
-  symbol: variable val$skinAvailableCallback
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06146/bnp$3$1.java:8: error: cannot find symbol
-      this.this$1 = var1;
-          ^
-  symbol: variable this$1
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06146/bnp$3$1.java:9: error: cannot find symbol
-      this.val$map = var2;
-          ^
-  symbol: variable val$map
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06146/bnp$3$1.java:14: error: cannot find symbol
-      if (this.val$map.containsKey(Type.SKIN)) {
-              ^
-  symbol: variable val$map
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06146/bnp$3$1.java:15: error: cannot find symbol
-         this.this$1.this$0.a((MinecraftProfileTexture)this.val$map.get(Type.SKIN), Type.SKIN, this.this$1.val$skinAvailableCallback);
-                                                           ^
-  symbol: variable val$map
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06146/bnp$3$1.java:15: error: cannot find symbol
-         this.this$1.this$0.a((MinecraftProfileTexture)this.val$map.get(Type.SKIN), Type.SKIN, this.this$1.val$skinAvailableCallback);
-                                                                                                   ^
-  symbol: variable this$1
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06146/bnp$3$1.java:15: error: cannot find symbol
-         this.this$1.this$0.a((MinecraftProfileTexture)this.val$map.get(Type.SKIN), Type.SKIN, this.this$1.val$skinAvailableCallback);
-             ^
-  symbol: variable this$1
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06146/bnp$3$1.java:18: error: cannot find symbol
-      if (this.val$map.containsKey(Type.CAPE)) {
-              ^
-  symbol: variable val$map
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06146/bnp$3$1.java:19: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06146/bnp$3$1.java:21: error: val$skinAvailableCallback has private access in bnp$3
          this.this$1.this$0.a((MinecraftProfileTexture)this.val$map.get(Type.CAPE), Type.CAPE, this.this$1.val$skinAvailableCallback);
-                                                           ^
-  symbol: variable val$map
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06146/bnp$3$1.java:19: error: cannot find symbol
+                                                                                                          ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06146/bnp$3$1.java:21: error: this$0 has private access in bnp$3
          this.this$1.this$0.a((MinecraftProfileTexture)this.val$map.get(Type.CAPE), Type.CAPE, this.this$1.val$skinAvailableCallback);
-                                                                                                   ^
-  symbol: variable this$1
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06146/bnp$3$1.java:19: error: cannot find symbol
-         this.this$1.this$0.a((MinecraftProfileTexture)this.val$map.get(Type.CAPE), Type.CAPE, this.this$1.val$skinAvailableCallback);
-             ^
-  symbol: variable this$1
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06147/bnp$3.java:11: error: cannot find symbol
-      this.this$0 = var1;
-          ^
-  symbol: variable this$0
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06147/bnp$3.java:12: error: cannot find symbol
-      this.val$profile = var2;
-          ^
-  symbol: variable val$profile
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06147/bnp$3.java:13: error: cannot find symbol
-      this.val$requireSecure = var3;
-          ^
-  symbol: variable val$requireSecure
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06147/bnp$3.java:14: error: cannot find symbol
-      this.val$forceUpdateIfEmpty = var4;
-          ^
-  symbol: variable val$forceUpdateIfEmpty
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06147/bnp$3.java:15: error: cannot find symbol
-      this.val$skinAvailableCallback = var5;
-          ^
-  symbol: variable val$skinAvailableCallback
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06147/bnp$3.java:23: error: cannot find symbol
-         var1.putAll(bnp.a(this.this$0).getTextures(this.val$profile, this.val$requireSecure));
-                                                        ^
-  symbol: variable val$profile
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06147/bnp$3.java:23: error: cannot find symbol
-         var1.putAll(bnp.a(this.this$0).getTextures(this.val$profile, this.val$requireSecure));
-                                                                          ^
-  symbol: variable val$requireSecure
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06147/bnp$3.java:23: error: cannot find symbol
+                    ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06147/bnp$3.java:28: error: incompatible types: bnp cannot be converted to GameProfile
          var1.putAll(bnp.a(this.this$0).getTextures(this.val$profile, this.val$requireSecure));
                                ^
-  symbol: variable this$0
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06147/bnp$3.java:23: error: non-static method a(GameProfile) cannot be referenced from a static context
-         var1.putAll(bnp.a(this.this$0).getTextures(this.val$profile, this.val$requireSecure));
-                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06147/bnp$3.java:28: error: cannot find symbol
-         && (db.getInstance().fC().ayu().equals(aij.PLAYBACK) || this.val$forceUpdateIfEmpty || this.val$profile.getId().equals(ave.A().L().e().getId()))) {
-                                                                     ^
-  symbol: variable val$forceUpdateIfEmpty
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06147/bnp$3.java:28: error: cannot find symbol
-         && (db.getInstance().fC().ayu().equals(aij.PLAYBACK) || this.val$forceUpdateIfEmpty || this.val$profile.getId().equals(ave.A().L().e().getId()))) {
-                                                                                                    ^
-  symbol: variable val$profile
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06147/bnp$3.java:29: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06147/bnp$3.java:34: error: incompatible types: bnp cannot be converted to GameProfile
          var1.putAll(bnp.a(this.this$0).getTextures(bnp.a(this.this$0).fillProfileProperties(this.val$profile, false), false));
                                ^
-  symbol: variable this$0
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06147/bnp$3.java:29: error: non-static method a(GameProfile) cannot be referenced from a static context
-         var1.putAll(bnp.a(this.this$0).getTextures(bnp.a(this.this$0).fillProfileProperties(this.val$profile, false), false));
-                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06147/bnp$3.java:29: error: cannot find symbol
-         var1.putAll(bnp.a(this.this$0).getTextures(bnp.a(this.this$0).fillProfileProperties(this.val$profile, false), false));
-                                                                                                 ^
-  symbol: variable val$profile
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06147/bnp$3.java:29: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06147/bnp$3.java:34: error: incompatible types: bnp cannot be converted to GameProfile
          var1.putAll(bnp.a(this.this$0).getTextures(bnp.a(this.this$0).fillProfileProperties(this.val$profile, false), false));
                                                               ^
-  symbol: variable this$0
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06147/bnp$3.java:29: error: non-static method a(GameProfile) cannot be referenced from a static context
-         var1.putAll(bnp.a(this.this$0).getTextures(bnp.a(this.this$0).fillProfileProperties(this.val$profile, false), false));
-                                                       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06151/bot$1.java:4: error: bot$1 is not abstract and does not override abstract method compare(bov,bov) in Comparator
 class bot$1 implements Comparator<bov> {
 ^
@@ -15526,18 +15412,9 @@ class bot$1 implements Comparator<bov> {
                       ^
   symbol:   method h()
   location: class bpx
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06158/bpx$2$1.java:9: error: cannot find symbol
-      this.this$0 = var1;
-          ^
-  symbol: variable this$0
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06158/bpx$2$1.java:18: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06158/bpx$2$1.java:19: error: val$localvar_getURLForSoundResource_0 has private access in bpx$2
       return ave.A().Q().a(this.this$0.val$localvar_getURLForSoundResource_0).b();
-                               ^
-  symbol: variable this$0
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06159/bpx$2.java:8: error: cannot find symbol
-      this.val$localvar_getURLForSoundResource_0 = var1;
-          ^
-  symbol: variable val$localvar_getURLForSoundResource_0
+                                      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06162/bpz$2.java:4: error: bpz$2 is not abstract and does not override abstract method g() in bqb
 class bpz$2 implements bqb<bpw> {
 ^
@@ -15654,74 +15531,18 @@ final class ek$2 extends no<EpollEventLoopGroup> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06180/ek$3.java:6: error: ek$3 is not abstract and does not override abstract method b() in no
 final class ek$3 extends no<LocalEventLoopGroup> {
       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06181/ek$4.java:8: error: cannot find symbol
-      this.this$0 = var1;
-          ^
-  symbol: variable this$0
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06181/ek$4.java:9: error: cannot find symbol
-      this.val$enumconnectionstate = var2;
-          ^
-  symbol: variable val$enumconnectionstate
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06181/ek$4.java:10: error: cannot find symbol
-      this.val$enumconnectionstate1 = var3;
-          ^
-  symbol: variable val$enumconnectionstate1
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06181/ek$4.java:11: error: cannot find symbol
-      this.val$inPacket = var4;
-          ^
-  symbol: variable val$inPacket
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06181/ek$4.java:12: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06181/ek$4.java:16: error: cannot find symbol
       this.val$futureListeners = var5;
           ^
   symbol: variable val$futureListeners
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06181/ek$4.java:17: error: cannot find symbol
-      if (this.val$enumconnectionstate != this.val$enumconnectionstate1) {
-              ^
-  symbol: variable val$enumconnectionstate
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06181/ek$4.java:17: error: cannot find symbol
-      if (this.val$enumconnectionstate != this.val$enumconnectionstate1) {
-                                              ^
-  symbol: variable val$enumconnectionstate1
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06181/ek$4.java:18: error: cannot find symbol
-         this.this$0.a(this.val$enumconnectionstate);
-                           ^
-  symbol: variable val$enumconnectionstate
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06181/ek$4.java:18: error: cannot find symbol
-         this.this$0.a(this.val$enumconnectionstate);
-             ^
-  symbol: variable this$0
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06181/ek$4.java:21: error: cannot find symbol
-      ChannelFuture var1 = this.this$0.k.writeAndFlush(this.val$inPacket);
-                                                           ^
-  symbol: variable val$inPacket
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06181/ek$4.java:21: error: cannot find symbol
-      ChannelFuture var1 = this.this$0.k.writeAndFlush(this.val$inPacket);
-                               ^
-  symbol: variable this$0
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06181/ek$4.java:22: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06181/ek$4.java:26: error: cannot find symbol
       if (this.val$futureListeners != null) {
               ^
   symbol: variable val$futureListeners
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06181/ek$4.java:23: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06181/ek$4.java:27: error: cannot find symbol
          var1.addListeners(this.val$futureListeners);
                                ^
   symbol: variable val$futureListeners
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06182/ek$5.java:11: error: cannot find symbol
-      this.val$networkmanager = var1;
-          ^
-  symbol: variable val$networkmanager
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06182/ek$5.java:27: error: cannot find symbol
-         .addLast("packet_handler", this.val$networkmanager);
-                                        ^
-  symbol: variable val$networkmanager
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06183/ek$6.java:8: error: cannot find symbol
-      this.val$networkmanager = var1;
-          ^
-  symbol: variable val$networkmanager
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06183/ek$6.java:12: error: cannot find symbol
-      var1.pipeline().addLast("replay_client_reader", new aM("client")).addLast("packet_handler", this.val$networkmanager);
-                                                                                                      ^
-  symbol: variable val$networkmanager
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06186/eo.java:17: error: eo is not abstract and does not override abstract method encode(ChannelHandlerContext,ff,ByteBuf) in MessageToByteEncoder
 public class eo extends MessageToByteEncoder<ff> {
        ^
@@ -15815,22 +15636,19 @@ final class ll$2 extends no<EpollEventLoopGroup> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06206/ll$3.java:5: error: ll$3 is not abstract and does not override abstract method b() in no
 final class ll$3 extends no<LocalEventLoopGroup> {
       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06207/ll$4.java:10: error: cannot find symbol
-      this.this$0 = var1;
-          ^
-  symbol: variable this$0
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06207/ll$4.java:21: error: cannot find symbol
-         .addLast("legacy_query", new lj(this.this$0))
-                                             ^
-  symbol: variable this$0
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06207/ll$4.java:27: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06207/ll$4.java:28: error: no suitable method found for a(ll)
       ll.a(this.this$0).add(var2);
-               ^
-  symbol: variable this$0
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06207/ll$4.java:29: error: cannot find symbol
+        ^
+    method ll.a(InetAddress,int) is not applicable
+      (actual and formal argument lists differ in length)
+    method ll.a() is not applicable
+      (actual and formal argument lists differ in length)
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06207/ll$4.java:30: error: method b in class ll cannot be applied to given types;
       var2.a(new ln(ll.b(this.this$0), var2));
-                             ^
-  symbol: variable this$0
+                      ^
+  required: no arguments
+  found:    ll
+  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06211/ll.java:47: error: incompatible types: Class<NioServerSocketChannel> cannot be converted to Class<EpollServerSocketChannel>
             var4 = NioServerSocketChannel.class;
                                          ^
@@ -15839,49 +15657,22 @@ final class ll$3 extends no<LocalEventLoopGroup> {
                                    ^
   symbol:   method a(Exception,String)
   location: variable b of type no<EpollEventLoopGroup>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06208/ll$5.java:8: error: cannot find symbol
-      this.this$0 = var1;
-          ^
-  symbol: variable this$0
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06208/ll$5.java:13: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06208/ll$5.java:14: error: method b in class ll cannot be applied to given types;
       var2.a(new lk(ll.b(this.this$0), var2));
-                             ^
-  symbol: variable this$0
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06208/ll$5.java:14: error: cannot find symbol
+                      ^
+  required: no arguments
+  found:    ll
+  reason: actual and formal argument lists differ in length
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06208/ll$5.java:15: error: no suitable method found for a(ll)
       ll.a(this.this$0).add(var2);
-               ^
-  symbol: variable this$0
+        ^
+    method ll.a(InetAddress,int) is not applicable
+      (actual and formal argument lists differ in length)
+    method ll.a() is not applicable
+      (actual and formal argument lists differ in length)
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06209/ll$6.java:4: error: ll$6 is not abstract and does not override abstract method call() in Callable
 class ll$6 implements Callable<String> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06210/ll$7.java:7: error: cannot find symbol
-      this.this$0 = var1;
-          ^
-  symbol: variable this$0
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06210/ll$7.java:8: error: cannot find symbol
-      this.val$networkmanager = var2;
-          ^
-  symbol: variable val$networkmanager
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06210/ll$7.java:9: error: cannot find symbol
-      this.val$packet = var3;
-          ^
-  symbol: variable val$packet
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06210/ll$7.java:10: error: cannot find symbol
-      this.val$chatcomponenttext = var4;
-          ^
-  symbol: variable val$chatcomponenttext
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06210/ll$7.java:14: error: cannot find symbol
-      this.val$networkmanager.closeChannel(this.val$packet, this.val$chatcomponenttext);
-                                               ^
-  symbol: variable val$packet
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06210/ll$7.java:14: error: cannot find symbol
-      this.val$networkmanager.closeChannel(this.val$packet, this.val$chatcomponenttext);
-                                                                ^
-  symbol: variable val$chatcomponenttext
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06210/ll$7.java:14: error: cannot find symbol
-      this.val$networkmanager.closeChannel(this.val$packet, this.val$chatcomponenttext);
-          ^
-  symbol: variable val$networkmanager
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06213/lt$2.java:7: error: cannot find symbol
       this.val$agameprofile = var1;
           ^
@@ -15950,22 +15741,6 @@ class ll$6 implements Callable<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06217/ne$1.java:16: error: incompatible types: ne cannot be converted to Class
       List var1 = (List)ne.a(this.this$0).get(this.this$0.b(this.val$localvar_getByClass_0));
                                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06219/Main$1.java:10: error: cannot find symbol
-      this.val$s1 = var1;
-          ^
-  symbol: variable val$s1
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06219/Main$1.java:11: error: cannot find symbol
-      this.val$s2 = var2;
-          ^
-  symbol: variable val$s2
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06219/Main$1.java:16: error: cannot find symbol
-      return new PasswordAuthentication(this.val$s1, this.val$s2.toCharArray());
-                                            ^
-  symbol: variable val$s1
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06219/Main$1.java:16: error: cannot find symbol
-      return new PasswordAuthentication(this.val$s1, this.val$s2.toCharArray());
-                                                         ^
-  symbol: variable val$s2
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06224/pk$1.java:4: error: pk$1 is not abstract and does not override abstract method call() in Callable
 class pk$1 implements Callable<String> {
 ^
@@ -18187,5 +17962,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-4210 errors
+4064 errors
 14 warnings

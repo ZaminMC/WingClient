@@ -6,6 +6,7 @@ import io.netty.channel.ChannelOption;
 import io.netty.handler.timeout.ReadTimeoutHandler;
 
 class ll$4 extends ChannelInitializer<Channel> {
+   private final ll this$0;
    ll$4(ll var1) {
       this.this$0 = var1;
    }

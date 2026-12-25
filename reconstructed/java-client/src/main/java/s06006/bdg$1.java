@@ -3,6 +3,9 @@ import com.mojang.authlib.GameProfile;
 import org.apache.commons.lang3.ArrayUtils;
 
 class bdg$1 implements jp {
+   private final bde val$server;
+   private final ek val$networkmanager;
+   private final bdg this$0;
    private boolean d;
    private boolean e;
    private long f;

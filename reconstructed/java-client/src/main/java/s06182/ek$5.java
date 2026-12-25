@@ -7,6 +7,7 @@ import io.netty.channel.ChannelOption;
 import io.netty.handler.timeout.ReadTimeoutHandler;
 
 final class ek$5 extends ChannelInitializer<Channel> {
+   private final ek val$networkmanager;
    ek$5(ek var1) {
       this.val$networkmanager = var1;
    }

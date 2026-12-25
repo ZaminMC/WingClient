@@ -1,5 +1,6 @@
 package mc;
 class ave$11 extends Thread {
+   private final ave this$0;
    ave$11(ave var1, String var2) {
       super(var2);
       this.this$0 = var1;

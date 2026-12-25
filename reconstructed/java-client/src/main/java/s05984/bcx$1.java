@@ -4,6 +4,8 @@ import io.netty.util.concurrent.GenericFutureListener;
 import javax.crypto.SecretKey;
 
 class bcx$1 implements GenericFutureListener<Future<? super Void>> {
+   private final SecretKey val$secretkey;
+   private final bcx this$0;
    bcx$1(bcx var1, SecretKey var2) {
       this.this$0 = var1;
       this.val$secretkey = var2;

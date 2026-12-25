@@ -5,6 +5,7 @@ import java.util.List;
 import java.util.concurrent.Callable;
 
 class b$6 implements Callable<String> {
+   private final b this$0;
    b$6(b var1) {
       this.this$0 = var1;
    }

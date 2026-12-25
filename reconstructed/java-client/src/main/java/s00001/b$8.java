@@ -5,6 +5,7 @@ import net.badlion.client.Wrapper;
 import net.badlion.clientcommon.main.Launch;
 
 class b$8 implements Callable<String> {
+   private final b this$0;
    b$8(b var1) {
       this.this$0 = var1;
    }

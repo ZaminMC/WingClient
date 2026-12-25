@@ -4,6 +4,7 @@ import io.netty.channel.ChannelInitializer;
 import net.badlion.a.aM;
 
 class ll$5 extends ChannelInitializer<Channel> {
+   private final ll this$0;
    ll$5(ll var1) {
       this.this$0 = var1;
    }

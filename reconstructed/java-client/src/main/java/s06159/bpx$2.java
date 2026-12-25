@@ -4,6 +4,7 @@ import java.net.URLConnection;
 import java.net.URLStreamHandler;
 
 final class bpx$2 extends URLStreamHandler {
+   private final jy val$localvar_getURLForSoundResource_0;
    bpx$2(jy var1) {
       this.val$localvar_getURLForSoundResource_0 = var1;
    }

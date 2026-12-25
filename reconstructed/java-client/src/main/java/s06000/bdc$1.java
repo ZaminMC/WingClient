@@ -3,6 +3,7 @@ import com.mojang.authlib.minecraft.MinecraftProfileTexture;
 import com.mojang.authlib.minecraft.MinecraftProfileTexture.Type;
 
 class bdc$1 implements bnp.a {
+   private final bdc this$0;
    bdc$1(bdc var1) {
       this.this$0 = var1;
    }

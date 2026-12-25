@@ -4,6 +4,7 @@ import io.netty.channel.ChannelInitializer;
 import net.badlion.a.aM;
 
 final class ek$6 extends ChannelInitializer<Channel> {
+   private final ek val$networkmanager;
    ek$6(ek var1) {
       this.val$networkmanager = var1;
    }
