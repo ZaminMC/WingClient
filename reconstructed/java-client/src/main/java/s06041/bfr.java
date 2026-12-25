@@ -43,7 +43,7 @@ import org.lwjgl.util.vector.Vector3f;
 import org.lwjgl.util.vector.Vector4f;
 
 public class bfr implements ado, bnj {
-   public int renderedEntity;
+   public Object renderedEntity;
 
    private static final Logger b = LogManager.getLogger();
    private static final jy c = new jy("textures/environment/moon_phases.png");

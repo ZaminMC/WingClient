@@ -1,10 +1,10 @@
 {
   "java_sources": 6356,
-  "source_files_with_errors": 1498,
-  "source_files_clean": 4858,
+  "source_files_with_errors": 1497,
+  "source_files_clean": 4859,
   "classpath_entries": 55,
   "javac_exit": 1,
-  "error_lines": 2600,
+  "error_lines": 2585,
   "failed_files": {
     "s00022/AE.java": 3,
     "s00025/AH.java": 1,
@@ -1482,7 +1482,6 @@
     "s06270/aRy.java": 8,
     "s06271/aRz.java": 1,
     "s06274/RenderEnv.java": 2,
-    "s06276/RandomEntities.java": 15,
     "s06277/GuiOtherSettingsOF.java": 6,
     "s06278/HttpPipelineReceiver.java": 2,
     "s06279/HttpPipelineSender.java": 2,

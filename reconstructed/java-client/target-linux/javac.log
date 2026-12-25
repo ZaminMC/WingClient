@@ -11775,78 +11775,6 @@ public class aRv implements Ut {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06274/RenderEnv.java:29: error: incompatible types: List cannot be converted to bgg[][]
       this.arrayQuadsCtmMultipass = var1;
                                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06276/RandomEntities.java:46: error: cannot find symbol
-         var2.spawnPosition = var0.c();
-             ^
-  symbol:   variable spawnPosition
-  location: variable var2 of type pz
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06276/RandomEntities.java:47: error: cannot find symbol
-         var2.spawnBiome = var1.b(var2.spawnPosition);
-             ^
-  symbol:   variable spawnBiome
-  location: variable var2 of type pz
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06276/RandomEntities.java:47: error: cannot find symbol
-         var2.spawnBiome = var1.b(var2.spawnPosition);
-                                      ^
-  symbol:   variable spawnPosition
-  location: variable var2 of type pz
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06276/RandomEntities.java:64: error: cannot find symbol
-         int var5 = Reflector.getFieldValueInt(var3, Reflector.EntityVillager_careerId, 0);
-                                                              ^
-  symbol:   variable EntityVillager_careerId
-  location: class Reflector
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06276/RandomEntities.java:65: error: cannot find symbol
-         Reflector.setFieldValueInt(var1, Reflector.EntityVillager_careerId, var5);
-                                                   ^
-  symbol:   variable EntityVillager_careerId
-  location: class Reflector
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06276/RandomEntities.java:66: error: cannot find symbol
-         int var6 = Reflector.getFieldValueInt(var3, Reflector.EntityVillager_careerLevel, 0);
-                                                              ^
-  symbol:   variable EntityVillager_careerLevel
-  location: class Reflector
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06276/RandomEntities.java:67: error: cannot find symbol
-         Reflector.setFieldValueInt(var1, Reflector.EntityVillager_careerLevel, var6);
-                                                   ^
-  symbol:   variable EntityVillager_careerLevel
-  location: class Reflector
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06276/RandomEntities.java:107: error: incompatible types: IRandomEntity cannot be converted to int
-                  return var4.getTextureLocation(var0, var2);
-                                                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06276/RandomEntities.java:138: error: bad operand types for binary operator '!='
-      if (renderGlobal.renderedEntity != null) {
-                                      ^
-  first type:  int
-  second type: <null>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06276/RandomEntities.java:142: error: bad operand types for binary operator '!='
-         if (tileEntityRendererDispatcher.tileEntityRendered != null) {
-                                                             ^
-  first type:  int
-  second type: <null>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06276/RandomEntities.java:143: error: incompatible types: int cannot be converted to akw
-            akw var0 = tileEntityRendererDispatcher.tileEntityRendered;
-                                                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06276/RandomEntities.java:180: error: incompatible types: PropertiesOrdered cannot be converted to String
-            RandomEntityProperties var5 = new RandomEntityProperties(var4, var2, var1);
-                                                                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06276/RandomEntities.java:288: error: incompatible types: Object[] cannot be converted to jy[]
-            jy[] var7 = var2.toArray(new jy[var2.size()]);
-                                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06276/RandomEntities.java:308: error: no suitable method found for collectFiles(String[],String[])
-      String[] var2 = ResUtils.collectFiles(var0, var1);
-                              ^
-    method ResUtils.collectFiles(Object,String[],String[]) is not applicable
-      (actual and formal argument lists differ in length)
-    method ResUtils.collectFiles(Object,String,String) is not applicable
-      (actual and formal argument lists differ in length)
-    method ResUtils.collectFiles(Object,String,String,String[]) is not applicable
-      (actual and formal argument lists differ in length)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06276/RandomEntities.java:314: error: method trimTrailing in class StrUtils cannot be applied to given types;
-         var5 = StrUtils.trimTrailing(var5, "0123456789");
-                        ^
-  required: String
-  found:    String,String
-  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:27: error: cannot find symbol
    private TooltipManager tooltipManager = new TooltipManager(this, new TooltipProviderOptions());
                                                                         ^
@@ -12241,5 +12169,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-2600 errors
+2585 errors
 14 warnings

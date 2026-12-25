@@ -1,5 +1,7 @@
 package net.optifine;
 
+import mc.jy;
+
 public class RandomEntityProperties {
    public String name = null;
    public String basePath = null;
@@ -11,5 +13,6 @@ public class RandomEntityProperties {
    public RandomEntityProperties(String path, Object resourceLocations, Object icons) {}
    public boolean isValid(String path) { return true; }
    public Object load(Object entity, Object resourceLocation, Object rand) { return null; }
-   public Object getTextureLocation(Object baseLocation, int index) { return null; }
+   public mc.jy getTextureLocation(Object baseLocation, Object randomEntity) { return null; }
+   public RandomEntityProperties(Object props, Object path, Object icons) {}
 }

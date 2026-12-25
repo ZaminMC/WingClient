@@ -18,4 +18,6 @@ public class aqk {
       this.height = var2;
       this.bOe = var3;
    }
+
+   public akw tileEntityRendered;
 }

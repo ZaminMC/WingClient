@@ -326,4 +326,7 @@ public class pz {
          this.d = var1;
       }
    }
+
+   public cj spawnPosition;
+   public Object spawnBiome;
 }

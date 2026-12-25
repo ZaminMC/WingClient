@@ -285,7 +285,7 @@ public class RandomEntities {
          if (var2.size() <= 1) {
             return null;
          } else {
-            jy[] var7 = var2.toArray(new jy[var2.size()]);
+            jy[] var7 = (jy[])var2.toArray(new jy[var2.size()]);
             dbg(var0.a() + ", variants: " + var7.length);
             return var7;
          }
