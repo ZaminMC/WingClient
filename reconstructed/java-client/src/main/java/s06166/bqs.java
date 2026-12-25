@@ -693,4 +693,8 @@ public class bqs {
       GL15.glCopyBufferSubData(var0, var1, var2, var3);
    }
 
+
+   public static void glCopyBufferSubData(int var0, int var1, long var2, long var3, long var4) {
+      GL15.glCopyBufferSubData(var0, var1, var2, var3, var4);
+   }
 }

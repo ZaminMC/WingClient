@@ -5,9 +5,8 @@ import mc.*;
 import java.util.Collection;
 
 public class nx extends ns {
-   public Fo b(nc var1) {
-      return this.c((mR)var1);
-   }
+   private ayS section;
+   private boolean GY;
    public Fo b(mR var1) {
       return this.c(var1);
    }
@@ -49,5 +48,10 @@ public class nx extends ns {
 
    public Fo c(mR var1) {
       return new Fo(this.section);
+   }
+
+   @Override
+   public int compareTo(nt var1) {
+      return this.getDisplayName().compareTo(var1.getDisplayName());
    }
 }

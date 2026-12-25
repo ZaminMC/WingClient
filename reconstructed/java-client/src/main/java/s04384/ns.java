@@ -5,7 +5,7 @@ import mc.*;
 import org.jetbrains.annotations.NotNull;
 
 public abstract class ns implements net.badlion.a.nt {
-   public int a(@NotNull net.badlion.a.nt var1) {
+   public int compareTo(@NotNull net.badlion.a.nt var1) {
       int var2 = 0;
       int var3 = 0;
       var2 += this.isFavorite() ? 1 : 0;

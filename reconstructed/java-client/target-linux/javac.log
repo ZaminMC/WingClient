@@ -6588,102 +6588,22 @@ public class ne extends nc {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04820/wD.java:69: error: incompatible types: void cannot be converted to zV
                      this.Ew = new zV().bT("lite-settings-center-blcs-menu-container-search").n(this.c(this.Rk))
                                                                                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04375/nj.java:7: error: nj is not abstract and does not override abstract method compareTo(nt) in Comparable
-public class nj extends ns {
-       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04376/nk.java:7: error: nk is not abstract and does not override abstract method compareTo(nt) in Comparable
-public class nk extends ns {
-       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04376/nk.java:12: error: incompatible types: Fo cannot be converted to nm
       return this.c(var1);
                    ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04383/nr.java:22: error: incompatible types: void cannot be converted to zV
       return (Es<?>)var2.d(new zu[]{new zt().bT(var1).d(new zu[]{this.Ew = new zV().bT("lite-settings-center-blcs-menu-container-search").n(this.c(this.Rk))})});
                                                                                                                                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04387/nv.java:7: error: nv is not abstract and does not override abstract method compareTo(nt) in Comparable
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04387/nv.java:7: error: nv is not abstract and does not override abstract method b(nc) in nt
 public class nv extends ns {
        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04387/nv.java:9: error: incompatible types: nc cannot be converted to mR
-      return this.c((mR)var1);
-                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04387/nv.java:17: error: cannot find symbol
-      this.section = var1;
-          ^
-  symbol: variable section
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04387/nv.java:18: error: cannot find symbol
-      this.GY = var2;
-          ^
-  symbol: variable GY
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04387/nv.java:23: error: cannot find symbol
-      return this.section.getName();
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04388/nw.java:19: error: cannot find symbol
+      return this.a(var1);
                  ^
-  symbol: variable section
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04387/nv.java:28: error: cannot find symbol
-      return this.section.getFilters();
-                 ^
-  symbol: variable section
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04387/nv.java:33: error: cannot find symbol
-      return this.section.getDescription();
-                 ^
-  symbol: variable section
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04387/nv.java:38: error: cannot find symbol
-      return this.section.isFavorite();
-                 ^
-  symbol: variable section
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04387/nv.java:47: error: cannot find symbol
-      return new Fz(var1, this.section, "lite", this.GY);
-                              ^
-  symbol: variable section
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04387/nv.java:47: error: cannot find symbol
-      return new Fz(var1, this.section, "lite", this.GY);
-                                                    ^
-  symbol: variable GY
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04387/nv.java:51: error: cannot find symbol
-      return new Fo(this.section);
-                        ^
-  symbol: variable section
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04389/nx.java:7: error: nx is not abstract and does not override abstract method compareTo(nt) in Comparable
+  symbol: method a(nt)
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04389/nx.java:7: error: nx is not abstract and does not override abstract method b(nc) in nt
 public class nx extends ns {
        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04389/nx.java:9: error: incompatible types: nc cannot be converted to mR
-      return this.c((mR)var1);
-                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04389/nx.java:17: error: cannot find symbol
-      this.section = var1;
-          ^
-  symbol: variable section
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04389/nx.java:18: error: cannot find symbol
-      this.GY = var2;
-          ^
-  symbol: variable GY
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04389/nx.java:23: error: cannot find symbol
-      return this.section.getName();
-                 ^
-  symbol: variable section
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04389/nx.java:28: error: cannot find symbol
-      return this.section.getFilters();
-                 ^
-  symbol: variable section
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04389/nx.java:33: error: cannot find symbol
-      return this.section.getDescription();
-                 ^
-  symbol: variable section
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04389/nx.java:38: error: cannot find symbol
-      return this.section.isFavorite();
-                 ^
-  symbol: variable section
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04389/nx.java:47: error: cannot find symbol
-      return new Fz(var1, this.section, "side-lite", this.GY);
-                              ^
-  symbol: variable section
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04389/nx.java:47: error: cannot find symbol
-      return new Fz(var1, this.section, "side-lite", this.GY);
-                                                         ^
-  symbol: variable GY
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04389/nx.java:51: error: cannot find symbol
-      return new Fo(this.section);
-                        ^
-  symbol: variable section
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04398/oF.java:7: error: oF is not abstract and does not override abstract method update(MutableBoolean) in cx
 class oF implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 ^
@@ -11376,6 +11296,11 @@ class bpz$2 implements bqb<bpw> {
           ^
   symbol:   method glCopyBufferSubData(int,int,long,long)
   location: class GL15
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06166/bqs.java:698: error: cannot find symbol
+      GL15.glCopyBufferSubData(var0, var1, var2, var3, var4);
+          ^
+  symbol:   method glCopyBufferSubData(int,int,long,long,long)
+  location: class GL15
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06168/cm.java:16: error: cannot infer type arguments for b<>
       return new cm.b<>(var0, b(Iterable.class, var1), null);
              ^
@@ -11951,18 +11876,6 @@ public class aRv implements Ut {
                                           ^
   symbol:   class Node
   location: class VboRegion
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:163: error: method glCopyBufferSubData in class bqs cannot be applied to given types;
-      bqs.glCopyBufferSubData(bqs.GL_COPY_READ_BUFFER, bqs.GL_COPY_WRITE_BUFFER, var4, var6, var8);
-         ^
-  required: int,int,long,long
-  found:    int,int,long,long,long
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:185: error: method glCopyBufferSubData in class bqs cannot be applied to given types;
-      bqs.glCopyBufferSubData(bqs.GL_COPY_READ_BUFFER, bqs.GL_COPY_WRITE_BUFFER, 0L, 0L, var3);
-         ^
-  required: int,int,long,long
-  found:    int,int,long,long,long
-  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:217: error: method a in class bfy cannot be applied to given types;
       var1.a();
           ^
@@ -12169,5 +12082,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-2585 errors
+2563 errors
 14 warnings
