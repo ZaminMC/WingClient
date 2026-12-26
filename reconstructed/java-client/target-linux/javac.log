@@ -9213,54 +9213,6 @@ public class eo extends MessageToByteEncoder<ff> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06202/le$1.java:4: error: le$1 is not abstract and does not override abstract method apply(pr) in Predicate
 class le$1 implements Predicate<pr> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06203/le.java:35: error: constructor a in class a cannot be applied to given types;
-   private le.a[] S = new le.a[]{new le.a(null), new le.a(null)};
-                                 ^
-  required: no arguments
-  found:    <null>
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06203/le.java:35: error: constructor a in class a cannot be applied to given types;
-   private le.a[] S = new le.a[]{new le.a(null), new le.a(null)};
-                                                 ^
-  required: no arguments
-  found:    <null>
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06203/le.java:435: error: no suitable method found for a(Throwable,String)
-                        b var8 = b.a(var10, "Exception while ticking a block");
-                                  ^
-    method ld.a(int,int) is not applicable
-      (argument mismatch; Throwable cannot be converted to int)
-    method ld.a(boolean,nu) is not applicable
-      (argument mismatch; Throwable cannot be converted to boolean)
-    method ld.a(pt,cj) is not applicable
-      (argument mismatch; Throwable cannot be converted to pt)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06203/le.java:436: error: incompatible types: mc.c cannot be converted to mc.ady.c
-                        c var9 = var8.a("Block being ticked");
-                                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06203/le.java:437: error: boolean cannot be dereferenced
-                        c.a(var9, var12.a, var6);
-                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06203/le.java:540: error: no suitable method found for a(le,mc.cj,mc.wn)
-      return !this.I.a(this, var2, var1) && this.af().a(var2);
-                    ^
-    method MinecraftServer.a(m,String,cj) is not applicable
-      (argument mismatch; le cannot be converted to m)
-    method MinecraftServer.a(adm,cj,wn) is not applicable
-      (argument mismatch; le cannot be converted to adm)
-    method MinecraftServer.<V>a(Callable<V>) is not applicable
-      (cannot infer type-variable(s) V
-        (actual and formal argument lists differ in length))
-  where V is a type-variable:
-    V extends Object declared in method <V>a(Callable<V>)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06203/le.java:554: error: no suitable method found for a(Throwable,String)
-            b var3 = b.a(var6, "Exception initializing level");
-                      ^
-    method ld.a(int,int) is not applicable
-      (argument mismatch; Throwable cannot be converted to int)
-    method ld.a(boolean,nu) is not applicable
-      (argument mismatch; Throwable cannot be converted to boolean)
-    method ld.a(pt,cj) is not applicable
-      (argument mismatch; Throwable cannot be converted to pt)
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06204/ll$1.java:5: error: ll$1 is not abstract and does not override abstract method b() in no
 final class ll$1 extends no<NioEventLoopGroup> {
       ^
@@ -9339,6 +9291,14 @@ class ll$6 implements Callable<String> {
                    ^
   symbol:   variable o
   location: variable a of type File
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06216/lx.java:143: error: b has private access in adm
+      var3.b.c((int)var1.s >> 4, (int)var1.u >> 4);
+          ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06216/lx.java:143: error: cannot find symbol
+      var3.b.c((int)var1.s >> 4, (int)var1.u >> 4);
+            ^
+  symbol:   method c(int,int)
+  location: variable b of type List<akw>
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06216/lx.java:209: error: cannot find symbol
       this.a(new gz(gzANames.e, var1));
                             ^
@@ -9347,6 +9307,14 @@ class ll$6 implements Callable<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06216/lx.java:214: error: incompatible types: String cannot be converted to md
          md var5 = (md)this.k.b(var2);
                                ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06216/lx.java:299: error: b has private access in adm
+      var8.b.c((int)var7.s >> 4, (int)var7.u >> 4);
+          ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06216/lx.java:299: error: cannot find symbol
+      var8.b.c((int)var7.s >> 4, (int)var7.u >> 4);
+            ^
+  symbol:   method c(int,int)
+  location: variable b of type List<akw>
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06217/ne$1.java:16: error: incompatible types: ne cannot be converted to Class
       List var1 = (List)ne.a(this.this$0).get(this.this$0.b(this.val$localvar_getByClass_0));
                                  ^
@@ -9747,5 +9715,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-2288 errors
+2285 errors
 14 warnings

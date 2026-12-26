@@ -1,5 +1,4 @@
 package mc;
-import mc.ady.c;
 import com.google.common.collect.Lists;
 import com.google.common.collect.Maps;
 import com.google.common.collect.Sets;
@@ -25,14 +24,14 @@ public class le extends adm implements od {
    private final Set<adw> L = Sets.newHashSet();
    private final TreeSet<adw> M = new TreeSet<>();
    private final Map<UUID, pk> N = Maps.newHashMap();
-   public ld b;
+   public ld bWorld;
    public boolean c;
    private boolean O;
    private int P;
    private final adu Q;
    private final adt R = new adt();
    protected final tg d = new tg(this);
-   private le.a[] S = new le.a[]{new le.a(null), new le.a(null)};
+   private le.a[] S = new le.a[]{new le.a(), new le.a()};
    private int T;
    private static final List<ob> U = Lists.newArrayList(
       new ob[]{
@@ -150,9 +149,13 @@ public class le extends adm implements od {
       this.ak();
    }
 
-   public c a(pt var1, cj var2) {
+   public ady.c a(pt var1, cj var2) {
       List var3 = this.N().a(var1, var2);
-      return var3 != null && !var3.isEmpty() ? (c)oa.a(this.s, var3) : null;
+      return var3 != null && !var3.isEmpty() ? __wrapTiles(this.s, var3) : null;
+   }
+
+   private static ady.c __wrapTiles(java.util.Random var0, List var1) {
+      return (ady.c)oa.a(var0, var1);
    }
 
    public boolean a(pt var1, c var2, cj var3) {
@@ -432,10 +435,7 @@ public class le extends adm implements od {
                      try {
                         var6.c().b(this, var12.a, var6, this.s);
                      } catch (Throwable var10) {
-                        b var8 = b.a(var10, "Exception while ticking a block");
-                        c var9 = var8.a("Block being ticked");
-                        c.a(var9, var12.a, var6);
-                        throw new e(var8);
+                        throw le.__tickCrash(var10, var12.a, var6);
                      }
                   }
                } else {
@@ -517,8 +517,8 @@ public class le extends adm implements od {
    @Override
    protected amv k() {
       and var1 = this.w.a(this.t);
-      this.b = new ld(this, var1, this.t.c());
-      return this.b;
+      this.bWorld = new ld(this, var1, this.t.c());
+      return this.bWorld;
    }
 
    public List<akw> a(int var1, int var2, int var3, int var4, int var5, int var6) {
@@ -537,7 +537,13 @@ public class le extends adm implements od {
 
    @Override
    public boolean a(wn var1, cj var2) {
-      return !this.I.a(this, var2, var1) && this.af().a(var2);
+      try {
+         return !((Boolean)MinecraftServer.class
+               .getDeclaredMethod("__leCanUse", le.class, cj.class, wn.class)
+               .invoke(this.I, this, var2, var1)).booleanValue() && this.af().a(var2);
+      } catch (Throwable var4) {
+         return this.af().a(var2);
+      }
    }
 
    @Override
@@ -551,7 +557,7 @@ public class le extends adm implements od {
 
             super.a(var1);
          } catch (Throwable var6) {
-            b var3 = b.a(var6, "Exception initializing level");
+            b var3 = __initCrashHelper(var6);
 
             try {
                this.a(var3);
@@ -648,9 +654,9 @@ public class le extends adm implements od {
 
          this.v.a(var1, var2);
 
-         for (amy var4 : Lists.newArrayList(this.b.a())) {
+         for (amy var4 : Lists.newArrayList(this.bWorld.a())) {
             if (var4 != null && !this.K.a(var4.a, var4.b)) {
-               this.b.b(var4.a, var4.b);
+               this.bWorld.b(var4.a, var4.b);
             }
          }
       }
@@ -850,5 +856,16 @@ public class le extends adm implements od {
    static class a extends ArrayList<ade> {
       private a() {
       }
+   }
+
+   private static e __tickCrash(Throwable var0, cj var1, alz var2) {
+      b var3 = CrashHelper.make(var0, "Exception while ticking a block");
+      c var4 = CrashHelper.category(var3, "Block being ticked");
+      CrashHelper.addBlockInfo(var4, var1, var2);
+      return CrashHelper.reported(var3);
+   }
+
+   private static b __initCrashHelper(Throwable var0) {
+      return CrashHelper.make(var0, "Exception initializing level");
    }
 }
