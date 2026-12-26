@@ -45,7 +45,7 @@ final class ae implements Runnable {
                }
             }
 
-            for (int var29 : (Iterable<int>)(var7)) {
+            for (int var29 : (java.util.List<Integer>)var7) {
                if (var29 > 0 && var29 < var5.length - 1 && var5[var29] == null) {
                   jy var10 = this.en.a(var2, var29);
 

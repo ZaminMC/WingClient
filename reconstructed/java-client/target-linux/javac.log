@@ -66,21 +66,6 @@
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02389/abK.java:10: error: method apply(a) is already defined in class abK
    public String apply(net.badlion.a.abF.a var1) {
                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02484/ad.java:34: error: cannot find symbol
-   public static void a(bot var0, Entry<bov, bgm.d> var1, mc.dd var2, CountDownLatch var3) {
-                                                            ^
-  symbol:   class dd
-  location: class mc
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02484/ad.java:38: error: cannot find symbol
-   public static void b(bot var0, Entry<String, jy> var1, mc.dd var2, CountDownLatch var3) {
-                                                            ^
-  symbol:   class dd
-  location: class mc
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02484/ad.java:56: error: cannot find symbol
-   public static void a(bot var0, mc.zw var1, Phaser var2) {
-                                    ^
-  symbol:   class zw
-  location: class mc
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02697/ahA.java:296: error: cannot find symbol
       b(double v0,  net.badlion.a.ahA$a[] v1,  net.badlion.a.ahB v2) {
                                  ^
@@ -2510,31 +2495,6 @@ public class adc extends acY<acf> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02513/adc.java:10: error: incompatible types: acf cannot be converted to JsonElement
       return this.d((JsonElement)var1);
                                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02537/ae.java:48: error: unexpected type
-            for (int var29 : (Iterable<int>)(var7)) {
-                                       ^
-  required: reference
-  found:    int
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02537/ae.java:55: error: cannot find symbol
-                     ad.access$000().error("Unable to load miplevel {} from: {}", new Object[]{var29, var10, var21});
-                       ^
-  symbol:   method access$000()
-  location: class ad
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02537/ae.java:68: error: cannot find symbol
-         ad.access$000().error("Unable to parse metadata from " + var3, var22);
-           ^
-  symbol:   method access$000()
-  location: class ad
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02537/ae.java:70: error: cannot find symbol
-         ad.access$000().error("Using missing texture, unable to load " + var3, var23);
-           ^
-  symbol:   method access$000()
-  location: class ad
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02537/ae.java:72: error: cannot find symbol
-         ad.access$000().error("Failed to load sprite {}", var3, var24);
-           ^
-  symbol:   method access$000()
-  location: class ad
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02552/aeO.java:133: error: reference to k is ambiguous
                   db.minecraft.k(null);
                               ^
@@ -2567,11 +2527,6 @@ public class adc extends acY<acf> {
       (argument mismatch; net.badlion.a.jy cannot be converted to mc.jy)
     method bot.c(bgl) is not applicable
       (argument mismatch; net.badlion.a.jy cannot be converted to bgl)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02590/af.java:27: error: cannot find symbol
-         ad.access$000().warn("Unable to load block model: '" + this.es + "' for variant: '" + this.eu + "'", var5);
-           ^
-  symbol:   method access$000()
-  location: class ad
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02609/afS.java:16: error: incompatible types: afR cannot be converted to byte[]
       synchronized (afR.b(this.bcC).bdm) {
                               ^
@@ -2635,16 +2590,6 @@ public class adc extends acY<acf> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02631/afo.java:107: error: incompatible types: Object[] cannot be converted to String[]
          return var10.toArray(new String[0]);
                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02643/ag.java:28: error: cannot find symbol
-            ad.access$000().warn("Unable to load variant: " + this.ew.c() + " from " + this.ew, var10);
-              ^
-  symbol:   method access$000()
-  location: class ad
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02643/ag.java:31: error: cannot find symbol
-         ad.access$000().warn("Unable to load definition " + this.ew, var11);
-           ^
-  symbol:   method access$000()
-  location: class ad
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02648/agE.java:36: error: a is not abstract and does not override abstract method b(Integer,Object) in ahL
    public static class a extends agE {
                  ^
@@ -2665,21 +2610,6 @@ public class adc extends acY<acf> {
         ^
   symbol:   class List
   location: class ahz
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02749/ai.java:35: error: cannot find symbol
-               ad.access$000().warn("Missing model for: " + var1);
-                 ^
-  symbol:   method access$000()
-  location: class ad
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02749/ai.java:40: error: cannot find symbol
-            ad.access$000().warn("No weighted models for: " + var1);
-              ^
-  symbol:   method access$000()
-  location: class ad
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02749/ai.java:51: error: cannot find symbol
-         ad.access$000().error("Failed to load model {}", var1, var16);
-           ^
-  symbol:   method access$000()
-  location: class ad
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02774/aiY.java:20: error: cannot find symbol
             UUID var2x = (UUID)var1x.getB();
                                     ^
@@ -2689,16 +2619,6 @@ public class adc extends acY<acf> {
       db.minecraft.k(null);
                   ^
   both method k(File) in Us and method k(WJ) in Us match
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02802/aj.java:30: error: cannot find symbol
-            ad.access$000().warn("Missing model for: " + var1);
-              ^
-  symbol:   method access$000()
-  location: class ad
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02802/aj.java:42: error: cannot find symbol
-         ad.access$000().error("Failed to load model {}", var1, var14);
-           ^
-  symbol:   method access$000()
-  location: class ad
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02813/ajK.java:17: error: bpY has private access in ajJ
       ajI.a(this.bqa.bpY, this.bpZ);
                     ^
@@ -2746,11 +2666,6 @@ class akN implements FileVisitor<Path> {
                                 ^
   first type:  WY
   second type: Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02961/am.java:30: error: cannot find symbol
-                  ad.access$000().warn("Unable to load item model: '" + var3 + "' for item: '" + zw.e.c(this.eB) + "'", var8);
-                    ^
-  symbol:   method access$000()
-  location: class ad
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02997/amj.java:12: error: amj is not abstract and does not override abstract method postVisitDirectory(Path,IOException) in FileVisitor
 class amj implements FileVisitor<Path> {
 ^
@@ -5726,5 +5641,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-1127 errors
+1110 errors
 14 warnings
