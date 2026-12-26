@@ -550,23 +550,6 @@ import sun.misc.Unsafe;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01989/aLL.java:479: error: incompatible types: net.badlion.a.U cannot be converted to net.badlion.clientcommon.util.U
             var4 = (U)(this.b(var3, "minecraft:" + var1));
                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01524/aCX.java:344: error: cannot find symbol
-         var3.forEach(var1xx -> var4.computeIfAbsent(var1xx.brv(), var0x -> new HashSet()).add(var1xx.bru()));
-                                                           ^
-  symbol:   method brv()
-  location: variable var1xx of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01524/aCX.java:344: error: cannot find symbol
-         var3.forEach(var1xx -> var4.computeIfAbsent(var1xx.brv(), var0x -> new HashSet()).add(var1xx.bru()));
-                                                                                                     ^
-  symbol:   method bru()
-  location: variable var1xx of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01524/aCX.java:1205: error: incompatible types: invalid method reference
-      Set var2 = ((List)var1).stream().map(aCU::brK).collect(Collectors.toSet());
-                                           ^
-    method brK in class aCU cannot be applied to given types
-      required: no arguments
-      found:    Object
-      reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00605/LE.java:36: error: constructor b in class b cannot be applied to given types;
          this.asg = new net.badlion.clientcommon.manager.buffer.c("item-batch-manager", true, 128000, new LE.b(null));
                                                                                                       ^
@@ -5421,5 +5404,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-1066 errors
+1063 errors
 14 warnings

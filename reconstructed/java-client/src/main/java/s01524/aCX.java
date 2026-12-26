@@ -328,8 +328,8 @@ public class aCX {
    private void b(net.badlion.clientcommon.type.cosmetics.response.b var1) {
       db.jp.b(() -> {
          boolean var2 = MG.dh("new_cosmetics_glowing_button");
-         List var3 = var1.buK();
-         Map var4 = db.getInstance().fu().it();
+         List<aCU> var3 = var1.buK();
+         Map<aNH, Set<Integer>> var4 = db.getInstance().fu().it();
          if (!var4.isEmpty() && !this.ctx && var2) {
             for (aCU var6 : (Iterable<aCU>)(var3)) {
                Set var7 = (Set)var4.get(var6.brv());
@@ -1197,12 +1197,12 @@ public class aCX {
    }
 
    public void bsg() {
-      Object var1 = this.bsd();
+      List<aCU> var1 = this.bsd();
       if (var1 == null) {
          var1 = new ArrayList();
       }
 
-      Set var2 = ((List)var1).stream().map(aCU::brK).collect(Collectors.toSet());
+      Set var2 = var1.stream().map(aCU::brK).collect(Collectors.toSet());
 
       for (Entry var4 : this.csI.entrySet()) {
          if (!var2.contains(var4.getKey())) {
