@@ -127,7 +127,7 @@ class v {
       } catch (NoSuchFieldError var23) {
       }
 
-      bmq = new int[u.values().length];
+      bmq = new int[u.a.values().length];
 
       try {
          bmq[u.a.FULL_INVENTORY_WARNING.ordinal()] = 1;

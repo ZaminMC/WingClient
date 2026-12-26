@@ -14,7 +14,7 @@ class v implements Function<Boolean, Boolean> {
       this.bZB = var1;
    }
 
-   public Boolean d(Boolean var1) {
+   public Boolean apply(Boolean var1) {
       g var2 = net.badlion.a.db.getInstance().getWrapper().getActiveModProfile().getAutoText();
       if (var1 && var2.isEnabled() && this.bZB.isEnabled() && g.c.e(this.bZB) != null && !g.c.e(this.bZB).isEmpty() && net.badlion.a.db.minecraft.UP() != null) {
          boolean var3 = true;

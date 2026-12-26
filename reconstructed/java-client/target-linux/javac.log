@@ -6831,11 +6831,6 @@ class c implements FileVisitor<Path> {
           ^
   symbol:   method access$000()
   location: class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05192/v.java:130: error: cannot find symbol
-      bmq = new int[u.values().length];
-                     ^
-  symbol:   method values()
-  location: class u
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05201/E.java:9: error: E is not abstract and does not override abstract method update(a) in cx
 class E implements cx<net.badlion.clientcommon.util.t.a> {
 ^
@@ -7475,6 +7470,11 @@ class _do
   required: no arguments
   found:    g
   reason: actual and formal argument lists differ in length
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05517/g.java:405: error: cannot find symbol
+         return var0.action;
+                    ^
+  symbol:   variable action
+  location: variable var0 of type c
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05519/i.java:7: error: i is not abstract and does not override abstract method update(aHf) in cx
 class i implements net.badlion.clientcommon.util.cx<aHf> {
 ^
@@ -7491,11 +7491,9 @@ class i implements net.badlion.clientcommon.util.cx<aHf> {
                                ^
   symbol:   method d(c)
   location: class c
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05520/j.java:61: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05520/j.java:61: error: incompatible types: a cannot be converted to String
                         .ck(g.c.e(var3))
-                               ^
-  symbol:   method e(c)
-  location: class c
+                                 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05521/k.java:5: error: k is not abstract and does not override abstract method update(String) in cx
 class k implements net.badlion.clientcommon.util.cx<String> {
 ^
@@ -7597,35 +7595,22 @@ class u implements Comparator<g.c> {
                                       ^
   symbol:   method d(c)
   location: class c
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05546/v.java:10: error: v is not abstract and does not override abstract method apply(Boolean) in Function
-class v implements Function<Boolean, Boolean> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05546/v.java:19: error: cannot find symbol
       if (var1 && var2.isEnabled() && this.bZB.isEnabled() && g.c.e(this.bZB) != null && !g.c.e(this.bZB).isEmpty() && net.badlion.a.db.minecraft.UP() != null) {
-                                                                 ^
-  symbol:   method e(c)
-  location: class c
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05546/v.java:19: error: cannot find symbol
-      if (var1 && var2.isEnabled() && this.bZB.isEnabled() && g.c.e(this.bZB) != null && !g.c.e(this.bZB).isEmpty() && net.badlion.a.db.minecraft.UP() != null) {
-                                                                                             ^
-  symbol:   method e(c)
-  location: class c
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05546/v.java:24: error: d has private access in g
+                                                                                                         ^
+  symbol:   method isEmpty()
+  location: class a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05546/v.java:24: error: incompatible types: Object cannot be converted to d
             for (g.d var5 : g.c(var2)) {
-                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05546/v.java:25: error: d has private access in g
-               if (g.d.a(var5, g.c.e(this.bZB))) {
-                    ^
+                               ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05546/v.java:25: error: cannot find symbol
                if (g.d.a(var5, g.c.e(this.bZB))) {
-                                  ^
-  symbol:   method e(c)
-  location: class c
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05546/v.java:40: error: cannot find symbol
+                      ^
+  symbol:   method a(d,a)
+  location: class d
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05546/v.java:40: error: incompatible types: a cannot be converted to String
             net.badlion.a.db.minecraft.UP().dP(g.c.e(this.bZB));
-                                                  ^
-  symbol:   method e(c)
-  location: class c
+                                                    ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05547/w.java:167: error: constructor a in class a cannot be applied to given types;
                   w.a var6 = new w.a(null);
                              ^
@@ -9762,5 +9747,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-2291 errors
+2288 errors
 14 warnings
