@@ -6886,40 +6886,6 @@ class G implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05315/H.java:7: error: H is not abstract and does not override abstract method update(MutableBoolean) in cx
 class H implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05316/I.java:419: error: cannot find symbol
-                                       if (!var1xx.replaceAll("/+", "").trim().isEmpty()) {
-                                                  ^
-  symbol:   method replaceAll(String,String)
-  location: variable var1xx of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05316/I.java:440: error: cannot find symbol
-                                       if (!var1xx.replaceAll("/+", "").trim().isEmpty()) {
-                                                  ^
-  symbol:   method replaceAll(String,String)
-  location: variable var1xx of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05316/I.java:384: error: constructor d in class d cannot be applied to given types;
-               I.d var1x = new I.d(null);
-                           ^
-  required: no arguments
-  found:    <null>
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05316/I.java:861: error: bad operand types for binary operator '+'
-         var1 = var1 + WY.BOLD;
-                     ^
-  first type:  Object
-  second type: WY
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05316/I.java:865: error: bad operand types for binary operator '+'
-         var1 = var1 + WY.ITALIC;
-                     ^
-  first type:  Object
-  second type: WY
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05316/I.java:869: error: bad operand types for binary operator '+'
-         var1 = var1 + WY.UNDERLINE;
-                     ^
-  first type:  Object
-  second type: WY
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05316/I.java:962: error: incompatible types: Object[] cannot be converted to String[]
-         return var5.toArray(new String[0]);
-                            ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05319/L.java:7: error: L is not abstract and does not override abstract method apply(Boolean) in Function
 class L implements Function<Boolean, Boolean> {
 ^
@@ -9291,14 +9257,6 @@ class ll$6 implements Callable<String> {
                    ^
   symbol:   variable o
   location: variable a of type File
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06216/lx.java:143: error: b has private access in adm
-      var3.b.c((int)var1.s >> 4, (int)var1.u >> 4);
-          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06216/lx.java:143: error: cannot find symbol
-      var3.b.c((int)var1.s >> 4, (int)var1.u >> 4);
-            ^
-  symbol:   method c(int,int)
-  location: variable b of type List<akw>
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06216/lx.java:209: error: cannot find symbol
       this.a(new gz(gzANames.e, var1));
                             ^
@@ -9307,14 +9265,6 @@ class ll$6 implements Callable<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06216/lx.java:214: error: incompatible types: String cannot be converted to md
          md var5 = (md)this.k.b(var2);
                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06216/lx.java:299: error: b has private access in adm
-      var8.b.c((int)var7.s >> 4, (int)var7.u >> 4);
-          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06216/lx.java:299: error: cannot find symbol
-      var8.b.c((int)var7.s >> 4, (int)var7.u >> 4);
-            ^
-  symbol:   method c(int,int)
-  location: variable b of type List<akw>
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06217/ne$1.java:16: error: incompatible types: ne cannot be converted to Class
       List var1 = (List)ne.a(this.this$0).get(this.this$0.b(this.val$localvar_getByClass_0));
                                  ^
@@ -9715,5 +9665,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-2285 errors
+2274 errors
 14 warnings

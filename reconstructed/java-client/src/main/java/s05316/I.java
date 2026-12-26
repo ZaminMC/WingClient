@@ -381,7 +381,7 @@ public class I extends Ys {
                "\n"
             ),
             () -> {
-               I.d var1x = new I.d(null);
+               I.d var1x = new I.d();
                var1x.setEnabled(true);
                this.commandAliases.add(var1x);
                this.refreshSettingsPage();
@@ -416,7 +416,7 @@ public class I extends Ys {
                                     .c(EO.aff)
                                     .z(var1xx -> {
                                        var1xx = ((String)var1xx).trim();
-                                       if (!var1xx.replaceAll("/+", "").trim().isEmpty()) {
+                                       if (!var1xx.toString().replace("/", "").trim().isEmpty()) {
                                           var4x.alias = (String)(var1xx);
                                        }
                                     })
@@ -437,7 +437,7 @@ public class I extends Ys {
                                     .c(EO.aff)
                                     .z(var1xx -> {
                                        var1xx = ((String)var1xx).trim();
-                                       if (!var1xx.replaceAll("/+", "").trim().isEmpty()) {
+                                       if (!var1xx.toString().replace("/", "").trim().isEmpty()) {
                                           var4x.command = (String)(var1xx);
                                        }
                                     })
@@ -856,7 +856,7 @@ public class I extends Ys {
    }
 
    private String bdE() {
-      Object var1 = this.usernameColorMC.toString();
+      String var1 = this.usernameColorMC.toString();
       if (this.boldEffect.isTrue()) {
          var1 = var1 + WY.BOLD;
       }
@@ -959,7 +959,7 @@ public class I extends Ys {
             }
          }
 
-         return var5.toArray(new String[0]);
+         return (String[])var5.stream().map(var0x -> (String)var0x).toArray(String[]::new);
       }
    }
 

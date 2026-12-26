@@ -140,7 +140,7 @@ public abstract class lx {
       }
 
       var3.t().a(var1);
-      var3.b.c((int)var1.s >> 4, (int)var1.u >> 4);
+      var3.bWorld.c((int)var1.s >> 4, (int)var1.u >> 4);
    }
 
    public int d() {
@@ -296,7 +296,7 @@ public abstract class lx {
          }
       }
 
-      var8.b.c((int)var7.s >> 4, (int)var7.u >> 4);
+      var8.bWorld.c((int)var7.s >> 4, (int)var7.u >> 4);
 
       while (!var8.a(var7, var7.aR()).isEmpty() && var7.t < 256.0) {
          var7.b(var7.s, var7.t + 1.0, var7.u);
