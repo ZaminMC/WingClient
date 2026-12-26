@@ -43,10 +43,6 @@ public class rQ extends yM {
       var0.wh();
    }
 
-   static void a(rQ var0, String var1, cx var2) {
-      var0.b(var1, var2);
-   }
-
    private final zu<?> ME;
    private final AtomicReference<List<rQ.a>> MF = new AtomicReference<>();
    private final AtomicReference<rQ.a> MG = new AtomicReference<>();
@@ -91,7 +87,7 @@ public class rQ extends yM {
    @Override
    public void close(boolean var1) {
       super.close(var1);
-      db.minecraft.k(null);
+      db.minecraft.k((java.io.File)null);
    }
 
    private void wd() {

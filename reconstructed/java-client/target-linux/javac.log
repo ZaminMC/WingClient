@@ -6125,16 +6125,6 @@ class rL implements Function<Boolean, Boolean> {
     method EN.B(cx) is not applicable
       (argument mismatch; invalid method reference
           incompatible types: Object cannot be converted to String)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04568/rQ.java:47: error: incompatible types: net.badlion.a.cx cannot be converted to net.badlion.clientcommon.util.cx<Boolean>
-      var0.b(var1, var2);
-                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04568/rQ.java:94: error: reference to k is ambiguous
-      db.minecraft.k(null);
-                  ^
-  both method k(File) in Us and method k(WJ) in Us match
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04584/rg.java:5: error: rg is not abstract and does not override abstract method update(String) in cx
-class rg implements net.badlion.clientcommon.util.cx<String> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04585/rh.java:13: error: no suitable method found for B(this.BX::aK)
       var1.sk().B(this.BX::aK);
                ^
@@ -6199,21 +6189,6 @@ class sV implements Function<Hp<?>, Boolean> {
       db.minecraft.k(null);
                   ^
   both method k(File) in Us and method k(WJ) in Us match
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04631/sa.java:5: error: sa is not abstract and does not override abstract method update(Boolean) in cx
-class sa implements net.badlion.clientcommon.util.cx<Boolean> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04631/sa.java:17: error: MH has private access in rZ
-      rQ.b(this.MJ.MH);
-                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04632/sb.java:5: error: sb is not abstract and does not override abstract method update(Boolean) in cx
-class sb implements net.badlion.clientcommon.util.cx<Boolean> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04632/sb.java:17: error: MH has private access in rZ
-      rQ.b(this.MJ.MH);
-                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04633/sc.java:7: error: sc is not abstract and does not override abstract method update(String) in cx
-class sc implements net.badlion.clientcommon.util.cx<String> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04634/sd.java:5: error: sd is not abstract and does not override abstract method update(Boolean) in cx
 class sd implements net.badlion.clientcommon.util.cx<Boolean> {
 ^
@@ -9901,5 +9876,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-2320 errors
+2312 errors
 14 warnings
