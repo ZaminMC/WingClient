@@ -3882,25 +3882,6 @@ class c implements FileVisitor<Path> {
                           ^
   symbol:   method setSize(int,int)
   location: class f
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05252/ar.java:9: error: b has private access in aq
-   static int[] bLa = new int[aq.b.RED_WOOL.values().length];
-                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05252/ar.java:43: error: cannot find symbol
-      bLa = new int[aq.values().length];
-                      ^
-  symbol:   method values()
-  location: class aq
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05252/ar.java:46: error: b has private access in aq
-         bLa[aq.b.RED_WOOL.ordinal()] = 1;
-               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05252/ar.java:51: error: b has private access in aq
-         bLa[aq.b.GREEN_WOOL.ordinal()] = 2;
-               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05252/ar.java:55: error: cannot find symbol
-      bKZ = new int[aq.values().length];
-                      ^
-  symbol:   method values()
-  location: class aq
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05268/d.java:13: error: bRa has private access in c
       a.a(this.bRb.bRa);
                   ^
@@ -5625,5 +5606,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-1106 errors
+1101 errors
 14 warnings

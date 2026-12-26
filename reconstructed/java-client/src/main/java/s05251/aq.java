@@ -713,7 +713,7 @@ public class aq extends Ys {
       }
    }
 
-   private static enum b {
+   static enum b {
       RED_WOOL,
       GREEN_WOOL,
       ARROW_TRUE,

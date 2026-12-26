@@ -40,7 +40,7 @@ class ar {
       } catch (NoSuchFieldError var5) {
       }
 
-      bLa = new int[aq.values().length];
+      bLa = new int[aq.b.values().length];
 
       try {
          bLa[aq.b.RED_WOOL.ordinal()] = 1;
@@ -52,7 +52,7 @@ class ar {
       } catch (NoSuchFieldError var3) {
       }
 
-      bKZ = new int[aq.values().length];
+      bKZ = new int[aq.d.values().length];
 
       try {
          bKZ[aq.d.CORRECT_PANES.ordinal()] = 1;
