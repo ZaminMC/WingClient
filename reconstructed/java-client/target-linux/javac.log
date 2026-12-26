@@ -7424,15 +7424,6 @@ class adm$3 implements Callable<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05829/adm$4.java:4: error: adm$4 is not abstract and does not override abstract method call() in Callable
 class adm$4 implements Callable<String> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05846/aip.java:192: error: incompatible types: cq[] cannot be converted to Iterable<b>
-                  for (cq.b var12:  (Iterable<cq.b>)(cq.b.values())) {
-                                                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05846/aip.java:205: error: incompatible types: cq cannot be converted to b
-         cq.b var17 = cq.b.a;
-                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05846/aip.java:207: error: incompatible types: cq[] cannot be converted to Iterable<b>
-                  for (cq.b var21:  (Iterable<cq.b>)(cq.b.values())) {
-                                                    ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05849/akw$1.java:4: error: akw$1 is not abstract and does not override abstract method call() in Callable
 class akw$1 implements Callable<String> {
 ^
@@ -9128,5 +9119,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-2160 errors
+2157 errors
 14 warnings

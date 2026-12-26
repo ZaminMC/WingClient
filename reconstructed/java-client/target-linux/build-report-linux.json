@@ -1,10 +1,10 @@
 {
-  "java_sources": 6359,
-  "source_files_with_errors": 1426,
-  "source_files_clean": 4933,
+  "java_sources": 6360,
+  "source_files_with_errors": 1425,
+  "source_files_clean": 4935,
   "classpath_entries": 55,
   "javac_exit": 1,
-  "error_lines": 2160,
+  "error_lines": 2157,
   "failed_files": {
     "s00022/AE.java": 3,
     "s00025/AH.java": 1,
@@ -1231,7 +1231,6 @@
     "s05828/adm$3.java": 1,
     "s05829/adm$4.java": 1,
     "s05844/ahv.java": 4,
-    "s05846/aip.java": 3,
     "s05849/akw$1.java": 2,
     "s05850/akw$2.java": 1,
     "s05851/akw$3.java": 1,
