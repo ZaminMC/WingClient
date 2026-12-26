@@ -575,29 +575,6 @@ import sun.misc.Unsafe;
       required: no arguments
       found:    Object
       reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05133/c.java:53: error: cannot find symbol
-         var4.forEach(var0 -> var0.steps.forEach(var0x -> var0x.resource_type = var0x.resourceType.ordinal()));
-                                  ^
-  symbol:   variable steps
-  location: variable var0 of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05133/c.java:87: error: cannot find symbol
-         var3.stream().filter(var1x -> var4.add(var1x.id)).map(var2::b).forEach(var1x -> var1.a(var1x, true));
-                                                     ^
-  symbol:   variable id
-  location: variable var1x of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05133/c.java:87: error: incompatible types: invalid method reference
-         var3.stream().filter(var1x -> var4.add(var1x.id)).map(var2::b).forEach(var1x -> var1.a(var1x, true));
-                                                               ^
-    incompatible types: Object cannot be converted to b
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05133/c.java:91: error: cannot find symbol
-         var6.stream().filter(var1x -> var5.add(var1x.id)).map(pW::new).forEach(var1x -> var1.a(var1x, true));
-                                                     ^
-  symbol:   variable id
-  location: variable var1x of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05133/c.java:91: error: incompatible types: invalid constructor reference
-         var6.stream().filter(var1x -> var5.add(var1x.id)).map(pW::new).forEach(var1x -> var1.a(var1x, true));
-                                                               ^
-    incompatible types: Object cannot be converted to a
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04939/yQ.java:861: error: reference to k is ambiguous
                db.minecraft.k(null);
                            ^
@@ -5564,5 +5541,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-1091 errors
+1086 errors
 14 warnings
