@@ -143,7 +143,7 @@ public class Cs<T extends Cs<?>> extends zu<T> {
       db.iW.aen();
       db.iW.adZ();
       db.iW.aW(770, 771);
-      var2.a(7, Wf.a.POSITION_COLOR);
+      var2.a(7, net.badlion.a.Wf.a.POSITION_COLOR);
       var2.A(this.x, this.y, 0.0).B(1.0F, 1.0F, 1.0F, 0.25F).endVertex();
       var2.A(this.x, this.y + this.height, 0.0).B(1.0F, 1.0F, 1.0F, 0.25F).endVertex();
       var2.A(this.x + this.width, this.y + this.height, 0.0).B(1.0F, 1.0F, 1.0F, 0.25F).endVertex();
@@ -155,14 +155,14 @@ public class Cs<T extends Cs<?>> extends zu<T> {
       var2.RH();
       db.iW.aem();
       db.iW.cw(this.aaK);
-      var2.a(7, Wf.a.POSITION_TEX_COLOR);
+      var2.a(7, net.badlion.a.Wf.a.POSITION_TEX_COLOR);
       var2.A(this.x, this.y, 0.0).b(0.0, 0.0).B(1.0F, 1.0F, 1.0F, 1.0F).endVertex();
       var2.A(this.x, this.y + this.height, 0.0).b(0.0, 1.0).B(1.0F, 1.0F, 1.0F, 1.0F).endVertex();
       var2.A(this.x + this.width, this.y + this.height, 0.0).b(1.0, 1.0).B(1.0F, 1.0F, 1.0F, 1.0F).endVertex();
       var2.A(this.x + this.width, this.y, 0.0).b(1.0, 0.0).B(1.0F, 1.0F, 1.0F, 1.0F).endVertex();
       var2.RH();
       db.iW.cw(0);
-      var2.a(1, Wf.a.POSITION_COLOR);
+      var2.a(1, net.badlion.a.Wf.a.POSITION_COLOR);
       float var3 = this.width / this.aaI;
 
       for (int var4 = 1; var4 < this.aaI; var4++) {
@@ -196,7 +196,7 @@ public class Cs<T extends Cs<?>> extends zu<T> {
       if (var9) {
          float var12 = this.height / this.aaJ;
          float var13 = this.width / this.aaI;
-         var2.a(7, Wf.a.POSITION_COLOR);
+         var2.a(7, net.badlion.a.Wf.a.POSITION_COLOR);
          int var14 = Math.min(var10, var21);
          int var15 = Math.min(var11, var6);
          int var16 = Math.max(var10, var21) - var14 + 1;

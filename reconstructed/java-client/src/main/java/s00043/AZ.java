@@ -240,13 +240,13 @@ public class AZ extends Ab<AZ> implements Bb {
          db.iW.aW(770, 771);
          db.iW.aen();
          net.badlion.clientcommon.util.W.a(var4.op().Io().Ay());
-         db.ja.a(4, Wf.a.POSITION);
+         db.ja.a(4, net.badlion.a.Wf.a.POSITION);
          db.ja.A(this.x, var3 - 10.0F, 0.0).endVertex();
          db.ja.A(this.x - 10.0F, var3, 0.0).endVertex();
          db.ja.A(this.x, var3 + 10.0F, 0.0).endVertex();
          db.ja.RH();
          net.badlion.clientcommon.util.W.a(var4.getColor().Ay());
-         db.ja.a(4, Wf.a.POSITION);
+         db.ja.a(4, net.badlion.a.Wf.a.POSITION);
          db.ja.A(this.x, var3 - 8.0F, 0.0).endVertex();
          db.ja.A(this.x - 8.0F, var3, 0.0).endVertex();
          db.ja.A(this.x, var3 + 8.0F, 0.0).endVertex();

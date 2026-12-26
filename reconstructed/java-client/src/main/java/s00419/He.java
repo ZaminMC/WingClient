@@ -353,7 +353,7 @@ public class He extends Hp<He> {
                   var21.getX() + (var16 - var21.Gq()) * var22 - var6 / 2.0F, 0.0F, var21.getX() + (var21.Gp() - var21.Gq()) * var22 - var6 / 2.0F
                );
                db.iW.aen();
-               db.ja.a(3, Wf.a.POSITION_COLOR);
+               db.ja.a(3, net.badlion.a.Wf.a.POSITION_COLOR);
                db.ja.A(var17 + 5.0F, this.y + 5.0F, 0.0).B(1.0F, 0.0F, 0.0F, 1.0F).endVertex();
                db.ja.A(var17 + 5.0F, this.y, 0.0).B(1.0F, 0.0F, 0.0F, 1.0F).endVertex();
                db.ja.A(var18 + var5 / 2.0F, var21.getY() + var21.getHeight(), 0.0).B(1.0F, 0.0F, 0.0F, 1.0F).endVertex();
@@ -410,7 +410,7 @@ public class He extends Hp<He> {
 
             if (var33 != -1.0F) {
                db.iW.aen();
-               var25.a(1, Wf.a.POSITION_COLOR);
+               var25.a(1, net.badlion.a.Wf.a.POSITION_COLOR);
                var25.A(var33 + 1.0F, var4 + 5.0F, 1.0).B(var38.bqZ(), var38.bra(), var38.brb(), var38.getAlpha()).endVertex();
                var25.A(var35 + 1.5, var4 + 5.0F, 1.0).B(var38.bqZ(), var38.bra(), var38.brb(), var38.getAlpha()).endVertex();
                var25.RH();
