@@ -3,6 +3,7 @@ import com.google.common.collect.Lists;
 import com.google.gson.JsonParseException;
 import io.netty.buffer.Unpooled;
 import java.util.List;
+import mc.ew;
 import net.badlion.a.WY;
 import net.badlion.a.Xl;
 import net.badlion.a.aQu;
@@ -17,7 +18,8 @@ import org.lwjgl.input.Mouse;
 
 public class ayo extends axu {
    private static final Logger a = LogManager.getLogger();
-   private static final jy f = new jy("textures/gui/book.png");
+   // renamed from jar field 'f': collides with the mc.f class also used in this file
+   private static final jy fBookTexture = new jy("textures/gui/book.png");
    private final wn g;
    private final zx h;
    private final boolean i;
@@ -276,7 +278,7 @@ public class ayo extends axu {
       }
 
       bfl.c(1.0F, 1.0F, 1.0F, 1.0F);
-      this.j.P().a(f);
+      this.j.P().a(fBookTexture);
       int var5 = (this.l - this.u) / 2;
       byte var6 = 2;
       this.b(var5, var6, 0, 0, this.u, this.v);
@@ -297,7 +299,7 @@ public class ayo extends axu {
          this.q.a(var7, var5 + 36 + (116 - var10) / 2, var6 + 48, 0);
          Object var11 = bnq.a("book.byAuthor", new Object[]{this.g.e_()});
          int var12 = this.q.a((String)var11);
-         this.q.a(WY.DARK_GRAY + var11, var5 + 36 + (116 - var12) / 2, var6 + 48 + 10, 0);
+         this.q.a(WY.DARK_GRAY + String.valueOf(var11), var5 + 36 + (116 - var12) / 2, var6 + 48 + 10, 0);
          String var13 = bnq.a("book.finalizeWarning", new Object[0]);
          this.q.a(var13, var5 + 36, var6 + 80, 116, 0);
       } else {
@@ -328,7 +330,7 @@ public class ayo extends axu {
                         eu var14 = (eu)((Xl)var27.getB()).ajt();
                         fa var15 = (fa)var14;
                         var15.b = var15.b.replace(var29, "HIDDEN");
-                        var15.b().a((mc.ew)null);
+                        var15.b().a((ew)null);
                      }
                   }
 
@@ -455,7 +457,7 @@ public class ayo extends axu {
          if (this.m) {
             boolean var4 = var2 >= this.h && var3 >= this.i && var2 < this.h + this.f && var3 < this.i + this.g;
             bfl.c(1.0F, 1.0F, 1.0F, 1.0F);
-            var1.P().a(ayo.f);
+            var1.P().a(ayo.fBookTexture);
             byte var5 = 0;
             short var6 = 192;
             if (var4) {

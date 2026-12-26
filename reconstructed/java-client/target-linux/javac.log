@@ -4068,22 +4068,6 @@ final class y extends aY<CloseableHttpClient> {
                        ^
   symbol:   variable o
   location: variable a of type jy
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05946/ayo.java:217: error: incompatible types: char cannot be converted to String
-               if (f.a(var1)) {
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05946/ayo.java:242: error: incompatible types: char cannot be converted to String
-            if (this.z.length() < 16 && f.a(var1)) {
-                                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05946/ayo.java:300: error: bad operand types for binary operator '+'
-         this.q.a(WY.DARK_GRAY + var11, var5 + 36 + (116 - var12) / 2, var6 + 48 + 10, 0);
-                               ^
-  first type:  WY
-  second type: Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05946/ayo.java:331: error: cannot find symbol
-                        var15.b().a((mc.ew)null);
-                                       ^
-  symbol:   class ew
-  location: class mc
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05948/ayr.java:231: error: cannot find symbol
                   if (var11.q().startsWith(a.k + "Enchant Item")) {
                                             ^
@@ -5184,5 +5168,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-1017 errors
+1013 errors
 14 warnings
