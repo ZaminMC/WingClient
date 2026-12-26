@@ -564,7 +564,7 @@ public class cJ extends bF {
       return var0.gt(true);
    }
 
-   private static enum a {
+   static enum a {
       ICON(130, 30),
       TEXT(128, 24);
 

@@ -629,7 +629,7 @@ public class NB {
       return net.badlion.clientcommon.util.ab.b(new ND());
    }
 
-   private static enum a {
+   static enum a {
       STRIKE_THROUGH,
       UNDERLINE;
    }

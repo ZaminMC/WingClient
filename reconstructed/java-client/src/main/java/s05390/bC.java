@@ -260,7 +260,7 @@ public class bC extends bF {
       return Math.max(var16, var8);
    }
 
-   private static enum a {
+   static enum a {
       HAS_NOT_ATTACKED,
       NOT_ON_TARGET,
       ATTACKING;

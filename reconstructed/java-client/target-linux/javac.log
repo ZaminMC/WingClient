@@ -1404,18 +1404,6 @@ public class KI extends Kx<KI> implements KB {
              ^
   symbol:   method a(a,Throwable)
   location: class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00609/LI.java:7: error: a has private access in LH
-   static final int[] asE = new int[LH.a.values().length];
-                                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00609/LI.java:10: error: a has private access in LH
-         asE[LH.a.RIGHT.ordinal()] = 1;
-               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00609/LI.java:15: error: a has private access in LH
-         asE[LH.a.DOWN.ordinal()] = 2;
-               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00609/LI.java:20: error: a has private access in LH
-         asE[LH.a.LEFT.ordinal()] = 3;
-               ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05127/f.java:92: error: f.a is not abstract and does not override abstract method next() in Iterator
    class a implements Iterator<f.b<E>> {
    ^
@@ -1471,15 +1459,6 @@ final class NC implements Xg<NB> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00710/ND.java:5: error: ND is not abstract and does not override abstract method n(NB) in Xg
 final class ND implements Xg<NB> {
       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00711/NE.java:7: error: a has private access in NB
-   static final int[] aCc = new int[NB.a.values().length];
-                                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00711/NE.java:10: error: a has private access in NB
-         aCc[NB.a.STRIKE_THROUGH.ordinal()] = 1;
-               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00711/NE.java:15: error: a has private access in NB
-         aCc[NB.a.UNDERLINE.ordinal()] = 2;
-               ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00740/Nh.java:25: error: cannot find symbol
       aAq = new int[Nc.values().length];
                       ^
@@ -3114,24 +3093,6 @@ final class aQv implements Function<eu, Xl> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02322/aX.java:25: error: method does not override or implement a method from a supertype
    @Override
    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02324/aZ.java:226: error: incompatible types: mc.alz cannot be converted to net.badlion.a.alz
-         if (var7 != null && !var7.b(var5, var3, var4, var2)) {
-                                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02324/aZ.java:239: error: incompatible types: mc.alz cannot be converted to net.badlion.a.alz
-                  List var14 = var7.a(var8, var5);
-                                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02324/aZ.java:245: error: incompatible types: mc.alz cannot be converted to net.badlion.a.alz
-                  var10 = var7.k(var5);
-                                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02324/aZ.java:246: error: incompatible types: mc.alz cannot be converted to net.badlion.a.alz
-                  var11 = var7.l(var5);
-                                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02324/aZ.java:247: error: incompatible types: mc.alz cannot be converted to net.badlion.a.alz
-                  var12 = var7.m(var5);
-                                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02324/aZ.java:248: error: incompatible types: mc.alz cannot be converted to net.badlion.a.alz
-                  var13 = var7.d(var5);
-                                 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02325/aa.java:14: error: ei has private access in Z
       return this.el.ei.i();
                     ^
@@ -3841,18 +3802,6 @@ class ajL implements adM<JsonObject> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02832/ajd.java:5: error: ajd is not abstract and does not override abstract method update(String[]) in cx
 class ajd implements net.badlion.clientcommon.util.cx<String[]> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02854/ajz.java:7: error: a has private access in ajy
-   static final int[] bjc = new int[ajy.a.values().length];
-                                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02854/ajz.java:10: error: a has private access in ajy
-         bjc[ajy.a.REGULAR.ordinal()] = 1;
-                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02854/ajz.java:15: error: a has private access in ajy
-         bjc[ajy.a.S.ordinal()] = 2;
-                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02854/ajz.java:20: error: a has private access in ajy
-         bjc[ajy.a.SS.ordinal()] = 3;
-                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02867/akL.java:7: error: b has private access in akK
    static final int[] btr = new int[akK.b.a.values().length];
                                        ^
@@ -4382,16 +4331,10 @@ public class azj extends OdinEventCallback {
                                    ^
   symbol:   method UpdatePosition(long,float,float,float)
   location: class OdinNative
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03739/bj.java:79: error: incompatible types: mc.cj cannot be converted to net.badlion.a.cj
-      return this.fy == null || this.fy.a(var1, var2, var3, var4);
-                                                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03739/bj.java:83: error: incompatible types: net.badlion.a.alz cannot be converted to mc.alz
-      Object var3 = this.fz != null ? this.fz.a(var1, var2) : new ArrayList(var1);
-                                                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03705/bB.java:7: error: bB is not abstract and does not override abstract method e(alz) in bg
-class bB implements bg {
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03704/bA.java:5: error: bA is not abstract and does not override abstract method a(alz,wn,cj,adm) in bi
+class bA implements bi {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03705/bB.java:13: error: method does not override or implement a method from a supertype
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03704/bA.java:11: error: method does not override or implement a method from a supertype
    @Override
    ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03705/bB.java:17: error: a has private access in amm
@@ -4400,12 +4343,6 @@ class bB implements bg {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03705/bB.java:17: error: incomparable types: a and ImmutableSet<a>
          return var2 == ahh.a.a ? 1.0F : 0.0F;
                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03706/bC.java:7: error: bC is not abstract and does not override abstract method e(alz) in bg
-class bC implements bg {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03706/bC.java:13: error: method does not override or implement a method from a supertype
-   @Override
-   ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03706/bC.java:16: error: a has private access in amm
       return var2 == aju.a.a ? 1.0F : 0.0F;
                           ^
@@ -4441,18 +4378,6 @@ class bH implements bR {
                              ^
   symbol:   class adm
   location: class mc
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03741/bl.java:10: error: bl is not abstract and does not override abstract method a(alz,wn,cj,adm) in bi
-class bl implements bi {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03741/bl.java:16: error: method does not override or implement a method from a supertype
-   @Override
-   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03742/bm.java:7: error: bm is not abstract and does not override abstract method e(alz) in bg
-class bm implements bg {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03742/bm.java:13: error: method does not override or implement a method from a supertype
-   @Override
-   ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03742/bm.java:16: error: a has private access in amm
       return var2 == akh.a.a ? 1.0F : 0.0F;
                           ^
@@ -4481,42 +4406,12 @@ class bm implements bg {
     T#2 extends Enum<T#2>,nw declared in method <T#2>a(String,Class<T#2>,Predicate<T#2>)
     T#3 extends Enum<T#3>,nw declared in method <T#3>a(String,Class<T#3>,T#3...)
     T#4 extends Enum<T#4>,nw declared in method <T#4>a(String,Class<T#4>,Collection<T#4>)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03750/bu.java:7: error: bu is not abstract and does not override abstract method d(alz) in bf
-class bu implements bf {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03750/bu.java:13: error: method does not override or implement a method from a supertype
-   @Override
-   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03751/bv.java:10: error: bv is not abstract and does not override abstract method a(alz,wn,cj,adm) in bi
-class bv implements bi {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03751/bv.java:16: error: method does not override or implement a method from a supertype
-   @Override
-   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03752/bw.java:11: error: bw is not abstract and does not override abstract method a(alz,wn,cj,adm) in bi
-class bw implements bi {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03752/bw.java:17: error: method does not override or implement a method from a supertype
-   @Override
-   ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03752/bw.java:20: error: non-static method a(adm,cj,wn) cannot be referenced from a static context
       return var5 == als.a(var4, var3, var2);
                         ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03752/bw.java:20: error: 'void' type not allowed here
       return var5 == als.a(var4, var3, var2);
                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03753/bx.java:10: error: bx is not abstract and does not override abstract method a(alz,wn,cj,adm) in bi
-class bx implements bi {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03753/bx.java:16: error: method does not override or implement a method from a supertype
-   @Override
-   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03754/by.java:11: error: by is not abstract and does not override abstract method a(alz,wn,cj,adm) in bi
-class by implements bi {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03754/by.java:17: error: method does not override or implement a method from a supertype
-   @Override
-   ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03754/by.java:20: error: no suitable method found for a(cq,cq)
       return !var5.c().k().b() || ahu.a.a(var5.c(), var2.aP()) == var5;
                                        ^
@@ -4537,12 +4432,6 @@ class by implements bi {
     T#2 extends Enum<T#2>,nw declared in method <T#2>a(String,Class<T#2>,Predicate<T#2>)
     T#3 extends Enum<T#3>,nw declared in method <T#3>a(String,Class<T#3>,T#3...)
     T#4 extends Enum<T#4>,nw declared in method <T#4>a(String,Class<T#4>,Collection<T#4>)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03755/bz.java:11: error: bz is not abstract and does not override abstract method a(alz,wn,cj,adm) in bi
-class bz implements bi {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03755/bz.java:17: error: method does not override or implement a method from a supertype
-   @Override
-   ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03759/cC.java:58: error: incompatible types: mc.jy cannot be converted to net.badlion.a.jy
             var3 = new cv(((aQl)var1).getResourceLocation());
                                                          ^
@@ -6089,21 +5978,6 @@ class yj implements net.badlion.clientcommon.util.cx<Boolean> {
       Class<yf> var2 = db.eX() ? yf.class : yc.class;
                                               ^
     Class<yc> cannot be converted to Class<yf>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04983/zH.java:7: error: a has private access in zE
-   static final int[] WL = new int[zE.a.values().length];
-                                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04983/zH.java:10: error: a has private access in zE
-         WL[zE.a.LEFT.ordinal()] = 1;
-              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04983/zH.java:15: error: a has private access in zE
-         WL[zE.a.TOP.ordinal()] = 2;
-              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04983/zH.java:20: error: a has private access in zE
-         WL[zE.a.RIGHT.ordinal()] = 3;
-              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04983/zH.java:25: error: a has private access in zE
-         WL[zE.a.BOTTOM.ordinal()] = 4;
-              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05020/zs.java:7: error: cannot find symbol
    static final int[] VS = new int[net.badlion.clientcommon.mods.render.values().length];
                                                                 ^
@@ -6591,23 +6465,11 @@ class bA implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05389/bB.java:7: error: bB is not abstract and does not override abstract method update(MutableBoolean) in cx
 class bB implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05392/bE.java:9: error: a has private access in bC
-   static int[] ccI = new int[bC.a.NOT_ON_TARGET.values().length];
-                                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05392/bE.java:22: error: cannot find symbol
       ccI = new int[bC.values().length];
                       ^
   symbol:   method values()
   location: class bC
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05392/bE.java:25: error: a has private access in bC
-         ccI[bC.a.NOT_ON_TARGET.ordinal()] = 1;
-               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05392/bE.java:30: error: a has private access in bC
-         ccI[bC.a.HAS_NOT_ATTACKED.ordinal()] = 2;
-               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05392/bE.java:35: error: a has private access in bC
-         ccI[bC.a.ATTACKING.ordinal()] = 3;
-               ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05395/bH.java:7: error: bH is not abstract and does not override abstract method update(MutableBoolean) in cx
 class bH implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 ^
@@ -6721,20 +6583,11 @@ class cE implements net.badlion.clientcommon.util.cx<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05446/cF.java:7: error: cF is not abstract and does not override abstract method update(MutableBoolean) in cx
 class cF implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05452/cL.java:9: error: a has private access in cJ
-   static int[] cew = new int[cJ.a.ICON.values().length];
-                                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05452/cL.java:22: error: cannot find symbol
       cew = new int[cJ.values().length];
                       ^
   symbol:   method values()
   location: class cJ
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05452/cL.java:25: error: a has private access in cJ
-         cew[cJ.a.ICON.ordinal()] = 1;
-               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05452/cL.java:30: error: a has private access in cJ
-         cew[cJ.a.TEXT.ordinal()] = 2;
-               ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05456/cP.java:7: error: cP is not abstract and does not override abstract method update(String) in cx
 class cP implements net.badlion.clientcommon.util.cx<String> {
 ^
@@ -7114,15 +6967,6 @@ final class bW implements Xg<bV> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05703/bX.java:10: error: bX is not abstract and does not override abstract method o(bV) in Xg
 final class bX implements Xg<bV> {
       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05713/bh.java:7: error: a has private access in bg
-   static final int[] cGK = new int[bg.a.values().length];
-                                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05713/bh.java:10: error: a has private access in bg
-         cGK[bg.a.VERTEX.ordinal()] = 1;
-               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05713/bh.java:15: error: a has private access in bg
-         cGK[bg.a.ELEMENT.ordinal()] = 2;
-               ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05779/s.java:15: error: incompatible types: Object[] cannot be converted to Integer[]
       return var2.toArray(new Integer[0]);
                          ^
@@ -8810,5 +8654,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-2091 errors
+2039 errors
 14 warnings

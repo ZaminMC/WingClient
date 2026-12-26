@@ -105,7 +105,7 @@ public class ajy extends ajE {
       return this.a(var1 + ": ", var2 + "", var4);
    }
 
-   private static enum a {
+   static enum a {
       REGULAR(LC.cW("Overall")),
       S("S"),
       SS("S+");

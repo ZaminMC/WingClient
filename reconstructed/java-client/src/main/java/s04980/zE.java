@@ -164,7 +164,7 @@ public class zE extends Ab<zE> {
    public void f(float var1, float var2, float var3, float var4) {
    }
 
-   private static enum a {
+   static enum a {
       TOP,
       RIGHT,
       BOTTOM,

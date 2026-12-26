@@ -93,7 +93,7 @@ public class bg {
       return this.cGJ == -1L || var1 > this.cGJ || (float)((double)var1 / this.cGJ) < this.cGI;
    }
 
-   private static enum a {
+   static enum a {
       VERTEX(34962),
       ELEMENT(34963),
       DRAW_INDIRECT(36671),

@@ -258,7 +258,7 @@ public class LH {
       return asB;
    }
 
-   private static enum a {
+   static enum a {
       UP(0, -1),
       DOWN(0, 1),
       LEFT(-1, 0),

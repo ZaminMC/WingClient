@@ -59,27 +59,27 @@ public class bj {
       return this;
    }
 
-   public float k(net.badlion.a.alz var1) {
+   public float k(alz var1) {
       return this.fA != null ? this.fA.e(var1) : 0.5F;
    }
 
-   public float l(net.badlion.a.alz var1) {
+   public float l(alz var1) {
       return this.fB != null ? this.fB.e(var1) : 0.5F;
    }
 
-   public float m(net.badlion.a.alz var1) {
+   public float m(alz var1) {
       return this.fC != null ? this.fC.e(var1) : 0.5F;
    }
 
-   public int d(net.badlion.a.alz var1) {
+   public int d(alz var1) {
       return this.fD != null ? this.fD.d(var1) : 0;
    }
 
-   public boolean b(net.badlion.a.alz var1, net.badlion.a.wn var2, cj var3, adm var4) {
+   public boolean b(alz var1, wn var2, cj var3, adm var4) {
       return this.fy == null || this.fy.a(var1, var2, var3, var4);
    }
 
-   public List<cq> a(List<cq> var1, net.badlion.a.alz var2) {
+   public List<cq> a(List<cq> var1, alz var2) {
       Object var3 = this.fz != null ? this.fz.a(var1, var2) : new ArrayList(var1);
       Iterator var4 = ((List)var3).iterator();
 
