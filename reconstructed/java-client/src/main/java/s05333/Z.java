@@ -56,11 +56,11 @@ public class Z extends bF {
       return var0.textModDecimal;
    }
 
-   static cx e(Z var0) {
+   static net.badlion.clientcommon.util.cx e(Z var0) {
       return var0.aTQ;
    }
 
-   static aui a(Z var0, net.badlion.a.aui var1) {
+   static net.badlion.a.aui a(Z var0, net.badlion.a.aui var1) {
       var0.modOrientation = var1;
       return var1;
    }
@@ -379,7 +379,7 @@ public class Z extends bF {
             var8 -= this.graphicModeSettings.iG().getValue() ? 5.0F : 2.0F;
          }
 
-         Object var12 = "";
+         String var12 = "";
          String var13 = "";
          String var14 = "";
          UP var15 = net.badlion.a.db.minecraft.UP();
@@ -1051,7 +1051,7 @@ public class Z extends bF {
       }
 
       if (this.textModShowBiome.getValue()) {
-         Object var11;
+         String var11;
          String var13;
          if (net.badlion.a.db.getInstance().fD().isOpen()) {
             var11 = "Plains";

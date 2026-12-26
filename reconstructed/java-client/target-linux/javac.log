@@ -3910,27 +3910,6 @@ class c implements FileVisitor<Path> {
               ^
   symbol:   method bdP()
   location: class M
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05333/Z.java:60: error: incompatible types: net.badlion.clientcommon.util.cx cannot be converted to net.badlion.clientcommon.mods.render.cx
-      return var0.aTQ;
-                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05333/Z.java:65: error: incompatible types: net.badlion.a.aui cannot be converted to mc.aui
-      return var1;
-             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05333/Z.java:760: error: bad operand types for binary operator '+'
-                           var39 += this.a(null, var2 + var39, var4, var42 + var12, this.biomeColor);
-                                                                           ^
-  first type:  WY
-  second type: Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05333/Z.java:822: error: bad operand types for binary operator '+'
-                           this.a(null, var2 + var36, var52, var38 + var12, this.biomeColor);
-                                                                   ^
-  first type:  WY
-  second type: Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05333/Z.java:1067: error: bad operand types for binary operator '+'
-               var11 = var14 + var11;
-                             ^
-  first type:  WY
-  second type: Object
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05335/aA.java:19: error: method b in class aw cannot be applied to given types;
          aw.b(var2, var3);
            ^
@@ -5606,5 +5585,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-1101 errors
+1096 errors
 14 warnings
