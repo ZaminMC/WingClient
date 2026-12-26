@@ -1534,14 +1534,6 @@ public class Px extends Pk<FloatBuffer> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01027/TC.java:23: error: incompatible types: Object cannot be converted to V
          var1 = this.aKn;
                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01056/Tf.java:26: error: reference to k is ambiguous
-      db.minecraft.k(null);
-                  ^
-  both method k(File) in Us and method k(WJ) in Us match
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01058/Th.java:19: error: reference to k is ambiguous
-      db.minecraft.k(null);
-                  ^
-  both method k(File) in Us and method k(WJ) in Us match
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01061/Tk.java:22: error: aJK has private access in Tj
       new SZ(SZ.c(this.aJS.aJK), (Wr)SZ.d(this.aJS.aJK).get(), (aNr)this.aJR.getValue(), SZ.a(this.aJS.aJK));
                                                   ^
@@ -1943,10 +1935,6 @@ public class aNC implements aNE<Quaternionf> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02197/aPH.java:61: error: float cannot be dereferenced
       var7.f().a(bgr.b.e);
                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02175/aOm.java:21: error: reference to k is ambiguous
-      this.cTT.k(null);
-              ^
-  both method k(File) in aOl and method k(WJ) in aOl match
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02183/aOu.java:45: error: incompatible types: aOv cannot be converted to Function<pf,Xy>
    private static final Function<pf, Xy> cUd = new aOv();
                                                ^
@@ -2112,10 +2100,6 @@ public class aQu extends Xl {
                    ^
   symbol:   variable var2
   location: class aQu
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02320/aV.java:284: error: reference to k is ambiguous
-                     db.minecraft.k(null);
-                                 ^
-  both method k(File) in Us and method k(WJ) in Us match
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02322/aX.java:25: error: method does not override or implement a method from a supertype
    @Override
    ^
@@ -2423,10 +2407,6 @@ public class adc extends acY<acf> {
                                     ^
   symbol:   method getB()
   location: variable var1x of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02775/aiZ.java:17: error: reference to k is ambiguous
-      db.minecraft.k(null);
-                  ^
-  both method k(File) in Us and method k(WJ) in Us match
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02813/ajK.java:17: error: bpY has private access in ajJ
       ajI.a(this.bqa.bpY, this.bpZ);
                     ^
@@ -2455,10 +2435,6 @@ public class adc extends acY<acf> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02869/akN.java:12: error: akN is not abstract and does not override abstract method postVisitDirectory(Path,IOException) in FileVisitor
 class akN implements FileVisitor<Path> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02935/ala.java:88: error: reference to a is ambiguous
-      this.bsC.a(null);
-              ^
-  both method a(akX) in akV and method a(alB) in akV match
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02937/alc.java:50: error: bad operand types for binary operator '+'
                this.bsC.a(var21 + var23, 0.0, -(var25 == null ? 0.0 : var26 * 8.0) - (var24 == null ? 0.0 : var26 * 4.0), var26, alf.a.BORDER);
                                 ^
@@ -2532,10 +2508,6 @@ class amj implements FileVisitor<Path> {
              ^
   where T is a type-variable:
     T extends Object declared in method <T>v(co<T>)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04985/zJ.java:170: error: reference to k is ambiguous
-            db.minecraft.k(null);
-                        ^
-  both method k(File) in Us and method k(WJ) in Us match
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03318/asm.java:231: error: constructor b in class b cannot be applied to given types;
                asm.b var2 = new asm.b(null);
                             ^
@@ -2632,10 +2604,6 @@ class amj implements FileVisitor<Path> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03569/axY.java:38: error: incompatible types: Object cannot be converted to axS
                axS var17 = var1.computeIfAbsent(var9, var0 -> {
                                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03576/axf.java:51: error: reference to k is ambiguous
-               db.minecraft.k(null);
-                           ^
-  both method k(File) in Us and method k(WJ) in Us match
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03604/ayG.java:86: error: reference to a is ambiguous
                   this.waypoint.a(null);
                                ^
@@ -5347,5 +5315,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-1049 errors
+1041 errors
 14 warnings

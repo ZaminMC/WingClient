@@ -18,6 +18,6 @@ class aOm implements awx {
          this.cTS.ajd();
       }
 
-      this.cTT.k(null);
+      this.cTT.k((Wr)null);
    }
 }

@@ -14,7 +14,7 @@ class aiZ implements Runnable {
 
    @Override
    public void run() {
-      db.minecraft.k(null);
+      db.minecraft.k((Wr)null);
       db.getInstance().fI().d(new oG(this.biX, this.biY), true);
    }
 }

@@ -48,7 +48,7 @@ public class axf extends net.badlion.clientcommon.mods.render.aO<net.badlion.a.a
                db.getInstance().fJ().a(aHH.a.ERROR, LC.b("Speedrun"), LC.b("You can only start a speedrun on singleplayer!"));
             } else {
                this.bkW();
-               db.minecraft.k(null);
+               db.minecraft.k((Wr)null);
                this.clx = System.currentTimeMillis();
                this.clz = db.minecraft.kA().anm().toString();
             }

@@ -281,7 +281,7 @@ public class aV extends atT {
                      return;
                   case "CLOSE_MAP_SELECTION":
                      Wrapper.getInstance().getActiveModProfile().getChooseMap().setEnabled(false);
-                     db.minecraft.k(null);
+                     db.minecraft.k((Wr)null);
                      return;
                   default:
                      return;

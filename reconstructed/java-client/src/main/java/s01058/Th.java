@@ -16,7 +16,7 @@ class Th implements Ul {
 
    @Override
    public void onResize(PO var1, int var2, int var3) {
-      db.minecraft.k(null);
+      db.minecraft.k((Wr)null);
       new SZ(this.aJJ, this.aHJ, this.aJQ, SZ.a(this.aJK));
    }
 }

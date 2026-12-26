@@ -85,7 +85,7 @@ public class ala extends akX {
 
    private void i(alj var1, alw var2, double var3, double var5, double var7, double var9) {
       double var11 = Double.POSITIVE_INFINITY;
-      this.bsC.a(null);
+      this.bsC.a((alB)null);
 
       for (alB var14 : var2.aKO()) {
          if (!var14.lb()) {

@@ -167,7 +167,7 @@ public class zJ extends zt {
          db.getInstance().fI().o(ny.class);
          db.getInstance().fI().f(new ny(this.WS));
          if (!(db.minecraft.US() instanceof Ws)) {
-            db.minecraft.k(null);
+            db.minecraft.k((Wr)null);
          }
       }
    }
