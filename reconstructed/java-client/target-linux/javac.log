@@ -2210,18 +2210,6 @@ public class aQu extends Xl {
                    ^
   symbol:   variable var2
   location: class aQu
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02295/aR.java:57: error: reference to a is ambiguous
-         ave.A().a(null);
-                ^
-  both method <V>a(Callable<V>) in ave and method a(Runnable) in ave match
-  where V is a type-variable:
-    V extends Object declared in method <V>a(Callable<V>)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02295/aR.java:71: error: reference to a is ambiguous
-      ave.A().a(null);
-             ^
-  both method <V>a(Callable<V>) in ave and method a(Runnable) in ave match
-  where V is a type-variable:
-    V extends Object declared in method <V>a(Callable<V>)
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02320/aV.java:284: error: reference to k is ambiguous
                      db.minecraft.k(null);
                                  ^
@@ -5509,5 +5497,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-1079 errors
+1077 errors
 14 warnings

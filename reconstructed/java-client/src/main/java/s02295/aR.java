@@ -54,7 +54,7 @@ public class aR extends ahV {
             ave.A().f.H();
          }
 
-         ave.A().a(null);
+         ave.A().a((bdb)null);
          this.p(1.0F);
          ave.A().a(new aPT(yQ.Aj()));
          this.bga = false;
@@ -68,7 +68,7 @@ public class aR extends ahV {
       this.fk.close();
       this.bga = false;
       ave.A().o();
-      ave.A().a(null);
+      ave.A().a((bdb)null);
       ave.A().a(new ct());
       ave.A().clearScheduledTasks();
       this.dQ();
