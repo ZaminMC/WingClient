@@ -246,7 +246,7 @@ public class aOl implements Us {
    @Override
    public void k(Wr var1) {
       if (var1 == null) {
-         this.minecraft.a(null);
+         this.minecraft.a((axu)null);
       } else if (var1 instanceof aPQ) {
          this.minecraft.a((axu)var1);
       } else {
@@ -875,7 +875,7 @@ public class aOl implements Us {
          var16.b();
       }
 
-      var10.a(null);
+      var10.a((axu)null);
       var10.a(this.dJ(var1), var1.trim(), var16);
    }
 
@@ -900,7 +900,7 @@ public class aOl implements Us {
       boolean var2 = var1.E();
       boolean var3 = var1.al();
       var1.f.H();
-      var1.a(null);
+      var1.a((axu)null);
       if (var2) {
          var1.a(new aPT(yQ.Aj()));
       } else if (var3) {

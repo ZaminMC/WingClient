@@ -21,21 +21,6 @@
                ^
   symbol:   class adm
   location: class mc
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03465/ava.java:16: error: cannot find symbol
-   static LinkedList a(ava var0) {
-          ^
-  symbol:   class LinkedList
-  location: class ava
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03465/ava.java:24: error: cannot find symbol
-   static LinkedList c(ava var0) {
-          ^
-  symbol:   class LinkedList
-  location: class ava
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03465/ava.java:33: error: cannot find symbol
-   static LinkedList d(ava var0) {
-          ^
-  symbol:   class LinkedList
-  location: class ava
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02152/aOP.java:6: error: cannot find symbol
    public aOP(mc.xi var1) {
                 ^
@@ -71,6 +56,21 @@
                                  ^
   symbol:   class ahA$a
   location: package net.badlion.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03465/ava.java:16: error: cannot find symbol
+   static LinkedList a(ava var0) {
+          ^
+  symbol:   class LinkedList
+  location: class ava
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03465/ava.java:24: error: cannot find symbol
+   static LinkedList c(ava var0) {
+          ^
+  symbol:   class LinkedList
+  location: class ava
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03465/ava.java:33: error: cannot find symbol
+   static LinkedList d(ava var0) {
+          ^
+  symbol:   class LinkedList
+  location: class ava
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03467/avc.java:12: error: method update(b) is already defined in class avc
    public void update(net.badlion.a.ava.b var1) {
                ^
@@ -2049,27 +2049,6 @@ public class aNC implements aNE<Quaternionf> {
     method EI.A(cx) is not applicable
       (argument mismatch; invalid method reference
           incompatible types: Object cannot be converted to String)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02174/aOl.java:249: error: reference to a is ambiguous
-         this.minecraft.a(null);
-                       ^
-  both method <V>a(Callable<V>) in ave and method a(Runnable) in ave match
-  where V is a type-variable:
-    V extends Object declared in method <V>a(Callable<V>)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02174/aOl.java:295: error: incompatible types: mc.ave cannot be converted to net.badlion.a.ave
-         this.cTz = new aOG(this.minecraft);
-                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02174/aOl.java:878: error: reference to a is ambiguous
-      var10.a(null);
-           ^
-  both method <V>a(Callable<V>) in ave and method a(Runnable) in ave match
-  where V is a type-variable:
-    V extends Object declared in method <V>a(Callable<V>)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02174/aOl.java:903: error: reference to a is ambiguous
-      var1.a(null);
-          ^
-  both method <V>a(Callable<V>) in ave and method a(Runnable) in ave match
-  where V is a type-variable:
-    V extends Object declared in method <V>a(Callable<V>)
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02197/aPH.java:61: error: float cannot be dereferenced
       var7.f().a(bgr.b.e);
                       ^
@@ -5541,5 +5520,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-1086 errors
+1082 errors
 14 warnings
