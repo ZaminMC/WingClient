@@ -10,7 +10,7 @@ class Q extends H<AxisAngle4f> {
       this.cDP = var1;
    }
 
-   protected AxisAngle4f bAQ() {
+   protected AxisAngle4f bAI() {
       return new AxisAngle4f();
    }
 }

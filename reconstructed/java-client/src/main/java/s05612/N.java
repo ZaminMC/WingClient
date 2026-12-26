@@ -10,7 +10,7 @@ class N extends H<Vector3d> {
       this.cDP = var1;
    }
 
-   protected Vector3d bAN() {
+   protected Vector3d bAI() {
       return new Vector3d();
    }
 }

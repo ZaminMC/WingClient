@@ -10,7 +10,7 @@ class P extends H<Quaternionf> {
       this.cDP = var1;
    }
 
-   protected Quaternionf bAP() {
+   protected Quaternionf bAI() {
       return new Quaternionf();
    }
 }

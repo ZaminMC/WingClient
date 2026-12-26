@@ -10,7 +10,7 @@ class J extends H<Vector2f> {
       this.cDP = var1;
    }
 
-   protected Vector2f bAJ() {
+   protected Vector2f bAI() {
       return new Vector2f();
    }
 }

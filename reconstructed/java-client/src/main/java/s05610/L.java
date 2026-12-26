@@ -10,7 +10,7 @@ class L extends H<Vector3f> {
       this.cDP = var1;
    }
 
-   protected Vector3f bAL() {
+   protected Vector3f bAI() {
       return new Vector3f();
    }
 }

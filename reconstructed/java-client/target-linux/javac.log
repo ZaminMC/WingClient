@@ -3744,30 +3744,6 @@ class _do
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05607/Internals.java:20: warning: Unsafe is internal proprietary API and may be removed in a future release
          UNSAFE = (Unsafe)var0.get(null);
                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05608/J.java:7: error: J is not abstract and does not override abstract method bAI() in H
-class J extends H<Vector2f> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05609/K.java:7: error: K is not abstract and does not override abstract method bAI() in H
-class K extends H<Vector2i> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05610/L.java:7: error: L is not abstract and does not override abstract method bAI() in H
-class L extends H<Vector3f> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05612/N.java:7: error: N is not abstract and does not override abstract method bAI() in H
-class N extends H<Vector3d> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05613/O.java:7: error: O is not abstract and does not override abstract method bAI() in H
-class O extends H<Vector4f> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05614/P.java:7: error: P is not abstract and does not override abstract method bAI() in H
-class P extends H<Quaternionf> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05616/Q.java:7: error: Q is not abstract and does not override abstract method bAI() in H
-class Q extends H<AxisAngle4f> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05617/R.java:7: error: R is not abstract and does not override abstract method bAI() in H
-class R extends H<Matrix4f> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05625/Z.java:15: error: constructor a in class a cannot be applied to given types;
    private static final Xg<MutableInt> cEq = db.jd.a(new Z.a(null));
                                                      ^
@@ -5082,5 +5058,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-985 errors
+977 errors
 14 warnings

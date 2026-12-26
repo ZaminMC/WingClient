@@ -10,7 +10,7 @@ class R extends H<Matrix4f> {
       this.cDP = var1;
    }
 
-   protected Matrix4f bAR() {
+   protected Matrix4f bAI() {
       return new Matrix4f();
    }
 }

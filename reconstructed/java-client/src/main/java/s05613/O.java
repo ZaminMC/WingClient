@@ -10,7 +10,7 @@ class O extends H<Vector4f> {
       this.cDP = var1;
    }
 
-   protected Vector4f bAO() {
+   protected Vector4f bAI() {
       return new Vector4f();
    }
 }
