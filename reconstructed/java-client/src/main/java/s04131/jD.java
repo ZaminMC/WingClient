@@ -15,7 +15,7 @@ class jD implements Comparator<aCU> {
       this.BR = var1;
    }
 
-   public int a(aCU var1, aCU var2) {
+   public int compare(aCU var1, aCU var2) {
       return Boolean.compare(jn.b(this.BR).contains(var2.brJ()), jn.b(this.BR).contains(var1.brJ()));
    }
 }

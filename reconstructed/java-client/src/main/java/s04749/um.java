@@ -15,7 +15,7 @@ class um implements Comparator<ahD> {
       this.OY = var1;
    }
 
-   public int a(ahD var1, ahD var2) {
+   public int compare(ahD var1, ahD var2) {
       return Long.compare(var1.getTime(), var2.getTime());
    }
 }

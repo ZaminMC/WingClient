@@ -10,7 +10,7 @@ final class vv implements Comparator<OJ> {
 
 
 
-   public int a(OJ var1, OJ var2) {
+   public int compare(OJ var1, OJ var2) {
       return -var1.getFile().getName().compareToIgnoreCase(var2.getFile().getName());
    }
 }

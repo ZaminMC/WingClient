@@ -15,7 +15,7 @@ class ta implements net.badlion.clientcommon.util.cx<aic.a> {
       this.NY = var1;
    }
 
-   public void a(aic.a var1) {
+   public void update(aic.a var1) {
       sZ.a(this.NY).c(var1);
    }
 }

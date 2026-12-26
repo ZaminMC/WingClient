@@ -15,7 +15,7 @@ class yT implements Function<Boolean, Boolean> {
       this.UT = var1;
    }
 
-   public Boolean d(Boolean var1) {
+   public Boolean apply(Boolean var1) {
       if (var1) {
          this.UT.zJ();
       }

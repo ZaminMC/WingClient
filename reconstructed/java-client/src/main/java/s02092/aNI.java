@@ -10,7 +10,7 @@ final class aNI implements Comparator<aNH> {
 
 
 
-   public int a(aNH var1, aNH var2) {
+   public int compare(aNH var1, aNH var2) {
       return Integer.compare(var2.name().length(), var1.name().length());
    }
 }

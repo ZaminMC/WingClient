@@ -15,7 +15,7 @@ class agh implements Function<Boolean, Boolean> {
       this.bdG = var1;
    }
 
-   public Boolean d(Boolean var1) {
+   public Boolean apply(Boolean var1) {
       if (var1) {
          db.getInstance().getWrapper().getActiveModProfile().getFullbright().toggle();
          db.minecraft.Va().adL();

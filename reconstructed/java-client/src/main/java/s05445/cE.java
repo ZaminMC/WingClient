@@ -11,7 +11,7 @@ class cE implements net.badlion.clientcommon.util.cx<String> {
       this.cek = var1;
    }
 
-   public void av(String var1) {
+   public void update(String var1) {
       cC.a(this.cek, var1);
       cC.a(this.cek, new gp(var1));
    }

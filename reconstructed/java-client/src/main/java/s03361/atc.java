@@ -15,7 +15,7 @@ class atc implements Comparator<aeN> {
       this.bYr = var1;
    }
 
-   public int a(aeN var1, aeN var2) {
+   public int compare(aeN var1, aeN var2) {
       return Integer.compare(asZ.a(this.bYr, var2), asZ.a(this.bYr, var1));
    }
 }

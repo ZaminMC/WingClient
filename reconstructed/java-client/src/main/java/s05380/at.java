@@ -11,7 +11,7 @@ class at implements net.badlion.clientcommon.util.cx<String> {
       this.cbn = var1;
    }
 
-   public void av(String var1) {
+   public void update(String var1) {
       List var2 = net.badlion.a.db.customFontManager.Lu().get(var1);
       if (var2 == null) {
          net.badlion.a.db.customFontManager.s(null);

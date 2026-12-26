@@ -15,7 +15,7 @@ class Rl implements Um<Integer> {
       this.aIg = var2;
    }
 
-   public String i(Integer var1) {
+   public String format(Integer var1) {
       return this.aIg + ": " + this.aIg.getSettings()[var1];
    }
 }

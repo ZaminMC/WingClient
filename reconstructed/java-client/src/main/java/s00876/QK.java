@@ -13,7 +13,7 @@ class QK implements Ui<Integer> {
       this.aHM = var1;
    }
 
-   public void j(Integer var1) {
+   public void onChange(Integer var1) {
       db.getInstance().fK().k("ofVignette", var1);
    }
 }

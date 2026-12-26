@@ -13,7 +13,7 @@ class uN implements net.badlion.clientcommon.util.cx<String> {
       this.Py = var1;
    }
 
-   public void av(String var1) {
+   public void update(String var1) {
       aID var2 = new aID();
       var2.requestType = aIC.SEARCH_RESOURCE_PACKS;
       var2.keyword = var1;

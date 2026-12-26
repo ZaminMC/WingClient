@@ -11,7 +11,7 @@ class cY implements Function<Boolean, Boolean> {
       this.ceK = var1;
    }
 
-   public Boolean d(Boolean var1) {
+   public Boolean apply(Boolean var1) {
       if (var1 && net.badlion.a.db.minecraft.US() == null) {
          cV.a(this.ceK, 0.0);
          cV.b(this.ceK, 0.0);

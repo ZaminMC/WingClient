@@ -13,7 +13,7 @@ class pK implements net.badlion.clientcommon.util.cx<String> {
       this.KI = var1;
    }
 
-   public void av(String var1) {
+   public void update(String var1) {
       pJ.a(this.KI, var1);
       aBW var2 = pJ.d(this.KI).hx();
       if (var2 == aBW.OWN || var2 == aBW.ALL) {

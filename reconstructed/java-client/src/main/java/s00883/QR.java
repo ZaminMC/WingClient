@@ -18,7 +18,7 @@ class QR implements Um<Integer> {
       this.aHZ = var4;
    }
 
-   public String i(Integer var1) {
+   public String format(Integer var1) {
       return this.aHG.c(this.aHY, this.aHZ[var1]);
    }
 }

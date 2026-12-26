@@ -18,7 +18,7 @@ class QA implements Um<Integer> {
       this.aHP = var4;
    }
 
-   public String i(Integer var1) {
+   public String format(Integer var1) {
       return this.aHG.c(this.aHO, this.aHP[var1]);
    }
 }

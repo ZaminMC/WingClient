@@ -15,7 +15,7 @@ class iI implements adM<gL.a> {
       this.Bx = var1;
    }
 
-   public void d(gL.a var1) {
+   public void accept(gL.a var1) {
       iE.a(this.Bx, var1);
    }
 }

@@ -16,7 +16,7 @@ class As implements Function<Boolean, Boolean> {
       this.Yh = var1;
    }
 
-   public Boolean d(Boolean var1) {
+   public Boolean apply(Boolean var1) {
       this.Yh.setValue(var1);
       return var1;
    }

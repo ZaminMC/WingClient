@@ -26,7 +26,7 @@ public class bmf {
       this.i = var4;
    }
 
-   public int a() {
+   public int compareTo() {
       return this.d;
    }
 

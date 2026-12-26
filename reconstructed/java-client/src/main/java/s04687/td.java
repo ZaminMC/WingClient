@@ -13,7 +13,7 @@ class td implements net.badlion.clientcommon.util.cx<String> {
       this.NY = var1;
    }
 
-   public void av(String var1) {
+   public void update(String var1) {
       sZ.a(this.NY).gd(var1);
    }
 }

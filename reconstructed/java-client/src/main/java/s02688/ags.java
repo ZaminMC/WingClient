@@ -15,7 +15,7 @@ class ags implements Function<Boolean, Boolean> {
       this.bdG = var1;
    }
 
-   public Boolean d(Boolean var1) {
+   public Boolean apply(Boolean var1) {
       if (var1) {
          yM var2 = db.getInstance().fI().k(nc.rb());
          if (var2 != null) {

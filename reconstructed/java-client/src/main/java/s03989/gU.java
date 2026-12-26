@@ -15,7 +15,7 @@ class gU implements Function<Boolean, String> {
       this.Af = var1;
    }
 
-   public String e(Boolean var1) {
+   public String apply(Boolean var1) {
       return gQ.a(this.Af, var1);
    }
 }

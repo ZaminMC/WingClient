@@ -13,7 +13,7 @@ class Dp implements net.badlion.clientcommon.util.cx<Boolean> {
       this.acF = var1;
    }
 
-   public void f(Boolean var1) {
+   public void update(Boolean var1) {
       if (var1) {
          Dm.a(this.acF.acE).yl();
       }

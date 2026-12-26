@@ -17,7 +17,7 @@ class FM implements net.badlion.clientcommon.util.cx<Boolean> {
       this.agI = var3;
    }
 
-   public void f(Boolean var1) {
+   public void update(Boolean var1) {
       if (this.agH != null) {
          this.agH.onClick();
       } else {

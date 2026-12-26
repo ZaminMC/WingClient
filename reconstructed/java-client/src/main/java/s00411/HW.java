@@ -13,7 +13,7 @@ class HW implements net.badlion.clientcommon.util.cx<Boolean> {
       this.ajY = var1;
    }
 
-   public void f(Boolean var1) {
+   public void update(Boolean var1) {
       if (var1) {
          aCX var2 = db.getInstance().eY();
          aAi var3 = HT.c(this.ajY.ajX);

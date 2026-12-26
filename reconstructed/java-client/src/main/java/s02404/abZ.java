@@ -13,7 +13,7 @@ class abZ implements net.badlion.clientcommon.util.cx<Integer> {
       this.aVU = var1;
    }
 
-   public void b(Integer var1) {
+   public void update(Integer var1) {
       abW.a(this.aVU, var1);
    }
 }

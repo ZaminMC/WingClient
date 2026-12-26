@@ -15,7 +15,7 @@ class FJ implements net.badlion.clientcommon.util.cx<String> {
       this.agF = var2;
    }
 
-   public void av(String var1) {
+   public void update(String var1) {
       if (!var1.isEmpty()) {
          try {
             float var2 = Float.parseFloat(var1);

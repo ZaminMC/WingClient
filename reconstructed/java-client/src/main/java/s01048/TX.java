@@ -15,7 +15,7 @@ class TX implements Comparator<TQ> {
       this.aKF = var1;
    }
 
-   public int a(TQ var1, TQ var2) {
+   public int compare(TQ var1, TQ var2) {
       int var3 = Math.abs(var2.aKv - var1.aKv);
       int var4 = Math.abs(var2.aKw - var1.aKw);
       if (var3 == 0 && var4 == 0) {

@@ -17,7 +17,7 @@ class Rm implements Ui<Integer> {
       this.aIg = var3;
    }
 
-   public void j(Integer var1) {
+   public void onChange(Integer var1) {
       this.aHF.k(QX.a.access$000(this.aIg), var1);
    }
 }

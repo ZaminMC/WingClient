@@ -10,7 +10,7 @@ final class awK implements Comparator<awO> {
 
 
 
-   public int a(awO var1, awO var2) {
+   public int compare(awO var1, awO var2) {
       String var3 = var1.bkO();
       String var4 = var2.bkO();
       return var3.compareTo(var4);

@@ -13,7 +13,7 @@ class aT implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.ut
       this.cbP = var1;
    }
 
-   public void a(net.badlion.clientcommon.util.t.a var1) {
+   public void update(net.badlion.clientcommon.util.t.a var1) {
       if (var1.isSuccess()) {
          aQ.a(this.cbP, (Map)net.badlion.a.db.iQ.fromJson(var1.getContent(), new aU(this).getType()));
       }

@@ -15,7 +15,7 @@ class va implements net.badlion.clientcommon.util.cx<Boolean> {
       this.Qc = var1;
    }
 
-   public void f(Boolean var1) {
+   public void update(Boolean var1) {
       if (var1) {
          try {
             FileUtils.deleteDirectory(this.Qc.Qa.FX());

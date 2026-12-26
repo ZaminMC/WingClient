@@ -17,7 +17,7 @@ class jj implements net.badlion.clientcommon.util.cx<String> {
       this.BG = var3;
    }
 
-   public void av(String var1) {
+   public void update(String var1) {
       if (!var1.isEmpty()) {
          this.BF.b(new aDt(this.BG.getName()));
          this.BG.setName(this.BD.az(var1));

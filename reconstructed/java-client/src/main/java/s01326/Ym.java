@@ -15,7 +15,7 @@ class Ym implements Comparator<Yq> {
       this.aRd = var1;
    }
 
-   public int a(Yq var1, Yq var2) {
+   public int compare(Yq var1, Yq var2) {
       if (var1.isFavorite() && var2.isFavorite()) {
          return var1.getDisplayName().compareTo(var2.getDisplayName());
       } else if (var1.isFavorite()) {

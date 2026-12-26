@@ -15,7 +15,7 @@ class YF implements Comparator<YB> {
       this.aRQ = var1;
    }
 
-   public int a(YB var1, YB var2) {
+   public int compare(YB var1, YB var2) {
       if (var1.getName().equals("Vanilla")) {
          return -1;
       } else {

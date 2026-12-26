@@ -17,7 +17,7 @@ class HX implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.ty
       this.ajZ = var2;
    }
 
-   public void b(net.badlion.clientcommon.type.cosmetics.response.f var1) {
+   public void update(net.badlion.clientcommon.type.cosmetics.response.f var1) {
       if (!var1.isSuccess()) {
          db.getInstance()
             .fJ()

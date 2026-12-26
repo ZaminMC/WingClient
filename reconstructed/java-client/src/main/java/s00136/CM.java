@@ -13,7 +13,7 @@ class CM implements net.badlion.clientcommon.util.cx<String> {
       this.abB = var1;
    }
 
-   public void av(String var1) {
+   public void update(String var1) {
       if (CL.a(this.abB) != null) {
          if (CL.b(this.abB) != null) {
             CL.b(this.abB).dN(var1);

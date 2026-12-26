@@ -15,7 +15,7 @@ class lc implements net.badlion.clientcommon.util.cx<Boolean> {
       this.Dz = var2;
    }
 
-   public void f(Boolean var1) {
+   public void update(Boolean var1) {
       if (var1) {
          boolean var2 = this.Dz.Ws() || db.minecraft.VM().b(kW.qP(), this.Dz);
          if (var2) {

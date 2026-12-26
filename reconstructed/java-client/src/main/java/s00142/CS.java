@@ -10,7 +10,7 @@ final class CS implements Comparator<UD> {
 
 
 
-   public int a(UD var1, UD var2) {
+   public int compare(UD var1, UD var2) {
       if (var1.Wp() == UD.a.DIRECTORY && var2.Wp() != UD.a.DIRECTORY) {
          return -1;
       } else {

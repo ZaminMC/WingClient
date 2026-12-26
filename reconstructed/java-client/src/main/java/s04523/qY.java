@@ -13,7 +13,7 @@ class qY implements net.badlion.clientcommon.util.cx<String> {
       this.LU = var1;
    }
 
-   public void av(String var1) {
+   public void update(String var1) {
       this.LU.BX.aK(var1);
    }
 }

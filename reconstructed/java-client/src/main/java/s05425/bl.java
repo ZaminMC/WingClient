@@ -11,7 +11,7 @@ class bl implements net.badlion.clientcommon.util.cx<bh.a> {
       this.cca = var1;
    }
 
-   public void a(bh.a var1) {
+   public void update(bh.a var1) {
       bh.a(this.cca, var1);
    }
 }

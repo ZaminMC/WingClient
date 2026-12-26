@@ -15,7 +15,7 @@ class asS implements Function<Boolean, Boolean> {
       this.bYg = var1;
    }
 
-   public Boolean d(Boolean var1) {
+   public Boolean apply(Boolean var1) {
       if (var1 && this.bYg.a(asV.LOCK_ITEMS_IN_INVENTORY)) {
          Us var2 = db.minecraft;
          Wr var3 = var2.US();

@@ -16,7 +16,7 @@ class HH implements net.badlion.clientcommon.util.cx<String> {
       this.ajD = var1;
    }
 
-   public void av(String var1) {
+   public void update(String var1) {
       if (!var1.isEmpty()) {
          try {
             File var2 = new File(HE.d(this.ajD).getParent(), var1);

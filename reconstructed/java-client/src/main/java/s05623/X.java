@@ -137,7 +137,7 @@ public class X {
          return this.command.hashCode() ^ this.priority;
       }
 
-      public int a(X.a var1) {
+      public int compareTo(X.a var1) {
          return var1.priority - this.priority == 0 ? this.command.compareTo(var1.command) : var1.priority - this.priority;
       }
 

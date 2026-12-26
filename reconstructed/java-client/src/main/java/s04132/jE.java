@@ -15,7 +15,7 @@ class jE implements Comparator<aCU> {
       this.BR = var1;
    }
 
-   public int a(aCU var1, aCU var2) {
+   public int compare(aCU var1, aCU var2) {
       return Boolean.compare(var2.isActive(), var1.isActive());
    }
 }

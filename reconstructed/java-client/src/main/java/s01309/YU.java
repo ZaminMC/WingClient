@@ -15,7 +15,7 @@ class YU implements net.badlion.clientcommon.util.cx<Boolean> {
       this.aSh = var2;
    }
 
-   public void f(Boolean var1) {
+   public void update(Boolean var1) {
       YS.aoz().update(var1);
       net.badlion.clientcommon.util.cx var2 = this.aSh.aoO();
       if (var2 != null) {

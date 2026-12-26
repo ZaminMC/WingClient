@@ -10,7 +10,7 @@ final class aMK implements Comparator<aMQ> {
 
 
 
-   public int a(aMQ var1, aMQ var2) {
+   public int compare(aMQ var1, aMQ var2) {
       if ("OFF".equals(var1.cRw) && "(internal)".equals(var2.cRw)) {
          return -1;
       } else if ("(internal)".equals(var1.cRw) && "OFF".equals(var2.cRw)) {

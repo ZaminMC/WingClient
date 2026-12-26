@@ -9,7 +9,7 @@ class pz implements net.badlion.clientcommon.util.cx<String> {
       this.Kq = var1;
    }
 
-   public void av(String var1) {
+   public void update(String var1) {
       py.a(this.Kq, System.currentTimeMillis());
       VJ var2 = null;
 

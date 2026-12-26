@@ -13,7 +13,7 @@ class ate implements net.badlion.clientcommon.util.cx<String> {
       this.bYw = var1;
    }
 
-   public void av(String var1) {
+   public void update(String var1) {
       if (!var1.isEmpty()) {
          try {
             int var2 = Integer.parseInt(var1);

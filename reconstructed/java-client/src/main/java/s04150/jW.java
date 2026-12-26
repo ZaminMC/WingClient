@@ -13,7 +13,7 @@ class jW implements net.badlion.clientcommon.util.cx<String> {
       this.Ce = var1;
    }
 
-   public void av(String var1) {
+   public void update(String var1) {
       this.Ce.BJ.aK(var1);
    }
 }

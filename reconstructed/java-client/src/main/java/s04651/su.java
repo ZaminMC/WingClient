@@ -15,7 +15,7 @@ class su implements Function<Boolean, Boolean> {
       this.Nn = var1;
    }
 
-   public Boolean d(Boolean var1) {
+   public Boolean apply(Boolean var1) {
       if (var1) {
          sr.c(this.Nn).value = false;
 

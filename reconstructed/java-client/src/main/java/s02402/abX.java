@@ -15,7 +15,7 @@ class abX implements Function<Boolean, Boolean> {
       this.aVU = var1;
    }
 
-   public Boolean d(Boolean var1) {
+   public Boolean apply(Boolean var1) {
       if (abW.a(this.aVU).isTrue() && var1) {
          abW.a(this.aVU, !abW.b(this.aVU));
       } else if (abW.a(this.aVU).isFalse()) {

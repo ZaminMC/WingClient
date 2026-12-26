@@ -15,7 +15,7 @@ class ec implements Function<Boolean, Boolean> {
       this.oI = var1;
    }
 
-   public Boolean d(Boolean var1) {
+   public Boolean apply(Boolean var1) {
       if (var1 && db.minecraft.US() == null && !db.getInstance().fC().ayv()) {
          db.getInstance().fI().h(nc.rb());
          return true;

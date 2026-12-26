@@ -15,7 +15,7 @@ class EK implements net.badlion.clientcommon.util.cx<String> {
       this.aeU = var2;
    }
 
-   public void av(String var1) {
+   public void update(String var1) {
       if (var1.length() > 0) {
          try {
             int var2 = Integer.parseInt(var1);

@@ -11,7 +11,7 @@ class dd implements Function<Boolean, Boolean> {
       this.ceO = var1;
    }
 
-   public Boolean d(Boolean var1) {
+   public Boolean apply(Boolean var1) {
       if (var1 && net.badlion.a.db.minecraft.US() == null) {
          db.a(this.ceO).setValue(!db.a(this.ceO).getValue());
          return true;

@@ -17,7 +17,7 @@ class QC implements Um<Double> {
       this.aHR = var3;
    }
 
-   public String a(Double var1) {
+   public String format(Double var1) {
       return this.aHG.c(this.aHR, var1);
    }
 }

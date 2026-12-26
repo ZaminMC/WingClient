@@ -13,7 +13,7 @@ class ic implements net.badlion.clientcommon.util.cx<Boolean> {
       this.AL = var1;
    }
 
-   public void f(Boolean var1) {
+   public void update(Boolean var1) {
       if (var1) {
          dE var2 = db.getInstance().fu();
          if (!var2.hn()) {

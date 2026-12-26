@@ -17,7 +17,7 @@ class sk implements net.badlion.clientcommon.util.cx<String> {
       this.MT = var1;
    }
 
-   public void av(String var1) {
+   public void update(String var1) {
       if (!var1.isEmpty()) {
          sg.a var2 = sg.a(this.MT);
          if (!var1.endsWith(".mcpr")) {

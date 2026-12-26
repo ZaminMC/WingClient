@@ -17,7 +17,7 @@ class qR implements Function<Boolean, Boolean> {
       this.LL = var2;
    }
 
-   public Boolean d(Boolean var1) {
+   public Boolean apply(Boolean var1) {
       if (var1) {
          qM.a(this.LJ).add(this.LL);
       } else {

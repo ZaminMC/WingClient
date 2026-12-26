@@ -13,7 +13,7 @@ class r implements net.badlion.clientcommon.util.cx<g.a> {
       this.bZz = var2;
    }
 
-   public void a(g.a var1) {
+   public void update(g.a var1) {
       g.b.a(this.bZz, var1);
       this.bZA.bZw.refreshSettingsPage();
    }

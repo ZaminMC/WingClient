@@ -15,7 +15,7 @@ class yR implements Function<Boolean, Boolean> {
       this.UT = var1;
    }
 
-   public Boolean d(Boolean var1) {
+   public Boolean apply(Boolean var1) {
       return var1 && !db.getInstance().fC().ayv() ? this.UT.h(iE.class) : false;
    }
 }

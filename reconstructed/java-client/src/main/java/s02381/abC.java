@@ -17,7 +17,7 @@ class abC implements net.badlion.clientcommon.util.cx<String> {
       this.aUU = var2;
    }
 
-   public void av(String var1) {
+   public void update(String var1) {
       try {
          String var2 = var1.toLowerCase(Locale.ROOT).replace(" ", "_");
          Vg var3 = net.badlion.clientcommon.util.aW.H(var2, 0);

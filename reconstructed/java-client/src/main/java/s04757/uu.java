@@ -13,7 +13,7 @@ class uu implements net.badlion.clientcommon.util.cx<Integer> {
       this.Pl = var1;
    }
 
-   public void b(Integer var1) {
+   public void update(Integer var1) {
       this.Pl.update();
    }
 }

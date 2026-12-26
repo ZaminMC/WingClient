@@ -13,7 +13,7 @@ class Cn implements net.badlion.clientcommon.util.cx<Integer> {
       this.aax = var1;
    }
 
-   public void b(Integer var1) {
+   public void update(Integer var1) {
       int var2 = 0;
 
       for (Ci var4 : (Iterable<Ci>) Ck.c(this.aax)) {

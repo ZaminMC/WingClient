@@ -21,7 +21,7 @@ class CG implements Comparator<Preset> {
       this.abo = var3;
    }
 
-   public int a(Preset var1, Preset var2) {
+   public int compare(Preset var1, Preset var2) {
       return !this.abn.bed().equals(var1) && !this.abn.bed().equals(var2)
          ? -Boolean.compare(this.abo.contains(var1), this.abo.contains(var2))
          : -Boolean.compare(this.abn.bed().equals(var1), this.abn.bed().equals(var2));

@@ -15,7 +15,7 @@ class La implements Comparator<aGa> {
       this.aqT = var1;
    }
 
-   public int a(aGa var1, aGa var2) {
+   public int compare(aGa var1, aGa var2) {
       if (var1.bxo() == aGe.OFFLINE && var2.bxo() != aGe.OFFLINE) {
          return 1;
       } else {

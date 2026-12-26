@@ -17,7 +17,7 @@ class aaB implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.u
       this.aTn = var1;
    }
 
-   public void a(net.badlion.clientcommon.util.t.a var1) {
+   public void update(net.badlion.clientcommon.util.t.a var1) {
       if (!var1.isSuccess()) {
          aaz.access$000().warn("Failed to fetch AutoGG contents: " + var1.bAr().name());
       } else {

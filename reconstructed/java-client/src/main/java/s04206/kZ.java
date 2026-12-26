@@ -15,7 +15,7 @@ class kZ implements net.badlion.clientcommon.util.cx<String> {
       this.Dz = var2;
    }
 
-   public void av(String var1) {
+   public void update(String var1) {
       UD var2 = new UD(var1, db.minecraft.VM().a(false, var1));
       var2.setPath(this.Dz.getPath() + "/");
       var2.h(this.Dz);

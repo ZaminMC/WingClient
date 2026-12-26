@@ -11,7 +11,7 @@ class B implements Function<Boolean, Boolean> {
       this.caa = var1;
    }
 
-   public Boolean d(Boolean var1) {
+   public Boolean apply(Boolean var1) {
       if (var1 && this.caa.isEnabled()) {
          z.bZX = 0;
          return true;

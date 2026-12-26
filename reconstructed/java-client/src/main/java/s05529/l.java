@@ -11,7 +11,7 @@ class l implements net.badlion.clientcommon.util.cx<String> {
       this.bZx = var2;
    }
 
-   public void av(String var1) {
+   public void update(String var1) {
       g.c.b(this.bZx, var1);
    }
 }

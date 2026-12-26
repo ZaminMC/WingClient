@@ -15,7 +15,7 @@ class Ff implements net.badlion.clientcommon.util.cu<String> {
       this.afI = var2;
    }
 
-   public float cc(String var1) {
+   public float f(String var1) {
       return db.customFontManager.a(MT.OPEN_SANS_BOLD, this.afI, var1);
    }
 }

@@ -15,7 +15,7 @@ class sw implements Function<Boolean, Boolean> {
       this.Nw = var1;
    }
 
-   public Boolean d(Boolean var1) {
+   public Boolean apply(Boolean var1) {
       sv.a(this.Nw).cu(var1);
       return var1;
    }

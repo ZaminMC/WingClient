@@ -15,7 +15,7 @@ class xd implements Function<net.badlion.a.xo, String> {
       this.RV = var1;
    }
 
-   public String b(net.badlion.a.xo var1) {
+   public String apply(net.badlion.a.xo var1) {
       return var1.toString();
    }
 }

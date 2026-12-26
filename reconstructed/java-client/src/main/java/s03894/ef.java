@@ -11,7 +11,7 @@ class ef implements Function<Boolean, Boolean> {
       this.oJ = var1;
    }
 
-   public Boolean d(Boolean var1) {
+   public Boolean apply(Boolean var1) {
       if (var1 && db.minecraft.US() == null && !db.getInstance().fC().ayv()) {
          db.getInstance().fI().h(ky.class);
          return true;

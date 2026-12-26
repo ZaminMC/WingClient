@@ -95,7 +95,7 @@ public class MP {
       }
    }
 
-   public void a(ML var1) {
+   public void compareTo(ML var1) {
       if (!var1.isLoaded()) {
          MR var2 = this.Px();
          if (!var2.b(var1)) {

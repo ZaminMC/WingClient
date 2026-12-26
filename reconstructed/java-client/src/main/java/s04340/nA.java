@@ -13,7 +13,7 @@ class nA implements net.badlion.clientcommon.util.cx<String> {
       this.He = var1;
    }
 
-   public void av(String var1) {
+   public void update(String var1) {
       nz.a(this.He).rE();
       nz.b(this.He);
       nz.a(this.He).l(nz.a(this.He, var1));

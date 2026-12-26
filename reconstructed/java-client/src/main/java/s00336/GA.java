@@ -13,7 +13,7 @@ class GA implements net.badlion.clientcommon.util.cx<Integer> {
       this.ail = var1;
    }
 
-   public void b(Integer var1) {
+   public void update(Integer var1) {
       Gz.a(this.ail);
    }
 }

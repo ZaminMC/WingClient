@@ -13,7 +13,7 @@ class Ra implements net.badlion.clientcommon.util.ac<Boolean> {
       this.aIk = var1;
    }
 
-   public void o(Boolean var1) {
+   public void accept(Boolean var1) {
       if (var1) {
          db.minecraft.getGameSettings().ahU();
          Sf var2 = new Sf(this.aIk.aIi.aJp);

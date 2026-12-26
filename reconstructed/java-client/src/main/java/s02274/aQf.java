@@ -16,7 +16,7 @@ class aQf implements net.badlion.clientcommon.util.cx<Boolean> {
       this.cWW = var1;
    }
 
-   public void f(Boolean var1) {
+   public void update(Boolean var1) {
       if (var1) {
          db.jI.md();
 

@@ -15,7 +15,7 @@ class auM implements net.badlion.clientcommon.util.cx<String> {
       this.cif = var2;
    }
 
-   public void av(String var1) {
+   public void update(String var1) {
       try {
          if (db.getInstance().fr().is1_12AndUp()) {
             return;

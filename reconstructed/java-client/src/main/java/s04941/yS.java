@@ -17,7 +17,7 @@ class yS implements Function<Boolean, Boolean> {
       this.UU = var2;
    }
 
-   public Boolean d(Boolean var1) {
+   public Boolean apply(Boolean var1) {
       return var1 ? this.UT.h(this.UU) : false;
    }
 }

@@ -13,7 +13,7 @@ class aaI implements net.badlion.clientcommon.util.cx<String> {
       this.aTp = var1;
    }
 
-   public void av(String var1) {
+   public void update(String var1) {
       aaz.b(this.aTp.aTn).update(null);
    }
 }

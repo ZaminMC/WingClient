@@ -15,7 +15,7 @@ class agk implements Function<Boolean, Boolean> {
       this.bdG = var1;
    }
 
-   public Boolean d(Boolean var1) {
+   public Boolean apply(Boolean var1) {
       if (var1) {
          agf.c(this.bdG).setValue(!agf.c(this.bdG).getValue());
       }

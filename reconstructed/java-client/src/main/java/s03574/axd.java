@@ -9,7 +9,7 @@ class axd implements net.badlion.clientcommon.util.cx<Float> {
       this.clw = var1;
    }
 
-   public void a(Float var1) {
+   public void update(Float var1) {
       db.jA.m(var1.floatValue() * 16.0);
    }
 }

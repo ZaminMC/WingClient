@@ -15,7 +15,7 @@ class tm implements Function<Boolean, Boolean> {
       this.NY = var1;
    }
 
-   public Boolean d(Boolean var1) {
+   public Boolean apply(Boolean var1) {
       sZ.a(this.NY).azx().setValue(var1);
       return sZ.a(this.NY).azx().getValue();
    }

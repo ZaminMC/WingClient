@@ -19,7 +19,7 @@ class adC implements adM<acx.a> {
       this.aWO = var3;
    }
 
-   public void b(acx.a var1) {
+   public void accept(acx.a var1) {
       var1.h(this.aWN, this.aWO.atQ()).j(var1.ab("coinsHover"), this.aWN, this.aWO.atS(), this.aWO.atU()).send();
    }
 }

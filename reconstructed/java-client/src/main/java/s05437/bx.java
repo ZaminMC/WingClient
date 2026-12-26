@@ -13,7 +13,7 @@ class bx implements net.badlion.clientcommon.util.cx<String> {
       this.ccA = var2;
    }
 
-   public void av(String var1) {
+   public void update(String var1) {
       this.ccA.fO(var1);
    }
 }

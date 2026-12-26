@@ -17,7 +17,7 @@ class acE implements adM<acx.a> {
       this.aWl = var2;
    }
 
-   public void b(acx.a var1) {
+   public void accept(acx.a var1) {
       for (String var3 : this.aWl.a(aaN.aTx).auw()) {
          var1.i(var3);
       }

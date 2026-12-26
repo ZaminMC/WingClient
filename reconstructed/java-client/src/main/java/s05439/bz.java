@@ -13,7 +13,7 @@ class bz implements net.badlion.clientcommon.util.cx<String> {
       this.ccA = var2;
    }
 
-   public void av(String var1) {
+   public void update(String var1) {
       try {
          this.ccA.hs(Integer.parseInt(var1));
       } catch (NumberFormatException var3) {

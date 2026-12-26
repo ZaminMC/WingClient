@@ -8,6 +8,6 @@ final class ado implements adK<adF, adk> {
 
 
 
-   public void a(adF var1, adk var2) {
+   public void accept(adF var1, adk var2) {
    }
 }

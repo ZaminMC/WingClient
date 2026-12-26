@@ -15,7 +15,7 @@ class Eg implements net.badlion.clientcommon.util.cx<String> {
       this.adw = var1;
    }
 
-   public void av(String var1) {
+   public void update(String var1) {
       if (Ef.a(this.adw).isHidden()) {
          JsonObject var2 = new JsonObject();
          var2.addProperty("type", "escape_menu_blc");

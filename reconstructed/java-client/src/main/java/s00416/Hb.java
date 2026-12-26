@@ -13,7 +13,7 @@ class Hb implements net.badlion.clientcommon.util.cx<Boolean> {
       this.aiJ = var1;
    }
 
-   public void f(Boolean var1) {
+   public void update(Boolean var1) {
       if (var1) {
          db.getInstance().fJ().a(new aHI().lM(LC.b("Mod Profile Delete")).lN(LC.b("Deleting mod profile...")).a(aHH.a.INFO).byS());
          db.getInstance().fU().L(GU.e(this.aiJ).anH());

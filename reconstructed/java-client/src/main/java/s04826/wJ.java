@@ -13,7 +13,7 @@ class wJ implements net.badlion.clientcommon.util.cx<String> {
       this.Rx = var1;
    }
 
-   public void av(String var1) {
+   public void update(String var1) {
       if (var1.isEmpty()) {
          if (this.Rx.Rm) {
             this.Rx.xv();

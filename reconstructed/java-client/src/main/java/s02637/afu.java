@@ -18,7 +18,7 @@ class afu implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.u
       this.bbD = var1;
    }
 
-   public void a(net.badlion.clientcommon.util.t.a var1) {
+   public void update(net.badlion.clientcommon.util.t.a var1) {
       if (var1.isSuccess()) {
          try {
             aft.a(this.bbD).set(db.iR.fromJson(var1.getContent(), new afv(this).getType()));

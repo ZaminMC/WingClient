@@ -13,6 +13,6 @@ class sD implements net.badlion.clientcommon.util.cx<Boolean> {
       this.NL = var1;
    }
 
-   public void f(Boolean var1) {
+   public void update(Boolean var1) {
    }
 }

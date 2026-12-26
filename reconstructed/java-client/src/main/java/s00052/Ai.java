@@ -17,7 +17,7 @@ class Ai implements net.badlion.clientcommon.util.cu<String> {
       this.XX = var3;
    }
 
-   public float cc(String var1) {
+   public float f(String var1) {
       return Ah.a(this.XY, var1, this.XW, this.XX);
    }
 }

@@ -12,7 +12,7 @@ class di implements Function<Boolean, Boolean> {
       this.cff = var1;
    }
 
-   public Boolean d(Boolean var1) {
+   public Boolean apply(Boolean var1) {
       if (var1 && net.badlion.a.db.minecraft.US() == null && this.cff.isEnabled()) {
          net.badlion.a.db.getInstance().fI().k(pm.class);
          return true;

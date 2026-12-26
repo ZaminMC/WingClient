@@ -17,7 +17,7 @@ class Qo implements Ui<Integer> {
       this.aHD = var3;
    }
 
-   public void j(Integer var1) {
+   public void onChange(Integer var1) {
       this.aHF.k(Qm.a.access$000(this.aHD), var1);
    }
 }

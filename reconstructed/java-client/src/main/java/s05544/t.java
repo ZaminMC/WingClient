@@ -11,7 +11,7 @@ class t implements net.badlion.clientcommon.util.cx<String> {
       this.bZz = var2;
    }
 
-   public void av(String var1) {
+   public void update(String var1) {
       g.b.a(this.bZz, var1.trim());
    }
 }

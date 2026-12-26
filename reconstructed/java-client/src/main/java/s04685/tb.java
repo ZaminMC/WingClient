@@ -15,7 +15,7 @@ class tb implements Function<Boolean, Boolean> {
       this.NY = var1;
    }
 
-   public Boolean d(Boolean var1) {
+   public Boolean apply(Boolean var1) {
       sZ.a(this.NY).azz().setValue(var1);
       return var1;
    }

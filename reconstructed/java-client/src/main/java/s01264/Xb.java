@@ -10,7 +10,7 @@ final class Xb implements Function<String, Xl> {
 
 
 
-   public Xl eF(String var1) {
+   public Xl apply(String var1) {
       return WY.getComponentWithFormattingCodesFromParagraph(var1);
    }
 }

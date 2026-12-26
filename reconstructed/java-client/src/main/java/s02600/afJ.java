@@ -15,7 +15,7 @@ class afJ implements Function<Boolean, Boolean> {
       this.bbZ = var1;
    }
 
-   public Boolean d(Boolean var1) {
+   public Boolean apply(Boolean var1) {
       if (var1
          && !db.getInstance().fC().ayv()
          && this.bbZ.isEnabled()

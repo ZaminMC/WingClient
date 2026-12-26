@@ -13,7 +13,7 @@ class GJ implements net.badlion.clientcommon.util.cx<Integer> {
       this.aiv = var1;
    }
 
-   public void b(Integer var1) {
+   public void update(Integer var1) {
       this.aiv.bq(var1);
    }
 }

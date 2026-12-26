@@ -13,7 +13,7 @@ class QD implements Ui<Double> {
       this.aHM = var1;
    }
 
-   public void b(Double var1) {
+   public void onChange(Double var1) {
       db.getInstance().fK().k("ofFogStart", var1);
    }
 }

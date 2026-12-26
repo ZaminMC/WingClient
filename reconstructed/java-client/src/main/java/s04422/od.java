@@ -10,7 +10,7 @@ final class od implements Comparator<aoH> {
 
 
 
-   public int a(aoH var1, aoH var2) {
+   public int compare(aoH var1, aoH var2) {
       return Double.compare(var2.c(nY.AVG_BIN), var1.c(nY.AVG_BIN));
    }
 }

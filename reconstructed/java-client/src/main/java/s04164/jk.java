@@ -17,7 +17,7 @@ class jk implements net.badlion.clientcommon.util.cx<Boolean> {
       this.BG = var3;
    }
 
-   public void f(Boolean var1) {
+   public void update(Boolean var1) {
       if (var1) {
          this.BF.b(this.BG);
          this.BF.buM().remove(this.BG);

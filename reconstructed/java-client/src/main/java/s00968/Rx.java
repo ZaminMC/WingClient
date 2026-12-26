@@ -13,7 +13,7 @@ class Rx implements Um<Integer> {
       this.aIn = var1;
    }
 
-   public String i(Integer var1) {
+   public String format(Integer var1) {
       return Rq.a.CHUNK_UPDATES.toString() + ": " + var1;
    }
 }

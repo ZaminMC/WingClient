@@ -13,7 +13,7 @@ class lR implements net.badlion.clientcommon.util.cx<String> {
       this.Ed = var1;
    }
 
-   public void av(String var1) {
+   public void update(String var1) {
       lQ.a(this.Ed, var1);
    }
 }

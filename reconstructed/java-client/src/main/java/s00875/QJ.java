@@ -18,7 +18,7 @@ class QJ implements Um<Integer> {
       this.aHV = var4;
    }
 
-   public String i(Integer var1) {
+   public String format(Integer var1) {
       return this.aHG.c(this.aHU, this.aHV[var1]);
    }
 }

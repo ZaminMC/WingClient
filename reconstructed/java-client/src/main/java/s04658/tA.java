@@ -13,7 +13,7 @@ class tA implements net.badlion.clientcommon.util.cx<String> {
       this.Oi = var1;
    }
 
-   public void av(String var1) {
+   public void update(String var1) {
       if (!var1.isEmpty() && ty.wG().matcher(var1).matches()) {
          long var2 = ty.a(this.Oi, var1);
          if (var2 > ty.a(this.Oi).end.longValue()) {

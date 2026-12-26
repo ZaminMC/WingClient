@@ -15,7 +15,7 @@ class I implements cx<net.badlion.clientcommon.util.t.a> {
       this.bHU = var1;
    }
 
-   public void a(net.badlion.clientcommon.util.t.a var1) {
+   public void update(net.badlion.clientcommon.util.t.a var1) {
       if (!var1.isSuccess()) {
          this.bHU.aTS();
       } else {

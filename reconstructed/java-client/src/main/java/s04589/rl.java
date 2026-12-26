@@ -15,7 +15,7 @@ class rl implements Comparator<YB> {
       this.Mc = var1;
    }
 
-   public int a(YB var1, YB var2) {
+   public int compare(YB var1, YB var2) {
       return Integer.compare(var1.anU(), var2.anU());
    }
 }

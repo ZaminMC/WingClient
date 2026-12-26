@@ -15,7 +15,7 @@ class afq implements Comparator<afm> {
       this.bbt = var1;
    }
 
-   public int a(afm var1, afm var2) {
+   public int compare(afm var1, afm var2) {
       return Integer.compare(var2.axl().length(), var1.axl().length());
    }
 }

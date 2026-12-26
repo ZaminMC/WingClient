@@ -17,7 +17,7 @@ class rL implements Function<Boolean, Boolean> {
       this.Mx = var2;
    }
 
-   public Boolean d(Boolean var1) {
+   public Boolean apply(Boolean var1) {
       this.Mx.jj().setEnabled(var1);
       return var1;
    }

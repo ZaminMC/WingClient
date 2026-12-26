@@ -15,7 +15,7 @@ class dZ implements Function<Boolean, Boolean> {
       this.oH = var1;
    }
 
-   public Boolean d(Boolean var1) {
+   public Boolean apply(Boolean var1) {
       if (var1 && db.minecraft.US() == null && !db.getInstance().fC().ayv() && awE.ckW != null) {
          db.getInstance().fI().h(wf.class);
          return true;

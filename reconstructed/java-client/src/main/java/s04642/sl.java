@@ -13,7 +13,7 @@ class sl implements net.badlion.clientcommon.util.cx<Boolean> {
       this.MT = var1;
    }
 
-   public void f(Boolean var1) {
+   public void update(Boolean var1) {
       if (var1) {
          sg.a var2 = sg.a(this.MT);
          if (var2 != null) {

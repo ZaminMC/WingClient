@@ -10,7 +10,7 @@ final class auZ implements Comparator<auW> {
 
 
 
-   public int a(auW var1, auW var2) {
+   public int compare(auW var1, auW var2) {
       return Long.compare(var2.getTimestamp(), var1.getTimestamp());
    }
 }

@@ -10,7 +10,7 @@ final class vA implements Comparator<WK> {
 
 
 
-   public int a(WK var1, WK var2) {
+   public int compare(WK var1, WK var2) {
       long var3 = 0L;
       long var5 = 0L;
       if (var1.getResourcePackFile() != null) {

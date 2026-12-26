@@ -15,7 +15,7 @@ class Ba implements net.badlion.clientcommon.util.cx<String> {
       this.Zz = var1;
    }
 
-   public void av(String var1) {
+   public void update(String var1) {
       if (var1.length() < AZ.a(this.Zz).getMaxLength()) {
          if (!AZ.a(this.Zz).getClasses().contains("color-picker-popup-effect-input-max")) {
             AZ.a(this.Zz).bT("color-picker-popup-effect-input-max");

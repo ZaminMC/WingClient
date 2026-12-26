@@ -13,7 +13,7 @@ class Bm implements net.badlion.clientcommon.util.cx<Boolean> {
       this.ZJ = var1;
    }
 
-   public void f(Boolean var1) {
+   public void update(Boolean var1) {
       this.ZJ.ZI.ZF.pV();
    }
 }

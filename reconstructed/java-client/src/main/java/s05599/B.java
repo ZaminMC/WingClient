@@ -11,7 +11,7 @@ final class B implements cx<t.a> {
 
 
 
-   public void a(t.a var1) {
+   public void update(t.a var1) {
       String var2 = var1.getContent();
       if (var1.isSuccess() && !var2.isEmpty() && !var2.startsWith("<?xml")) {
          A.B((Map)db.iR.fromJson(var2, new C(this).getType()));

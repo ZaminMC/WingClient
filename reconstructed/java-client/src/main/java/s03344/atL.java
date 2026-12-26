@@ -13,7 +13,7 @@ class atL implements net.badlion.clientcommon.util.cx<net.badlion.a.aui> {
       this.cfo = var1;
    }
 
-   public void a(net.badlion.a.aui var1) {
+   public void update(net.badlion.a.aui var1) {
       atE.a(this.cfo, var1);
       this.cfo.bgA();
    }

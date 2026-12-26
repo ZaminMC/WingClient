@@ -91,7 +91,7 @@ public class bgl {
       return this.e == null || this.d != null && this.d.d();
    }
 
-   public void a(Map<jy, bgl> var1) {
+   public void deserialize(Map<jy, bgl> var1) {
       if (this.e != null) {
          this.d = (bgl)var1.get(this.e);
       }

@@ -13,7 +13,7 @@ class io implements net.badlion.clientcommon.util.cx<String> {
       this.Bb = var1;
    }
 
-   public void av(String var1) {
+   public void update(String var1) {
       if (im.c(this.Bb) == im.a.FRIENDS) {
          im.d(this.Bb).aK(var1);
          im.e(this.Bb).aK(var1);

@@ -13,7 +13,7 @@ class axc implements net.badlion.clientcommon.util.cx<Float> {
       this.clw = var1;
    }
 
-   public void a(Float var1) {
+   public void update(Float var1) {
       db.jA.cq((int)(1024.0F * var1));
    }
 }

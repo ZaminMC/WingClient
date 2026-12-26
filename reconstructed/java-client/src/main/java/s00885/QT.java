@@ -18,7 +18,7 @@ class QT implements Um<Integer> {
       this.aIb = var4;
    }
 
-   public String i(Integer var1) {
+   public String format(Integer var1) {
       return this.aHG.c(this.aIa, this.aIb[var1]);
    }
 }

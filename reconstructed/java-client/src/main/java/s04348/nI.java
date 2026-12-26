@@ -24,7 +24,7 @@ class nI implements Function<Boolean, Boolean> {
       this.Hr = var4;
    }
 
-   public Boolean d(Boolean var1) {
+   public Boolean apply(Boolean var1) {
       if (this.Hp == null) {
          this.Hq.put(nG.a(this.Ho), new HashSet());
       }

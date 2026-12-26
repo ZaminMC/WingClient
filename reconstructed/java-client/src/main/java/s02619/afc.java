@@ -15,7 +15,7 @@ class afc implements Function<Boolean, Boolean> {
       this.baX = var1;
    }
 
-   public Boolean d(Boolean var1) {
+   public Boolean apply(Boolean var1) {
       if (var1 && db.minecraft.US() == null && this.baX.isEnabled()) {
          afa.a(this.baX, !afa.a(this.baX));
          String var2 = afa.a(this.baX) ? LC.b("Name Tags are now hidden") : LC.b("Name Tags are no longer hidden");

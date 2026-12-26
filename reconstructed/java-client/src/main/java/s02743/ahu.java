@@ -15,7 +15,7 @@ class ahu implements Comparator<ahG> {
       this.bfB = var1;
    }
 
-   public int a(ahG var1, ahG var2) {
+   public int compare(ahG var1, ahG var2) {
       return Long.compare(var1.aBb().getTime(), var2.aBb().getTime());
    }
 }

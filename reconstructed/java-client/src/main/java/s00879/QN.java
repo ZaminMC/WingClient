@@ -14,7 +14,7 @@ class QN implements Ui<String> {
       this.aHX = var2;
    }
 
-   public void dx(String var1) {
+   public void onChange(String var1) {
       for (int var2 = 0; var2 < this.aHX.length; var2++) {
          if (this.aHX[var2].equalsIgnoreCase(var1)) {
             db.minecraft.getGameSettings().dz(var2);

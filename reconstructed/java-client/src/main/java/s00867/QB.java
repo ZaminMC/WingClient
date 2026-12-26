@@ -18,7 +18,7 @@ class QB implements Ui<Integer> {
       this.aHF = var4;
    }
 
-   public void j(Integer var1) {
+   public void onChange(Integer var1) {
       boolean var2 = this.aHQ.equals(this.aHP[var1]);
       this.aHF.k("ofFogType", var2 ? 2 : 3);
       db.getInstance().getActiveModProfile().getBetterframesConfig().getNoFog().setValue(!var2);

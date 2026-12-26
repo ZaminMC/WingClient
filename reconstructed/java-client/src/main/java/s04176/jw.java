@@ -17,7 +17,7 @@ class jw implements net.badlion.clientcommon.util.cx<Boolean> {
       this.BV = var2;
    }
 
-   public void f(Boolean var1) {
+   public void update(Boolean var1) {
       if (var1) {
          if (this.BR.BL == aNG.SPRAYS) {
             this.BV.setValue(false);

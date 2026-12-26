@@ -13,7 +13,7 @@ class vI implements net.badlion.clientcommon.util.cx<Integer> {
       this.Qt = var1;
    }
 
-   public void b(Integer var1) {
+   public void update(Integer var1) {
       awE.ckX.dX(var1);
       awE.bkM();
    }

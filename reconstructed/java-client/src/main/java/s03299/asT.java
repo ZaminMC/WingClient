@@ -15,7 +15,7 @@ class asT implements Function<Boolean, Boolean> {
       this.bYg = var1;
    }
 
-   public Boolean d(Boolean var1) {
+   public Boolean apply(Boolean var1) {
       if (!var1 || !this.bYg.a(asV.DEATH_COUNTER)) {
          return var1;
       } else if (!db.minecraft.Vt()) {

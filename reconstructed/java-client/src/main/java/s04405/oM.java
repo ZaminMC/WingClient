@@ -15,7 +15,7 @@ class oM implements net.badlion.clientcommon.util.cx<String> {
       this.Jq = var1;
    }
 
-   public void av(String var1) {
+   public void update(String var1) {
       if (var1.isEmpty()) {
          for (Im var8 : (Iterable<Im>) oL.a(this.Jq)) {
             zI var9 = var8.BC();

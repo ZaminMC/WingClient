@@ -13,7 +13,7 @@ class aty implements net.badlion.clientcommon.util.cx<Boolean> {
       this.bZf = var1;
    }
 
-   public void f(Boolean var1) {
+   public void update(Boolean var1) {
       atn.a(this.bZf, true);
       atn.b(this.bZf).setValue(var1);
       atn.c(this.bZf).update(var1);

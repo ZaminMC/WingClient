@@ -15,7 +15,7 @@ class abl implements Function<Boolean, Boolean> {
       this.aUH = var1;
    }
 
-   public Boolean d(Boolean var1) {
+   public Boolean apply(Boolean var1) {
       if (!this.aUH.isEnabled()) {
          return false;
       } else if (var1 && db.minecraft.US() == null) {

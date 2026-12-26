@@ -11,7 +11,7 @@ class cv implements net.badlion.clientcommon.util.cx<cr.a> {
       this.cdT = var1;
    }
 
-   public void b(cr.a var1) {
+   public void update(cr.a var1) {
       cr.a(this.cdT, var1);
    }
 }

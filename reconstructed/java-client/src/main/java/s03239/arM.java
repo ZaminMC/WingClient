@@ -15,7 +15,7 @@ class arM implements Comparator<UI> {
       this.bUn = var1;
    }
 
-   public int a(UI var1, UI var2) {
+   public int compare(UI var1, UI var2) {
       if (arL.a(this.bUn)) {
          UI var3 = var1;
          var1 = var2;

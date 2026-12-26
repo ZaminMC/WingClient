@@ -13,7 +13,7 @@ class qf implements net.badlion.clientcommon.util.cx<String> {
       this.Lc = var1;
    }
 
-   public void av(String var1) {
+   public void update(String var1) {
       pY.b(this.Lc, var1);
    }
 }

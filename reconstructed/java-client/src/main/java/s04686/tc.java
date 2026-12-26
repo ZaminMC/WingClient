@@ -15,7 +15,7 @@ class tc implements Function<Boolean, Boolean> {
       this.NY = var1;
    }
 
-   public Boolean d(Boolean var1) {
+   public Boolean apply(Boolean var1) {
       sZ.a(this.NY).azy().setValue(var1);
       return sZ.a(this.NY).azy().getValue();
    }

@@ -18,7 +18,7 @@ class eg implements Function<Boolean, Boolean> {
       this.oE = var2;
    }
 
-   public Boolean d(Boolean var1) {
+   public Boolean apply(Boolean var1) {
       if (var1) {
          for (String var5 : ed.a(this.oJ)) {
             if (var5.equals(this.oE.getKey())) {

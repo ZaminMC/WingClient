@@ -12,7 +12,7 @@ class Dt implements net.badlion.clientcommon.util.cx<Boolean> {
       this.acH = var1;
    }
 
-   public void f(Boolean var1) {
+   public void update(Boolean var1) {
       if (var1) {
          if (Dm.b(this.acH.acE).HX() == this.acH.Si) {
             Dm.b(this.acH.acE).cE("Dark");

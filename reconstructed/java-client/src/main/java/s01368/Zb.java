@@ -15,7 +15,7 @@ class Zb implements net.badlion.clientcommon.util.cx<Boolean> {
       this.aSj = var2;
    }
 
-   public void f(Boolean var1) {
+   public void update(Boolean var1) {
       YY.aoz().update(var1);
       if (this.aSj.aoO() != null) {
          this.aSj.aoO().update(var1);
