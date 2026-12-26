@@ -218,7 +218,7 @@ extends Ys {
     public static final int cbc = 16;
     public static final int cbd = 64;
     private static final Preset cbe = new Preset("blc/crosshair/crosshair1.png");
-    private static final ImmutableList<Preset> cbf = ImmutableList.builder().add((Object)cbe).addAll(aq.bdY()).build();
+    private static final ImmutableList<Preset> cbf = ImmutableList.<Preset>builder().add(cbe).addAll(aq.bdY()).build();
     private static final long cbg = TimeUnit.SECONDS.toMillis(20L);
     @aBP
     private final MutableDouble widthS = new MutableDouble(5.0);
@@ -478,7 +478,7 @@ extends Ys {
         }
         object = (Cs)new Cs(this.canvasSize, this.canvasSize, nArray, this.pencilColor, this.aaN, this::bel, this).R(18.0f);
         Cz cz = new Cz(() -> this.c((Cs)object));
-        object.d(new zu[]{cz});
+        ((Cs)object).d(new zu[]{cz});
         yQ2.K((zu)object);
         float f2 = f;
         float f3 = -32.0f;
@@ -733,7 +733,7 @@ extends Ys {
         boolean bl5 = bl2 = this.isEnabled() && (bl3 && this.visibleThirdPerson.getValue() != false || !bl3 && (!db.minecraft.getGameSettings().isHideGUI() || this.visibleHideGui.getValue() != false));
         if (bl || bl2) {
             float f4;
-            UI uI;
+            Vg uI;
             Object object;
             float f5 = 1.0f / (float)cb.bCT();
             if (!bl && !db.getInstance().fr().is1_17AndUp()) {
@@ -749,7 +749,7 @@ extends Ys {
                 GL11.glClear((int)256);
                 aF.matrixMode((int)5889);
                 aF.identity();
-                aF.glOrtho((float)0.0f, (float)((float)object[0]), (float)((float)object[1]), (float)0.0f, (float)1000.0f, (float)3000.0f);
+                aF.glOrtho((float)0.0f, (float)((double[])object)[0], (float)((double[])object)[1], (float)0.0f, (float)1000.0f, (float)3000.0f);
                 aF.matrixMode((int)5888);
                 aF.identity();
                 db.iW.s(0.0f, 0.0f, -2000.0f);
@@ -759,13 +759,13 @@ extends Ys {
             float f6 = this.gap;
             Xw xw = db.minecraft.UU();
             if (!bl && xw != null && xw.ajU() == Xw.a.ENTITY) {
-                uI = xw.ajV();
-                if (uI.Wz() && this.highlightPlayer.getValue().booleanValue() && !uI.zM()) {
+                UI uI2 = (UI)xw.ajV();
+                if (uI2.Wz() && this.highlightPlayer.getValue().booleanValue() && !uI2.zM()) {
                     object = this.playerColor.Ay();
-                } else if (uI.WA()) {
-                    if (this.highlightHostile.getValue().booleanValue() && uI.WC() && !uI.zM()) {
+                } else if (uI2.WA()) {
+                    if (this.highlightHostile.getValue().booleanValue() && uI2.WC() && !uI2.zM()) {
                         object = this.hostileColor.Ay();
-                    } else if (this.highlightPassive.getValue().booleanValue() && !uI.zM()) {
+                    } else if (this.highlightPassive.getValue().booleanValue() && !uI2.zM()) {
                         object = this.passiveColor.Ay();
                     }
                 }

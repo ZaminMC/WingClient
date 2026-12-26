@@ -4,7 +4,7 @@
   "source_files_clean": 4888,
   "classpath_entries": 55,
   "javac_exit": 1,
-  "error_lines": 2368,
+  "error_lines": 2362,
   "failed_files": {
     "s00022/AE.java": 3,
     "s00025/AH.java": 1,
@@ -1146,7 +1146,7 @@
     "s05374/an.java": 2,
     "s05375/ao.java": 2,
     "s05376/ap.java": 2,
-    "s05377/aq.java": 8,
+    "s05377/aq.java": 2,
     "s05378/ar.java": 2,
     "s05380/at.java": 1,
     "s05384/ax.java": 5,

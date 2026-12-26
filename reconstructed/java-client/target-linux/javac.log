@@ -1106,14 +1106,6 @@ class Bw implements net.badlion.clientcommon.util.cx<Boolean> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00119/Bw.java:17: error: ZN has private access in Bv
       this.ZP.ZN.update(var1);
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05377/aq.java:221: error: incompatible types: ImmutableList<Object> cannot be converted to ImmutableList<Preset>
-    private static final ImmutableList<Preset> cbf = ImmutableList.builder().add((Object)cbe).addAll(aq.bdY()).build();
-                                                                                                                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05377/aq.java:481: error: cannot find symbol
-        object.d(new zu[]{cz});
-              ^
-  symbol:   method d(zu[])
-  location: variable object of type Object
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05377/aq.java:491: error: no suitable method found for a(Cs,Object)
         fr.d(new zu[]{(zu)new Ze(LC.b((String)"Canvas size", (Object[])new Object[0]), (Object)this.canvasSize, (Object[])this.bdZ(), arg_0 -> this.a((Cs)object, arg_0), n -> n + "x").a((Yq)this, f2 - 295.0f).getValue(), (zu)new Ze(LC.b((String)"Mirror", (Object[])new Object[0]), (Object)this.mirrorType, (Object[])Cs.a.VALUES, a2 -> {
                                                                                                                                                    ^
@@ -1134,20 +1126,6 @@ class Bw implements net.badlion.clientcommon.util.cx<Boolean> {
             required: no arguments
             found:    Object
             reason: actual and formal argument lists differ in length)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05377/aq.java:752: error: array required, but Object found
-                aF.glOrtho((float)0.0f, (float)((float)object[0]), (float)((float)object[1]), (float)0.0f, (float)1000.0f, (float)3000.0f);
-                                                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05377/aq.java:752: error: array required, but Object found
-                aF.glOrtho((float)0.0f, (float)((float)object[0]), (float)((float)object[1]), (float)0.0f, (float)1000.0f, (float)3000.0f);
-                                                                                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05377/aq.java:776: error: incompatible types: Vg cannot be converted to UI
-                    uI = db.minecraft.UP().YD();
-                                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05377/aq.java:779: error: cannot find symbol
-                        f4 = (float)uI.kC().a((Vg)uI, (UO)db.minecraft.UP()) - f4;
-                                      ^
-  symbol:   method kC()
-  location: variable uI of type UI
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00168/Cs.java:146: error: int cannot be dereferenced
       var2.a(7, Wf.a.POSITION_COLOR);
                   ^
@@ -10123,5 +10101,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-2368 errors
+2362 errors
 14 warnings
