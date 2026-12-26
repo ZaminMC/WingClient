@@ -12,6 +12,7 @@ public class AudioDeviceList {
       private final String name;
       public AudioDevice(String name) { this.name = name; }
       public String getName() { return this.name; }
+      public long getDeviceId() { return 0L; }
       @Override public String toString() { return this.name; }
    }
 

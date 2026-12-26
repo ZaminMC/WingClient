@@ -5011,44 +5011,9 @@ class ay implements net.badlion.clientcommon.util.ac<Qe> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03677/aza.java:403: error: incompatible types: Object[] cannot be converted to ayY[]
       return var1.toArray(new ayY[0]);
                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03685/azi.java:90: error: incompatible types: long cannot be converted to String
-         boolean var3 = this.coX.LeaveRoom(var1);
-                                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03685/azi.java:232: error: cannot find symbol
-                        boolean var10 = this.coX.SetAudioDevice(true, ((AudioDevice)var8.get()).getDeviceId());
-                                                                                               ^
-  symbol:   method getDeviceId()
-  location: class AudioDevice
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03685/azi.java:233: error: cannot find symbol
-                        boolean var11 = this.coX.SetAudioDevice(false, ((AudioDevice)var9.get()).getDeviceId());
-                                                                                                ^
-  symbol:   method getDeviceId()
-  location: class AudioDevice
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03685/azi.java:290: error: incompatible types: List<Object> cannot be converted to List<AudioDevice>
-         Optional var2 = var1.aI(this.coX.GetAudioDevices().getInputDevices());
-                                                                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03685/azi.java:295: error: cannot find symbol
-            boolean var3 = this.coX.SetAudioDevice(true, ((AudioDevice)var2.get()).getDeviceId());
-                                                                                  ^
-  symbol:   method getDeviceId()
-  location: class AudioDevice
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03685/azi.java:306: error: incompatible types: List<Object> cannot be converted to List<AudioDevice>
-         Optional var2 = var1.aI(this.coX.GetAudioDevices().getOutputDevices());
-                                                                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03685/azi.java:311: error: cannot find symbol
-            boolean var3 = this.coX.SetAudioDevice(false, ((AudioDevice)var2.get()).getDeviceId());
-                                                                                   ^
-  symbol:   method getDeviceId()
-  location: class AudioDevice
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03685/azi.java:366: error: incompatible types: AudioDevices cannot be converted to AudioDeviceList
-      return this.coX.GetAudioDevices();
-                                     ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03686/azj.java:14: error: azj is not abstract and does not override abstract method onEvent(Object) in OdinEventCallback
 public class azj extends OdinEventCallback {
        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03682/azf.java:65: error: incompatible types: long cannot be converted to String
-            OdinNative.getInstance().LeaveRoom(this.coI);
-                                                   ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03680/azd.java:50: error: cannot find symbol
                      this.coB.bof().UpdateProximityData(this.coM.slice());
                                    ^
@@ -10257,5 +10222,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-2396 errors
+2387 errors
 14 warnings
