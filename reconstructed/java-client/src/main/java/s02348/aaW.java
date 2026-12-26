@@ -1,5 +1,6 @@
 package net.badlion.a;
 import mc.*;
+import net.badlion.clientcommon.mods.render.crosshair.b;
 
 
 import java.util.Map;
@@ -10,7 +11,7 @@ import org.apache.commons.lang3.mutable.MutableInt;
    bpW = "3.7"
 )
 public class aaW extends Ys {
-   static int a(aaW var0, b var1) {
+   static int a(aaW var0, net.badlion.clientcommon.mods.render.crosshair.b var1) {
       return var0.c(var1);
    }
 

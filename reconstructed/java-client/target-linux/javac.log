@@ -3748,63 +3748,6 @@ class aaQ implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02344/aaS.java:7: error: aaS is not abstract and does not override abstract method update(MutableBoolean) in cx
 class aaS implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02348/aaW.java:14: error: no suitable method found for c(net.badlion.a.aaW.b)
-      return var0.c(var1);
-                 ^
-    method aaW.c(aaW) is not applicable
-      (argument mismatch; net.badlion.a.aaW.b cannot be converted to aaW)
-    method aaW.c(net.badlion.clientcommon.mods.render.crosshair.b) is not applicable
-      (argument mismatch; net.badlion.a.aaW.b cannot be converted to net.badlion.clientcommon.mods.render.crosshair.b)
-    method aaW.c(c) is not applicable
-      (argument mismatch; net.badlion.a.aaW.b cannot be converted to c)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02348/aaW.java:158: error: incompatible types: aaW cannot be converted to b
-            new Zn(LC.b("Hotbar Scale"), this.hotbarBonusScaling, -0.5F, 0.5F, 0.01F).a(this.ed(this.hotbarScale.getValue())).N(new aaX(this)),
-                                                                                                                                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02348/aaW.java:159: error: incompatible types: aaW cannot be converted to b
-            new Zn(LC.b("Vanilla Crosshair Scale"), this.crosshairBonusScaling, -0.5F, 0.5F, 0.01F).a(this.ed(this.crosshairScale.getValue())).N(new aaY(this)),
-                                                                                                                                                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02348/aaW.java:160: error: incompatible types: aaW cannot be converted to b
-            new Zn(LC.b("Inventory Scale"), this.inventoryBonusScaling, -0.5F, 0.5F, 0.01F).a(this.ed(this.inventoryScale.getValue())).N(new aaZ(this)),
-                                                                                                                                                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02348/aaW.java:163: error: incompatible types: aaW cannot be converted to b
-               .N(new aba(this)),
-                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02348/aaW.java:164: error: incompatible types: aaW cannot be converted to b
-            new Zn(LC.b("Chest Scale"), this.chestBonusScaling, -0.5F, 0.5F, 0.01F).a(this.ed(this.chestScale.getValue())).N(new abb(this)),
-                                                                                                                                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02348/aaW.java:167: error: incompatible types: aaW cannot be converted to b
-               .N(new abc(this)),
-                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02348/aaW.java:170: error: incompatible types: aaW cannot be converted to b
-               .N(new abd(this))
-                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02349/aaX.java:6: error: incompatible types: aaW cannot be converted to b
-      this.d((b)var1);
-                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02349/aaX.java:17: error: incompatible types: b cannot be converted to aaW
-      this.aUA = var1;
-                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02349/aaX.java:21: error: incompatible types: net.badlion.clientcommon.mods.render.crosshair.b cannot be converted to net.badlion.a.aaW.b
-      aaW.a(this.aUA).setValue(aaW.a(this.aUA, var1));
-                                               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02350/aaY.java:6: error: incompatible types: aaW cannot be converted to b
-      this.d((b)var1);
-                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02350/aaY.java:17: error: incompatible types: b cannot be converted to aaW
-      this.aUA = var1;
-                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02350/aaY.java:21: error: incompatible types: net.badlion.clientcommon.mods.render.crosshair.b cannot be converted to net.badlion.a.aaW.b
-      aaW.b(this.aUA).setValue(aaW.a(this.aUA, var1));
-                                               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02351/aaZ.java:6: error: incompatible types: aaW cannot be converted to b
-      this.d((b)var1);
-                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02351/aaZ.java:17: error: incompatible types: b cannot be converted to aaW
-      this.aUA = var1;
-                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02351/aaZ.java:21: error: incompatible types: net.badlion.clientcommon.mods.render.crosshair.b cannot be converted to net.badlion.a.aaW.b
-      aaW.c(this.aUA).setValue(aaW.a(this.aUA, var1));
-                                               ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02363/aal.java:7: error: aal is not abstract and does not override abstract method update(MutableBoolean) in cx
 class aal implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 ^
@@ -3966,42 +3909,6 @@ class abY implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02404/abZ.java:5: error: abZ is not abstract and does not override abstract method update(Integer) in cx
 class abZ implements net.badlion.clientcommon.util.cx<Integer> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02405/aba.java:6: error: incompatible types: aaW cannot be converted to b
-      this.d((b)var1);
-                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02405/aba.java:17: error: incompatible types: b cannot be converted to aaW
-      this.aUA = var1;
-                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02405/aba.java:21: error: incompatible types: net.badlion.clientcommon.mods.render.crosshair.b cannot be converted to net.badlion.a.aaW.b
-      aaW.d(this.aUA).setValue(aaW.a(this.aUA, var1));
-                                               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02406/abb.java:6: error: incompatible types: aaW cannot be converted to b
-      this.d((b)var1);
-                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02406/abb.java:17: error: incompatible types: b cannot be converted to aaW
-      this.aUA = var1;
-                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02406/abb.java:21: error: incompatible types: net.badlion.clientcommon.mods.render.crosshair.b cannot be converted to net.badlion.a.aaW.b
-      aaW.e(this.aUA).setValue(aaW.a(this.aUA, var1));
-                                               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02407/abc.java:6: error: incompatible types: aaW cannot be converted to b
-      this.d((b)var1);
-                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02407/abc.java:17: error: incompatible types: b cannot be converted to aaW
-      this.aUA = var1;
-                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02407/abc.java:21: error: incompatible types: net.badlion.clientcommon.mods.render.crosshair.b cannot be converted to net.badlion.a.aaW.b
-      aaW.f(this.aUA).setValue(aaW.a(this.aUA, var1));
-                                               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02408/abd.java:6: error: incompatible types: aaW cannot be converted to b
-      this.d((b)var1);
-                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02408/abd.java:17: error: incompatible types: b cannot be converted to aaW
-      this.aUA = var1;
-                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02408/abd.java:21: error: incompatible types: net.badlion.clientcommon.mods.render.crosshair.b cannot be converted to net.badlion.a.aaW.b
-      aaW.g(this.aUA).setValue(aaW.a(this.aUA, var1));
-                                               ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02412/abh.java:256: error: incompatible types: invalid method reference
                return var3.map(abh.a::aqu).orElseGet(this::aqu);
                                ^
@@ -10350,5 +10257,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-2425 errors
+2396 errors
 14 warnings
