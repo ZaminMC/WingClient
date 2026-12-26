@@ -13,7 +13,7 @@ class kV implements net.badlion.clientcommon.util.cx<Boolean> {
       this.Dp = var1;
    }
 
-   public void f(Boolean var1) {
+   public void update(Boolean var1) {
       if (var1 != null) {
          String[] var2 = kL.d(this.Dp.Dm).getText().split(" ");
          int var3;

@@ -13,7 +13,7 @@ class kT implements net.badlion.clientcommon.util.cx<Boolean> {
       this.Do = var1;
    }
 
-   public void f(Boolean var1) {
+   public void update(Boolean var1) {
       if (var1 != null && var1) {
          db.getInstance().fT().c(this.Do.Dl);
          kL.c(this.Do.Dm).ca(LC.b("{0} downloads", this.Do.Dl.anN() + 1));

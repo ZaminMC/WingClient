@@ -5918,48 +5918,6 @@ class kP implements net.badlion.clientcommon.util.cx<Boolean> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04199/kS.java:5: error: kS is not abstract and does not override abstract method update(String) in cx
 class kS implements net.badlion.clientcommon.util.cx<String> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04199/kS.java:17: error: Dm has private access in kR
-      kL.b(this.Do.Dm).setLabel(var1);
-                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04200/kT.java:5: error: kT is not abstract and does not override abstract method update(Boolean) in cx
-class kT implements net.badlion.clientcommon.util.cx<Boolean> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04200/kT.java:18: error: Dl has private access in kR
-         db.getInstance().fT().c(this.Do.Dl);
-                                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04200/kT.java:19: error: Dm has private access in kR
-         kL.c(this.Do.Dm).ca(LC.b("{0} downloads", this.Do.Dl.anN() + 1));
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04200/kT.java:19: error: Dl has private access in kR
-         kL.c(this.Do.Dm).ca(LC.b("{0} downloads", this.Do.Dl.anN() + 1));
-                                                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04200/kT.java:20: error: Dm has private access in kR
-         kL.b(this.Do.Dm).setLabel(LC.b("Downloaded Pack"));
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04200/kT.java:21: error: Dm has private access in kR
-         kL.b(this.Do.Dm).bT("data-pack-view-menu-download-success");
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04200/kT.java:23: error: Dm has private access in kR
-         kL.b(this.Do.Dm).setLabel(LC.b("Download Pack"));
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04200/kT.java:24: error: Dm has private access in kR
-         kL.b(this.Do.Dm).bT("data-pack-view-menu-download-error");
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04202/kV.java:5: error: kV is not abstract and does not override abstract method update(Boolean) in cx
-class kV implements net.badlion.clientcommon.util.cx<Boolean> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04202/kV.java:18: error: Dm has private access in kU
-         String[] var2 = kL.d(this.Dp.Dm).getText().split(" ");
-                                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04202/kV.java:23: error: Dl has private access in kU
-            var3 = this.Dp.Dl.bxe();
-                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04202/kV.java:31: error: Dm has private access in kU
-         kL.d(this.Dp.Dm).ca(LC.b("{0} likes", var3));
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04202/kV.java:32: error: Dm has private access in kU
-         kL.e(this.Dp.Dm).setLabel(var1 ? LC.b("Unlike Pack") : LC.b("Like Pack"));
-                     ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04206/kZ.java:5: error: kZ is not abstract and does not override abstract method update(String) in cx
 class kZ implements net.badlion.clientcommon.util.cx<String> {
 ^
@@ -10392,5 +10350,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-2439 errors
+2425 errors
 14 warnings
