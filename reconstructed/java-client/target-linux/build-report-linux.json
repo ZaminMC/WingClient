@@ -4,7 +4,7 @@
   "source_files_clean": 4863,
   "classpath_entries": 55,
   "javac_exit": 1,
-  "error_lines": 2498,
+  "error_lines": 2489,
   "failed_files": {
     "s00022/AE.java": 3,
     "s00025/AH.java": 1,
@@ -1319,7 +1319,7 @@
     "s05909/avw.java": 2,
     "s05911/awf.java": 4,
     "s05915/awv.java": 2,
-    "s05916/awz$1.java": 10,
+    "s05916/awz$1.java": 1,
     "s05917/awz.java": 1,
     "s05919/axd$1.java": 1,
     "s05920/axd.java": 2,

@@ -163,4 +163,28 @@ public class awz extends axu {
    public boolean isConnecting() {
       return this.connecting;
    }
+
+   static String access$000(awz var0) {
+      return var0.ip;
+   }
+
+   static int access$100(awz var0) {
+      return var0.port;
+   }
+
+   static ave access$200(awz var0) {
+      return ave.A();
+   }
+
+   static ave access$300(awz var0) {
+      return ave.A();
+   }
+
+   static axu access$400(awz var0) {
+      return var0.screenError != null ? var0.screenError : (axu)var0;
+   }
+
+   static org.apache.logging.log4j.Logger access$500() {
+      return f;
+   }
 }

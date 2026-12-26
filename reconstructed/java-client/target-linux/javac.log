@@ -8680,54 +8680,9 @@ class ave$7 implements Callable<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05915/awv.java:206: error: non-static variable a cannot be referenced from a static context
          if (this.j.s != null && this.j.s.a == auh.a.b) {
                                                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05916/awz$1.java:17: error: cannot find symbol
-      this.val$port = var5;
-          ^
-  symbol: variable val$port
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05916/awz$1.java:29: error: cannot find symbol
-         var1 = InetAddress.getByName(awz.access$000(this.this$0));
-                                         ^
-  symbol:   method access$000(awz)
-  location: class awz
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05916/awz$1.java:30: error: cannot find symbol
-         ek var2 = ek.a(var1, awz.access$100(this.this$0), awz.access$200(this.this$0).t.f());
-                                 ^
-  symbol:   method access$100(awz)
-  location: class awz
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05916/awz$1.java:30: error: cannot find symbol
-         ek var2 = ek.a(var1, awz.access$100(this.this$0), awz.access$200(this.this$0).t.f());
-                                                              ^
-  symbol:   method access$200(awz)
-  location: class awz
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05916/awz$1.java:31: error: cannot find symbol
-         var2.a(new bcx(var2, awz.access$300(this.this$0), this.this$0.i));
-                                 ^
-  symbol:   method access$300(awz)
-  location: class awz
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05916/awz$1.java:40: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05916/awz$1.java:41: error: incompatible types: int cannot be converted to GameProfile
          this.this$0.g.a(new jl(awz.access$400(this.this$0).L().e()));
-                                   ^
-  symbol:   method access$400(awz)
-  location: class awz
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05916/awz$1.java:41: error: cannot find symbol
-         Wrapper.getInstance().setCurrentConnection(var1.getHostAddress() + ":" + awz.access$100(this.this$0));
-                                                                                     ^
-  symbol:   method access$100(awz)
-  location: class awz
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05916/awz$1.java:47: error: cannot find symbol
-         awz.access$500().error("Couldn't connect to server", var5);
-            ^
-  symbol:   method access$500()
-  location: class awz
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05916/awz$1.java:54: error: cannot find symbol
-         awz.access$500().error("Couldn't connect to server", var6);
-            ^
-  symbol:   method access$500()
-  location: class awz
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05916/awz$1.java:57: error: cannot find symbol
-            String var4 = this.val$ip + ":" + this.val$port;
-                                                  ^
-  symbol: variable val$port
+                                                                 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05919/axd$1.java:5: error: axd$1 is not abstract and does not override abstract method apply(String) in Predicate
 class axd$1 implements Predicate<String> {
 ^
@@ -10628,5 +10583,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-2498 errors
+2489 errors
 14 warnings

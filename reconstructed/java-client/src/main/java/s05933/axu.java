@@ -704,4 +704,8 @@ public abstract class axu extends avp implements awx {
    public void b(ave var1, int var2, int var3) {
       this.a(var1, var2, var3);
    }
+
+   public avo L() {
+      return ave.A().q;
+   }
 }

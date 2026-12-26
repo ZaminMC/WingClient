@@ -8,6 +8,7 @@ import net.badlion.client.Wrapper;
 class awz$1 extends Thread {
    private final String val$ip;
    private final bdd val$handshakeAddress;
+   private final int val$port;
    private final awz this$0;
    awz$1(awz var1, String var2, bdd var3, String var4, int var5) {
       super(var2);
