@@ -282,8 +282,8 @@ public class Ny {
             nB = new NB(xl, 0, 0, n, n2, bl6, bl2, d, d2, d3, n6, bl ? this.k(uUID) : null, n5, bl5, aEH.b((UUID)uUID, (boolean)bl3), n3, bl4);
             nv.cIE = nB;
         } else {
-            n4 = nB.a(xl, 0, 0, n, n2, false, bl6, bl2, d, d2, d3, n6, bl ? this.k(uUID) : null, n5, bl5, aEH.b((UUID)uUID, (boolean)bl3), n3, bl4);
-            if (n4 != 0) {
+            boolean bl8 = nB.a(xl, 0, 0, n, n2, false, bl6, bl2, d, d2, d3, n6, bl ? this.k(uUID) : null, n5, bl5, aEH.b((UUID)uUID, (boolean)bl3), n3, bl4);
+            if (!bl8) {
                 this.aql = true;
             }
         }
@@ -350,13 +350,13 @@ public class Ny {
             GL20.glUniform1i((int)this.aBm, (int)0);
             int n = this.aqh / 4 * 6;
             object = db.jh.dc(n);
-            GL15.glBindBuffer((int)34963, (int)((Integer)object.getA()));
-            GL11.glDrawElements((int)4, (int)n, (int)((Integer)object.getB()), (long)0L);
+            GL15.glBindBuffer((int)34963, (int)((net.badlion.clientcommon.util.Pair<Integer, Integer>)object).getA());
+            GL11.glDrawElements((int)4, (int)n, (int)((net.badlion.clientcommon.util.Pair<Integer, Integer>)object).getB(), (long)0L);
             GL20.glUniform1i((int)this.aBm, (int)1);
             db.iW.adY();
             db.iW.dM(true);
             GL20.glUniform1f((int)this.aBh, (float)1.0f);
-            GL11.glDrawElements((int)4, (int)n, (int)((Integer)object.getB()), (long)0L);
+            GL11.glDrawElements((int)4, (int)n, (int)((net.badlion.clientcommon.util.Pair<Integer, Integer>)object).getB(), (long)0L);
         } else {
             GL11.glDrawArrays((int)7, (int)0, (int)this.aqh);
             db.iW.adY();
@@ -383,9 +383,9 @@ public class Ny {
         List<NB.c> list = this.aBq;
         list.forEach(NB.c::render);
         list.clear();
-        object = this.aBr;
-        ((List)object).forEach(NB.b::render);
-        ((List)object).clear();
+        List<NB.b> objectList = this.aBr;
+        objectList.forEach(NB.b::render);
+        objectList.clear();
         List<Nw> list2 = this.aBs;
         list2.forEach(Nw::render);
         list2.clear();

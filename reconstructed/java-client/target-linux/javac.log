@@ -497,11 +497,6 @@ import sun.misc.Unsafe;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02608/afR.java:26: error: non-static variable this cannot be referenced from a static context
       return this.ayq();
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00561/KN.java:236: error: for-each not applicable to expression type
-         for (File var27 : var1) {
-                           ^
-  required: array or java.lang.Iterable
-  found:    Object
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01989/aLL.java:172: error: incompatible types: Object[] cannot be converted to Integer[]
       Integer[] var2 = var1.keySet().toArray(new Integer[0]);
                                             ^
@@ -555,37 +550,6 @@ import sun.misc.Unsafe;
          var6.stream().filter(var1x -> var5.add(var1x.id)).map(pW::new).forEach(var1x -> var1.a(var1x, true));
                                                                ^
     incompatible types: Object cannot be converted to a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01794/aHc.java:39: error: cannot find symbol
-            List var5 = var4.stream().filter(var0 -> var0.brv() == aNH.EMOTE).filter(aCU::brM).map(aCU::bru).collect(Collectors.toList());
-                                                         ^
-  symbol:   method brv()
-  location: variable var0 of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01794/aHc.java:39: error: incompatible types: invalid method reference
-            List var5 = var4.stream().filter(var0 -> var0.brv() == aNH.EMOTE).filter(aCU::brM).map(aCU::bru).collect(Collectors.toList());
-                                                                                     ^
-    method brM in class aCU cannot be applied to given types
-      required: no arguments
-      found:    Object
-      reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01794/aHc.java:66: error: cannot find symbol
-               List var6 = var5.stream().filter(var0 -> var0.brv() == aNH.CAPE).filter(aCU::brM).filter(aCU::brN).filter(aCU::brO).collect(Collectors.toList());
-                                                            ^
-  symbol:   method brv()
-  location: variable var0 of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01794/aHc.java:66: error: incompatible types: invalid method reference
-               List var6 = var5.stream().filter(var0 -> var0.brv() == aNH.CAPE).filter(aCU::brM).filter(aCU::brN).filter(aCU::brO).collect(Collectors.toList());
-                                                                                       ^
-    method brM in class aCU cannot be applied to given types
-      required: no arguments
-      found:    Object
-      reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01794/aHc.java:70: error: incompatible types: invalid method reference
-               } else if (var6.stream().anyMatch(aCU::brP)) {
-                                                 ^
-    method brP in class aCU cannot be applied to given types
-      required: no arguments
-      found:    Object
-      reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01903/aJf.java:34: error: constructor a in class a cannot be applied to given types;
          aJf.a var7 = this.cBH.computeIfAbsent(var1.bzF(), var0 -> new aJf.a(null));
                                                                    ^
@@ -632,31 +596,6 @@ import sun.misc.Unsafe;
       Class<hL> var1 = var0 ? hL.class : hm.class;
                                            ^
     Class<hm> cannot be converted to Class<hL>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00757/Ny.java:285: error: incompatible types: boolean cannot be converted to int
-            n4 = nB.a(xl, 0, 0, n, n2, false, bl6, bl2, d, d2, d3, n6, bl ? this.k(uUID) : null, n5, bl5, aEH.b((UUID)uUID, (boolean)bl3), n3, bl4);
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00757/Ny.java:353: error: cannot find symbol
-            GL15.glBindBuffer((int)34963, (int)((Integer)object.getA()));
-                                                               ^
-  symbol:   method getA()
-  location: variable object of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00757/Ny.java:354: error: cannot find symbol
-            GL11.glDrawElements((int)4, (int)n, (int)((Integer)object.getB()), (long)0L);
-                                                                     ^
-  symbol:   method getB()
-  location: variable object of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00757/Ny.java:359: error: cannot find symbol
-            GL11.glDrawElements((int)4, (int)n, (int)((Integer)object.getB()), (long)0L);
-                                                                     ^
-  symbol:   method getB()
-  location: variable object of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00757/Ny.java:387: error: incompatible types: invalid method reference
-        ((List)object).forEach(NB.b::render);
-                               ^
-    method render in class NB.b cannot be applied to given types
-      required: no arguments
-      found:    Object
-      reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00605/LE.java:36: error: constructor b in class b cannot be applied to given types;
          this.asg = new net.badlion.clientcommon.manager.buffer.c("item-batch-manager", true, 128000, new LE.b(null));
                                                                                                       ^
@@ -1499,36 +1438,6 @@ public class KI extends Kx<KI> implements KB {
                     ^
   symbol:   variable var1
   location: class KI
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00564/KQ.java:23: error: cannot find symbol
-         Library var1 = KN.LB();
-                          ^
-  symbol:   method LB()
-  location: class KN
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00565/KR.java:19: error: cannot find symbol
-         Library var1 = KN.LB();
-                          ^
-  symbol:   method LB()
-  location: class KN
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00565/KR.java:20: error: cannot find symbol
-         MN var2 = MN.a(var1, KN.a.a((KN.a)this.aqC.get(0)));
-                                  ^
-  symbol:   method a(a)
-  location: class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00565/KR.java:22: error: cannot find symbol
-         MN var4 = var3 == null ? null : MN.a(var1, KN.a.a(var3));
-                                                        ^
-  symbol:   method a(a)
-  location: class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00565/KR.java:24: error: cannot find symbol
-         MN var6 = var5 == null ? null : MN.a(var1, KN.a.a(var5));
-                                                        ^
-  symbol:   method a(a)
-  location: class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00565/KR.java:26: error: cannot find symbol
-         MN var8 = var7 == null ? null : MN.a(var1, KN.a.a(var7));
-                                                        ^
-  symbol:   method a(a)
-  location: class a
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00566/KS.java:16: error: aqz has private access in KR
       MP var1 = this.aqE.aqz.aqe.getAndSet(this.aqD);
                         ^
@@ -9058,5 +8967,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-2141 errors
+2124 errors
 14 warnings

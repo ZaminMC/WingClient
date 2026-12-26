@@ -35,8 +35,8 @@ public class aHc {
          if (var3.gZ() <= 3) {
             return false;
          } else {
-            List var4 = db.getInstance().eY().bsc().buK();
-            List var5 = var4.stream().filter(var0 -> var0.brv() == aNH.EMOTE).filter(aCU::brM).map(aCU::bru).collect(Collectors.toList());
+            List<aCU> var4 = db.getInstance().eY().bsc().buK();
+            List<Integer> var5 = var4.stream().filter(var0 -> var0.brv() == aNH.EMOTE).filter(aCU::brM).map(aCU::bru).collect(Collectors.toList());
             if (var5.isEmpty()) {
                LOGGER.error("Premium Emote Rotation failed to get any emotes");
                return false;
@@ -62,8 +62,8 @@ public class aHc {
             if (var4.gZ() <= 3) {
                return false;
             } else {
-               List var5 = db.getInstance().eY().bsc().buK();
-               List var6 = var5.stream().filter(var0 -> var0.brv() == aNH.CAPE).filter(aCU::brM).filter(aCU::brN).filter(aCU::brO).collect(Collectors.toList());
+               List<aCU> var5 = db.getInstance().eY().bsc().buK();
+               List<aCU> var6 = var5.stream().filter(var0 -> var0.brv() == aNH.CAPE).filter(aCU::brM).filter(aCU::brN).filter(aCU::brO).collect(Collectors.toList());
                if (var6.isEmpty()) {
                   LOGGER.error("Premium Cloak Rotation failed to get any cloaks");
                   return false;

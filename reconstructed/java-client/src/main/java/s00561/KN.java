@@ -43,6 +43,10 @@ public class KN {
       return aqa;
    }
 
+   static Library LB() {
+      return Ly();
+   }
+
    static org.apache.logging.log4j.Logger LC() {
       return LOGGER;
    }
@@ -194,7 +198,7 @@ public class KN {
    }
 
    private void Lp() {
-      Object var1;
+      List<File> var1;
       if (SystemUtils.IS_OS_WINDOWS) {
          File[] var2 = new File("C:\\Windows\\Fonts").listFiles(new KT(this));
          var1 = var2 == null ? null : Arrays.asList(var2);
@@ -207,7 +211,7 @@ public class KN {
             Process var4 = var3.start();
 
             try (BufferedReader var5 = new BufferedReader(new InputStreamReader(var4.getInputStream()))) {
-               var1 = new LinkedList();
+               var1 = new LinkedList<>();
 
                String var7;
                while ((var7 = var5.readLine()) != null) {
@@ -215,7 +219,7 @@ public class KN {
                   if (var8.toLowerCase(Locale.ROOT).endsWith(".ttf") && (!var22 || !var8.startsWith("/opt/X11/"))) {
                      File var9 = new File(var8);
                      if (var9.exists()) {
-                        ((List)var1).add(var9);
+                        var1.add(var9);
                      }
                   }
                }
@@ -1793,6 +1797,10 @@ public class KN {
 
       a(java.io.File v0,  com.mlomb.freetypejni.Face v1,  net.badlion.a.KO v2) {
          this(v0, v1);
+      }
+
+      static java.io.File a(KN.a var0) {
+         return var0.file;
       }
    }
 }
