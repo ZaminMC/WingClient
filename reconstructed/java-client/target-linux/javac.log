@@ -3025,50 +3025,6 @@ final class cl extends Recycler<ck> {
       (argument mismatch; net.badlion.a.jy cannot be converted to mc.jy)
     method bmj.a(bni) is not applicable
       (argument mismatch; net.badlion.a.jy cannot be converted to bni)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03803/cu.java:178: error: no suitable method found for a(net.badlion.a.axu)
-                  this.mc.a(this.hE);
-                         ^
-    method ave.a(b) is not applicable
-      (argument mismatch; net.badlion.a.axu cannot be converted to b)
-    method ave.a(InputStream) is not applicable
-      (argument mismatch; net.badlion.a.axu cannot be converted to InputStream)
-    method ave.a(bmj) is not applicable
-      (argument mismatch; net.badlion.a.axu cannot be converted to bmj)
-    method ave.a(mc.axu) is not applicable
-      (argument mismatch; net.badlion.a.axu cannot be converted to mc.axu)
-    method ave.a(long) is not applicable
-      (argument mismatch; net.badlion.a.axu cannot be converted to long)
-    method ave.a(bdb) is not applicable
-      (argument mismatch; net.badlion.a.axu cannot be converted to bdb)
-    method ave.a(int) is not applicable
-      (argument mismatch; net.badlion.a.axu cannot be converted to int)
-    method ave.a(or) is not applicable
-      (argument mismatch; net.badlion.a.axu cannot be converted to or)
-    method ave.a(bde) is not applicable
-      (argument mismatch; net.badlion.a.axu cannot be converted to bde)
-    method ave.a(pk) is not applicable
-      (argument mismatch; net.badlion.a.axu cannot be converted to pk)
-    method ave.<V>a(Callable<V>) is not applicable
-      (cannot infer type-variable(s) V
-        (argument mismatch; net.badlion.a.axu cannot be converted to Callable<V>))
-    method ave.a(Runnable) is not applicable
-      (argument mismatch; net.badlion.a.axu cannot be converted to Runnable)
-    method ave.a(boolean) is not applicable
-      (argument mismatch; net.badlion.a.axu cannot be converted to boolean)
-  where V is a type-variable:
-    V extends Object declared in method <V>a(Callable<V>)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03803/cu.java:384: error: reference to a is ambiguous
-         this.mc.a(null);
-                ^
-  both method <V>a(Callable<V>) in ave and method a(Runnable) in ave match
-  where V is a type-variable:
-    V extends Object declared in method <V>a(Callable<V>)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03803/cu.java:385: error: reference to a is ambiguous
-         this.mc.a(null);
-                ^
-  both method <V>a(Callable<V>) in ave and method a(Runnable) in ave match
-  where V is a type-variable:
-    V extends Object declared in method <V>a(Callable<V>)
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03807/cy.java:225: error: cannot find symbol
                   var3.set(var7, var8);
                       ^
@@ -5497,5 +5453,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-1077 errors
+1074 errors
 14 warnings

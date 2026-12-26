@@ -1,6 +1,7 @@
 package net.badlion.a;
 import mc.*;
 import mc.ave;
+import mc.axu;
 import mc.avp;
 import mc.avs;
 import mc.awz;
@@ -381,8 +382,8 @@ public abstract class cu {
    public void connect(String var1, int var2) {
       if (this.mc.f != null) {
          this.mc.f.H();
-         this.mc.a(null);
-         this.mc.a(null);
+         this.mc.a((bdb)null);
+         this.mc.a((axu)null);
       }
 
       this.mc.a(new awz(this.mc.m, this.mc, var1, var2));
