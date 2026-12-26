@@ -3657,9 +3657,6 @@ final class aQv implements Function<eu, Xl> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02324/aZ.java:56: error: incompatible types: wn cannot be converted to bew
       return var3 instanceof bdb && var4 instanceof bew ? this.a((bdb)var3, (bew)var4) : false;
                                                                                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02324/aZ.java:165: error: incompatible types: bew cannot be converted to wn
-               boolean var17 = var18.a(var3, this.fs, var4, var2, var11);
-                                       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02324/aZ.java:187: error: incompatible types: mc.alz cannot be converted to net.badlion.a.alz
             } else if (this.a(var1, var2, var3, var11, var12, var15)) {
                                                        ^
@@ -5224,73 +5221,6 @@ class bH implements bR {
                              ^
   symbol:   class adm
   location: class mc
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03731/bb.java:12: error: type argument T#1 is not within bounds of type-variable T#2
-   public final <T extends ep> boolean c(ff<T> var1) {
-                                            ^
-  where T#1,T#2 are type-variables:
-    T#1 extends net.badlion.a.ep declared in method <T#1>c(ff<T#1>)
-    T#2 extends mc.ep declared in interface ff
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03732/bc.java:14: error: bc is not abstract and does not override abstract method a(wn,adm,cj,adm,cj) in bb
-public class bc extends bb {
-       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03732/bc.java:15: error: method does not override or implement a method from a supertype
-   @Override
-   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03732/bc.java:17: error: incompatible types: mc.akw cannot be converted to net.badlion.a.akw
-      akw var6 = var2.s(var3);
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03732/bc.java:18: error: incompatible types: mc.akw cannot be converted to net.badlion.a.akw
-      akw var7 = var4.s(var5);
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03732/bc.java:19: error: incompatible types: akw cannot be converted to akz
-      if (var6 instanceof akz && var7 instanceof akz) {
-          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03732/bc.java:19: error: incompatible types: akw cannot be converted to akz
-      if (var6 instanceof akz && var7 instanceof akz) {
-                                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03732/bc.java:20: error: incompatible types: akw cannot be converted to akz
-         adc var8 = ((akz)var6).b();
-                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03732/bc.java:21: error: incompatible types: akw cannot be converted to akz
-         adc var9 = ((akz)var7).b();
-                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03732/bc.java:28: error: method c in class bb cannot be applied to given types;
-            return this.c(new im("MC|AdvCmd", var10));
-                       ^
-  required: ff<T>
-  found:    im
-  reason: inference variable T has incompatible bounds
-    equality constraints: ic
-    upper bounds: ep
-  where T is a type-variable:
-    T extends ep declared in method <T>c(ff<T>)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03733/bd.java:12: error: bd is not abstract and does not override abstract method a(wn,adm,cj,adm,cj) in bb
-public class bd extends bb {
-       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03733/bd.java:13: error: method does not override or implement a method from a supertype
-   @Override
-   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03733/bd.java:15: error: incompatible types: mc.akw cannot be converted to net.badlion.a.akw
-      akw var6 = var2.s(var3);
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03733/bd.java:16: error: incompatible types: mc.akw cannot be converted to net.badlion.a.akw
-      akw var7 = var4.s(var5);
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03733/bd.java:17: error: incompatible types: akw cannot be converted to aln
-      if (var6 instanceof aln && var7 instanceof aln) {
-          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03733/bd.java:17: error: incompatible types: akw cannot be converted to aln
-      if (var6 instanceof aln && var7 instanceof aln) {
-                                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03733/bd.java:18: error: incompatible types: akw cannot be converted to aln
-         eu[] var8 = ((aln)var6).a;
-                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03733/bd.java:19: error: incompatible types: akw cannot be converted to aln
-         eu[] var9 = ((aln)var7).a;
-                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03733/bd.java:21: error: incompatible types: net.badlion.a.eu[] cannot be converted to mc.eu[]
-            return this.c(new ix(var5, var8));
-                                       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03741/bl.java:10: error: bl is not abstract and does not override abstract method a(alz,wn,cj,adm) in bi
 class bl implements bi {
 ^
@@ -10583,5 +10513,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-2489 errors
+2469 errors
 14 warnings
