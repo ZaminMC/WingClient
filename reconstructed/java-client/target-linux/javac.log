@@ -277,6 +277,10 @@ import sun.misc.Unsafe;
                       ^
   symbol:   method b(String)
   location: variable a of type Map<String,auk>
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06019/bet.java:96: error: cannot find symbol
+      return this.getName();
+                 ^
+  symbol: method getName()
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06098/bjl.java:422: error: b(pr) in bjl cannot override b(T) in biv
    protected float b(pr var1) {
                    ^
@@ -2825,71 +2829,6 @@ class jy implements net.badlion.clientcommon.util.cx<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01294/YF.java:7: error: YF is not abstract and does not override abstract method compare(YB,YB) in Comparator
 class YF implements Comparator<YB> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01295/YG.java:23: error: method c in class YC cannot be applied to given types;
-         if (!YC.c(this.aRP).add(this.aRR.randomUUID())) {
-                ^
-  required: YB,Yl
-  found:    YC
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01295/YG.java:27: error: incompatible types: YC cannot be converted to Reader
-         if (net.badlion.clientcommon.util.x.x(YC.d(this.aRP)) >= 1024L) {
-                                                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01295/YG.java:28: error: cannot find symbol
-            YC.vV().info("Saving mod profile to config: {}", this.aRR.getName());
-              ^
-  symbol:   method vV()
-  location: class YC
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01295/YG.java:31: error: no suitable method found for a(YC,Yl)
-               var1 = YC.a(this.aRP, this.aRS);
-                        ^
-    method YC.a(Yl,Yl) is not applicable
-      (argument mismatch; YC cannot be converted to Yl)
-    method YC.a(YB,Yl) is not applicable
-      (argument mismatch; YC cannot be converted to YB)
-    method YC.a(YB,BufferedImage) is not applicable
-      (argument mismatch; YC cannot be converted to YB)
-    method YC.a(File,ZipFile) is not applicable
-      (argument mismatch; YC cannot be converted to File)
-    method YC.a(ZipFile,YB) is not applicable
-      (argument mismatch; YC cannot be converted to ZipFile)
-    method YC.<T>a(InputStream,Class<T>) is not applicable
-      (cannot infer type-variable(s) T
-        (argument mismatch; YC cannot be converted to InputStream))
-    method YC.a(int,JsonObject) is not applicable
-      (argument mismatch; YC cannot be converted to int)
-    method YC.a(Object,int) is not applicable
-      (argument mismatch; Yl cannot be converted to int)
-  where T is a type-variable:
-    T extends Object declared in method <T>a(InputStream,Class<T>)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01295/YG.java:34: error: incompatible types: YC cannot be converted to Reader
-            this.aRP.a(new File(YC.d(this.aRP), FilenameUtils.getName(this.aRR.getName() + ".zip")), YC.e(this.aRP).toJson(this.aRR), var1);
-                                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01295/YG.java:34: error: cannot find symbol
-            this.aRP.a(new File(YC.d(this.aRP), FilenameUtils.getName(this.aRR.getName() + ".zip")), YC.e(this.aRP).toJson(this.aRR), var1);
-                                                                                                       ^
-  symbol:   method e(YC)
-  location: class YC
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01295/YG.java:43: error: cannot find symbol
-            YC.vV().warn("You are low on disk space, Badlion Client did not save your settings");
-              ^
-  symbol:   method vV()
-  location: class YC
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01295/YG.java:46: error: cannot find symbol
-         YC.vV().info("Failed to save mod profile: {}", this.aRR.getName());
-           ^
-  symbol:   method vV()
-  location: class YC
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01295/YG.java:47: error: cannot find symbol
-         YC.vV().catching(var5);
-           ^
-  symbol:   method vV()
-  location: class YC
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01295/YG.java:54: error: method c in class YC cannot be applied to given types;
-         YC.c(this.aRP).remove(this.aRR.randomUUID());
-           ^
-  required: YB,Yl
-  found:    YC
-  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01296/YH.java:25: error: no suitable method found for a(YC,File)
       Pair var1 = YC.a(this.aRP, this.acT);
                     ^
@@ -10419,73 +10358,12 @@ public class aRv implements Ut {
                                                 ^
   symbol:   method get(String)
   location: class Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06280/CapeUtils.java:15: error: cannot find symbol
-      String var1 = var0.getNameClear();
-                        ^
-  symbol:   method getNameClear()
-  location: variable var0 of type bet
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06280/CapeUtils.java:23: error: bad operand types for binary operator '!='
-            if (var6.imageFound != null) {
-                                ^
-  first type:  boolean
-  second type: <null>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06280/CapeUtils.java:25: error: cannot find symbol
-                  var0.setLocationOfCape(var3);
-                      ^
-  symbol:   method setLocationOfCape(jy)
-  location: variable var0 of type bet
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06280/CapeUtils.java:26: error: cannot find symbol
-                  if (var6.getImageBuffer() instanceof CapeImageBuffer) {
-                          ^
-  symbol:   method getImageBuffer()
-  location: variable var6 of type bma
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06280/CapeUtils.java:27: error: cannot find symbol
-                     CapeImageBuffer var9 = (CapeImageBuffer)var6.getImageBuffer();
-                                                                 ^
-  symbol:   method getImageBuffer()
-  location: variable var6 of type bma
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06280/CapeUtils.java:28: error: cannot find symbol
-                     var0.setElytraOfCape(var9.isElytraOfCape());
-                                              ^
-  symbol:   method isElytraOfCape()
-  location: variable var9 of type CapeImageBuffer
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06280/CapeUtils.java:36: error: incompatible types: jy cannot be converted to String
-         CapeImageBuffer var8 = new CapeImageBuffer(var0, var3);
-                                                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06280/CapeUtils.java:37: error: incompatible types: CapeImageBuffer cannot be converted to bfm
-         bma var7 = new bma((File)null, var2, (jy)null, var8);
-                                                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06280/CapeUtils.java:64: error: cannot find symbol
-      String var1 = var0.getNameClear();
-                        ^
-  symbol:   method getNameClear()
-  location: variable var0 of type bet
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06280/CapeUtils.java:74: error: cannot find symbol
-      var0.setLocationOfCape((jy)null);
-          ^
-  symbol:   method setLocationOfCape(jy)
-  location: variable var0 of type bet
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06280/CapeUtils.java:75: error: cannot find symbol
-      var0.setElytraOfCape(false);
-          ^
-  symbol:   method setElytraOfCape(boolean)
-  location: variable var0 of type bet
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06281/PlayerConfigurations.java:19: error: method renderPlayerItems in class PlayerConfiguration cannot be applied to given types;
          var4.renderPlayerItems(var0, var1, var2, var3);
              ^
   required: Object,Object,boolean
   found:    bbj,bet,float,float
   reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06281/PlayerConfigurations.java:27: error: cannot find symbol
-            setPlayerConfiguration(var1.getNameClear(), (PlayerConfiguration)null);
-                                       ^
-  symbol:   method getNameClear()
-  location: variable var1 of type bew
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06281/PlayerConfigurations.java:32: error: cannot find symbol
-      String var5 = var0.getNameClear();
-                        ^
-  symbol:   method getNameClear()
-  location: variable var0 of type bet
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06281/PlayerConfigurations.java:40: error: cannot find symbol
             PlayerConfigurationReceiver var3 = new PlayerConfigurationReceiver(var5);
             ^
@@ -10750,5 +10628,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-2520 errors
+2498 errors
 14 warnings

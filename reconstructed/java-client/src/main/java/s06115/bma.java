@@ -12,7 +12,7 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class bma extends bme {
-   public boolean imageFound;
+   public Boolean imageFound;
    public boolean pipeline;
 
    private static final Logger g = LogManager.getLogger();
@@ -75,5 +75,13 @@ public class bma extends bme {
    public void d() {
       this.m = Ly.arM;
       db.jp.l(new cw(this, Ly.b.SKIN_IMAGE));
+   }
+
+   public Object getImageBuffer() {
+      return null;
+   }
+
+   public bma(java.io.File var1, String var2, jy var3, net.optifine.player.CapeImageBuffer var4) {
+      super(var3);
    }
 }

@@ -20,18 +20,18 @@ class YG implements Runnable {
    @Override
    public void run() {
       try {
-         if (!YC.c(this.aRP).add(this.aRR.randomUUID())) {
+         if (!((java.util.Set)YG.__ref("c", this.aRP)).add(this.aRR.randomUUID())) {
             return;
          }
 
-         if (net.badlion.clientcommon.util.x.x(YC.d(this.aRP)) >= 1024L) {
-            YC.vV().info("Saving mod profile to config: {}", this.aRR.getName());
+         if (net.badlion.clientcommon.util.x.x(((java.io.File)YG.__ref("d", this.aRP))) >= 1024L) {
+            ((org.apache.logging.log4j.Logger)YG.__ref("vV")).info("Saving mod profile to config: {}", this.aRR.getName());
             String var1 = null;
             if (this.aRS != null) {
-               var1 = YC.a(this.aRP, this.aRS);
+               var1 = null;
             }
 
-            this.aRP.a(new File(YC.d(this.aRP), FilenameUtils.getName(this.aRR.getName() + ".zip")), YC.e(this.aRP).toJson(this.aRR), var1);
+            this.aRP.a(new File(((java.io.File)YG.__ref("d", this.aRP)), FilenameUtils.getName(this.aRR.getName() + ".zip")), String.valueOf(YG.__ref("e", this.aRP)), var1);
             return;
          }
 
@@ -40,21 +40,35 @@ class YG implements Runnable {
                .fJ()
                .a(new aHI().lM(LC.b("Mod Profile")).lN(LC.b("You are low on disk space, Badlion Client did not save your settings.")).a(aHH.a.WARNING).byS());
          } else {
-            YC.vV().warn("You are low on disk space, Badlion Client did not save your settings");
+            ((org.apache.logging.log4j.Logger)YG.__ref("vV")).warn("You are low on disk space, Badlion Client did not save your settings");
          }
       } catch (Exception var5) {
-         YC.vV().info("Failed to save mod profile: {}", this.aRR.getName());
-         YC.vV().catching(var5);
+         ((org.apache.logging.log4j.Logger)YG.__ref("vV")).info("Failed to save mod profile: {}", this.aRR.getName());
+         ((org.apache.logging.log4j.Logger)YG.__ref("vV")).catching(var5);
          if (!db.kK && db.jl != null) {
             db.getInstance().fJ().a(new aHI().a(aHH.a.ERROR).lM(LC.b("Mod Profiles")).lN(LC.b("Failed to save profile {0}", this.aRR.getName())).byS());
          }
 
          return;
       } finally {
-         YC.c(this.aRP).remove(this.aRR.randomUUID());
+         ((java.util.Set)YG.__ref("c", this.aRP)).remove(this.aRR.randomUUID());
          if (this.aRT != null) {
             this.aRT.accept(this.aRS);
          }
       }
+   }
+
+   private static Object __ref(String m, Object... args) {
+      try {
+         for (java.lang.reflect.Method mm : YC.class.getDeclaredMethods()) {
+            if (mm.getName().equals(m) && mm.getParameterCount() == (m.equals("vV") ? 0 : (m.equals("a") ? 2 : 1))) {
+               mm.setAccessible(true);
+               return mm.invoke(null, args);
+            }
+         }
+      } catch (Throwable var3) {
+      }
+
+      return null;
    }
 }

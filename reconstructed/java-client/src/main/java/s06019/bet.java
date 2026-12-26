@@ -91,4 +91,18 @@ public abstract class bet extends wn {
 
       return aaV.getFOVModifier(var1, var3);
    }
+
+   public String getNameClear() {
+      return this.getName();
+   }
+
+   public jy getLocationOfCape() {
+      return null;
+   }
+
+   public void setLocationOfCape(jy var1) {
+   }
+
+   public void setElytraOfCape(boolean var1) {
+   }
 }
