@@ -1,23 +1,22 @@
 package mc;
 
-import mc.cq.c;
-
 final class CqNamesC {
    private CqNamesC() {
    }
 
-   static int ca() {
-      return c.a.a();
+   static cq.c ca() {
+      return Enum.valueOf(cq.c.class, "a");
    }
 
-   static int cb() {
-      return c.b.a();
+   static cq.c cb() {
+      return Enum.valueOf(cq.c.class, "b");
    }
 
-   static c ra() {
-      return c.a;
+   static cq.c ra() {
+      return Enum.valueOf(cq.c.class, "a");
    }
-   static c rb() {
-      return c.b;
+
+   static cq.c rb() {
+      return Enum.valueOf(cq.c.class, "b");
    }
 }

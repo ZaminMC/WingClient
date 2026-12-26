@@ -252,16 +252,6 @@ import sun.misc.Unsafe;
       (actual and formal argument lists differ in length)
     method cj.a(cj,cj) is not applicable
       (actual and formal argument lists differ in length)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06170/cq.java:254: error: bad operand types for binary operator '=='
-         return this.f == CqNamesC.cb();
-                       ^
-  first type:  c
-  second type: int
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06170/cq.java:258: error: bad operand types for binary operator '=='
-         return this.f == CqNamesC.ca();
-                       ^
-  first type:  c
-  second type: int
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05868/auo.java:320: error: non-static variable a cannot be referenced from a static context
             a var2 = a.b(var1);
                      ^
@@ -880,24 +870,6 @@ public class PK implements Comparator<PJ> {
     V#3 extends Object declared in method <V#3>b(Qa,a,V#3[],Um<V#3>,Ui<V#3>)
     V#4 extends Object declared in method <V#4>b(String,Qa,a,V#4[],Ui<V#4>)
     V#5 extends Object declared in method <V#5>b(Ui<V#5>)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03799/cq.java:80: error: float cannot be dereferenced
-      return new bgr(this.a(bgr.b.b), this.a(bgr.b.c), this.a(bgr.b.d), this.a(bgr.b.e), this.a(bgr.b.f), this.a(bgr.b.g));
-                                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03799/cq.java:80: error: float cannot be dereferenced
-      return new bgr(this.a(bgr.b.b), this.a(bgr.b.c), this.a(bgr.b.d), this.a(bgr.b.e), this.a(bgr.b.f), this.a(bgr.b.g));
-                                                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03799/cq.java:80: error: float cannot be dereferenced
-      return new bgr(this.a(bgr.b.b), this.a(bgr.b.c), this.a(bgr.b.d), this.a(bgr.b.e), this.a(bgr.b.f), this.a(bgr.b.g));
-                                                                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03799/cq.java:80: error: float cannot be dereferenced
-      return new bgr(this.a(bgr.b.b), this.a(bgr.b.c), this.a(bgr.b.d), this.a(bgr.b.e), this.a(bgr.b.f), this.a(bgr.b.g));
-                                                                                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03799/cq.java:80: error: float cannot be dereferenced
-      return new bgr(this.a(bgr.b.b), this.a(bgr.b.c), this.a(bgr.b.d), this.a(bgr.b.e), this.a(bgr.b.f), this.a(bgr.b.g));
-                                                                                                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03799/cq.java:80: error: float cannot be dereferenced
-      return new bgr(this.a(bgr.b.b), this.a(bgr.b.c), this.a(bgr.b.d), this.a(bgr.b.e), this.a(bgr.b.f), this.a(bgr.b.g));
-                                                                                                                      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00069/Az.java:15: error: recursive constructor invocation
       this("", var1);
       ^
@@ -9032,12 +9004,6 @@ public class aRv implements Ut {
                 ^
   symbol:   method a()
   location: variable c of type a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9989/CqNamesC.java:10: error: incompatible types: cq[] cannot be converted to int
-      return c.a.a();
-                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9989/CqNamesC.java:14: error: incompatible types: cq[] cannot be converted to int
-      return c.b.a();
-                  ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9991/CqNames.java:10: error: incompatible types: String cannot be converted to int
       return a.a.a();
                   ^
@@ -9119,5 +9085,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-2157 errors
+2147 errors
 14 warnings

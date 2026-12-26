@@ -1,5 +1,6 @@
 package net.badlion.a;
 import mc.*;
+import mc.bgr;
 import mc.jy;
 
 
@@ -77,7 +78,7 @@ public class cq extends bgl {
 
    @Override
    public bgr g() {
-      return new bgr(this.a(bgr.b.b), this.a(bgr.b.c), this.a(bgr.b.d), this.a(bgr.b.e), this.a(bgr.b.f), this.a(bgr.b.g));
+      return new bgr(this.a(BgrBNames.b()), this.a(BgrBNames.c()), this.a(BgrBNames.d()), this.a(BgrBNames.e()), this.a(BgrBNames.f()), this.a(BgrBNames.g()));
    }
 
    private bgq a(bgr.b var1) {
