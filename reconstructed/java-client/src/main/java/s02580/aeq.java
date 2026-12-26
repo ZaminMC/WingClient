@@ -1,5 +1,6 @@
 package net.badlion.a;
 import mc.*;
+import mc.cj;
 
 
 import java.awt.Color;
@@ -79,7 +80,7 @@ public class aeq {
                      }
                   }
 
-                  Function var37 = var1x -> {
+                  Function<Xk, Yh> var37 = var1x -> {
                      int var2x = var1x.getX() & (1 << 4 + adT.aXg) - 1;
                      int var3x = var1x.getZ() & (1 << 4 + adT.aXg) - 1;
                      int var4x = var2x >> 4 & 3;
@@ -87,7 +88,7 @@ public class aeq {
                      return var6[var4x * 4 + var5x];
                   };
                   Xx var38 = db.minecraft.Vr().U(0, 0, 0);
-                  Function var39 = var2x -> ((Yh)var37.apply(var2x)).k(var38.N(var2x.getX() & 15, var2x.getY(), var2x.getZ() & 15));
+                  Function<Xk, XX> var39 = var2x -> ((Yh)var37.apply(var2x)).k(var38.N(var2x.getX() & 15, var2x.getY(), var2x.getZ() & 15));
                   ArrayList var40 = new ArrayList();
 
                   for (byte var43 : aYE) {

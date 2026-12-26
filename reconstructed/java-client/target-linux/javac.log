@@ -2575,31 +2575,6 @@ public class adc extends acY<acf> {
                                 ^
   symbol:   variable removed
   location: variable var0 of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02580/aeq.java:83: error: cannot find symbol
-                     int var2x = var1x.getX() & (1 << 4 + adT.aXg) - 1;
-                                      ^
-  symbol:   method getX()
-  location: variable var1x of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02580/aeq.java:84: error: cannot find symbol
-                     int var3x = var1x.getZ() & (1 << 4 + adT.aXg) - 1;
-                                      ^
-  symbol:   method getZ()
-  location: variable var1x of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02580/aeq.java:90: error: cannot find symbol
-                  Function var39 = var2x -> ((Yh)var37.apply(var2x)).k(var38.N(var2x.getX() & 15, var2x.getY(), var2x.getZ() & 15));
-                                                                                    ^
-  symbol:   method getX()
-  location: variable var2x of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02580/aeq.java:90: error: cannot find symbol
-                  Function var39 = var2x -> ((Yh)var37.apply(var2x)).k(var38.N(var2x.getX() & 15, var2x.getY(), var2x.getZ() & 15));
-                                                                                                                     ^
-  symbol:   method getZ()
-  location: variable var2x of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02580/aeq.java:90: error: cannot find symbol
-                  Function var39 = var2x -> ((Yh)var37.apply(var2x)).k(var38.N(var2x.getX() & 15, var2x.getY(), var2x.getZ() & 15));
-                                                                                                       ^
-  symbol:   method getY()
-  location: variable var2x of type Object
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02590/af.java:25: error: no suitable method found for c(net.badlion.a.jy)
          this.er.put(this.es, this.et.c(this.es));
                                      ^
@@ -3321,31 +3296,6 @@ final class cl extends Recycler<ck> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04056/hi.java:18: error: Ah has private access in hh
          this.Ai.Ah.mr().reset();
                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04104/id.java:10: error: cannot find symbol
-         AM[hX.a.WELCOME.ordinal()] = 1;
-                ^
-  symbol:   variable WELCOME
-  location: class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04104/id.java:15: error: cannot find symbol
-         AM[hX.a.THEME.ordinal()] = 2;
-                ^
-  symbol:   variable THEME
-  location: class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04104/id.java:20: error: cannot find symbol
-         AM[hX.a.LAYOUT.ordinal()] = 3;
-                ^
-  symbol:   variable LAYOUT
-  location: class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04104/id.java:25: error: cannot find symbol
-         AM[hX.a.PROFILES.ordinal()] = 4;
-                ^
-  symbol:   variable PROFILES
-  location: class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04104/id.java:30: error: cannot find symbol
-         AM[hX.a.FINISH.ordinal()] = 5;
-                ^
-  symbol:   variable FINISH
-  location: class a
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04106/_if.java:33: error: cannot find symbol
         return this.oX();
                    ^
@@ -5927,5 +5877,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-1164 errors
+1154 errors
 14 warnings
