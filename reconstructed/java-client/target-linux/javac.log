@@ -4524,43 +4524,6 @@ class arM implements Comparator<UI> {
   required: no arguments
   found:    <null>
   reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03280/asA.java:81: error: incompatible types: invalid method reference
-         return var1.map(asA::s).orElse(null);
-                         ^
-    incompatible types: Object cannot be converted to VN
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03280/asA.java:269: error: incompatible types: Vector3d cannot be converted to int
-         var2 = ((List)var2).add(var4, net.badlion.clientcommon.util.bi.bBS());
-                                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03280/asA.java:270: error: cannot find symbol
-         if (var7 != (int)Math.floor(var2.x()) || var8 != (int)Math.floor(var2.y()) || var9 != (int)Math.floor(var2.z())) {
-                                         ^
-  symbol:   method x()
-  location: variable var2 of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03280/asA.java:270: error: cannot find symbol
-         if (var7 != (int)Math.floor(var2.x()) || var8 != (int)Math.floor(var2.y()) || var9 != (int)Math.floor(var2.z())) {
-                                                                              ^
-  symbol:   method y()
-  location: variable var2 of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03280/asA.java:270: error: cannot find symbol
-         if (var7 != (int)Math.floor(var2.x()) || var8 != (int)Math.floor(var2.y()) || var9 != (int)Math.floor(var2.z())) {
-                                                                                                                   ^
-  symbol:   method z()
-  location: variable var2 of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03280/asA.java:271: error: cannot find symbol
-            var7 = (int)Math.floor(var2.x());
-                                       ^
-  symbol:   method x()
-  location: variable var2 of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03280/asA.java:272: error: cannot find symbol
-            var8 = (int)Math.floor(var2.y());
-                                       ^
-  symbol:   method y()
-  location: variable var2 of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03280/asA.java:273: error: cannot find symbol
-            var9 = (int)Math.floor(var2.z());
-                                       ^
-  symbol:   method z()
-  location: variable var2 of type Object
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03283/asD.java:36: error: incompatible types: Object[] cannot be converted to String[]
          return var5.toArray(new String[0]);
                             ^
@@ -10222,5 +10185,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-2387 errors
+2379 errors
 14 warnings

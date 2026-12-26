@@ -78,7 +78,7 @@ public class asA {
          return null;
       } else {
          Optional var1 = var0.aaO();
-         return var1.map(asA::s).orElse(null);
+         return (String)var1.map(var1x -> s((VN)var1x)).orElse(null);
       }
    }
 
@@ -257,7 +257,7 @@ public class asA {
 
    public static boolean I(Xk var0) {
       Yc var1 = db.minecraft.kA();
-      Object var2 = bbe();
+      Vector3d var2 = (Vector3d)bbe();
       Vector3d var3 = new Vector3d(var0.getX() + 0.5, var0.getY() + 0.5, var0.getZ() + 0.5);
       Vector3d var4 = new Vector3d(var3).sub((Vector3dc)var2).normalize(0.2);
       double var5 = var3.distance((Vector3dc)var2);
@@ -266,7 +266,7 @@ public class asA {
       int var9 = 0;
 
       for (double var10 = 0.0; var10 < var5; var10 += 0.2) {
-         var2 = ((List)var2).add(var4, net.badlion.clientcommon.util.bi.bBS());
+         var2 = ((Vector3d)var2).add(var4);
          if (var7 != (int)Math.floor(var2.x()) || var8 != (int)Math.floor(var2.y()) || var9 != (int)Math.floor(var2.z())) {
             var7 = (int)Math.floor(var2.x());
             var8 = (int)Math.floor(var2.y());
