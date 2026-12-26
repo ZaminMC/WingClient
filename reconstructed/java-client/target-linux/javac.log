@@ -7841,106 +7841,6 @@ class v implements Function<Boolean, Boolean> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05549/y.java:77: error: incompatible types: ImmutableList<Object> cannot be converted to ImmutableList<String>
    private static final ImmutableList<String> bZO = ImmutableList.builder().add(new String[]{"Iron", "Gold", "Emerald", "Molten"}).build();
                                                                                                                                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05563/a.java:79: error: cannot find symbol
-                  ((List)var9).add(db.jl.a(var22, var33, var6, var6, false));
-                    ^
-  symbol:   class List
-  location: class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05563/a.java:83: error: cannot find symbol
-                     ((List)var9).add(db.jl.a(var22 + "-1", var33, var6, var6, false));
-                       ^
-  symbol:   class List
-  location: class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05563/a.java:94: error: cannot find symbol
-                        ((List)var9).add(db.jl.a(var22, var15, var6, var6, false));
-                          ^
-  symbol:   class List
-  location: class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05563/a.java:98: error: cannot find symbol
-                           ((List)var9).add(db.jl.a(var22 + "-1", var15, var6, var6, false));
-                             ^
-  symbol:   class List
-  location: class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05563/a.java:112: error: cannot find symbol
-               ((List)var9).add(db.jl.a(var21, var25, false, false, false));
-                 ^
-  symbol:   class List
-  location: class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05563/a.java:117: error: cannot find symbol
-               ((List)var9).add(db.jl.a(var21, var26, var6, var6, false));
-                 ^
-  symbol:   class List
-  location: class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05563/a.java:120: error: cannot find symbol
-                  ((List)var9).add(db.jl.a(var21 + "-1", var26, var6, var6, false));
-                    ^
-  symbol:   class List
-  location: class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05563/a.java:130: error: cannot find symbol
-                           ((List)var9).add(db.jl.a(var21, var26, var6, var6, false));
-                             ^
-  symbol:   class List
-  location: class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05563/a.java:138: error: cannot find symbol
-                  ((List)var9).add(db.jl.a(var21 + "-overlay", var26, var6, var6, false));
-                    ^
-  symbol:   class List
-  location: class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05563/a.java:178: error: cannot find symbol
-               ((List)var9).add(db.jl.a(var13, var10, var6, var6, var11));
-                 ^
-  symbol:   class List
-  location: class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05568/f.java:144: error: cannot find symbol
-                     ((List)var9).add(db.jl.a(var29, var34, var6, var6, false));
-                       ^
-  symbol:   class List
-  location: class f
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05568/f.java:148: error: cannot find symbol
-                        ((List)var9).add(db.jl.a(var29 + "-1", var34, var6, var6, false));
-                          ^
-  symbol:   class List
-  location: class f
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05568/f.java:159: error: cannot find symbol
-                           ((List)var9).add(db.jl.a(var29, var16, var6, var6, false));
-                             ^
-  symbol:   class List
-  location: class f
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05568/f.java:163: error: cannot find symbol
-                              ((List)var9).add(db.jl.a(var29 + "-1", var16, var6, var6, false));
-                                ^
-  symbol:   class List
-  location: class f
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05568/f.java:178: error: cannot find symbol
-               ((List)var9).add(db.jl.a(var21, var25, var6, var6, false));
-                 ^
-  symbol:   class List
-  location: class f
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05568/f.java:181: error: cannot find symbol
-                  ((List)var9).add(db.jl.a(var21 + "-1", var25, var6, var6, false));
-                    ^
-  symbol:   class List
-  location: class f
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05568/f.java:191: error: cannot find symbol
-                           ((List)var9).add(db.jl.a(var21, var25, var6, var6, false));
-                             ^
-  symbol:   class List
-  location: class f
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05568/f.java:199: error: cannot find symbol
-                  ((List)var9).add(db.jl.a(var21 + "-overlay", var25, var6, var6, false));
-                    ^
-  symbol:   class List
-  location: class f
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05568/f.java:237: error: cannot find symbol
-               ((List)var9).add(db.jl.a(var13, var10, var6, var6, var11));
-                 ^
-  symbol:   class List
-  location: class f
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05568/f.java:242: error: cannot find symbol
-                        ((List)var9).add(db.jl.a(var13, var10, var6, var6, false));
-                          ^
-  symbol:   class List
-  location: class f
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05595/g.java:15: error: cannot find symbol
       this.cBV = var3;
           ^
@@ -10101,5 +10001,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-2362 errors
+2342 errors
 14 warnings
