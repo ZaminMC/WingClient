@@ -37,7 +37,7 @@ public class RockPaperScissorsEmote extends Emote {
    @Override
    public void stopAnimation(eH var1) {
       super.stopAnimation(var1);
-      var1.a(null);
+      var1.a((net.badlion.a.Vg)null);
       var1.o(0.0F);
    }
 

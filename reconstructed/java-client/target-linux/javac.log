@@ -3431,26 +3431,6 @@ class e implements FwDispatcher {
                                     ^
   symbol:   method gI()
   location: class b
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05074/PresentEmote.java:60: error: reference to a is ambiguous
-      var1.a(null);
-          ^
-  both method a(eB) in eH and method a(Vg) in eH match
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05084/RockPaperScissorsEmote.java:40: error: reference to a is ambiguous
-      var1.a(null);
-          ^
-  both method a(eB) in eH and method a(Vg) in eH match
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05093/Fireworks2021Emote.java:50: error: reference to a is ambiguous
-      var1.a(null);
-          ^
-  both method a(eB) in eH and method a(Vg) in eH match
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05094/FireworksEmote.java:50: error: reference to a is ambiguous
-      var1.a(null);
-          ^
-  both method a(eB) in eH and method a(Vg) in eH match
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05097/PumpkinEmote.java:40: error: reference to a is ambiguous
-      var1.a(null);
-          ^
-  both method a(eB) in eH and method a(Vg) in eH match
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05105/a.java:22: error: cannot find symbol
          Optional var4 = var3.stream().filter(var0x -> var0x.brv().equals(aNH.ARM_BAND)).findFirst();
                                                             ^
@@ -3554,10 +3534,6 @@ class c implements FileVisitor<Path> {
   required: aw
   found:    float,FloatControl
   reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05340/aF.java:16: error: reference to k is ambiguous
-      net.badlion.a.db.minecraft.k(null);
-                                ^
-  both method k(File) in Us and method k(WJ) in Us match
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05378/ar.java:31: error: cannot find symbol
       cbm = new int[aq.values().length];
                       ^
@@ -5223,5 +5199,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-1027 errors
+1021 errors
 14 warnings

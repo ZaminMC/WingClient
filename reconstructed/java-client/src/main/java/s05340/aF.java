@@ -13,7 +13,7 @@ class aF implements Ul {
 
    @Override
    public void onResize(PO var1, int var2, int var3) {
-      net.badlion.a.db.minecraft.k(null);
+      net.badlion.a.db.minecraft.k((net.badlion.a.Wr)null);
       this.cby.bes();
    }
 }
