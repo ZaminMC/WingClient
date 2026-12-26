@@ -3336,32 +3336,24 @@ final class aQv implements Function<eu, Xl> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02322/aX.java:25: error: method does not override or implement a method from a supertype
    @Override
    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02324/aZ.java:55: error: incompatible types: mc.wn cannot be converted to net.badlion.a.wn
-      wn var4 = ((aOu)var2).bJf();
-                               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02324/aZ.java:56: error: incompatible types: wn cannot be converted to bew
-      return var3 instanceof bdb && var4 instanceof bew ? this.a((bdb)var3, (bew)var4) : false;
-                                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02324/aZ.java:56: error: incompatible types: wn cannot be converted to bew
-      return var3 instanceof bdb && var4 instanceof bew ? this.a((bdb)var3, (bew)var4) : false;
-                                                                                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02324/aZ.java:187: error: incompatible types: mc.alz cannot be converted to net.badlion.a.alz
-            } else if (this.a(var1, var2, var3, var11, var12, var15)) {
-                                                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02324/aZ.java:224: error: no suitable method found for a(net.badlion.a.alz,zx)
-         bj var7 = bk.fE.a(var5, var6);
-                        ^
-    method bk.a(Class<? extends afh>,bj) is not applicable
-      (argument mismatch; net.badlion.a.alz cannot be converted to Class<? extends afh>)
-    method bk.a(afh,bj) is not applicable
-      (argument mismatch; net.badlion.a.alz cannot be converted to afh)
-    method bk.a(zw,bj) is not applicable
-      (argument mismatch; net.badlion.a.alz cannot be converted to zw)
-    method bk.a(mc.alz,zx) is not applicable
-      (argument mismatch; net.badlion.a.alz cannot be converted to mc.alz)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02324/aZ.java:225: error: incompatible types: bew cannot be converted to wn
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02324/aZ.java:226: error: incompatible types: mc.alz cannot be converted to net.badlion.a.alz
          if (var7 != null && !var7.b(var5, var3, var4, var2)) {
-                                           ^
+                                     ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02324/aZ.java:239: error: incompatible types: mc.alz cannot be converted to net.badlion.a.alz
+                  List var14 = var7.a(var8, var5);
+                                            ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02324/aZ.java:245: error: incompatible types: mc.alz cannot be converted to net.badlion.a.alz
+                  var10 = var7.k(var5);
+                                 ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02324/aZ.java:246: error: incompatible types: mc.alz cannot be converted to net.badlion.a.alz
+                  var11 = var7.l(var5);
+                                 ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02324/aZ.java:247: error: incompatible types: mc.alz cannot be converted to net.badlion.a.alz
+                  var12 = var7.m(var5);
+                                 ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02324/aZ.java:248: error: incompatible types: mc.alz cannot be converted to net.badlion.a.alz
+                  var13 = var7.d(var5);
+                                 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02325/aa.java:14: error: ei has private access in Z
       return this.el.ei.i();
                     ^
@@ -4331,24 +4323,6 @@ class ate implements net.badlion.clientcommon.util.cx<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03366/ath.java:5: error: ath is not abstract and does not override abstract method update(aCN) in cx
 class ath implements net.badlion.clientcommon.util.cx<aCN> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03369/atk.java:7: error: f has private access in atg
-   static final int[] bYH = new int[atg.f.values().length];
-                                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03369/atk.java:10: error: f has private access in atg
-         bYH[atg.f.CUBOID.ordinal()] = 1;
-                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03369/atk.java:15: error: f has private access in atg
-         bYH[atg.f.ELLIPSOID.ordinal()] = 2;
-                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03369/atk.java:20: error: f has private access in atg
-         bYH[atg.f.CYLINDER.ordinal()] = 3;
-                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03369/atk.java:25: error: f has private access in atg
-         bYH[atg.f.POLYGON2D.ordinal()] = 4;
-                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03369/atk.java:30: error: f has private access in atg
-         bYH[atg.f.POLYHEDRON.ordinal()] = 5;
-                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03375/atq.java:7: error: atq is not abstract and does not override abstract method update(MutableBoolean) in cx
 class atq implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 ^
@@ -4879,47 +4853,6 @@ final class cL implements Function<eu, Xl> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03781/cY.java:8: error: cY is not abstract and does not override abstract method computeNext() in AbstractIterator
 final class cY extends AbstractIterator<cj.a> {
       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03783/ca.java:121: error: cannot find symbol
-         if (var1 == ahu.a.f || var1 == ahu.a.h) {
-                          ^
-  symbol:   variable f
-  location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03783/ca.java:121: error: cannot find symbol
-         if (var1 == ahu.a.f || var1 == ahu.a.h) {
-                                             ^
-  symbol:   variable h
-  location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03783/ca.java:123: error: cannot find symbol
-         } else if (var1 != ahu.a.g && var1 != ahu.a.a) {
-                                 ^
-  symbol:   variable g
-  location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03783/ca.java:123: error: a has private access in amm
-         } else if (var1 != ahu.a.g && var1 != ahu.a.a) {
-                                                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03783/ca.java:123: error: incomparable types: a and ImmutableSet<a>
-         } else if (var1 != ahu.a.g && var1 != ahu.a.a) {
-                                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03783/ca.java:130: error: no suitable method found for a(cq,cq)
-         return ahu.a.a(var3, var2);
-                     ^
-    method amm.<T#1>a(String,Class<T#1>) is not applicable
-      (cannot infer type-variable(s) T#1
-        (argument mismatch; cq cannot be converted to String))
-    method amm.<T#2>a(String,Class<T#2>,Predicate<T#2>) is not applicable
-      (cannot infer type-variable(s) T#2
-        (actual and formal argument lists differ in length))
-    method amm.<T#3>a(String,Class<T#3>,T#3...) is not applicable
-      (cannot infer type-variable(s) T#3
-        (argument mismatch; cq cannot be converted to String))
-    method amm.<T#4>a(String,Class<T#4>,Collection<T#4>) is not applicable
-      (cannot infer type-variable(s) T#4
-        (actual and formal argument lists differ in length))
-  where T#1,T#2,T#3,T#4 are type-variables:
-    T#1 extends Enum<T#1>,nw declared in method <T#1>a(String,Class<T#1>)
-    T#2 extends Enum<T#2>,nw declared in method <T#2>a(String,Class<T#2>,Predicate<T#2>)
-    T#3 extends Enum<T#3>,nw declared in method <T#3>a(String,Class<T#3>,T#3...)
-    T#4 extends Enum<T#4>,nw declared in method <T#4>a(String,Class<T#4>,Collection<T#4>)
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:26: error: cannot find symbol
    private static final aiw.a[][] gM = new aiw.a[mc.cqNames.values().length][];
                                                    ^
@@ -7143,9 +7076,6 @@ class cW implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05465/cY.java:7: error: cY is not abstract and does not override abstract method apply(Boolean) in Function
 class cY implements Function<Boolean, Boolean> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05467/ca.java:7: error: ca is not abstract and does not override abstract method update(MutableBoolean) in cx
-class ca implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05469/cc.java:5: error: name clash: update(Object) in cc and update(b) in cx have the same erasure, yet neither overrides the other
 class cc implements net.badlion.clientcommon.util.cx<bY.b> {   public void update(Object var1) {
@@ -9416,5 +9346,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-2215 errors
+2202 errors
 14 warnings

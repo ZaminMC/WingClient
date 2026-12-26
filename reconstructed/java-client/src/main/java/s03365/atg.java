@@ -602,7 +602,7 @@ public class atg extends Ys {
       }
    }
 
-   private static enum f {
+   static enum f {
       CUBOID,
       ELLIPSOID,
       CYLINDER,

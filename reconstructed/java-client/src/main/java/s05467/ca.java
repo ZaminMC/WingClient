@@ -11,7 +11,7 @@ class ca implements net.badlion.clientcommon.util.cx<MutableBoolean> {
       this.cdv = var1;
    }
 
-   public void g(MutableBoolean var1) {
+   public void update(MutableBoolean var1) {
       this.cdv.refreshSettingsPage();
    }
 }

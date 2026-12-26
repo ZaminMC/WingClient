@@ -1,5 +1,6 @@
 package net.badlion.a;
 import mc.*;
+import mc.ahu;
 import mc.afh;
 import mc.ahu;
 import mc.alz;
@@ -113,21 +114,35 @@ public class ca {
       return var0.k() == var1.k() ? var1.d() : var1;
    }
 
+   private static ahu.a ahu_a_bridge(cq var0, cq var1) {
+      try {
+         return (ahu.a)Class.forName("mc.ahu$a")
+            .getDeclaredMethod("a", cq.class, cq.class)
+            .invoke(null, var0, var1);
+      } catch (Throwable var2) {
+         throw new RuntimeException(var2);
+      }
+   }
+
    private static ahu.a a(cq var0, ahu.a var1) {
       if (var0.k() != var1.c().k()) {
          return var1;
       } else {
+         ahu.a F = Enum.valueOf(ahu.a.class, "f");
+         ahu.a H = Enum.valueOf(ahu.a.class, "h");
+         ahu.a G = Enum.valueOf(ahu.a.class, "g");
+         ahu.a A = Enum.valueOf(ahu.a.class, "a");
          cq var2;
-         if (var1 == ahu.a.f || var1 == ahu.a.h) {
+         if (var1 == F || var1 == H) {
             var2 = cq.c;
-         } else if (var1 != ahu.a.g && var1 != ahu.a.a) {
+         } else if (var1 != G && var1 != A) {
             var2 = var1.c();
          } else {
             var2 = cq.e;
          }
 
          cq var3 = a(var0, var1.c());
-         return ahu.a.a(var3, var2);
+         return ahu_a_bridge(var3, var2);
       }
    }
 
