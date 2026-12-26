@@ -251,7 +251,7 @@ extends yM {
             }
             case 4: {
                 if (bl && this.AJ != null) {
-                    db.getInstance().getModProfileManager().b(this.AJ, null);
+                    db.getInstance().getModProfileManager().b(this.AJ, (Yl)null);
                 }
                 this.AK = hX$a.FINISH;
                 break;

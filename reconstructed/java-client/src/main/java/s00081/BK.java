@@ -26,7 +26,7 @@ public class BK extends AM<BK> {
          if (var2x.booleanValue()) {
             var6.b(var1, null);
          } else {
-            var6.a(var1, null);
+            var6.a(var1, (net.badlion.clientcommon.util.cx<Boolean>)null);
          }
       });
       if (this.enabled instanceof net.badlion.clientcommon.util.az) {

@@ -792,17 +792,9 @@ import sun.misc.Unsafe;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00043/AZ.java:249: error: int cannot be dereferenced
          db.ja.a(4, Wf.a.POSITION);
                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00071/BA.java:16: error: reference to b is ambiguous
-         this.ZY.ZF.b(null);
-                   ^
-  both method b(jn) in jn and method b(aCU) in jn match
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00080/BJ.java:17: error: ZN has private access in BI
       this.aaa.ZN.update(var1);
               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00081/BK.java:29: error: reference to a is ambiguous
-            var6.a(var1, null);
-                ^
-  both method a(aCU,cx<Boolean>) in aCX and method a(aCU,aDl) in aCX match
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00099/Bc.java:43: error: int cannot be dereferenced
          db.ja.a(4, Wf.a.POSITION);
                       ^
@@ -858,23 +850,12 @@ import sun.misc.Unsafe;
                             ^
   where T is a type-variable:
     T extends gH<?> declared in class gH
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00145/CV.java:35: error: reference to c is ambiguous
-         this.abK.c(null);
-                 ^
-  both method c(Vg) in Ah and method c(Xl) in zY match
-  where T#1,T#2 are type-variables:
-    T#1 extends Ah<?> declared in class Ah
-    T#2 extends zY<?> declared in class zY
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00138/CO.java:38: error: incompatible types: gM cannot be converted to zu
             ((Ah)new Ah(var1.getName()).bT("data-pack-file-tree-file-name")).e(var4).a(var2)
                                                                                       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00141/CR.java:32: error: incompatible types: gM cannot be converted to zu
             ((Ah)new Ah(var1.getName()).bT("data-pack-file-tree-folder-name")).e(var3).a(var2)
                                                                                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00150/Ca.java:16: error: reference to b is ambiguous
-         this.aal.ZF.b(null);
-                    ^
-  both method b(jn) in jn and method b(aCU) in jn match
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03818/dI.java:216: error: no suitable method found for a(Object[])
          db.jI.a(var6.toArray(new gn[0]));
               ^
@@ -905,10 +886,6 @@ import sun.misc.Unsafe;
                     ^
   symbol:   method update(File)
   location: class cx
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04045/hX.java:254: error: reference to b is ambiguous
-                    db.getInstance().getModProfileManager().b(this.AJ, null);
-                                                           ^
-  both method b(YB,Yl) in YC and method b(YB,String) in YC match
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00209/Dg.java:15: error: incompatible types: Dh cannot be converted to Function<T,String>
       this((T)var1, (T[])var2, var3, new Dh());
                                      ^
@@ -953,13 +930,6 @@ import sun.misc.Unsafe;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00285/FC.java:95: error: incompatible types: Pair<zt,Ab> cannot be converted to Pair<zt,? extends Ab<?>>
                this.agn = Pair.of(var11, var6);
                                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00291/FI.java:22: error: 'void' type not allowed here
-         this.agF.Gv().ck(this.agG.a(var1));
-                                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00291/FI.java:22: error: reference to a is ambiguous
-         this.agF.Gv().ck(this.agG.a(var1));
-                                  ^
-  both method a(gM<?>) in gH and method a(Iu<?>) in FH match
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00293/FK.java:20: error: 'void' type not allowed here
          FH.a(this.agG).ca(this.agG.a(var1));
                                      ^
@@ -5404,5 +5374,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-1063 errors
+1056 errors
 14 warnings

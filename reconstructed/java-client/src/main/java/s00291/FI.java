@@ -19,7 +19,7 @@ class FI implements Iq.a {
       }
 
       if (this.agF.Gv() != null) {
-         this.agF.Gv().ck(this.agG.a(var1));
+         this.agF.Gv().ck(this.agG.a((Iu<?>)var1));
       }
    }
 }
