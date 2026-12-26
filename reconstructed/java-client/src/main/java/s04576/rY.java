@@ -17,7 +17,7 @@ class rY implements net.badlion.clientcommon.util.cx<String> {
       this.MH = var1;
    }
 
-   public void av(String var1) {
+   public void update(String var1) {
       rQ.a var2 = (rQ.a)rQ.f(this.MH).get();
       if (var1.equals("Default")) {
          var1 = "";

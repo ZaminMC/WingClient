@@ -194,6 +194,10 @@ public class rQ extends yM {
       db.getInstance().fI().a(new qk(LC.b("Warning"), var1, LC.b("Confirm"), null, var2), true);
    }
 
+   static void a(rQ var0, String var1, net.badlion.clientcommon.util.cx<Boolean> var2) {
+      var0.b(var1, var2);
+   }
+
    static class a  {
       private String name;
       private ahH ML;
@@ -213,6 +217,22 @@ public class rQ extends yM {
          if (this.CG != null) {
             this.CG.ca(var1.isEmpty() ? LC.b("Default") : var1);
          }
+      }
+
+      String a() {
+         return this.name;
+      }
+
+      static ahH b(a var0) {
+         return var0.ML;
+      }
+
+      static String a(a var0) {
+         return var0.name;
+      }
+
+      static void a(a var0, String var1) {
+         var0.setName(var1);
       }
    }
 }

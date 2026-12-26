@@ -17,7 +17,7 @@ class rZ implements net.badlion.clientcommon.util.cx<String> {
       this.MH = var1;
    }
 
-   public void av(String var1) {
+   public void update(String var1) {
       afR var2 = db.getInstance().fC();
       if (var1.equals(LC.b("Default"))) {
          var1 = "";
