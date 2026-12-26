@@ -1989,9 +1989,6 @@ class aQM extends adm {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02285/aQq.java:26: error: method does not override or implement a method from a supertype
    @Override
    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02286/aQr.java:9: error: aQr is not abstract and does not override abstract method renderTileEntityFast(Object,double,double,double,float,int,Object) in IEntityRenderer
-public class aQr extends bhd<aQq> {
-       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02286/aQr.java:31: error: incompatible types: mc.jy cannot be converted to net.badlion.a.jy
          jy var14 = aQp.cXf[var12.a()];
                            ^
@@ -4582,21 +4579,6 @@ class bdg$2$1 extends SimpleChannelInboundHandler<ByteBuf> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06064/bhc.java:94: error: double cannot be dereferenced
             b var12 = b.a(var14, "Rendering Block Entity");
                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06065/bhe.java:7: error: bhe is not abstract and does not override abstract method renderTileEntityFast(Object,double,double,double,float,int,Object) in IEntityRenderer
-public class bhe extends bhd<aky> {
-       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06066/bhg.java:4: error: bhg is not abstract and does not override abstract method renderTileEntityFast(Object,double,double,double,float,int,Object) in IEntityRenderer
-public class bhg extends bhd<alf> {
-       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06067/bhh.java:4: error: bhh is not abstract and does not override abstract method renderTileEntityFast(Object,double,double,double,float,int,Object) in IEntityRenderer
-public class bhh extends bhd<all> {
-       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06068/bhj.java:9: error: bhj is not abstract and does not override abstract method renderTileEntityFast(Object,double,double,double,float,int,Object) in IEntityRenderer
-public class bhj extends bhd<aln> {
-       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06069/bhl.java:7: error: bhl is not abstract and does not override abstract method renderTileEntityFast(Object,double,double,double,float,int,Object) in IEntityRenderer
-public class bhl extends bhd<alp> {
-       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06071/bho$1.java:12: error: no suitable method found for a(bho)
       bho.a(this.this$0).remove(this.val$chunkcompiletaskgenerator);
          ^
@@ -5058,5 +5040,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-977 errors
+971 errors
 14 warnings
