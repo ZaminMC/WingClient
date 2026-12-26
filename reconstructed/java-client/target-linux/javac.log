@@ -5165,9 +5165,9 @@ public class azj extends OdinEventCallback {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03739/bj.java:79: error: incompatible types: mc.cj cannot be converted to net.badlion.a.cj
       return this.fy == null || this.fy.a(var1, var2, var3, var4);
                                                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03739/bj.java:83: error: incompatible types: List<mc.cq> cannot be converted to List<net.badlion.a.cq>
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03739/bj.java:83: error: incompatible types: net.badlion.a.alz cannot be converted to mc.alz
       Object var3 = this.fz != null ? this.fz.a(var1, var2) : new ArrayList(var1);
-                                                ^
+                                                      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03705/bB.java:7: error: bB is not abstract and does not override abstract method e(alz) in bg
 class bB implements bg {
 ^
@@ -5239,12 +5239,6 @@ class bm implements bg {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03742/bm.java:16: error: incomparable types: a and ImmutableSet<cq>
       return var2 == akh.a.a ? 1.0F : 0.0F;
                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03743/bn.java:11: error: bn is not abstract and does not override abstract method a(List<cq>,alz) in bh
-class bn implements bh {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03743/bn.java:17: error: method does not override or implement a method from a supertype
-   @Override
-   ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03743/bn.java:23: error: no suitable method found for a(mc.cq.a)
          if (var4 == ahw.a.a(var6.k())) {
                           ^
@@ -5267,72 +5261,6 @@ class bn implements bh {
     T#2 extends Enum<T#2>,nw declared in method <T#2>a(String,Class<T#2>,Predicate<T#2>)
     T#3 extends Enum<T#3>,nw declared in method <T#3>a(String,Class<T#3>,T#3...)
     T#4 extends Enum<T#4>,nw declared in method <T#4>a(String,Class<T#4>,Collection<T#4>)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03744/bo.java:11: error: bo is not abstract and does not override abstract method a(List<cq>,alz) in bh
-class bo implements bh {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03744/bo.java:17: error: method does not override or implement a method from a supertype
-   @Override
-   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03745/bp.java:11: error: bp is not abstract and does not override abstract method a(List<cq>,alz) in bh
-class bp implements bh {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03745/bp.java:17: error: method does not override or implement a method from a supertype
-   @Override
-   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03746/bq.java:11: error: bq is not abstract and does not override abstract method a(List<cq>,alz) in bh
-class bq implements bh {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03746/bq.java:17: error: method does not override or implement a method from a supertype
-   @Override
-   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03747/br.java:11: error: br is not abstract and does not override abstract method a(List<cq>,alz) in bh
-class br implements bh {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03747/br.java:17: error: method does not override or implement a method from a supertype
-   @Override
-   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03748/bs.java:11: error: bs is not abstract and does not override abstract method a(List<cq>,alz) in bh
-class bs implements bh {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03748/bs.java:17: error: method does not override or implement a method from a supertype
-   @Override
-   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03749/bt.java:11: error: bt is not abstract and does not override abstract method a(List<cq>,alz) in bh
-class bt implements bh {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03749/bt.java:17: error: method does not override or implement a method from a supertype
-   @Override
-   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03749/bt.java:23: error: cannot find symbol
-         if ((var4 != aiw.a.d || var6.k() == mc.cqNames.A) && (var4 != aiw.a.c || var6.k() == mc.cqNames.B) && (var4 != aiw.a.e || var6.k() == mc.cqNames.C)) {
-                           ^
-  symbol:   variable d
-  location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03749/bt.java:23: error: cannot find symbol
-         if ((var4 != aiw.a.d || var6.k() == mc.cqNames.A) && (var4 != aiw.a.c || var6.k() == mc.cqNames.B) && (var4 != aiw.a.e || var6.k() == mc.cqNames.C)) {
-                                               ^
-  symbol:   variable cqNames
-  location: class mc
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03749/bt.java:23: error: cannot find symbol
-         if ((var4 != aiw.a.d || var6.k() == mc.cqNames.A) && (var4 != aiw.a.c || var6.k() == mc.cqNames.B) && (var4 != aiw.a.e || var6.k() == mc.cqNames.C)) {
-                                                                            ^
-  symbol:   variable c
-  location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03749/bt.java:23: error: cannot find symbol
-         if ((var4 != aiw.a.d || var6.k() == mc.cqNames.A) && (var4 != aiw.a.c || var6.k() == mc.cqNames.B) && (var4 != aiw.a.e || var6.k() == mc.cqNames.C)) {
-                                                                                                ^
-  symbol:   variable cqNames
-  location: class mc
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03749/bt.java:23: error: cannot find symbol
-         if ((var4 != aiw.a.d || var6.k() == mc.cqNames.A) && (var4 != aiw.a.c || var6.k() == mc.cqNames.B) && (var4 != aiw.a.e || var6.k() == mc.cqNames.C)) {
-                                                                                                                             ^
-  symbol:   variable e
-  location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03749/bt.java:23: error: cannot find symbol
-         if ((var4 != aiw.a.d || var6.k() == mc.cqNames.A) && (var4 != aiw.a.c || var6.k() == mc.cqNames.B) && (var4 != aiw.a.e || var6.k() == mc.cqNames.C)) {
-                                                                                                                                                 ^
-  symbol:   variable cqNames
-  location: class mc
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03750/bu.java:7: error: bu is not abstract and does not override abstract method d(alz) in bf
 class bu implements bf {
 ^
@@ -10464,5 +10392,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-2459 errors
+2439 errors
 14 warnings

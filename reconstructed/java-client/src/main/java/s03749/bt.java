@@ -1,8 +1,9 @@
 package net.badlion.a;
 import mc.*;
-import mc.aiw;
 import mc.alz;
 import mc.cq;
+import mc.aiw;
+import mc.cqNames;
 
 
 import java.util.ArrayList;
@@ -20,7 +21,7 @@ class bt implements bh {
       aiw.a var4 = (aiw.a)var2.b(aiw.a);
 
       for (cq var6 : var1) {
-         if ((var4 != aiw.a.d || var6.k() == mc.cqNames.A) && (var4 != aiw.a.c || var6.k() == mc.cqNames.B) && (var4 != aiw.a.e || var6.k() == mc.cqNames.C)) {
+         if ((var4 != aiwNames.D || var6.k() == cqNames.A) && (var4 != aiwNames.C || var6.k() == cqNames.B) && (var4 != aiwNames.E || var6.k() == cqNames.C)) {
             var3.add(var6);
          }
       }
