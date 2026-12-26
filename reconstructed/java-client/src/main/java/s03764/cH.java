@@ -9,7 +9,7 @@ import javax.annotation.Nullable;
 final class cH implements Function<amo, Iterable<Comparable>> {
 
    @Nullable
-   public Iterable<Comparable> c(@Nullable amo var1) {
+   public Iterable<Comparable> apply(@Nullable amo var1) {
       return var1.c();
    }
 }

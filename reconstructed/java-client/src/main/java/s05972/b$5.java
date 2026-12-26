@@ -7,7 +7,7 @@ class b$5 implements Callable<String> {
       this.this$0 = var1;
    }
 
-   public String a() {
+   public String call() {
       Runtime var1 = Runtime.getRuntime();
       long var2 = var1.maxMemory();
       long var4 = var1.totalMemory();

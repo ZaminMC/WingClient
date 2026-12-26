@@ -7,7 +7,7 @@ class ave$4 implements Callable<String> {
       this.this$0 = var1;
    }
 
-   public String a() {
+   public String call() {
       StringBuilder var1 = new StringBuilder();
 
       for (String var3 : this.this$0.t.k) {

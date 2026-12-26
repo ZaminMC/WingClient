@@ -19,7 +19,7 @@ class SL implements Ui<String> {
       this.aHJ = var3;
    }
 
-   public void dx(@Nullable String var1) {
+   public void onChange(@Nullable String var1) {
       this.aJz.d(this.aHJ);
    }
 }

@@ -18,7 +18,7 @@ public class aG extends TypeAdapter<bgq> {
    private static final Vector3f eW = new Vector3f(0.0F, 0.0F, 0.0F);
    private static final Vector3f eX = new Vector3f(1.0F, 1.0F, 1.0F);
 
-   public void a(JsonWriter var1, bgq var2) {
+   public void write(JsonWriter var1, bgq var2) {
       throw new UnsupportedOperationException("Not implemented");
    }
 

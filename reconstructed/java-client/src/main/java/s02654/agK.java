@@ -31,7 +31,7 @@ public class agK extends ahI<agu> {
       return ImmutableList.of(this.bef, this.beg, this.beh);
    }
 
-   public void a(agu var1, Object var2) {
+   public void b(agu var1, Object var2) {
       if (var2 instanceof agy) {
          ((agy)var2).a(var1);
       }

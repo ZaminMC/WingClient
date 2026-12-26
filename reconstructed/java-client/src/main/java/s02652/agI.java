@@ -16,7 +16,7 @@ class agI extends ahK<Vector3d> {
       this.bee = var1;
    }
 
-   public double d(Vector3d var1) {
+   public double E(Vector3d var1) {
       return var1.z;
    }
 

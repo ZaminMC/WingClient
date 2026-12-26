@@ -17,7 +17,7 @@ class aJ implements Um<Integer> {
       this.aJM = var2;
    }
 
-   public String i(@Nullable Integer var1) {
+   public String format(@Nullable Integer var1) {
       ((Qf)((PO)this.aJM.get()).B(1)).setColor(var1);
       int var2 = var1 >> 16 & 0xFF;
       int var3 = var1 >> 8 & 0xFF;

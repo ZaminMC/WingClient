@@ -16,7 +16,7 @@ class RB implements Ui<String> {
       this.aIo = var2;
    }
 
-   public void dx(@Nullable String var1) {
+   public void onChange(@Nullable String var1) {
       for (int var2 = 0; var2 < this.aIo.length; var2++) {
          String var3 = this.aIo[var2];
          if (var3.equalsIgnoreCase(var1)) {

@@ -7,7 +7,7 @@ class akw$3 implements Callable<String> {
       this.this$0 = var1;
    }
 
-   public String a() {
+   public String call() {
       alz var1 = this.this$0.b.p(this.this$0.c);
       int var2 = var1.c().c(var1);
       if (var2 < 0) {

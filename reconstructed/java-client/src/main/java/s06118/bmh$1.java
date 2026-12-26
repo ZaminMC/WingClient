@@ -9,7 +9,7 @@ class bmh$1 implements Callable<String> {
       this.val$textureatlassprite1 = var2;
    }
 
-   public String a() {
+   public String call() {
       return this.val$textureatlassprite1.i();
    }
 }

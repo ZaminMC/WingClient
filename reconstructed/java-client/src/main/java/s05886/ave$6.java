@@ -7,7 +7,7 @@ class ave$6 implements Callable<String> {
       this.this$0 = var1;
    }
 
-   public String a() {
+   public String call() {
       return this.this$0.A.a ? this.this$0.A.c() : "N/A (disabled)";
    }
 }

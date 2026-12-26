@@ -8,7 +8,7 @@ class ave$16 implements Callable<String> {
       this.this$0 = var1;
    }
 
-   public String a() {
+   public String call() {
       return GL11.glGetString(7937) + " GL version " + GL11.glGetString(7938) + ", " + GL11.glGetString(7936);
    }
 }

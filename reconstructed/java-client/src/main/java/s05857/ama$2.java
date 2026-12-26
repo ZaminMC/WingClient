@@ -7,7 +7,7 @@ class ama$2 implements Comparator<amo> {
       this.this$0 = var1;
    }
 
-   public int a(amo var1, amo var2) {
+   public int compare(amo var1, amo var2) {
       return var1.a().compareTo(var2.a());
    }
 }

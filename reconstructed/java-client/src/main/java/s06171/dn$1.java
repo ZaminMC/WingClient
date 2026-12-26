@@ -9,7 +9,7 @@ class dn$1 implements Callable<String> {
       this.val$key = var2;
    }
 
-   public String a() {
+   public String call() {
       return eb.a[((eb)dn.b(this.this$0).get(this.val$key)).a()];
    }
 }

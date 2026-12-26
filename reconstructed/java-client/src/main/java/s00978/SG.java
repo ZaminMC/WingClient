@@ -15,7 +15,7 @@ class SG implements Ui<String> {
       this.aJr = var1;
    }
 
-   public void dx(@Nullable String var1) {
+   public void onChange(@Nullable String var1) {
       new RC(this.aJr.aJo.get());
    }
 }

@@ -19,7 +19,7 @@ class Rc implements Ui<String> {
       this.aIi = var3;
    }
 
-   public void dx(@Nullable String var1) {
+   public void onChange(@Nullable String var1) {
       this.aHI.d(this.aIi.aJo.get());
    }
 }

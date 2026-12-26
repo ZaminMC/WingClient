@@ -17,7 +17,7 @@ class aON implements Function<zw, Ve> {
       this.cUx = var1;
    }
 
-   public Ve d(@Nullable zw var1) {
+   public Ve apply(@Nullable zw var1) {
       return new aOI(var1);
    }
 }

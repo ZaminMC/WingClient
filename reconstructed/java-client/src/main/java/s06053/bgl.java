@@ -188,7 +188,7 @@ public class bgl {
    }
 
    public static class b implements JsonDeserializer<bgl> {
-      public bgl a(JsonElement var1, Type var2, JsonDeserializationContext var3) {
+      public bgl deserialize(JsonElement var1, Type var2, JsonDeserializationContext var3) {
          JsonObject var4 = var1.getAsJsonObject();
          List var5 = this.a(var3, var4);
          String var6 = this.c(var4);

@@ -17,7 +17,7 @@ class QF implements Ui<String> {
       this.aHN = var2;
    }
 
-   public void dx(@Nullable String var1) {
+   public void onChange(@Nullable String var1) {
       db.minecraft.getGameSettings().dX(this.aHN.equals(var1));
    }
 }

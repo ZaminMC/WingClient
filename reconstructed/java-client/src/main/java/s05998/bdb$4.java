@@ -7,7 +7,7 @@ class bdb$4 implements Callable<String> {
       this.this$0 = var1;
    }
 
-   public String a() {
+   public String call() {
       return bdb.c(this.this$0).G() == null ? "Non-integrated multiplayer server" : "Integrated singleplayer server";
    }
 }

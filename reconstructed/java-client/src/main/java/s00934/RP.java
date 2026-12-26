@@ -10,7 +10,7 @@ final class RP implements Ui<Float> {
 
 
 
-   public void d(@Nullable Float var1) {
+   public void onChange(@Nullable Float var1) {
       db.minecraft.getGameSettings().s(var1 / 100.0F);
    }
 }

@@ -19,7 +19,7 @@ class SE implements Ui<Integer> {
       this.aJy = var3;
    }
 
-   public void j(@Nullable Integer var1) {
+   public void onChange(@Nullable Integer var1) {
       ((Qd)this.aJx).TM();
       Integer var2 = (Integer)((Qd)this.aJx).TK();
       this.aJy.onChange(var2);

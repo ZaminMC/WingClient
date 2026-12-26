@@ -12,7 +12,7 @@ class bfk$3 implements Callable<String> {
       this.val$l1 = var3;
    }
 
-   public String a() {
+   public String call() {
       return String.format("Scaled: (%d, %d). Absolute: (%d, %d)", this.val$k1, this.val$l1, Mouse.getX(), Mouse.getY());
    }
 }

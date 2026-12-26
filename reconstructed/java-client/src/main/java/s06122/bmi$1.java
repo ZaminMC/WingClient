@@ -8,7 +8,7 @@ class bmi$1 implements Callable<String> {
       this.val$aint = var2;
    }
 
-   public String a() {
+   public String call() {
       StringBuilder var1 = new StringBuilder();
 
       for (int[] var5 : this.val$aint) {

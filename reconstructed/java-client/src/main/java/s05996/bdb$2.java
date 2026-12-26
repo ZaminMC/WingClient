@@ -7,7 +7,7 @@ class bdb$2 implements Callable<String> {
       this.this$0 = var1;
    }
 
-   public String a() {
+   public String call() {
       return bdb.b(this.this$0).size() + " total; " + bdb.b(this.this$0).toString();
    }
 }

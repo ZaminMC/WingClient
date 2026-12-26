@@ -9,7 +9,7 @@ class bec$1 implements Callable<String> {
       this.val$particle = var2;
    }
 
-   public String a() {
+   public String call() {
       return this.val$particle.toString();
    }
 }

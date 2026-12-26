@@ -9,7 +9,7 @@ class adm$2 implements Callable<String> {
       this.val$blockIn = var2;
    }
 
-   public String a() {
+   public String call() {
       try {
          return String.format("ID #%d (%s // %s)", afh.a(this.val$blockIn), this.val$blockIn.a(), this.val$blockIn.getClass().getCanonicalName());
       } catch (Throwable var2) {

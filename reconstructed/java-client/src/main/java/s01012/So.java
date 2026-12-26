@@ -10,7 +10,7 @@ final class So implements Um<Float> {
 
 
 
-   public String b(@Nullable Float var1) {
+   public String format(@Nullable Float var1) {
       String var2;
       switch (var1.intValue()) {
          case 0:

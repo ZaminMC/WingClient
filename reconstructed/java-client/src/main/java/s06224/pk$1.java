@@ -7,7 +7,7 @@ class pk$1 implements Callable<String> {
       this.this$0 = var1;
    }
 
-   public String a() {
+   public String call() {
       return pm.b(this.this$0) + " (" + this.this$0.getClass().getCanonicalName() + ")";
    }
 }

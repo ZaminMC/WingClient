@@ -22,7 +22,7 @@ class QZ implements Ui<String> {
       this.aHG = var4;
    }
 
-   public void dx(@Nullable String var1) {
+   public void onChange(@Nullable String var1) {
       db.minecraft.getGameSettings().ago();
       Wr var2 = db.jd.a(new Ra(this), this.aHG.translate("of.message.other.reset"), "");
       db.minecraft.k(var2);

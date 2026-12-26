@@ -10,7 +10,7 @@ final class Sj implements Um<Float> {
 
 
 
-   public String b(@Nullable Float var1) {
+   public String format(@Nullable Float var1) {
       int var2 = var1.intValue();
       var2 = (int)(var2 / 10.0F) * 10;
       String var3 = var2 < 10

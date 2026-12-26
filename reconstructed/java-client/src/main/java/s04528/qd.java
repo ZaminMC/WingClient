@@ -10,7 +10,7 @@ class qd implements net.badlion.clientcommon.util.cx<Pair<String, String>> {
       this.Le = var1;
    }
 
-   public void a(Pair<String, String> var1) {
+   public void update(Pair<String, String> var1) {
       if (var1 != null) {
          pY.a(this.Le.Lc, (String)var1.getA(), (String)var1.getB());
       } else {

@@ -8,7 +8,7 @@ class b$1 implements Callable<String> {
       this.this$0 = var1;
    }
 
-   public String a() {
+   public String call() {
       return "Badlion Client 1.8.9 " + Wrapper.getVersion();
    }
 }

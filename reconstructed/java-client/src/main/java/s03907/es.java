@@ -17,7 +17,7 @@ public class es extends TypeAdapter<net.badlion.a.eq> {
       return this.t(var1);
    }
 
-   public void a(JsonWriter var1, net.badlion.a.eq var2) {
+   public void write(JsonWriter var1, net.badlion.a.eq var2) {
       throw new UnsupportedOperationException("Not implemented");
    }
 

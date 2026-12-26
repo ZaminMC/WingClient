@@ -16,7 +16,7 @@ class Qq implements Ui<String> {
       this.aHH = var2;
    }
 
-   public void dx(@Nullable String var1) {
+   public void onChange(@Nullable String var1) {
       for (int var2 = 0; var2 < this.aHH.length; var2++) {
          if (this.aHH[var2].equals(var1)) {
             db.minecraft.getGameSettings().dx(var2);

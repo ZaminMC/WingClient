@@ -22,7 +22,7 @@ public class aGR extends TypeAdapter<MutableBoolean> {
 
    private static final Logger LOGGER = LogManager.getLogger(aGR.class);
 
-   public void a(JsonWriter var1, MutableBoolean var2) {
+   public void write(JsonWriter var1, MutableBoolean var2) {
       if (var2 == null) {
          var1.nullValue();
       } else {

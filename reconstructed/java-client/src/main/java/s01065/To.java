@@ -17,7 +17,7 @@ class To implements Ui<String> {
       this.aJW = var2;
    }
 
-   public void dx(@Nullable String var1) {
+   public void onChange(@Nullable String var1) {
       this.aJW.ni(var1);
    }
 }

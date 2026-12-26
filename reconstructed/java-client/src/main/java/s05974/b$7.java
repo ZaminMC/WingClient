@@ -7,7 +7,7 @@ class b$7 implements Callable<String> {
       this.this$0 = var1;
    }
 
-   public String a() {
+   public String call() {
       return asc.b();
    }
 }

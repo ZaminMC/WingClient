@@ -14,7 +14,7 @@ class agN extends ahK<agu> {
       this.bei = var1;
    }
 
-   public double b(agu var1) {
+   public double E(agu var1) {
       return var1.aAe();
    }
 

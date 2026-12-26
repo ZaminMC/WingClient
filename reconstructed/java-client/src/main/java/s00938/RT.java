@@ -17,7 +17,7 @@ class RT implements Ui<RC.a> {
       this.aIN = var1;
    }
 
-   public void a(@Nullable RC.a var1) {
+   public void onChange(@Nullable RC.a var1) {
       db.minecraft.Vh();
    }
 }

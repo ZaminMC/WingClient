@@ -15,7 +15,7 @@ class jt extends Ch {
       this.BS = var2;
    }
 
-   public void d(aCU var1) {
+   public void accept(aCU var1) {
       db.getInstance().fI().a(new jY(this.BS), true);
    }
 }

@@ -15,7 +15,7 @@ class Ty implements Ui<String> {
       this.aKk = var1;
    }
 
-   public void dx(@Nullable String var1) {
+   public void onChange(@Nullable String var1) {
       db.minecraft.dI("http://optifine.net/shaderPacks");
    }
 }

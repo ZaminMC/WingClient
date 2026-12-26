@@ -20,7 +20,7 @@ public class adb extends acY<Pattern> {
       return Pattern.compile(var1.getAsString());
    }
 
-   public JsonElement a(Pattern var1) {
+   public JsonElement serialize(Pattern var1) {
       return new JsonPrimitive(var1.pattern());
    }
 }

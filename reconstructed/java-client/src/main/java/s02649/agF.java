@@ -32,7 +32,7 @@ public class agF extends ahI<Vector3d> {
       return ImmutableList.of(this.beb, this.bec, this.bed);
    }
 
-   public void a(Vector3d var1, Object var2) {
+   public void b(Vector3d var1, Object var2) {
       if (var2 instanceof agy) {
          ((agy)var2).c(var1);
       }

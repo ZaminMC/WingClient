@@ -17,7 +17,7 @@ public class ev extends TypeAdapter<net.badlion.a.ey> {
       return this.u(var1);
    }
 
-   public void a(JsonWriter var1, net.badlion.a.ey var2) {
+   public void write(JsonWriter var1, net.badlion.a.ey var2) {
       throw new UnsupportedOperationException("Not implemented");
    }
 

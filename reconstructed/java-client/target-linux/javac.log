@@ -208,9 +208,6 @@ import sun.misc.Unsafe;
   required: bgl
   found:    bgl,<null>
   reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06053/bgl.java:190: error: b is not abstract and does not override abstract method deserialize(JsonElement,Type,JsonDeserializationContext) in JsonDeserializer
-   public static class b implements JsonDeserializer<bgl> {
-                 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05852/akw.java:157: error: no suitable method found for a(c,cj,afh,int)
          c.a(var1, this.c, this.w(), this.u());
           ^
@@ -707,9 +704,6 @@ import sun.misc.Unsafe;
       (actual and formal argument lists differ in length)
     method MP.a(int,int,float,boolean) is not applicable
       (actual and formal argument lists differ in length)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00669/MP.java:379: error: b is not abstract and does not override abstract method compareTo(b) in Comparable
-   private static class b implements Comparable<MP.b> {
-                  ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00733/Na.java:200: error: no suitable method found for a(ML)
                      var1.a(var35);
                          ^
@@ -878,33 +872,6 @@ import sun.misc.Unsafe;
             var6.a(var1, null);
                 ^
   both method a(aCU,cx<Boolean>) in aCX and method a(aCU,aDl) in aCX match
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00082/BL.java:5: error: BL is not abstract and does not override abstract method accept(aCU) in adM
-final class BL extends Ch {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00083/BM.java:5: error: BM is not abstract and does not override abstract method accept(aCU) in adM
-final class BM extends Ch {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00085/BO.java:7: error: BO is not abstract and does not override abstract method accept(aCU) in adM
-final class BO extends Ch {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00086/BP.java:7: error: BP is not abstract and does not override abstract method accept(aCU) in adM
-final class BP extends Ch {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00087/BQ.java:7: error: BQ is not abstract and does not override abstract method accept(aCU) in adM
-final class BQ extends Ch {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00088/BR.java:7: error: BR is not abstract and does not override abstract method accept(aCU) in adM
-final class BR extends Ch {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00090/BT.java:5: error: BT is not abstract and does not override abstract method accept(aCU) in adM
-final class BT extends Ch {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00091/BU.java:5: error: BU is not abstract and does not override abstract method accept(aCU) in adM
-final class BU extends Ch {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00092/BV.java:5: error: BV is not abstract and does not override abstract method accept(aCU) in adM
-final class BV extends Ch {
-      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00099/Bc.java:43: error: int cannot be dereferenced
          db.ja.a(4, Wf.a.POSITION);
                       ^
@@ -1192,9 +1159,6 @@ public class He extends Hp<He> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00419/He.java:413: error: int cannot be dereferenced
                var25.a(1, Wf.a.POSITION_COLOR);
                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04637/sg.java:190: error: a is not abstract and does not override abstract method compareTo(a) in Comparable
-   public static class a implements Comparable<sg.a> {
-                 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02645/agB.java:227: error: reference to k is ambiguous
                db.minecraft.k(null);
                            ^
@@ -1370,12 +1334,6 @@ public class Pr extends Pk<Matrix4f> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00859/Pu.java:8: error: Pu is not abstract and does not override abstract method d(int,Vector3fc) in Pk
 public class Pu extends Pk<Vector3fc> {
        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00831/PS.java:7: error: PS is not abstract and does not override abstract method format(Float) in Um
-class PS implements Um<Float> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00832/PT.java:7: error: PT is not abstract and does not override abstract method format(Float) in Um
-class PT implements Um<Float> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00834/PV.java:12: error: cannot find symbol
       this.aGF = var2;
           ^
@@ -1442,6 +1400,11 @@ public class Px extends Pk<FloatBuffer> {
                    ^
   where V is a type-variable:
     V extends Object declared in method <V>a(String,String[],boolean,Um<V>,Ui<V>,V[],V)
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00991/ST.java:57: error: cannot find symbol
+               var15.c(var14);
+                    ^
+  symbol:   method c(Float)
+  location: variable var15 of type Qi
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00991/ST.java:59: error: no suitable method found for a(Qa,a,V#1[],SW,Ui<Object>)
                Qh var10 = (Qh)this.aJB.a(var8, PP.a.aGH, var6, new SW(this, var4, var1), (Ui<Object>)var5).Tp();
                                       ^
@@ -1496,11 +1459,6 @@ public class Px extends Pk<FloatBuffer> {
     V#4 extends Object declared in method <V#4>b(Qa,a,V#4[],Um<V#4>,Ui<V#4>)
     V#5 extends Object declared in method <V#5>b(String,Qa,a,V#5[],Ui<V#5>)
     V#6 extends Object declared in method <V#6>b(Ui<V#6>)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00914/Qw.java:22: error: cannot find symbol
-      var12.onChange(var13);
-           ^
-  symbol:   method onChange(String)
-  location: variable var12 of type Qx
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00914/Qw.java:75: error: incompatible types: Object[] cannot be converted to Float[]
       Float[] var31 = var26.toArray(new Float[0]);
                                    ^
@@ -1512,21 +1470,6 @@ public class Px extends Pk<FloatBuffer> {
       boolean var2 = this.aHQ.equals(this.aHP[var1]);
                                          ^
   symbol: variable aHP
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00870/QE.java:7: error: QE is not abstract and does not override abstract method onChange(String) in Ui
-class QE implements Ui<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00871/QF.java:7: error: QF is not abstract and does not override abstract method onChange(String) in Ui
-class QF implements Ui<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00872/QG.java:7: error: QG is not abstract and does not override abstract method onChange(String) in Ui
-class QG implements Ui<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00873/QH.java:7: error: QH is not abstract and does not override abstract method onChange(String) in Ui
-class QH implements Ui<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00874/QI.java:7: error: QI is not abstract and does not override abstract method format(Float) in Um
-class QI implements Um<Float> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00875/QJ.java:18: error: cannot find symbol
       this.aHV = var4;
           ^
@@ -1535,9 +1478,6 @@ class QI implements Um<Float> {
       return this.aHG.c(this.aHU, this.aHV[var1]);
                                       ^
   symbol: variable aHV
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00877/QL.java:7: error: QL is not abstract and does not override abstract method format(Float) in Um
-class QL implements Um<Float> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00879/QN.java:14: error: cannot find symbol
       this.aHX = var2;
           ^
@@ -1550,12 +1490,6 @@ class QL implements Um<Float> {
          if (this.aHX[var2].equalsIgnoreCase(var1)) {
                  ^
   symbol: variable aHX
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00881/QP.java:7: error: QP is not abstract and does not override abstract method onChange(String) in Ui
-class QP implements Ui<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00882/QQ.java:7: error: QQ is not abstract and does not override abstract method onChange(Float) in Ui
-class QQ implements Ui<Float> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00883/QR.java:18: error: cannot find symbol
       this.aHZ = var4;
           ^
@@ -1564,9 +1498,6 @@ class QQ implements Ui<Float> {
       return this.aHG.c(this.aHY, this.aHZ[var1]);
                                       ^
   symbol: variable aHZ
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00884/QS.java:7: error: QS is not abstract and does not override abstract method onChange(Integer) in Ui
-class QS implements Ui<Integer> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00885/QT.java:18: error: cannot find symbol
       this.aIb = var4;
           ^
@@ -1575,37 +1506,41 @@ class QS implements Ui<Integer> {
       return this.aHG.c(this.aIa, this.aIb[var1]);
                                       ^
   symbol: variable aIb
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00887/QV.java:7: error: QV is not abstract and does not override abstract method onChange(String) in Ui
-class QV implements Ui<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00888/QW.java:7: error: QW is not abstract and does not override abstract method onChange(String) in Ui
-class QW implements Ui<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00891/QZ.java:8: error: QZ is not abstract and does not override abstract method onChange(String) in Ui
-class QZ implements Ui<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00900/Qi.java:5: error: Qi is not abstract and does not override abstract method u(Float) in Qg
-public class Qi extends Qg<Float> {
-       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00905/Qn.java:7: error: Qn is not abstract and does not override abstract method format(Integer) in Um
-class Qn implements Um<Integer> {
-^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01003/Sf.java:74: error: cannot find symbol
+      ((Qi)var4).c((float)db.minecraft.getGameSettings().agq());
+                ^
+  symbol:   method c(float)
+  location: class Qi
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01003/Sf.java:76: error: cannot find symbol
+      ((Qi)var6).c((float)db.minecraft.getGameSettings().agr());
+                ^
+  symbol:   method c(float)
+  location: class Qi
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01003/Sf.java:77: error: cannot find symbol
+      ((Qi)var7).c(db.getInstance().fK().f("ofAoLevel", 1.0F) * 100.0F);
+                ^
+  symbol:   method c(float)
+  location: class Qi
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01003/Sf.java:78: error: cannot find symbol
+      ((Qi)var8).c(db.minecraft.getGameSettings().ahJ() ? 0.0F : db.minecraft.getGameSettings().agp());
+                ^
+  symbol:   method c(float)
+  location: class Qi
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01003/Sf.java:81: error: cannot find symbol
+      ((Qi)var14).c(db.minecraft.getGameSettings().ahn() * 100.0F);
+                 ^
+  symbol:   method c(float)
+  location: class Qi
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00906/Qo.java:21: error: cannot find symbol
       this.aHF.k(Qm.a.access$000(this.aHD), var1);
                      ^
   symbol:   method access$000(a)
   location: class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00907/Qp.java:7: error: Qp is not abstract and does not override abstract method onChange(String) in Ui
-class Qp implements Ui<String> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00907/Qp.java:25: error: cannot find symbol
       this.aHF.k(Qm.a.access$000(this.aHD), this.aHG.translate("options.on").equals(var1));
                      ^
   symbol:   method access$000(a)
   location: class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00908/Qq.java:7: error: Qq is not abstract and does not override abstract method onChange(String) in Ui
-class Qq implements Ui<String> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00908/Qq.java:16: error: cannot find symbol
       this.aHH = var2;
           ^
@@ -1618,18 +1553,6 @@ class Qq implements Ui<String> {
          if (this.aHH[var2].equals(var1)) {
                  ^
   symbol: variable aHH
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00909/Qr.java:7: error: Qr is not abstract and does not override abstract method onChange(String) in Ui
-class Qr implements Ui<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00910/Qs.java:7: error: Qs is not abstract and does not override abstract method onChange(String) in Ui
-class Qs implements Ui<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00912/Qu.java:7: error: Qu is not abstract and does not override abstract method onChange(String) in Ui
-class Qu implements Ui<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00915/Qx.java:7: error: Qx is not abstract and does not override abstract method onChange(String) in Ui
-class Qx implements Ui<String> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00915/Qx.java:17: error: cannot find symbol
       this.aHL = var2;
           ^
@@ -1642,12 +1565,6 @@ class Qx implements Ui<String> {
          if (this.aHL[var3].equals(var1)) {
                  ^
   symbol: variable aHL
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00916/Qy.java:7: error: Qy is not abstract and does not override abstract method onChange(String) in Ui
-class Qy implements Ui<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00917/Qz.java:7: error: Qz is not abstract and does not override abstract method onChange(String) in Ui
-class Qz implements Ui<String> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05844/ahv.java:124: error: for-each not applicable to expression type
       for (cq var6 : cq.c.a) {
                          ^
@@ -1668,17 +1585,11 @@ class Qz implements Ui<String> {
                                  ^
   required: array or java.lang.Iterable
   found:    int
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00919/RA.java:7: error: RA is not abstract and does not override abstract method onChange(String) in Ui
-class RA implements Ui<String> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00919/RA.java:24: error: cannot find symbol
       this.aHF.k(Rq.a.access$000((net.badlion.a.Rq.a)RqNames.LAZY_CHUNK_LOADING), var2);
                      ^
   symbol:   method access$000(a)
   location: class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00920/RB.java:7: error: RB is not abstract and does not override abstract method onChange(String) in Ui
-class RB implements Ui<String> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00920/RB.java:16: error: cannot find symbol
       this.aIo = var2;
           ^
@@ -1691,93 +1602,12 @@ class RB implements Ui<String> {
          String var3 = this.aIo[var2];
                            ^
   symbol: variable aIo
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00922/RD.java:7: error: RD is not abstract and does not override abstract method format(Float) in Um
-final class RD implements Um<Float> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00923/RE.java:7: error: RE is not abstract and does not override abstract method onChange(Integer) in Ui
-final class RE implements Ui<Integer> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00924/RF.java:7: error: RF is not abstract and does not override abstract method onChange(Boolean) in Ui
-final class RF implements Ui<Boolean> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00925/RG.java:7: error: RG is not abstract and does not override abstract method onChange(Boolean) in Ui
-final class RG implements Ui<Boolean> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00926/RH.java:7: error: RH is not abstract and does not override abstract method onChange(Integer) in Ui
-final class RH implements Ui<Integer> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00927/RI.java:7: error: RI is not abstract and does not override abstract method onChange(Boolean) in Ui
-final class RI implements Ui<Boolean> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00928/RJ.java:7: error: RJ is not abstract and does not override abstract method onChange(Boolean) in Ui
-final class RJ implements Ui<Boolean> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00929/RK.java:7: error: RK is not abstract and does not override abstract method onChange(Boolean) in Ui
-final class RK implements Ui<Boolean> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00930/RL.java:7: error: RL is not abstract and does not override abstract method onChange(Boolean) in Ui
-final class RL implements Ui<Boolean> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00931/RM.java:7: error: RM is not abstract and does not override abstract method onChange(Boolean) in Ui
-final class RM implements Ui<Boolean> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00932/RN.java:7: error: RN is not abstract and does not override abstract method format(Float) in Um
-final class RN implements Um<Float> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00933/RO.java:7: error: RO is not abstract and does not override abstract method onChange(Float) in Ui
-final class RO implements Ui<Float> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00934/RP.java:7: error: RP is not abstract and does not override abstract method onChange(Float) in Ui
-final class RP implements Ui<Float> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00935/RQ.java:7: error: RQ is not abstract and does not override abstract method format(Float) in Um
-final class RQ implements Um<Float> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00936/RR.java:7: error: RR is not abstract and does not override abstract method onChange(Float) in Ui
-final class RR implements Ui<Float> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00937/RS.java:7: error: RS is not abstract and does not override abstract method onChange(Float) in Ui
-class RS implements Ui<Float> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00938/RT.java:7: error: RT is not abstract and does not override abstract method onChange(a) in Ui
-class RT implements Ui<RC.a> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00939/RU.java:7: error: RU is not abstract and does not override abstract method onChange(String) in Ui
-class RU implements Ui<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00941/RW.java:7: error: RW is not abstract and does not override abstract method format(Boolean) in Um
-class RW implements Um<Boolean> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00942/RX.java:7: error: RX is not abstract and does not override abstract method format(Integer) in Um
-class RX implements Um<Integer> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00943/RY.java:7: error: RY is not abstract and does not override abstract method onChange(a) in Ui
-final class RY implements Ui<RC.a> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00944/RZ.java:7: error: RZ is not abstract and does not override abstract method format(Float) in Um
-final class RZ implements Um<Float> {
-      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00945/Ra.java:19: error: aIi has private access in QZ
          Sf var2 = new Sf(this.aIk.aIi.aJp);
                                   ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00945/Ra.java:22: error: aIj has private access in QZ
          db.minecraft.k((Wr)this.aIk.aIj.get());
                                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00947/Rc.java:7: error: Rc is not abstract and does not override abstract method onChange(String) in Ui
-class Rc implements Ui<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00948/Rd.java:7: error: Rd is not abstract and does not override abstract method format(Boolean) in Um
-final class Rd implements Um<Boolean> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00949/Re.java:7: error: Re is not abstract and does not override abstract method onChange(Boolean) in Ui
-final class Re implements Ui<Boolean> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00951/Rg.java:7: error: Rg is not abstract and does not override abstract method onChange(String) in Ui
-final class Rg implements Ui<String> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00953/Ri.java:7: error: Ri is not abstract and does not override abstract method onChange(String) in Ui
-class Ri implements Ui<String> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00955/Rk.java:22: error: cannot find symbol
       this.aHF.k(QX.a.access$000(this.aIg), var2);
                      ^
@@ -1788,50 +1618,26 @@ class Ri implements Ui<String> {
                      ^
   symbol:   method access$000(a)
   location: class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00958/Rn.java:7: error: Rn is not abstract and does not override abstract method onChange(String) in Ui
-class Rn implements Ui<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00959/Ro.java:7: error: Ro is not abstract and does not override abstract method onChange(String) in Ui
-class Ro implements Ui<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00960/Rp.java:7: error: Rp is not abstract and does not override abstract method onChange(String) in Ui
-class Rp implements Ui<String> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00960/Rp.java:25: error: cannot find symbol
       this.aHF.k(QX.a.access$000(this.aIg), this.aHN.equals(var1));
                      ^
   symbol:   method access$000(a)
   location: class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00962/Rr.java:7: error: Rr is not abstract and does not override abstract method onChange(String) in Ui
-class Rr implements Ui<String> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00962/Rr.java:23: error: cannot find symbol
       this.aHF.k(Rq.a.access$000((net.badlion.a.Rq.a)RqNames.FAST_RENDER), this.aHN.equals(var1));
                      ^
   symbol:   method access$000(a)
   location: class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00964/Rt.java:7: error: Rt is not abstract and does not override abstract method onChange(String) in Ui
-class Rt implements Ui<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00965/Ru.java:7: error: Ru is not abstract and does not override abstract method onChange(String) in Ui
-class Ru implements Ui<String> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00965/Ru.java:24: error: cannot find symbol
       this.aHF.k(Rq.a.access$000((net.badlion.a.Rq.a)RqNames.SMART_ANIMATIONS), var2);
                      ^
   symbol:   method access$000(a)
   location: class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00966/Rv.java:7: error: Rv is not abstract and does not override abstract method onChange(String) in Ui
-class Rv implements Ui<String> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00966/Rv.java:23: error: cannot find symbol
       this.aHF.k(Rq.a.access$000((net.badlion.a.Rq.a)RqNames.FAST_MATH), this.aHN.equals(var1));
                      ^
   symbol:   method access$000(a)
   location: class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00967/Rw.java:7: error: Rw is not abstract and does not override abstract method onChange(String) in Ui
-class Rw implements Ui<String> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00967/Rw.java:23: error: cannot find symbol
       this.aHF.k(Rq.a.access$000((net.badlion.a.Rq.a)RqNames.SMOOTH_WORLD), this.aHN.equals(var1));
                      ^
@@ -1842,135 +1648,21 @@ class Rw implements Ui<String> {
                      ^
   symbol:   method access$000(a)
   location: class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00970/Rz.java:7: error: Rz is not abstract and does not override abstract method onChange(String) in Ui
-class Rz implements Ui<String> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00970/Rz.java:23: error: cannot find symbol
       this.aHF.k(Rq.a.access$000((net.badlion.a.Rq.a)RqNames.DYNAMIC_UPDATES), this.aHN.equals(var1));
                      ^
   symbol:   method access$000(a)
   location: class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00972/SA.java:7: error: SA is not abstract and does not override abstract method onChange(Float) in Ui
-class SA implements Ui<Float> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00973/SB.java:24: error: cannot find symbol
             Integer[] var5 = Sf.Uf();
                                ^
   symbol:   method Uf()
   location: class Sf
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00974/SC.java:7: error: SC is not abstract and does not override abstract method onChange(Integer) in Ui
-class SC implements Ui<Integer> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00976/SE.java:7: error: SE is not abstract and does not override abstract method onChange(Integer) in Ui
-class SE implements Ui<Integer> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00977/SF.java:7: error: SF is not abstract and does not override abstract method onChange(String) in Ui
-class SF implements Ui<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00978/SG.java:7: error: SG is not abstract and does not override abstract method onChange(String) in Ui
-class SG implements Ui<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00979/SH.java:7: error: SH is not abstract and does not override abstract method onChange(String) in Ui
-class SH implements Ui<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00980/SI.java:7: error: SI is not abstract and does not override abstract method onChange(String) in Ui
-class SI implements Ui<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00981/SJ.java:7: error: SJ is not abstract and does not override abstract method onChange(String) in Ui
-class SJ implements Ui<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00982/SK.java:7: error: SK is not abstract and does not override abstract method onChange(String) in Ui
-class SK implements Ui<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00983/SL.java:7: error: SL is not abstract and does not override abstract method onChange(String) in Ui
-class SL implements Ui<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00984/SM.java:7: error: SM is not abstract and does not override abstract method format(Float) in Um
-final class SM implements Um<Float> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00985/SN.java:7: error: SN is not abstract and does not override abstract method onChange(Float) in Ui
-final class SN implements Ui<Float> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00986/SO.java:7: error: SO is not abstract and does not override abstract method format(Float) in Um
-final class SO implements Um<Float> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00987/SP.java:7: error: SP is not abstract and does not override abstract method onChange(Float) in Ui
-final class SP implements Ui<Float> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00988/SQ.java:7: error: SQ is not abstract and does not override abstract method format(Float) in Um
-final class SQ implements Um<Float> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00989/SR.java:7: error: SR is not abstract and does not override abstract method onChange(Float) in Ui
-final class SR implements Ui<Float> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00993/SV.java:7: error: SV is not abstract and does not override abstract method format(Float) in Um
-class SV implements Um<Float> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00998/Sa.java:7: error: Sa is not abstract and does not override abstract method onChange(Float) in Ui
-final class Sa implements Ui<Float> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00999/Sb.java:7: error: Sb is not abstract and does not override abstract method format(Float) in Um
-final class Sb implements Um<Float> {
-      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00999/Sb.java:20: error: cannot find symbol
          if (var2 == RC.Uc()[var3]) {
                        ^
   symbol:   method Uc()
   location: class RC
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01000/Sc.java:9: error: Sc is not abstract and does not override abstract method onChange(Float) in Ui
-final class Sc implements Ui<Float> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01001/Sd.java:7: error: Sd is not abstract and does not override abstract method onChange(Boolean) in Ui
-final class Sd implements Ui<Boolean> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01002/Se.java:7: error: Se is not abstract and does not override abstract method onChange(Boolean) in Ui
-final class Se implements Ui<Boolean> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01004/Sg.java:7: error: Sg is not abstract and does not override abstract method format(Integer) in Um
-final class Sg implements Um<Integer> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01005/Sh.java:7: error: Sh is not abstract and does not override abstract method format(Integer) in Um
-final class Sh implements Um<Integer> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01006/Si.java:7: error: Si is not abstract and does not override abstract method onChange(Integer) in Ui
-final class Si implements Ui<Integer> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01007/Sj.java:7: error: Sj is not abstract and does not override abstract method format(Float) in Um
-final class Sj implements Um<Float> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01008/Sk.java:7: error: Sk is not abstract and does not override abstract method onChange(Float) in Ui
-final class Sk implements Ui<Float> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01009/Sl.java:7: error: Sl is not abstract and does not override abstract method format(Integer) in Um
-final class Sl implements Um<Integer> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01010/Sm.java:7: error: Sm is not abstract and does not override abstract method format(Integer) in Um
-final class Sm implements Um<Integer> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01011/Sn.java:7: error: Sn is not abstract and does not override abstract method onChange(Integer) in Ui
-final class Sn implements Ui<Integer> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01012/So.java:7: error: So is not abstract and does not override abstract method format(Float) in Um
-final class So implements Um<Float> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01013/Sp.java:7: error: Sp is not abstract and does not override abstract method onChange(Float) in Ui
-final class Sp implements Ui<Float> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01014/Sq.java:7: error: Sq is not abstract and does not override abstract method format(Boolean) in Um
-final class Sq implements Um<Boolean> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01015/Sr.java:7: error: Sr is not abstract and does not override abstract method onChange(Integer) in Ui
-final class Sr implements Ui<Integer> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01016/Ss.java:7: error: Ss is not abstract and does not override abstract method onChange(Boolean) in Ui
-final class Ss implements Ui<Boolean> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01017/St.java:7: error: St is not abstract and does not override abstract method format(Integer) in Um
-final class St implements Um<Integer> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01020/Sw.java:7: error: Sw is not abstract and does not override abstract method format(Boolean) in Um
-final class Sw implements Um<Boolean> {
-      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01025/TA.java:15: error: reference to k is ambiguous
       db.minecraft.k(null);
                   ^
@@ -2009,21 +1701,6 @@ final class Sw implements Um<Boolean> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01027/TC.java:23: error: incompatible types: Object cannot be converted to V
          var1 = this.aKn;
                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01028/TD.java:7: error: TD is not abstract and does not override abstract method format(Boolean) in Um
-final class TD implements Um<Boolean> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01031/TG.java:7: error: TG is not abstract and does not override abstract method format(Boolean) in Um
-final class TG implements Um<Boolean> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01032/TH.java:7: error: TH is not abstract and does not override abstract method format(Float) in Um
-final class TH implements Um<Float> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01033/TI.java:7: error: TI is not abstract and does not override abstract method format(Float) in Um
-final class TI implements Um<Float> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01034/TJ.java:7: error: TJ is not abstract and does not override abstract method format(Float) in Um
-final class TJ implements Um<Float> {
-      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01035/TK.java:7: error: name clash: class TK has two methods with the same erasure, yet neither overrides the other
 final class TK implements Um<Tr.a> {   public String format(net.badlion.a.Tr.a var1) {
                                                      ^
@@ -2032,9 +1709,6 @@ final class TK implements Um<Tr.a> {   public String format(net.badlion.a.Tr.a v
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01035/TK.java:9: error: name clash: format(Object) in TK and format(a) in Um have the same erasure, yet neither overrides the other
    }   public String format(Object var1) {
                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01036/TL.java:7: error: TL is not abstract and does not override abstract method onChange(a) in Ui
-final class TL implements Ui<Tr.a> {
-      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01037/TM.java:7: error: name clash: class TM has two methods with the same erasure, yet neither overrides the other
 final class TM implements Um<Tr.a> {   public String format(net.badlion.a.Tr.a var1) {
                                                      ^
@@ -2043,32 +1717,14 @@ final class TM implements Um<Tr.a> {   public String format(net.badlion.a.Tr.a v
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01037/TM.java:9: error: name clash: format(Object) in TM and format(a) in Um have the same erasure, yet neither overrides the other
    }   public String format(Object var1) {
                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01052/Tb.java:8: error: Tb is not abstract and does not override abstract method onChange(String) in Ui
-class Tb implements Ui<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01053/Tc.java:8: error: Tc is not abstract and does not override abstract method onChange(String) in Ui
-class Tc implements Ui<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01054/Td.java:7: error: Td is not abstract and does not override abstract method onChange(String) in Ui
-class Td implements Ui<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01056/Tf.java:7: error: Tf is not abstract and does not override abstract method onChange(String) in Ui
-class Tf implements Ui<String> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01056/Tf.java:26: error: reference to k is ambiguous
       db.minecraft.k(null);
                   ^
   both method k(File) in Us and method k(WJ) in Us match
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01057/Tg.java:7: error: Tg is not abstract and does not override abstract method onChange(String) in Ui
-class Tg implements Ui<String> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01058/Th.java:19: error: reference to k is ambiguous
       db.minecraft.k(null);
                   ^
   both method k(File) in Us and method k(WJ) in Us match
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01061/Tk.java:8: error: Tk is not abstract and does not override abstract method onChange(String) in Ui
-class Tk implements Ui<String> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01061/Tk.java:22: error: aJK has private access in Tj
       new SZ(SZ.c(this.aJS.aJK), (Wr)SZ.d(this.aJS.aJK).get(), (aNr)this.aJR.getValue(), SZ.a(this.aJS.aJK));
                                                   ^
@@ -2078,9 +1734,6 @@ class Tk implements Ui<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01061/Tk.java:22: error: aJK has private access in Tj
       new SZ(SZ.c(this.aJS.aJK), (Wr)SZ.d(this.aJS.aJK).get(), (aNr)this.aJR.getValue(), SZ.a(this.aJS.aJK));
                                                                                                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01063/Tm.java:7: error: Tm is not abstract and does not override abstract method onChange(String) in Ui
-class Tm implements Ui<String> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01063/Tm.java:22: error: aJK has private access in Tl
          new SZ(SZ.c(this.aJV.aJK), (Wr)SZ.d(this.aJV.aJK).get(), this.aJQ, SZ.a(this.aJV.aJK));
                                                      ^
@@ -2096,42 +1749,6 @@ class Tm implements Ui<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01064/Tn.java:14: error: aHG has private access in Tl
       return "Profile: " + SZ.a(this.aJV.aJK, "profile." + var1, var1, this.aJV.aHG);
                                                                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01065/To.java:7: error: To is not abstract and does not override abstract method onChange(String) in Ui
-class To implements Ui<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01069/Ts.java:7: error: Ts is not abstract and does not override abstract method format(Integer) in Um
-final class Ts implements Um<Integer> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01070/Tt.java:7: error: Tt is not abstract and does not override abstract method onChange(a) in Ui
-final class Tt implements Ui<Tr.a> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01072/Tv.java:8: error: Tv is not abstract and does not override abstract method onChange(String) in Ui
-class Tv implements Ui<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01073/Tw.java:7: error: Tw is not abstract and does not override abstract method onChange(Ql) in Ui
-class Tw implements Ui<Ql> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01074/Tx.java:8: error: Tx is not abstract and does not override abstract method onChange(String) in Ui
-class Tx implements Ui<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01075/Ty.java:7: error: Ty is not abstract and does not override abstract method onChange(String) in Ui
-class Ty implements Ui<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01076/Tz.java:7: error: Tz is not abstract and does not override abstract method onChange(String) in Ui
-class Tz implements Ui<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01105/Ub.java:7: error: Ub is not abstract and does not override abstract method onChange(Integer) in Ui
-final class Ub implements Ui<Integer> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01106/Uc.java:7: error: Uc is not abstract and does not override abstract method format(Integer) in Um
-final class Uc implements Um<Integer> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01107/Ud.java:7: error: Ud is not abstract and does not override abstract method onChange(Boolean) in Ui
-final class Ud implements Ui<Boolean> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01108/Ue.java:7: error: Ue is not abstract and does not override abstract method format(Boolean) in Um
-final class Ue implements Um<Boolean> {
-      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01120/Uq.java:27: error: incompatible types: Object[] cannot be converted to String[]
             this.aLa = var2.toArray(new String[0]);
                                    ^
@@ -2181,9 +1798,6 @@ class Xr implements Iterator<Xl.a> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01393/a.java:60: error: incompatible types: Class<d> cannot be converted to Class<? extends b>
       return new k<net.badlion.a.b>().a("box", net.badlion.a.b.class).a("grouped", h.class).a("computed", d.class);
                                                                                                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01281/Xs.java:8: error: Xs is not abstract and does not override abstract method apply(Xl) in Function
-final class Xs implements Function<Xl, Iterator<Xl>> {
-      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01281/Xs.java:22: error: no suitable method found for b(Xl,Xl,boolean)
       return Xl.b(this.aNX, var1, this.aNJ);
                ^
@@ -2308,27 +1922,15 @@ public class aC extends TypeAdapter<bgk> {
                        ^
   symbol:   method values()
   location: class aCN
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01553/aD.java:15: error: aD is not abstract and does not override abstract method write(JsonWriter,bgh) in TypeAdapter
-public class aD extends TypeAdapter<bgh> {
-       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01553/aD.java:62: error: incompatible types: cq cannot be converted to a
                         var16 = cq.a.a(var14.toLowerCase());
                                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01606/aE.java:11: error: aE is not abstract and does not override abstract method write(JsonWriter,bgi) in TypeAdapter
-public class aE extends TypeAdapter<bgi> {
-       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01642/aEj.java:13: error: eD has private access in aEi
       aEh.b(this.cxt.cxs).remove(this.cxt.eD);
                                          ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01642/aEj.java:13: error: cxs has private access in aEi
       aEh.b(this.cxt.cxs).remove(this.cxt.eD);
                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01659/aF.java:9: error: aF is not abstract and does not override abstract method write(JsonWriter,bgr) in TypeAdapter
-public class aF extends TypeAdapter<bgr> {
-       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01712/aG.java:11: error: aG is not abstract and does not override abstract method write(JsonWriter,bgq) in TypeAdapter
-public class aG extends TypeAdapter<bgq> {
-       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01722/aGJ.java:89: error: incompatible types: aGK cannot be converted to TypeAdapter<T>
          return new aGK(this, var3);
                 ^
@@ -2370,15 +1972,6 @@ public class aGQ extends TypeAdapter<gD.a> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01729/aGQ.java:11: error: incompatible types: net.badlion.a.gD.a cannot be converted to net.badlion.a.a
       return this.F(var1);
                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01730/aGR.java:13: error: aGR is not abstract and does not override abstract method write(JsonWriter,MutableBoolean) in TypeAdapter
-public class aGR extends TypeAdapter<MutableBoolean> {
-       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01732/aGT.java:13: error: aGT is not abstract and does not override abstract method write(JsonWriter,MutableDouble) in TypeAdapter
-public class aGT extends TypeAdapter<MutableDouble> {
-       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01734/aGV.java:13: error: aGV is not abstract and does not override abstract method write(JsonWriter,MutableInt) in TypeAdapter
-public class aGV extends TypeAdapter<MutableInt> {
-       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01736/aGX.java:16: error: incompatible types: aGY cannot be converted to TypeAdapter<T>
          return new aGY(this, var3);
                 ^
@@ -2389,9 +1982,6 @@ public class aGV extends TypeAdapter<MutableInt> {
                 ^
   where T is a type-variable:
     T extends Object declared in method <T>create(Gson,TypeToken<T>)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01765/aH.java:14: error: aH is not abstract and does not override abstract method write(JsonWriter,bgm) in TypeAdapter
-public class aH extends TypeAdapter<bgm> {
-       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01765/aH.java:63: error: cannot find symbol
          return new mc.bgm(var2);
                       ^
@@ -2465,9 +2055,6 @@ public class aI extends TypeAdapter<bgm.c> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01818/aI.java:14: error: incompatible types: mc.bgm.c cannot be converted to net.badlion.a.c
       return this.p(var1);
                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01871/aJ.java:17: error: aJ is not abstract and does not override abstract method write(JsonWriter,bgl) in TypeAdapter
-public class aJ extends TypeAdapter<bgl> {
-       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01886/aJO.java:8: error: aJO is not abstract and does not override abstract method getResult() in aKd
 public class aJO extends aKd<aJO.a, aJQ> {
        ^
@@ -2534,9 +2121,6 @@ public class aM extends SimpleChannelInboundHandler<ff> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02086/aNC.java:7: error: aNC is not abstract and does not override abstract method setTarget(Quaternionf) in aNE
 public class aNC implements aNE<Quaternionf> {
        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02140/aOD.java:9: error: aOD is not abstract and does not override abstract method apply(zx) in Function
-class aOD implements Function<zx, Vg> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03468/avd.java:11: error: name clash: class avd has two methods with the same erasure, yet neither overrides the other
    public List<zu<?>> apply(aHf var1, Float var2) {
                       ^
@@ -2581,15 +2165,6 @@ class aOD implements Function<zx, Vg> {
     method EI.A(cx) is not applicable
       (argument mismatch; invalid method reference
           incompatible types: Object cannot be converted to String)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02146/aOJ.java:9: error: aOJ is not abstract and does not override abstract method apply(pf) in Function
-final class aOJ implements Function<pf, Xy> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02150/aON.java:9: error: aON is not abstract and does not override abstract method apply(zw) in Function
-class aON implements Function<zw, Ve> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02154/aOR.java:10: error: aOR is not abstract and does not override abstract method apply(zx) in Function
-final class aOR implements Function<zx, Vg> {
-      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02174/aOl.java:249: error: reference to a is ambiguous
          this.minecraft.a(null);
                        ^
@@ -2611,9 +2186,6 @@ final class aOR implements Function<zx, Vg> {
   both method <V>a(Callable<V>) in ave and method a(Runnable) in ave match
   where V is a type-variable:
     V extends Object declared in method <V>a(Callable<V>)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02197/aPH.java:15: error: aPH is not abstract and does not override abstract method a(Vg,int,String) in Wd
-public class aPH implements Wd {
-       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02197/aPH.java:61: error: float cannot be dereferenced
       var7.f().a(bgr.b.e);
                       ^
@@ -2704,9 +2276,6 @@ class aPj implements bnp.a {
     T#2 extends pk declared in method <T#2>a(Class<? extends T#2>,aug)
     T#3 extends pk declared in method <T#3>a(Class<? extends T#3>,aug,Predicate<? super T#3>)
     T#4 extends pk declared in method <T#4>a(Class<? extends T#4>,aug,T#4)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02250/aQH.java:9: error: aQH is not abstract and does not override abstract method apply(pk) in Function
-final class aQH implements Function<pk, UI> {
-      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02252/aQJ.java:43: error: incompatible types: mc.ato cannot be converted to net.badlion.a.ato
          this.cXE = new aQG(new aQM(this, new aQK(this), var2, new aQL(this), new nt(), false));
                                                          ^
@@ -3035,12 +2604,6 @@ public class acZ extends acY<Date> {
                                                              ^
   symbol:   method getScale()
   location: variable var1x of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02511/ada.java:9: error: ada is not abstract and does not override abstract method serialize(Locale) in acY
-public class ada extends acY<Locale> {
-       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02512/adb.java:9: error: adb is not abstract and does not override abstract method serialize(Pattern) in acY
-public class adb extends acY<Pattern> {
-       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02513/adc.java:8: error: adc is not abstract and does not override abstract method serialize(acf) in acY
 public class adc extends acY<acf> {
        ^
@@ -3053,9 +2616,6 @@ public class adc extends acY<acf> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02513/adc.java:10: error: incompatible types: acf cannot be converted to JsonElement
       return this.d((JsonElement)var1);
                                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02514/add.java:8: error: add is not abstract and does not override abstract method serialize(adQ) in acY
-public class add extends acY<adQ> {
-       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02537/ae.java:48: error: unexpected type
             for (int var29 : (Iterable<int>)(var7)) {
                                        ^
@@ -3216,47 +2776,20 @@ public class add extends acY<adQ> {
            ^
   symbol:   method access$000()
   location: class ad
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02648/agE.java:36: error: a is not abstract and does not override abstract method x(JsonReader) in ahL
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02648/agE.java:36: error: a is not abstract and does not override abstract method b(Integer,Object) in ahL
    public static class a extends agE {
                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02648/agE.java:45: error: b is not abstract and does not override abstract method x(JsonReader) in ahL
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02648/agE.java:45: error: b is not abstract and does not override abstract method b(Integer,Object) in ahL
    public static class b extends agE {
                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02648/agE.java:57: error: c is not abstract and does not override abstract method x(JsonReader) in ahL
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02648/agE.java:57: error: c is not abstract and does not override abstract method b(Integer,Object) in ahL
    public static class c extends agE {
                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02649/agF.java:12: error: agF is not abstract and does not override abstract method b(Vector3d,Object) in ahL
-public class agF extends ahI<Vector3d> {
-       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02650/agG.java:7: error: agG is not abstract and does not override abstract method E(Vector3d) in ahN
-class agG extends ahK<Vector3d> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02651/agH.java:7: error: agH is not abstract and does not override abstract method E(Vector3d) in ahN
-class agH extends ahK<Vector3d> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02652/agI.java:7: error: agI is not abstract and does not override abstract method E(Vector3d) in ahN
-class agI extends ahK<Vector3d> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02654/agK.java:11: error: agK is not abstract and does not override abstract method b(agu,Object) in ahL
-public class agK extends ahI<agu> {
-       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02655/agL.java:5: error: agL is not abstract and does not override abstract method E(agu) in ahN
-class agL extends ahK<agu> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02656/agM.java:5: error: agM is not abstract and does not override abstract method E(agu) in ahN
-class agM extends ahK<agu> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02657/agN.java:5: error: agN is not abstract and does not override abstract method E(agu) in ahN
-class agN extends ahK<agu> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02711/ahO.java:9: error: a is not abstract and does not override abstract method E(cv<Double,Double,Double>) in ahN
    public static class a extends ahK<net.badlion.clientcommon.util.cv<Double, Double, Double>> {
                  ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02711/ahO.java:53: error: b is not abstract and does not override abstract method E(cv<Float,Float,Float>) in ahN
    public static class b extends ahK<net.badlion.clientcommon.util.cv<Float, Float, Float>> {
-                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02711/ahO.java:97: error: c is not abstract and does not override abstract method E(Integer) in ahN
-   public static class c extends ahK<Integer> {
                  ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02748/ahz.java:19: error: cannot find symbol
       ((List)var3).add(var2);
@@ -3729,9 +3262,6 @@ class bH implements bR {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03763/cG.java:10: error: incompatible types: cH cannot be converted to Function<amo,Iterable<Comparable>>
    private static final Function<amo, Iterable<Comparable>> ik = new cH();
                                                                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03764/cH.java:9: error: cH is not abstract and does not override abstract method apply(amo) in Function
-final class cH implements Function<amo, Iterable<Comparable>> {
-      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03767/cK.java:8: error: incompatible types: cL cannot be converted to Function<eu,Xl>
    private static final Function<eu, Xl> is = new cL();
                                               ^
@@ -3798,9 +3328,6 @@ final class cY extends AbstractIterator<cj.a> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03794/cl.java:8: error: cl is not abstract and does not override abstract method newObject(Handle) in Recycler
 final class cl extends Recycler<ck> {
       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03798/cp.java:12: error: cp is not abstract and does not override abstract method write(JsonWriter,bph) in TypeAdapter
-public class cp extends TypeAdapter<bph> {
-       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03800/cr.java:23: error: no suitable method found for a(net.badlion.a.jy)
          var1.P().a(this.hj);
                  ^
@@ -3919,12 +3446,6 @@ public class cp extends TypeAdapter<bph> {
                               ^
   symbol:   method a(ed)
   location: class ed
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03907/es.java:10: error: es is not abstract and does not override abstract method write(JsonWriter,eq) in TypeAdapter
-public class es extends TypeAdapter<net.badlion.a.eq> {
-       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03910/ev.java:10: error: ev is not abstract and does not override abstract method write(JsonWriter,ey) in TypeAdapter
-public class ev extends TypeAdapter<net.badlion.a.ey> {
-       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04033/hL.java:92: error: reference to k is ambiguous
       db.minecraft.k(null);
                   ^
@@ -4044,15 +3565,6 @@ public class ev extends TypeAdapter<net.badlion.a.ey> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04126/iz.java:11: error: name clash: apply(Object) in iz and apply(String) in Function have the same erasure, yet neither overrides the other
    public zu<?> apply(Object var1) {
                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04133/jF.java:5: error: jF is not abstract and does not override abstract method accept(aCU) in adM
-class jF extends Ch {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04134/jG.java:7: error: jG is not abstract and does not override abstract method accept(aCU) in adM
-class jG extends Ch {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04135/jH.java:7: error: jH is not abstract and does not override abstract method accept(aCU) in adM
-class jH extends Ch {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04136/jI.java:68: error: incompatible types: void cannot be converted to zV
                                  this.BX = new zV().bT("cosmetics-store-menu-content-container-cosmetic-search").n(this.qh()),
                                                                                                                   ^
@@ -4093,21 +3605,6 @@ class jH extends Ch {
                 ^
   symbol:   class List
   location: class jd
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04169/jp.java:7: error: jp is not abstract and does not override abstract method accept(aCU) in adM
-class jp extends Ch {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04170/jq.java:7: error: jq is not abstract and does not override abstract method accept(aCU) in adM
-class jq extends Ch {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04171/jr.java:5: error: jr is not abstract and does not override abstract method accept(aCU) in adM
-class jr extends Ch {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04172/js.java:5: error: js is not abstract and does not override abstract method accept(aCU) in adM
-class js extends Ch {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04173/jt.java:5: error: jt is not abstract and does not override abstract method accept(aCU) in adM
-class jt extends Ch {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04191/kK.java:13: error: Dc has private access in kJ
       this.Df.Dc.qG();
              ^
@@ -4254,27 +3751,15 @@ public class ne extends nc {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04383/nr.java:22: error: incompatible types: void cannot be converted to zV
       return (Es<?>)var2.d(new zu[]{new zt().bT(var1).d(new zu[]{this.Ew = new zV().bT("lite-settings-center-blcs-menu-container-search").n(this.c(this.Rk))})});
                                                                                                                                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04386/nu.java:7: error: nu is not abstract and does not override abstract method b(nc) in nt
-public class nu extends ns {
-       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04386/nu.java:9: error: cannot find symbol
       return this.d(var1);
                     ^
   symbol:   variable var1
   location: class nu
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04387/nv.java:7: error: nv is not abstract and does not override abstract method b(nc) in nt
-public class nv extends ns {
-       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04388/nw.java:19: error: cannot find symbol
       return this.a(var1);
                  ^
   symbol: method a(nt)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04389/nx.java:7: error: nx is not abstract and does not override abstract method b(nc) in nt
-public class nx extends ns {
-       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04407/oO.java:8: error: oO is not abstract and does not override abstract method update(Map<amQ,t>) in cx
-class oO implements net.badlion.clientcommon.util.cx<Map<amQ, aIR.t>> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04413/oU.java:334: error: incompatible types: Ay cannot be converted to IH
       this.FJ.st().y(var2 = new IH("center-igm-filter-tab", (String)null, var1.getName()).s(() -> var1 == Jy).f(() -> {
                                                                                                                ^
@@ -4314,9 +3799,6 @@ class pv implements Function<VJ.b, String> {   public String apply(Object var1) 
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04526/qb.java:17: error: Lc has private access in qa
       pY.a(this.Ld.Lc, var1, null);
                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04528/qd.java:7: error: qd is not abstract and does not override abstract method update(Pair<String,String>) in cx
-class qd implements net.badlion.clientcommon.util.cx<Pair<String, String>> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04528/qd.java:15: error: Lc has private access in qc
          pY.a(this.Le.Lc, (String)var1.getA(), (String)var1.getB());
                      ^
@@ -4864,9 +4346,6 @@ class c implements FileVisitor<Path> {
                              ^
   first type:  WY
   second type: Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05494/cx.java:7: error: net.badlion.clientcommon.mods.render.cx is not abstract and does not override abstract method update(MutableBoolean) in net.badlion.clientcommon.util.cx
-class cx implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05335/aA.java:17: error: cannot find symbol
       if (aw.beq() != null) {
             ^
@@ -4887,88 +4366,12 @@ class cx implements net.badlion.clientcommon.util.cx<MutableBoolean> {
       net.badlion.a.db.minecraft.k(null);
                                 ^
   both method k(File) in Us and method k(WJ) in Us match
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05343/aI.java:9: error: aI is not abstract and does not override abstract method onChange(String) in Ui
-class aI implements Ui<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05344/aJ.java:11: error: aJ is not abstract and does not override abstract method format(Integer) in Um
-class aJ implements Um<Integer> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05362/ab.java:14: error: cannot find symbol
-      Z.e(this.cba).update(null);
-                   ^
-  symbol:   method update(<null>)
-  location: class cx
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05363/ac.java:16: error: cannot find symbol
-      Z.e(this.cba).update(null);
-                   ^
-  symbol:   method update(<null>)
-  location: class cx
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05364/ad.java:16: error: cannot find symbol
-      Z.e(this.cba).update(null);
-                   ^
-  symbol:   method update(<null>)
-  location: class cx
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05365/ae.java:5: error: name clash: update(Object) in ae and update(aui) in cx have the same erasure, yet neither overrides the other
 class ae implements net.badlion.clientcommon.util.cx<net.badlion.a.aui> {   public void update(Object var1) {
                                                                                         ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05365/ae.java:6: error: incompatible types: mc.aui cannot be converted to net.badlion.a.aui
       this.a((aui)var1);
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05365/ae.java:22: error: cannot find symbol
-      Z.e(this.cba).update(null);
-                   ^
-  symbol:   method update(<null>)
-  location: class cx
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05366/af.java:16: error: cannot find symbol
-      Z.e(this.cba).update(null);
-                   ^
-  symbol:   method update(<null>)
-  location: class cx
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05367/ag.java:16: error: cannot find symbol
-      Z.e(this.cba).update(null);
-                   ^
-  symbol:   method update(<null>)
-  location: class cx
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05369/ai.java:16: error: cannot find symbol
-      Z.e(this.cba).update(null);
-                   ^
-  symbol:   method update(<null>)
-  location: class cx
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05370/aj.java:21: error: cannot find symbol
-      Z.e(this.cba).update(null);
-                   ^
-  symbol:   method update(<null>)
-  location: class cx
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05371/ak.java:17: error: cannot find symbol
-      Z.e(this.cba).update(null);
-                   ^
-  symbol:   method update(<null>)
-  location: class cx
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05372/al.java:14: error: cannot find symbol
-      Z.e(this.cba).update(null);
-                   ^
-  symbol:   method update(<null>)
-  location: class cx
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05373/am.java:14: error: cannot find symbol
-      Z.e(this.cba).update(null);
-                   ^
-  symbol:   method update(<null>)
-  location: class cx
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05374/an.java:14: error: cannot find symbol
-      Z.e(this.cba).update(null);
-                   ^
-  symbol:   method update(<null>)
-  location: class cx
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05375/ao.java:14: error: cannot find symbol
-      Z.e(this.cba).update(null);
-                   ^
-  symbol:   method update(<null>)
-  location: class cx
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05376/ap.java:14: error: cannot find symbol
-      Z.e(this.cba).update(null);
-                   ^
-  symbol:   method update(<null>)
-  location: class cx
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05378/ar.java:31: error: cannot find symbol
       cbm = new int[aq.values().length];
                       ^
@@ -5450,32 +4853,11 @@ final class y extends aY<CloseableHttpClient> {
                                             ^
   symbol:   method bAy()
   location: class x
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05826/adm$1.java:4: error: adm$1 is not abstract and does not override abstract method call() in Callable
-class adm$1 implements Callable<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05827/adm$2.java:4: error: adm$2 is not abstract and does not override abstract method call() in Callable
-class adm$2 implements Callable<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05828/adm$3.java:4: error: adm$3 is not abstract and does not override abstract method call() in Callable
-class adm$3 implements Callable<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05829/adm$4.java:4: error: adm$4 is not abstract and does not override abstract method call() in Callable
-class adm$4 implements Callable<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05849/akw$1.java:4: error: akw$1 is not abstract and does not override abstract method call() in Callable
-class akw$1 implements Callable<String> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05849/akw$1.java:11: error: cannot find symbol
       return (String)akw.G().get(this.this$0.getClass()) + " // " + this.this$0.getClass().getCanonicalName();
                         ^
   symbol:   method G()
   location: class akw
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05850/akw$2.java:4: error: akw$2 is not abstract and does not override abstract method call() in Callable
-class akw$2 implements Callable<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05851/akw$3.java:4: error: akw$3 is not abstract and does not override abstract method call() in Callable
-class akw$3 implements Callable<String> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05854/aln$2.java:48: error: no suitable method found for a(aln)
       aln.a(this.this$0).a(this, var1, var2);
          ^
@@ -5491,30 +4873,6 @@ class akw$3 implements Callable<String> {
       (argument mismatch; aln cannot be converted to boolean)
     method aln.a(wn) is not applicable
       (argument mismatch; aln cannot be converted to wn)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05857/ama$2.java:4: error: ama$2 is not abstract and does not override abstract method compare(amo,amo) in Comparator
-class ama$2 implements Comparator<amo> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05859/amy$1.java:4: error: amy$1 is not abstract and does not override abstract method call() in Callable
-class amy$1 implements Callable<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05860/amy$2.java:4: error: amy$2 is not abstract and does not override abstract method call() in Callable
-class amy$2 implements Callable<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05861/amy$3.java:4: error: amy$3 is not abstract and does not override abstract method call() in Callable
-class amy$3 implements Callable<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05866/aum$1.java:4: error: aum$1 is not abstract and does not override abstract method compare(aum,aum) in Comparator
-final class aum$1 implements Comparator<aum> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05875/ave$12.java:4: error: ave$12 is not abstract and does not override abstract method call() in Callable
-class ave$12 implements Callable<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05876/ave$13.java:4: error: ave$13 is not abstract and does not override abstract method call() in Callable
-class ave$13 implements Callable<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05877/ave$14.java:4: error: ave$14 is not abstract and does not override abstract method call() in Callable
-class ave$14 implements Callable<String> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05877/ave$14.java:11: error: no suitable method found for a(ave)
       return ave.a(this.this$0);
                 ^
@@ -5547,30 +4905,6 @@ class ave$14 implements Callable<String> {
       (argument mismatch; ave cannot be converted to boolean)
   where V is a type-variable:
     V extends Object declared in method <V>a(Callable<V>)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05878/ave$15.java:5: error: ave$15 is not abstract and does not override abstract method call() in Callable
-class ave$15 implements Callable<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05879/ave$16.java:5: error: ave$16 is not abstract and does not override abstract method call() in Callable
-class ave$16 implements Callable<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05880/ave$17.java:4: error: ave$17 is not abstract and does not override abstract method call() in Callable
-class ave$17 implements Callable<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05881/ave$18.java:4: error: ave$18 is not abstract and does not override abstract method call() in Callable
-class ave$18 implements Callable<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05882/ave$2.java:5: error: ave$2 is not abstract and does not override abstract method call() in Callable
-class ave$2 implements Callable<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05883/ave$3.java:4: error: ave$3 is not abstract and does not override abstract method call() in Callable
-class ave$3 implements Callable<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05884/ave$4.java:4: error: ave$4 is not abstract and does not override abstract method call() in Callable
-class ave$4 implements Callable<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05885/ave$5.java:4: error: ave$5 is not abstract and does not override abstract method call() in Callable
-class ave$5 implements Callable<String> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05885/ave$5.java:11: error: no suitable method found for b(ave)
       return ave.b(this.this$0).c().toString();
                 ^
@@ -5584,12 +4918,6 @@ class ave$5 implements Callable<String> {
       (argument mismatch; ave cannot be converted to b)
     method ave.b(or) is not applicable
       (argument mismatch; ave cannot be converted to or)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05886/ave$6.java:4: error: ave$6 is not abstract and does not override abstract method call() in Callable
-class ave$6 implements Callable<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05887/ave$7.java:4: error: ave$7 is not abstract and does not override abstract method call() in Callable
-class ave$7 implements Callable<String> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05911/awf.java:17: error: incompatible types: avhANames cannot be converted to a
          avh.a var9 = var7[var8];
                           ^
@@ -5614,9 +4942,6 @@ class ave$7 implements Callable<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05916/awz$1.java:41: error: incompatible types: int cannot be converted to GameProfile
          this.this$0.g.a(new jl(awz.access$400(this.this$0).L().e()));
                                                                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05919/axd$1.java:5: error: axd$1 is not abstract and does not override abstract method apply(String) in Predicate
-class axd$1 implements Predicate<String> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05920/axd.java:239: error: non-static variable a cannot be referenced from a static context
          this.F = ant.a.a(var1);
                      ^
@@ -5626,9 +4951,6 @@ class axd$1 implements Predicate<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05921/axe.java:96: error: int cannot be dereferenced
       this.a(this.q, bnq.a("deathScreen.score", new Object[0]) + ": " + a.o + this.j.h.bX(), this.l / 2, 100, 16777215);
                                                                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05924/axi$1.java:5: error: axi$1 is not abstract and does not override abstract method apply(String) in Predicate
-class axi$1 implements Predicate<String> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05935/ayb.java:39: error: constructor awf in class awf cannot be applied to given types;
          this.h = new awf(this.j, this.l, this.m, 32, this.m - 32, 25, var1);
                   ^
@@ -5641,9 +4963,6 @@ class axi$1 implements Predicate<String> {
   required: ave,int,int,int,int,int,avhANames[]
   found:    ave,int,int,int,int,int,a[]
   reason: varargs mismatch; a[] cannot be converted to avhANames
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05937/ayf$a$1.java:4: error: ayf$a$1 is not abstract and does not override abstract method compare(mu,mu) in Comparator
-class ayf$a$1 implements Comparator<mu> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05937/ayf$a$1.java:37: error: cannot find symbol
          int var7 = ayf.b(this.this$1.this$0).a(var5);
                                      ^
@@ -5654,9 +4973,6 @@ class ayf$a$1 implements Comparator<mu> {
                                      ^
   symbol:   variable this$0
   location: variable this$1 of type ayf.a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05938/ayf$c$1.java:4: error: ayf$c$1 is not abstract and does not override abstract method compare(mu,mu) in Comparator
-class ayf$c$1 implements Comparator<mu> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05938/ayf$c$1.java:37: error: cannot find symbol
          int var7 = ayf.b(this.this$1.this$0).a(var5);
                                      ^
@@ -5762,27 +5078,6 @@ class ayf$c$1 implements Comparator<mu> {
                                  ^
   symbol:   variable a
   location: variable g of type List<azp>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05968/b$1.java:5: error: b$1 is not abstract and does not override abstract method call() in Callable
-class b$1 implements Callable<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05969/b$2.java:4: error: b$2 is not abstract and does not override abstract method call() in Callable
-class b$2 implements Callable<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05970/b$3.java:4: error: b$3 is not abstract and does not override abstract method call() in Callable
-class b$3 implements Callable<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05971/b$4.java:4: error: b$4 is not abstract and does not override abstract method call() in Callable
-class b$4 implements Callable<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05972/b$5.java:4: error: b$5 is not abstract and does not override abstract method call() in Callable
-class b$5 implements Callable<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05973/b$6.java:7: error: b$6 is not abstract and does not override abstract method call() in Callable
-class b$6 implements Callable<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05974/b$7.java:4: error: b$7 is not abstract and does not override abstract method call() in Callable
-class b$7 implements Callable<String> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05984/bcx$1.java:15: error: no suitable method found for a(bcx)
       bcx.a(this.this$0).a(this.val$secretkey);
          ^
@@ -6067,9 +5362,6 @@ class b$7 implements Callable<String> {
                                                                                              ^
   symbol:   variable d
   location: class gzANames
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05995/bdb$1.java:4: error: bdb$1 is not abstract and does not override abstract method call() in Callable
-class bdb$1 implements Callable<String> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05995/bdb$1.java:11: error: no suitable method found for a(bdb)
       return bdb.a(this.this$0).size() + " total; " + bdb.a(this.this$0).toString();
                 ^
@@ -6178,9 +5470,6 @@ class bdb$1 implements Callable<String> {
     T#2 extends pk declared in method <T#2>a(Class<? extends T#2>,aug)
     T#3 extends pk declared in method <T#3>a(Class<? extends T#3>,aug,Predicate<? super T#3>)
     T#4 extends pk declared in method <T#4>a(Class<? extends T#4>,aug,T#4)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05996/bdb$2.java:4: error: bdb$2 is not abstract and does not override abstract method call() in Callable
-class bdb$2 implements Callable<String> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05996/bdb$2.java:11: error: no suitable method found for b(bdb)
       return bdb.b(this.this$0).size() + " total; " + bdb.b(this.this$0).toString();
                 ^
@@ -6241,9 +5530,6 @@ class bdb$2 implements Callable<String> {
       (argument mismatch; bdb cannot be converted to long)
   where T is a type-variable:
     T extends pk declared in method <T>b(Class<? extends T>,Predicate<? super T>)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05997/bdb$3.java:4: error: bdb$3 is not abstract and does not override abstract method call() in Callable
-class bdb$3 implements Callable<String> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05997/bdb$3.java:11: error: no suitable method found for c(bdb)
       return bdb.c(this.this$0).h.w();
                 ^
@@ -6259,9 +5545,6 @@ class bdb$3 implements Callable<String> {
       (argument mismatch; bdb cannot be converted to Collection<pk>)
     method adm.c(int) is not applicable
       (argument mismatch; bdb cannot be converted to int)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05998/bdb$4.java:4: error: bdb$4 is not abstract and does not override abstract method call() in Callable
-class bdb$4 implements Callable<String> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05998/bdb$4.java:11: error: no suitable method found for c(bdb)
       return bdb.c(this.this$0).G() == null ? "Non-integrated multiplayer server" : "Integrated singleplayer server";
                 ^
@@ -6350,21 +5633,6 @@ class bdb$4 implements Callable<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06007/bdg$2$1.java:10: error: bdg$2$1 is not abstract and does not override abstract method channelRead0(ChannelHandlerContext,ByteBuf) in SimpleChannelInboundHandler
 class bdg$2$1 extends SimpleChannelInboundHandler<ByteBuf> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06012/bec$1.java:4: error: bec$1 is not abstract and does not override abstract method call() in Callable
-class bec$1 implements Callable<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06013/bec$2.java:4: error: bec$2 is not abstract and does not override abstract method call() in Callable
-class bec$2 implements Callable<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06014/bec$3.java:4: error: bec$3 is not abstract and does not override abstract method call() in Callable
-class bec$3 implements Callable<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06015/bec$4.java:4: error: bec$4 is not abstract and does not override abstract method call() in Callable
-class bec$4 implements Callable<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06024/bfd$1.java:5: error: bfd$1 is not abstract and does not override abstract method compare(Integer,Integer) in Comparator
-class bfd$1 implements Comparator<Integer> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06024/bfd$1.java:9: error: cannot find symbol
       this.val$afloat = var2;
           ^
@@ -6377,12 +5645,6 @@ class bfd$1 implements Comparator<Integer> {
       return Floats.compare(this.val$afloat[var2], this.val$afloat[var1]);
                                                        ^
   symbol: variable val$afloat
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06030/bfk$1.java:4: error: bfk$1 is not abstract and does not override abstract method apply(pk) in Predicate
-class bfk$1 implements Predicate<pk> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06031/bfk$2.java:4: error: bfk$2 is not abstract and does not override abstract method call() in Callable
-class bfk$2 implements Callable<String> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06031/bfk$2.java:11: error: no suitable method found for a(bfk)
       return bfk.a(this.this$0).m.getClass().getCanonicalName();
                 ^
@@ -6394,12 +5656,6 @@ class bfk$2 implements Callable<String> {
       (argument mismatch; bfk cannot be converted to bni)
     method bfk.a(float) is not applicable
       (argument mismatch; bfk cannot be converted to float)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06032/bfk$3.java:5: error: bfk$3 is not abstract and does not override abstract method call() in Callable
-class bfk$3 implements Callable<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06033/bfk$4.java:4: error: bfk$4 is not abstract and does not override abstract method call() in Callable
-class bfk$4 implements Callable<String> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06033/bfk$4.java:17: error: no suitable method found for a(bfk)
          bfk.a(this.this$0).d,
             ^
@@ -6422,9 +5678,6 @@ class bfk$4 implements Callable<String> {
       (argument mismatch; bfk cannot be converted to bni)
     method bfk.a(float) is not applicable
       (argument mismatch; bfk cannot be converted to float)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06039/bfr$1.java:4: error: bfr$1 is not abstract and does not override abstract method call() in Callable
-class bfr$1 implements Callable<String> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06055/bgo$1.java:4: error: cannot find symbol
    static final int[] $SwitchMap$net$minecraft$util$EnumFacing$Axis = new int[mc.cqNames.values().length];
                                                                                 ^
@@ -6517,18 +5770,6 @@ public class bhl extends bhd<alp> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06086/bjg.java:108: error: float cannot be dereferenced
             this.h.a(var3.l(), bgr.b.g);
                                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06087/bjh$1.java:4: error: bjh$1 is not abstract and does not override abstract method call() in Callable
-class bjh$1 implements Callable<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06088/bjh$2.java:4: error: bjh$2 is not abstract and does not override abstract method call() in Callable
-class bjh$2 implements Callable<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06089/bjh$3.java:4: error: bjh$3 is not abstract and does not override abstract method call() in Callable
-class bjh$3 implements Callable<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06090/bjh$4.java:4: error: bjh$4 is not abstract and does not override abstract method call() in Callable
-class bjh$4 implements Callable<String> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06100/bjx.java:11: error: a(wa,float) in bjx cannot override a(T,float) in bjo
    protected void a(wa var1, float var2) {
                   ^
@@ -6544,18 +5785,6 @@ class bjh$4 implements Callable<String> {
   return type void is not compatible with boolean
   where T is a type-variable:
     T extends ps declared in class bjo
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06118/bmh$1.java:4: error: bmh$1 is not abstract and does not override abstract method call() in Callable
-class bmh$1 implements Callable<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06119/bmh$2.java:4: error: bmh$2 is not abstract and does not override abstract method call() in Callable
-class bmh$2 implements Callable<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06120/bmh$3.java:4: error: bmh$3 is not abstract and does not override abstract method call() in Callable
-class bmh$3 implements Callable<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06122/bmi$1.java:4: error: bmi$1 is not abstract and does not override abstract method call() in Callable
-class bmi$1 implements Callable<String> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06122/bmi$1.java:8: error: cannot find symbol
       this.val$aint = var2;
           ^
@@ -6564,19 +5793,10 @@ class bmi$1 implements Callable<String> {
       for (int[] var5 : this.val$aint) {
                             ^
   symbol: variable val$aint
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06124/bmj$1.java:4: error: bmj$1 is not abstract and does not override abstract method call() in Callable
-class bmj$1 implements Callable<String> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06132/bnd.java:37: error: reference to listFiles is ambiguous
          for (File var6 : var2.listFiles(DirectoryFileFilter.DIRECTORY)) {
                               ^
   both method listFiles(FilenameFilter) in File and method listFiles(FileFilter) in File match
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06141/bnn$1.java:4: error: bnn$1 is not abstract and does not override abstract method apply(bnk) in Function
-class bnn$1 implements Function<bnk, String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06144/bnp$1.java:8: error: bnp$1 is not abstract and does not override abstract method load(GameProfile) in CacheLoader
-class bnp$1 extends CacheLoader<GameProfile, Map<Type, MinecraftProfileTexture>> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06147/bnp$3.java:28: error: incompatible types: bnp cannot be converted to GameProfile
          var1.putAll(bnp.a(this.this$0).getTextures(this.val$profile, this.val$requireSecure));
                                ^
@@ -6586,9 +5806,6 @@ class bnp$1 extends CacheLoader<GameProfile, Map<Type, MinecraftProfileTexture>>
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06147/bnp$3.java:34: error: incompatible types: bnp cannot be converted to GameProfile
          var1.putAll(bnp.a(this.this$0).getTextures(bnp.a(this.this$0).fillProfileProperties(this.val$profile, false), false));
                                                               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06151/bot$1.java:4: error: bot$1 is not abstract and does not override abstract method compare(bov,bov) in Comparator
-class bot$1 implements Comparator<bov> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06152/bot$2.java:15: error: no suitable method found for a(bot)
          bot.a(this.this$0).put(var3, var4);
             ^
@@ -6667,11 +5884,6 @@ class bpz$2 implements bqb<bpw> {
   reason: actual and formal argument lists differ in length
   where T is a type-variable:
     T extends Object declared in class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06168/cm.java:41: error: a is not abstract and does not override abstract method apply(Object[]) in Function
-   static class a<T> implements Function<Object[], List<T>> {
-          ^
-  where T is a type-variable:
-    T extends Object declared in class a
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06168/cm.java:61: error: constructor a in class a<T#2> cannot be applied to given types;
          return (Iterator<T[]>)(this.b.length <= 0 ? Collections.singletonList(cm.b(this.a, 0)).iterator() : new cm.b.a(this.a, this.b, null));
                                                                                                              ^
@@ -6701,15 +5913,9 @@ class bpz$2 implements bqb<bpw> {
                                                           ^
   symbol:   variable cqNames
   location: class mc
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06171/dn$1.java:4: error: dn$1 is not abstract and does not override abstract method call() in Callable
-class dn$1 implements Callable<String> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06171/dn$1.java:13: error: incompatible types: dn cannot be converted to String
       return eb.a[((eb)dn.b(this.this$0).get(this.val$key)).a()];
                                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06172/dn$2.java:4: error: dn$2 is not abstract and does not override abstract method call() in Callable
-class dn$2 implements Callable<String> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06178/ek$1.java:6: error: ek$1 is not abstract and does not override abstract method b() in no
 final class ek$1 extends no<NioEventLoopGroup> {
       ^
@@ -6754,9 +5960,6 @@ public class eo extends MessageToByteEncoder<ff> {
                                                                                              ^
   symbol:   variable e
   location: class gzANames
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06202/le$1.java:4: error: le$1 is not abstract and does not override abstract method apply(pr) in Predicate
-class le$1 implements Predicate<pr> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06204/ll$1.java:5: error: ll$1 is not abstract and does not override abstract method b() in no
 final class ll$1 extends no<NioEventLoopGroup> {
       ^
@@ -6800,9 +6003,6 @@ final class ll$3 extends no<LocalEventLoopGroup> {
       (actual and formal argument lists differ in length)
     method ll.a() is not applicable
       (actual and formal argument lists differ in length)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06209/ll$6.java:4: error: ll$6 is not abstract and does not override abstract method call() in Callable
-class ll$6 implements Callable<String> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06213/lt$2.java:7: error: cannot find symbol
       this.val$agameprofile = var1;
           ^
@@ -6818,69 +6018,9 @@ class ll$6 implements Callable<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06217/ne$1.java:16: error: incompatible types: ne cannot be converted to Class
       List var1 = (List)ne.a(this.this$0).get(this.this$0.b(this.val$localvar_getByClass_0));
                                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06224/pk$1.java:4: error: pk$1 is not abstract and does not override abstract method call() in Callable
-class pk$1 implements Callable<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06225/pk$2.java:4: error: pk$2 is not abstract and does not override abstract method call() in Callable
-class pk$2 implements Callable<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06226/pk$3.java:4: error: pk$3 is not abstract and does not override abstract method call() in Callable
-class pk$3 implements Callable<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06227/pk$4.java:4: error: pk$4 is not abstract and does not override abstract method call() in Callable
-class pk$4 implements Callable<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06229/pr$1.java:4: error: pr$1 is not abstract and does not override abstract method apply(pk) in Predicate
-class pr$1 implements Predicate<pk> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06243/yv.java:20: error: non-static variable a cannot be referenced from a static context
          if (var5.a == auh.a.b) {
                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06245/zw$1.java:5: error: zw$1 is not abstract and does not override abstract method apply(zx) in Function
-final class zw$1 implements Function<zx, String> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06246/zw$10.java:5: error: zw$10 is not abstract and does not override abstract method apply(zx) in Function
-final class zw$10 implements Function<zx, String> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06247/zw$11.java:5: error: zw$11 is not abstract and does not override abstract method apply(zx) in Function
-final class zw$11 implements Function<zx, String> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06248/zw$12.java:5: error: zw$12 is not abstract and does not override abstract method apply(zx) in Function
-final class zw$12 implements Function<zx, String> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06249/zw$13.java:5: error: zw$13 is not abstract and does not override abstract method apply(zx) in Function
-final class zw$13 implements Function<zx, String> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06250/zw$14.java:5: error: zw$14 is not abstract and does not override abstract method apply(zx) in Function
-final class zw$14 implements Function<zx, String> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06251/zw$15.java:5: error: zw$15 is not abstract and does not override abstract method apply(zx) in Function
-final class zw$15 implements Function<zx, String> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06252/zw$16.java:4: error: zw$16 is not abstract and does not override abstract method apply(zx) in Function
-final class zw$16 implements Function<zx, String> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06253/zw$17.java:5: error: zw$17 is not abstract and does not override abstract method apply(zx) in Function
-final class zw$17 implements Function<zx, String> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06254/zw$2.java:5: error: zw$2 is not abstract and does not override abstract method apply(zx) in Function
-final class zw$2 implements Function<zx, String> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06255/zw$3.java:5: error: zw$3 is not abstract and does not override abstract method apply(zx) in Function
-final class zw$3 implements Function<zx, String> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06256/zw$4.java:5: error: zw$4 is not abstract and does not override abstract method apply(zx) in Function
-final class zw$4 implements Function<zx, String> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06257/zw$5.java:5: error: zw$5 is not abstract and does not override abstract method apply(zx) in Function
-final class zw$5 implements Function<zx, String> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06258/zw$6.java:5: error: zw$6 is not abstract and does not override abstract method apply(zx) in Function
-final class zw$6 implements Function<zx, String> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06259/zw$7.java:4: error: zw$7 is not abstract and does not override abstract method apply(zx) in Function
-final class zw$7 implements Function<zx, String> {
-      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06259/zw$7.java:6: error: no suitable method found for a(int)
       return agi.b.a(var1.i()).c();
                   ^
@@ -6903,12 +6043,6 @@ final class zw$7 implements Function<zx, String> {
     T#2 extends Enum<T#2>,nw declared in method <T#2>a(String,Class<T#2>,Predicate<T#2>)
     T#3 extends Enum<T#3>,nw declared in method <T#3>a(String,Class<T#3>,T#3...)
     T#4 extends Enum<T#4>,nw declared in method <T#4>a(String,Class<T#4>,Collection<T#4>)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06260/zw$8.java:5: error: zw$8 is not abstract and does not override abstract method apply(zx) in Function
-final class zw$8 implements Function<zx, String> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06261/zw$9.java:5: error: zw$9 is not abstract and does not override abstract method apply(zx) in Function
-final class zw$9 implements Function<zx, String> {
-      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06265/bms.java:38: error: method makeDefVertexFormatBlock in class SVertexFormat cannot be applied to given types;
          a = SVertexFormat.makeDefVertexFormatBlock();
                           ^
@@ -7101,5 +6235,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-1513 errors
+1231 errors
 14 warnings

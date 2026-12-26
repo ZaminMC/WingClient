@@ -17,7 +17,7 @@ class RX implements Um<Integer> {
       this.aIO = var2;
    }
 
-   public String i(@Nullable Integer var1) {
+   public String format(@Nullable Integer var1) {
       String var2;
       switch (var1) {
          case 1:

@@ -17,7 +17,7 @@ class QE implements Ui<String> {
       this.aHN = var2;
    }
 
-   public void dx(@Nullable String var1) {
+   public void onChange(@Nullable String var1) {
       boolean var2 = this.aHN.equals(var1);
       db.minecraft.getGameSettings().em(var2);
    }

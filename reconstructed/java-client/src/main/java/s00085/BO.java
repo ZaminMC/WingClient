@@ -15,7 +15,7 @@ final class BO extends Ch {
       this.BS = var1;
    }
 
-   public void d(aCU var1) {
+   public void accept(aCU var1) {
       if (this.BS.bry() == null) {
          this.BS.q(new JsonObject());
       }

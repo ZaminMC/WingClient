@@ -103,7 +103,7 @@ public class ahO {
          super(var1, var2, var3);
       }
 
-      public double n(Integer var1) {
+      public double E(Integer var1) {
          return var1.intValue();
       }
 

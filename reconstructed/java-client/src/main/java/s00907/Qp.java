@@ -21,7 +21,7 @@ class Qp implements Ui<String> {
       this.aHG = var4;
    }
 
-   public void dx(@Nullable String var1) {
+   public void onChange(@Nullable String var1) {
       this.aHF.k(Qm.a.access$000(this.aHD), this.aHG.translate("options.on").equals(var1));
       if (this.aHD == Qm.a.ANIMATED_TEXTURES) {
          db.jS.bFA();

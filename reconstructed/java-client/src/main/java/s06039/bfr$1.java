@@ -13,7 +13,7 @@ class bfr$1 implements Callable<String> {
       this.val$zCoord = var6;
    }
 
-   public String a() {
+   public String call() {
       return c.a(this.val$xCoord, this.val$yCoord, this.val$zCoord);
    }
 }

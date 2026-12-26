@@ -17,7 +17,7 @@ class SC implements Ui<Integer> {
       this.aJt = var2;
    }
 
-   public void j(@Nullable Integer var1) {
+   public void onChange(@Nullable Integer var1) {
       db.minecraft.getGameSettings().dw(var1);
       db.jp.b(this.aJt, 1L);
    }

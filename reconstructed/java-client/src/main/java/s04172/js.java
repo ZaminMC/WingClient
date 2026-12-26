@@ -16,7 +16,7 @@ class js extends Ch {
       return gP.vL;
    }
 
-   public void d(aCU var1) {
+   public void accept(aCU var1) {
       var1.getModColor().d(aCN.a.STATIC);
       aNL var2 = this.BT.bHL();
       int var3 = (int)(var2.bqZ() * 255.0F);

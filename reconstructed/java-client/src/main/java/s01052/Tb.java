@@ -20,7 +20,7 @@ class Tb implements Ui<String> {
       this.aJM = var3;
    }
 
-   public void dx(@Nullable String var1) {
+   public void onChange(@Nullable String var1) {
       if (db.jG.k(Xv.a.KEY_LSHIFT) || db.jG.k(Xv.a.KEY_RSHIFT)) {
          var1 = this.aJL.defaultValue;
          ((Qg)this.aJM.get()).u(var1);

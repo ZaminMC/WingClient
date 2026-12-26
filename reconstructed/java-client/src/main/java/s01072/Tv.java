@@ -18,7 +18,7 @@ class Tv implements Ui<String> {
       this.aKl = var2;
    }
 
-   public void dx(@Nullable String var1) {
+   public void onChange(@Nullable String var1) {
       Tr.a(this.aKk).d(null);
       new SZ(db.jV.bGz(), ((PO)this.aKl.get()).dd());
    }

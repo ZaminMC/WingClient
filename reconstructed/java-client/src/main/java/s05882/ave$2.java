@@ -8,7 +8,7 @@ class ave$2 implements Callable<String> {
       this.this$0 = var1;
    }
 
-   public String a() {
+   public String call() {
       String var1 = ClientBrandRetriever.getClientModName();
       return !var1.equals("vanilla")
          ? "Definitely; Client brand changed to '" + var1 + "'"

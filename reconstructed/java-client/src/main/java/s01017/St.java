@@ -10,7 +10,7 @@ final class St implements Um<Integer> {
 
 
 
-   public String i(@Nullable Integer var1) {
+   public String format(@Nullable Integer var1) {
       switch (var1) {
          case 0:
             return PP.aGA.c(PP.aGA.translate("of.options.DYNAMIC_LIGHTS"), PP.aGA.translate("options.off"));

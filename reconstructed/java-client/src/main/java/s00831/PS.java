@@ -15,7 +15,7 @@ class PS implements Um<Float> {
       this.aGD = var1;
    }
 
-   public String b(@Nullable Float var1) {
+   public String format(@Nullable Float var1) {
       return var1 == null ? "" : var1.toString();
    }
 }

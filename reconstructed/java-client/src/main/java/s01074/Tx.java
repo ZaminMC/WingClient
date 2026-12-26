@@ -16,7 +16,7 @@ class Tx implements Ui<String> {
       this.aKk = var1;
    }
 
-   public void dx(@Nullable String var1) {
+   public void onChange(@Nullable String var1) {
       db.minecraft.k(new File(db.minecraft.UE(), "shaderpacks"));
    }
 }

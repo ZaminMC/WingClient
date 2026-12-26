@@ -21,7 +21,7 @@ class Tf implements Ui<String> {
       this.aJQ = var4;
    }
 
-   public void dx(@Nullable String var1) {
+   public void onChange(@Nullable String var1) {
       this.aJJ.bGH();
       db.minecraft.k(null);
       new SZ(this.aJJ, this.aHJ, this.aJQ, SZ.a(this.aJK));

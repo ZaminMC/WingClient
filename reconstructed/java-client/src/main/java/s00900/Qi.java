@@ -24,7 +24,7 @@ public class Qi extends Qg<Float> {
       this.aHw = var6;
    }
 
-   public void c(Float var1) {
+   public void u(Float var1) {
       this.value = Math.min(this.aeR, Math.max(this.aeQ, var1));
       super.bT((this.value - this.aeQ) / (this.aeR - this.aeQ));
    }

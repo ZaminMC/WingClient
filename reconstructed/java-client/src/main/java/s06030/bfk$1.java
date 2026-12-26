@@ -7,7 +7,7 @@ class bfk$1 implements Predicate<pk> {
       this.this$0 = var1;
    }
 
-   public boolean a(pk var1) {
+   public boolean apply(pk var1) {
       return var1.ad();
    }
 }

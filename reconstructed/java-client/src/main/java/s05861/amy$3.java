@@ -13,7 +13,7 @@ class amy$3 implements Callable<String> {
       this.val$z = var4;
    }
 
-   public String a() {
+   public String call() {
       return c.a(new cj(this.val$x, this.val$y, this.val$z));
    }
 }

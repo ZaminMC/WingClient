@@ -7,7 +7,7 @@ class le$1 implements Predicate<pr> {
       this.this$0 = var1;
    }
 
-   public boolean a(pr var1) {
+   public boolean apply(pr var1) {
       return var1 != null && var1.ai() && this.this$0.i(var1.c());
    }
 }

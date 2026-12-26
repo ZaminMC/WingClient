@@ -7,7 +7,7 @@ class b$3 implements Callable<String> {
       this.this$0 = var1;
    }
 
-   public String a() {
+   public String call() {
       return System.getProperty("java.version") + ", " + System.getProperty("java.vendor");
    }
 }

@@ -17,7 +17,7 @@ class Tw implements Ui<Ql> {
       this.aKm = var2;
    }
 
-   public void d(@Nullable Ql var1) {
+   public void onChange(@Nullable Ql var1) {
       if (!var1.getDisplayName().equals(db.jV.bGz().cRw)) {
          db.jV.bGz().bGG();
          db.jV.nb(var1.getDisplayName());

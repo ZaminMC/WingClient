@@ -19,7 +19,7 @@ class RU implements Ui<String> {
       this.aHJ = var3;
    }
 
-   public void dx(@Nullable String var1) {
+   public void onChange(@Nullable String var1) {
       this.aHI.d(this.aHJ);
    }
 }

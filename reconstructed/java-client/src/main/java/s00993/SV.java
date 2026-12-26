@@ -19,7 +19,7 @@ class SV implements Um<Float> {
       this.aJE = var3;
    }
 
-   public String b(@Nullable Float var1) {
+   public String format(@Nullable Float var1) {
       return this.aJD != null ? this.aJD.format(var1) : this.aJE.toString() + ": " + var1;
    }
 }

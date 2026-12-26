@@ -17,7 +17,7 @@ class Tm implements Ui<String> {
       this.aJQ = var2;
    }
 
-   public void dx(@Nullable String var1) {
+   public void onChange(@Nullable String var1) {
       if (this.aJQ != null) {
          new SZ(SZ.c(this.aJV.aJK), (Wr)SZ.d(this.aJV.aJK).get(), this.aJQ, SZ.a(this.aJV.aJK));
       }

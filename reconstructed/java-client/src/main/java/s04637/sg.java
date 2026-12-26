@@ -222,7 +222,7 @@ public class sg extends yM {
          this.Nd = true;
       }
 
-      public int a(@NotNull sg.a var1) {
+      public int compareTo(@NotNull sg.a var1) {
          if (this.Na == null && var1.Na == null) {
             return 0;
          } else if (this.Na == null) {

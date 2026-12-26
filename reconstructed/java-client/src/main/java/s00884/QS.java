@@ -15,7 +15,7 @@ class QS implements Ui<Integer> {
       this.aHM = var1;
    }
 
-   public void j(@Nullable Integer var1) {
+   public void onChange(@Nullable Integer var1) {
       db.getInstance().fK().k("ofTrees", var1);
       db.jg.abH();
    }

@@ -17,7 +17,7 @@ class Tg implements Ui<String> {
       this.aHJ = var2;
    }
 
-   public void dx(@Nullable String var1) {
+   public void onChange(@Nullable String var1) {
       SZ.b(this.aJK).d(this.aHJ);
    }
 }

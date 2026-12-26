@@ -19,7 +19,7 @@ class Qz implements Ui<String> {
       this.aHF = var3;
    }
 
-   public void dx(@Nullable String var1) {
+   public void onChange(@Nullable String var1) {
       boolean var2 = this.aHN.equals(var1);
       this.aHF.k("ofShowCapes", var2);
       db.getInstance().getActiveModProfile().getBetterframesConfig().getShowCloaks().setValue(var2);

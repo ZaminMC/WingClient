@@ -12,7 +12,7 @@ public class aF extends TypeAdapter<bgr> {
       return this.j(var1);
    }
 
-   public void a(JsonWriter var1, bgr var2) {
+   public void write(JsonWriter var1, bgr var2) {
       throw new UnsupportedOperationException("Not implemented");
    }
 

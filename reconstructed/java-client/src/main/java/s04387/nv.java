@@ -42,7 +42,7 @@ public class nv extends ns {
       return false;
    }
 
-   public Fz f(nc var1) {
+   public Fz b(nc var1) {
       return new Fz(var1, this.section, "lite", this.GY);
    }
 

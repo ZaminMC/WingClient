@@ -19,7 +19,7 @@ class QV implements Ui<String> {
       this.aHN = var3;
    }
 
-   public void dx(@Nullable String var1) {
+   public void onChange(@Nullable String var1) {
       this.aHF.k("ofSky", this.aHN.equals(var1));
    }
 }

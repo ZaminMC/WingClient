@@ -17,7 +17,7 @@ class aOD implements Function<zx, Vg> {
       this.cUo = var1;
    }
 
-   public Vg n(@Nullable zx var1) {
+   public Vg apply(@Nullable zx var1) {
       return var1 == null ? aOE.cUp : var1.getBadlionItemStack();
    }
 }

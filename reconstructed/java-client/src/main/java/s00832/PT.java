@@ -17,7 +17,7 @@ class PT implements Um<Float> {
       this.aGE = var2;
    }
 
-   public String b(@Nullable Float var1) {
+   public String format(@Nullable Float var1) {
       return var1 == null ? this.aGE : this.aGE + var1;
    }
 }

@@ -21,7 +21,7 @@ class Rp implements Ui<String> {
       this.aHN = var4;
    }
 
-   public void dx(@Nullable String var1) {
+   public void onChange(@Nullable String var1) {
       this.aHF.k(QX.a.access$000(this.aIg), this.aHN.equals(var1));
    }
 }

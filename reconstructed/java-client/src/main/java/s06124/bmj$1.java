@@ -9,7 +9,7 @@ class bmj$1 implements Callable<String> {
       this.val$finalTextureObj = var2;
    }
 
-   public String a() {
+   public String call() {
       return this.val$finalTextureObj.getClass().getName();
    }
 }

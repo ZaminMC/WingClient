@@ -7,7 +7,7 @@ class ave$14 implements Callable<String> {
       this.this$0 = var1;
    }
 
-   public String a() {
+   public String call() {
       return ave.a(this.this$0);
    }
 }

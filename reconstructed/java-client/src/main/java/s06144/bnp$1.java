@@ -11,7 +11,7 @@ class bnp$1 extends CacheLoader<GameProfile, Map<Type, MinecraftProfileTexture>>
       this.this$0 = var1;
    }
 
-   public Map<Type, MinecraftProfileTexture> a(GameProfile var1) {
+   public Map<Type, MinecraftProfileTexture> load(GameProfile var1) {
       return ave.A().aa().getTextures(var1, false);
    }
 }

@@ -7,7 +7,7 @@ class bfk$2 implements Callable<String> {
       this.this$0 = var1;
    }
 
-   public String a() {
+   public String call() {
       return bfk.a(this.this$0).m.getClass().getCanonicalName();
    }
 }

@@ -20,7 +20,7 @@ public class ada extends acY<Locale> {
       return Locale.forLanguageTag(var1.getAsString());
    }
 
-   public JsonElement b(Locale var1) {
+   public JsonElement serialize(Locale var1) {
       return new JsonPrimitive(var1.toLanguageTag());
    }
 }

@@ -19,7 +19,7 @@ class Td implements Ui<String> {
       this.aJO = var3;
    }
 
-   public void dx(@Nullable String var1) {
+   public void onChange(@Nullable String var1) {
       this.aJN.TM();
       this.aJO.onChange(this.aJN.TK());
    }

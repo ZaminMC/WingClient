@@ -9,7 +9,7 @@ class ll$6 implements Callable<String> {
       this.val$networkmanager = var2;
    }
 
-   public String a() {
+   public String call() {
       return this.val$networkmanager.toString();
    }
 }

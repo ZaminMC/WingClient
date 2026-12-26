@@ -10,6 +10,6 @@ final class Sa implements Ui<Float> {
 
 
 
-   public void d(@Nullable Float var1) {
+   public void onChange(@Nullable Float var1) {
    }
 }

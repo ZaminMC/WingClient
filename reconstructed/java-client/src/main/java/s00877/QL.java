@@ -17,7 +17,7 @@ class QL implements Um<Float> {
       this.aHW = var2;
    }
 
-   public String b(@Nullable Float var1) {
+   public String format(@Nullable Float var1) {
       return this.aHW + ": " + var1.intValue() + "%";
    }
 }

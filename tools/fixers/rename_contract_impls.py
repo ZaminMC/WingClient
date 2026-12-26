@@ -1,87 +1,121 @@
 #!/usr/bin/env python3
-"""Rename misplaced interface-impl methods to their contract name.
+"""Rename misplaced interface-impl methods to their contract name. v2
 
-For each `X is not abstract and does not override abstract method M(I) in IFACE`
-error: open the file, find the single public method whose parameter list
-unifies with I (same arity; parameter type text matches the error's), and
-rename it to M. Only touches files that actually implement the interface.
+Handles: @annotations on params, generic return types, FQN/simple arg
+matching, angle-aware arg splitting, extends-base implicit impls, and
+multi-class files (exact-decl replacement instead of first-occurrence).
 """
 import re
 import os
-import sys
 
 ROOT = '/home/z/work/extract/WingClient'
 LOG = os.path.join(ROOT, 'reconstructed/java-client/target-linux/javac.log')
 SRC = os.path.join(ROOT, 'reconstructed/java-client/src/main/java')
 
-PRIM = {
-    'String': 'java.lang.String', 'Boolean': 'java.lang.Boolean',
-    'Integer': 'java.lang.Integer', 'Float': 'java.lang.Float',
-    'Double': 'java.lang.Double', 'Long': 'java.lang.Long',
-    'Object': 'java.lang.Object',
-}
+PRIM = {'String': 'String', 'Boolean': 'Boolean', 'Integer': 'Integer',
+        'Float': 'Float', 'Double': 'Double', 'Long': 'Long', 'Object': 'Object'}
 
-def norm(t):
+def split_args(a):
+    parts, depth, cur = [], 0, ''
+    for ch in a:
+        if ch == '<':
+            depth += 1
+        elif ch == '>':
+            depth -= 1
+        if ch == ',' and depth == 0:
+            parts.append(cur.strip())
+            cur = ''
+        else:
+            cur += ch
+    if cur.strip():
+        parts.append(cur.strip())
+    return parts
+
+def simple(t):
     t = t.strip()
-    return PRIM.get(t, t)
+    t = t.split('<')[0]          # strip generics
+    return t.split('.')[-1]      # strip package
 
 def main():
     log = open(LOG, encoding='utf-8', errors='replace').read()
     pat = re.compile(
-        r'(s\d+/[\w\$]+\.java):(\d+): error: \w+ is not abstract and does not '
-        r'override abstract method (\w+)\(([^)]*)\) in (\w+)')
-    # slot -> (contract method, arg, iface)
+        r'(s\d+/[\w\$]+\.java):(\d+): error: '
+        r'([\w\$.]+) is not abstract and does not override abstract method '
+        r'(\w+)\(([^)]*)\) in (\w+)')
     todo = {}
     for m in pat.finditer(log):
-        slot, meth, arg, iface = m.group(1), m.group(3), m.group(4), m.group(5)
-        todo[slot] = (meth, arg, iface)
+        slot, cls, meth, arg, iface = (m.group(1), m.group(3), m.group(4),
+                                       m.group(5), m.group(6))
+        todo.setdefault(slot, []).append((cls, meth, arg, iface))
     print(f'files: {len(todo)}')
 
+    # decl matcher: public [static] TYPE name(params)  — TYPE may be generic/array
+    DECL = re.compile(
+        r'public\s+(?:static\s+)?(?:final\s+)?(?:synchronized\s+)?'
+        r'[\w$.]+(?:\s*<[^>;=]*>)?(?:\[\])*'
+        r'\s+(\w+)\s*\(([^)]*)\)')
+
     fixed, skipped = [], []
-    for slot, (meth, arg, iface) in sorted(todo.items()):
+    for slot, errs in sorted(todo.items()):
         p = os.path.join(SRC, slot)
         if not os.path.exists(p):
             skipped.append((slot, 'missing'))
             continue
         s = open(p, encoding='utf-8', errors='replace').read()
-        if not re.search(r'implements\s[^{;]*\b' + re.escape(iface) + r'\b', s):
-            skipped.append((slot, f'no implements {iface}'))
+        has_iface = re.search(
+            r'implements\s[^{;]*\b\w*' + re.escape(errs[0][3]) + r'\b', s)
+        has_extends = re.search(r'\bextends\b', s)
+        if not has_iface and not has_extends:
+            skipped.append((slot, f'no implements/extends'))
             continue
-        # normalize: strip FQN to simple name, split multi-args
-        args = [a.strip() for a in arg.split(',')] if arg else []
-        simple_args = [a.split('.')[-1] for a in args]
-        # candidate regex: public <ret> NAME(<params>) — match any params then filter
-        cand = re.compile(r'public\s+[\w$.]+\s+(\w+)\(([^)]*)\)')
-        names = []
-        for c in cand.finditer(s):
-            ps = [x.strip() for x in c.group(2).split(',') if x.strip()]
-            p_simple = [x.split()[0].split('.')[-1] for x in ps]
-            p_names = [x.split()[-1] for x in ps]
-            if len(ps) == len(simple_args):
-                ok = all(a == '' or (p_simple[i] == a.split('<')[0] and (a not in p_names[i] or True)) for i, a in enumerate(simple_args))
-                if ok and len(ps) == len(simple_args):
-                    names.append(c.group(1))
-        names = [n for n in names if n not in ('equals',)]
-        if meth in names:
-            skipped.append((slot, 'already ok'))
-            continue
-        if len(set(names)) != 1:
-            skipped.append((slot, f'ambiguous candidates {sorted(set(names))[:4]}'))
-            continue
-        old = names[0]
-        # build declaration replacement: public <ret> old ( -> public <ret> meth (
-        s2 = re.sub(r'(\bpublic\s+[\w$.]+\s+)' + re.escape(old) + r'\s*\(',
-                    r'\1' + meth + r'(', s, count=1)
-        if s2 == s:
-            skipped.append((slot, 'decl regex failed'))
-            continue
-        open(p, 'w').write(s2)
-        fixed.append((slot, f'{old} -> {meth}({arg})'))
+        changed = s
+        done_any = False
+        for cls, meth, arg, iface in errs:
+            args = split_args(arg)
+            want = [simple(a) for a in args]
+            best = None
+            for c in DECL.finditer(s):
+                ps = split_args(c.group(2))
+                if len(ps) != len(want):
+                    continue
+                ok = True
+                for prm, w in zip(ps, want):
+                    toks = [t for t in prm.split() if not t.startswith('@')]
+                    if not toks:
+                        ok = False
+                        break
+                    if simple(toks[0]) != w:
+                        ok = False
+                        break
+                if ok:
+                    if c.group(1) == meth:
+                        best = None      # already correct
+                        break
+                    if best is None:
+                        best = c
+                    else:
+                        best = 'AMBIG'
+            if best is None:
+                continue
+            if best == 'AMBIG':
+                skipped.append((slot, f'ambiguous for {meth}'))
+                continue
+            decl = best.group(0)
+            new_decl = re.sub(r'\)\s*$', ')',
+                             re.sub(r'(\s)' + re.escape(best.group(1)) + r'(\s*\()',
+                                    r'\1' + meth + r'\2', decl, count=1))
+            if new_decl == decl:
+                continue
+            changed = changed.replace(decl, new_decl, 1)
+            done_any = True
+            fixed.append((slot, f'{best.group(1)} -> {meth}({arg})'))
+        if done_any:
+            open(p, 'w').write(changed)
 
     print(f'renamed {len(fixed)}, skipped {len(skipped)}')
-    for slot, what in fixed[:50]:
+    for slot, what in fixed[:40]:
         print(f'  OK {slot}: {what}')
-    for slot, why in skipped[:25]:
+    for slot, why in skipped[:20]:
         print(f'  SKIP {slot}: {why}')
 
 if __name__ == '__main__':

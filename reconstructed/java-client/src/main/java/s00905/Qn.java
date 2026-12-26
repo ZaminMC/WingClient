@@ -17,7 +17,7 @@ class Qn implements Um<Integer> {
       this.aHD = var2;
    }
 
-   public String i(@Nullable Integer var1) {
+   public String format(@Nullable Integer var1) {
       int var2 = var1 == null ? 0 : var1;
       return this.aHD + ": " + this.aHD.getSettings()[var2];
    }

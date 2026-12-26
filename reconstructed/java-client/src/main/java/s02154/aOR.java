@@ -14,7 +14,7 @@ final class aOR implements Function<zx, Vg> {
 
 
    @NotNull
-   public Vg n(@Nullable zx var1) {
+   public Vg apply(@Nullable zx var1) {
       return var1 == null ? aOE.cUp : var1.getBadlionItemStack();
    }
 }

@@ -13,7 +13,7 @@ final class aOJ implements Function<pf, Xy> {
 
 
    @Nullable
-   public Xy e(@Nullable pf var1) {
+   public Xy apply(@Nullable pf var1) {
       return new aQA(var1);
    }
 }

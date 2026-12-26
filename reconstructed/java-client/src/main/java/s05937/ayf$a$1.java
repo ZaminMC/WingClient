@@ -9,7 +9,7 @@ class ayf$a$1 implements Comparator<mu> {
       this.val$this$0 = var2;
    }
 
-   public int a(mu var1, mu var2) {
+   public int compare(mu var1, mu var2) {
       int var3 = zw.b(var1.a());
       int var4 = zw.b(var2.a());
       mw var5 = null;

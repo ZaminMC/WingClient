@@ -9,7 +9,7 @@ class bjh$3 implements Callable<String> {
       this.val$localvar_renderItemAndEffectIntoGUI_0 = var2;
    }
 
-   public String a() {
+   public String call() {
       return String.valueOf(this.val$localvar_renderItemAndEffectIntoGUI_0.o());
    }
 }

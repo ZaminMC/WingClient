@@ -7,7 +7,7 @@ class adm$4 implements Callable<String> {
       this.this$0 = var1;
    }
 
-   public String a() {
+   public String call() {
       return this.this$0.v.f();
    }
 }

@@ -9,7 +9,7 @@ class dn$2 implements Callable<String> {
       this.val$expectedType = var2;
    }
 
-   public String a() {
+   public String call() {
       return eb.a[this.val$expectedType];
    }
 }

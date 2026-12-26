@@ -10,7 +10,7 @@ final class RM implements Ui<Boolean> {
 
 
 
-   public void q(@Nullable Boolean var1) {
+   public void onChange(@Nullable Boolean var1) {
       Yl var2 = db.getInstance().getWrapper().getActiveModProfile();
       if (var2 != null) {
          abq var3 = var2.getPackTweaks();

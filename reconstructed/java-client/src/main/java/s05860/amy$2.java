@@ -9,7 +9,7 @@ class amy$2 implements Callable<String> {
       this.val$pos = var2;
    }
 
-   public String a() {
+   public String call() {
       return c.a(this.val$pos);
    }
 }

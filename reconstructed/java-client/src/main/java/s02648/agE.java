@@ -28,7 +28,7 @@ public abstract class agE extends ahI<Integer> {
       }
    }
 
-   public Integer w(JsonReader var1) {
+   public Integer x(JsonReader var1) {
       JsonToken var2 = var1.peek();
       return var2 == JsonToken.NUMBER ? var1.nextInt() : null;
    }

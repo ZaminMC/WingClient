@@ -19,7 +19,7 @@ class QI implements Um<Float> {
       this.aHT = var3;
    }
 
-   public String b(@Nullable Float var1) {
+   public String format(@Nullable Float var1) {
       String var2 = "" + var1.intValue();
       if (var1 == 0.0F) {
          var2 = this.aHS;

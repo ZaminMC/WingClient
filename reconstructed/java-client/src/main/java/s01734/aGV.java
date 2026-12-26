@@ -22,7 +22,7 @@ public class aGV extends TypeAdapter<MutableInt> {
 
    private static final Logger LOGGER = LogManager.getLogger(aGV.class);
 
-   public void a(JsonWriter var1, MutableInt var2) {
+   public void write(JsonWriter var1, MutableInt var2) {
       var1.beginObject();
       var1.name("value");
       var1.value(var2.intValue());

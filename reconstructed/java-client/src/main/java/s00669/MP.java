@@ -393,7 +393,7 @@ public class MP {
          return this.advance;
       }
 
-      public int a(MP.b var1) {
+      public int compareTo(MP.b var1) {
          return Float.compare(this.advance, var1.advance);
       }
    }

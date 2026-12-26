@@ -18,7 +18,7 @@ final class Xs implements Function<Xl, Iterator<Xl>> {
       this.aNJ = var2;
    }
 
-   public Iterator<Xl> t(Xl var1) {
+   public Iterator<Xl> apply(Xl var1) {
       return Xl.b(this.aNX, var1, this.aNJ);
    }
 }

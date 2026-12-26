@@ -17,7 +17,7 @@ class RW implements Um<Boolean> {
       this.aIO = var2;
    }
 
-   public String p(@Nullable Boolean var1) {
+   public String format(@Nullable Boolean var1) {
       return PP.aGA.c(PP.aGA.translate(this.aIO), PP.aGA.translate("options." + (var1 ? "on" : "off")));
    }
 }

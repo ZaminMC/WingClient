@@ -8,7 +8,7 @@ class axi$1 implements Predicate<String> {
       this.this$0 = var1;
    }
 
-   public boolean a(String var1) {
+   public boolean apply(String var1) {
       if (var1.length() == 0) {
          return true;
       } else {

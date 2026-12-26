@@ -10,7 +10,7 @@ final class Sk implements Ui<Float> {
 
 
 
-   public void d(@Nullable Float var1) {
+   public void onChange(@Nullable Float var1) {
       int var2 = var1.intValue();
       if (var2 < 10) {
          db.minecraft.getGameSettings().el(true);

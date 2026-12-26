@@ -17,7 +17,7 @@ public class aH extends TypeAdapter<bgm> {
       return this.o(var1);
    }
 
-   public void a(JsonWriter var1, bgm var2) {
+   public void write(JsonWriter var1, bgm var2) {
       throw new UnsupportedOperationException("Not implemented");
    }
 

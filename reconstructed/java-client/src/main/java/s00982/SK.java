@@ -15,7 +15,7 @@ class SK implements Ui<String> {
       this.aJr = var1;
    }
 
-   public void dx(@Nullable String var1) {
+   public void onChange(@Nullable String var1) {
       new QX(this.aJr);
    }
 }

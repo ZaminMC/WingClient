@@ -15,7 +15,7 @@ class RS implements Ui<Float> {
       this.aIN = var1;
    }
 
-   public void d(@Nullable Float var1) {
+   public void onChange(@Nullable Float var1) {
       db.minecraft.Vh();
    }
 }

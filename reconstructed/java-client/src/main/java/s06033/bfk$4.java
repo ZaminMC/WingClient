@@ -9,7 +9,7 @@ class bfk$4 implements Callable<String> {
       this.val$scaledresolution = var2;
    }
 
-   public String a() {
+   public String call() {
       return String.format(
          "Scaled: (%d, %d). Absolute: (%d, %d). Scale factor of %d",
          this.val$scaledresolution.a(),

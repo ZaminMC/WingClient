@@ -13,7 +13,7 @@ final class BM extends Ch {
       this.BS = var1;
    }
 
-   public void d(aCU var1) {
+   public void accept(aCU var1) {
       db.getInstance().fI().a(new ki(this.BS), true);
    }
 }

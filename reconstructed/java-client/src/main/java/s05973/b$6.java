@@ -10,7 +10,7 @@ class b$6 implements Callable<String> {
       this.this$0 = var1;
    }
 
-   public String a() {
+   public String call() {
       RuntimeMXBean var1 = ManagementFactory.getRuntimeMXBean();
       List var2 = var1.getInputArguments();
       int var3 = 0;

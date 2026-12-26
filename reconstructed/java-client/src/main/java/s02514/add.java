@@ -15,7 +15,7 @@ public class add extends acY<adQ> {
       return new adQ(var1.getAsString());
    }
 
-   public JsonElement c(adQ var1) {
+   public JsonElement serialize(adQ var1) {
       return new JsonPrimitive(var1.get());
    }
 }

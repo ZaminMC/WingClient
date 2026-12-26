@@ -9,7 +9,7 @@ class bec$3 implements Callable<String> {
       this.val$entityfx = var2;
    }
 
-   public String a() {
+   public String call() {
       return this.val$entityfx.toString();
    }
 }

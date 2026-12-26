@@ -15,7 +15,7 @@ class aI implements Ui<String> {
       this.aJz = var2;
    }
 
-   public void dx(@Nullable String var1) {
+   public void onChange(@Nullable String var1) {
       this.aJz.d(null);
    }
 }

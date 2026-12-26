@@ -15,7 +15,7 @@ class SA implements Ui<Float> {
       this.aJr = var1;
    }
 
-   public void d(@Nullable Float var1) {
+   public void onChange(@Nullable Float var1) {
       db.minecraft.Vg();
    }
 }

@@ -10,7 +10,7 @@ final class Sb implements Um<Float> {
 
 
 
-   public String b(@Nullable Float var1) {
+   public String format(@Nullable Float var1) {
       int var2 = var1.intValue();
       int var3 = RC.Ub();
       if (var2 == 0) {

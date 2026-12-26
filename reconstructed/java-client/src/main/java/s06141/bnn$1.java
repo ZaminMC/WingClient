@@ -7,7 +7,7 @@ class bnn$1 implements Function<bnk, String> {
       this.this$0 = var1;
    }
 
-   public String a(bnk var1) {
+   public String apply(bnk var1) {
       return var1.b();
    }
 }

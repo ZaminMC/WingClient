@@ -42,7 +42,7 @@ public class cm {
       private a() {
       }
 
-      public List<T> a(Object[] var1) {
+      public List<T> apply(Object[] var1) {
          return Arrays.asList((T[])var1);
       }
    }

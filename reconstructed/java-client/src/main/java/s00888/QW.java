@@ -19,7 +19,7 @@ class QW implements Ui<String> {
       this.aHN = var3;
    }
 
-   public void dx(@Nullable String var1) {
+   public void onChange(@Nullable String var1) {
       this.aHF.k("ofStars", this.aHN.equals(var1));
    }
 }

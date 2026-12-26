@@ -9,7 +9,7 @@ class bfd$1 implements Comparator<Integer> {
       this.val$afloat = var2;
    }
 
-   public int a(Integer var1, Integer var2) {
+   public int compare(Integer var1, Integer var2) {
       return Floats.compare(this.val$afloat[var2], this.val$afloat[var1]);
    }
 }

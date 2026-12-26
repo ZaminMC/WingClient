@@ -9,7 +9,7 @@ class bec$4 implements Callable<String> {
       this.val$finalI = var2;
    }
 
-   public String a() {
+   public String call() {
       return this.val$finalI == 0
          ? "MISC_TEXTURE"
          : (this.val$finalI == 1 ? "TERRAIN_TEXTURE" : (this.val$finalI == 3 ? "ENTITY_PARTICLE_TEXTURE" : "Unknown - " + this.val$finalI));

@@ -18,7 +18,7 @@ class Qx implements Ui<String> {
       this.aHF = var3;
    }
 
-   public void dx(@Nullable String var1) {
+   public void onChange(@Nullable String var1) {
       int var2 = 0;
 
       for (int var3 = 0; var3 < this.aHL.length; var3++) {

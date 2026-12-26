@@ -10,7 +10,7 @@ final class SR implements Ui<Float> {
 
 
 
-   public void d(@Nullable Float var1) {
+   public void onChange(@Nullable Float var1) {
       db.getInstance().fK().k("ofAoLevel", var1 / 100.0F);
    }
 }

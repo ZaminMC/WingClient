@@ -17,7 +17,7 @@ class Ro implements Ui<String> {
       this.aIm = var2;
    }
 
-   public void dx(@Nullable String var1) {
+   public void onChange(@Nullable String var1) {
       db.minecraft.getGameSettings().eq(this.aIm.equals(var1));
    }
 }

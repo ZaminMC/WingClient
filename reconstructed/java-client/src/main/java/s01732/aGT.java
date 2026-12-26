@@ -22,7 +22,7 @@ public class aGT extends TypeAdapter<MutableDouble> {
 
    private static final Logger LOGGER = LogManager.getLogger(aGT.class);
 
-   public void a(JsonWriter var1, MutableDouble var2) {
+   public void write(JsonWriter var1, MutableDouble var2) {
       var1.beginObject();
       var1.name("value");
       var1.value(var2.doubleValue());

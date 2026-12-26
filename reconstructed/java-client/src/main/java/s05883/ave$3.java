@@ -7,7 +7,7 @@ class ave$3 implements Callable<String> {
       this.this$0 = var1;
    }
 
-   public String a() {
+   public String call() {
       return "Client (map_client.txt)";
    }
 }

@@ -55,7 +55,7 @@ public class nu extends ns {
       return this.GR.isEnabled();
    }
 
-   public Fu e(nc var1) {
+   public Fu b(nc var1) {
       return new Fu(var1, this.GR, this.GS, "lite");
    }
 

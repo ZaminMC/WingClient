@@ -15,7 +15,7 @@ public class cp extends TypeAdapter<bph> {
       return this.s(var1);
    }
 
-   public void a(JsonWriter var1, bph var2) {
+   public void write(JsonWriter var1, bph var2) {
       throw new UnsupportedOperationException("Not implemented");
    }
 
