@@ -167,7 +167,7 @@ public class aKY {
       this.cNk.clear();
       HashMap var1 = new HashMap();
       HashMap var2 = new HashMap();
-      List var3 = aMb.a("ctm", true, null);
+      List<aMb.a> var3 = aMb.a("ctm", true, null);
       String[] var4 = var3.stream().map(Object::toString).toArray(String[]::new);
       Set var5 = Arrays.stream(aaR.filterFileNames(var4)).collect(Collectors.toSet());
 
@@ -203,19 +203,19 @@ public class aKY {
       }
 
       Comparator var14 = (var0, var1x) -> {
-         Integer var2x = var0.cLR.get();
-         Integer var3x = var1x.cLR.get();
-         return var2x == var3x ? var0.bGr().getFileName().compareTo(var1x.bGr().getFileName()) : var3x - var2x;
+         Integer var2x = ((aKW)var0).cLR.get();
+         Integer var3x = ((aKW)var1x).cLR.get();
+         return var2x == var3x ? ((aKW)var0).bGr().getFileName().compareTo(((aKW)var1x).bGr().getFileName()) : var3x - var2x;
       };
 
       for (WJ var17 : (Iterable<WJ>) var1.keySet()) {
-         List var19 = (List)var1.get(var17);
+         List<aKW> var19 = (List<aKW>)var1.get(var17);
          var19.sort(var14);
          this.cNj.put(var17, var19.toArray(new aKW[0]));
       }
 
       for (String var18 : (Iterable<String>) var2.keySet()) {
-         List var20 = (List)var2.get(var18);
+         List<aKW> var20 = (List<aKW>)var2.get(var18);
          var20.sort(var14);
          this.cNk.put(var18, var20.toArray(new aKW[0]));
       }

@@ -14,16 +14,16 @@ public class bfl {
    public static bfl.k g = new bfl.k();
    private static bfl.i h = new bfl.i();
    private static bfl.l i = new bfl.l();
-   private static bfl.f j = new bfl.f(null);
-   private static bfl.q k = new bfl.q(null);
-   private static bfl.d l = new bfl.d(null);
-   private static bfl.n m = new bfl.n(null);
+   private static bfl.f j = new bfl.f();
+   private static bfl.q k = new bfl.q();
+   private static bfl.d l = new bfl.d();
+   private static bfl.n m = new bfl.n();
    private static bfl.c n = new bfl.c(2977);
    private static int o = 0;
    private static bfl.r[] p = new bfl.r[8];
    private static int q = 7425;
    private static bfl.c r = new bfl.c(32826);
-   public static bfl.g s = new bfl.g(null);
+   public static bfl.g s = new bfl.g();
    private static bfl.e t = new bfl.e();
 
    public static void a() {
@@ -453,7 +453,7 @@ public class bfl {
       }
 
       for (int var1 = 0; var1 < 8; var1++) {
-         p[var1] = new bfl.r(null);
+         p[var1] = new bfl.r();
       }
    }
 
@@ -606,7 +606,7 @@ public class bfl {
    }
 
    static class n {
-      public bfl.m a = new bfl.m(null);
+      public bfl.m a = new bfl.m();
       public int b = -1;
       public int c = 7680;
       public int d = 7680;
