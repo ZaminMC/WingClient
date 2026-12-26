@@ -23,6 +23,36 @@ public class auh {
    private aCN backgroundColor;
    private int che = 15;
    private boolean chf = false;
+   public a a;
+   public cq b;
+   public aui c;
+   public pk d;
+   private cj e;
+
+   public auh(aui var1, cq var2, cj var3) {
+      this.c = var1;
+      this.b = var2;
+      this.e = var3;
+      this.azF = new float[78];
+   }
+
+   public auh(aui var1, cq var2) {
+      this(var1, var2, (cj)null);
+   }
+
+   public auh(pk var1) {
+      this.d = var1;
+      this.azF = new float[78];
+   }
+
+   public enum a {
+      a,
+      b,
+      c;
+
+      private a() {
+      }
+   }
 
    public auh(net.badlion.clientcommon.mods.render.bF var1) {
       this.FQ = var1;

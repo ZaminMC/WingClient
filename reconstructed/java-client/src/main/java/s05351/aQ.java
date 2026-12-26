@@ -245,7 +245,7 @@ public class aQ extends bF implements Yt {
          var16.a(7, Wf.a.POSITION_TEX_COLOR);
          boolean var17 = this.topFaceOnly.booleanValue();
 
-         for (Set var21 : net.badlion.clientcommon.hooks.c.aoz.values().toArray(new Set[0])) {
+         for (Set<Xk> var21 : net.badlion.clientcommon.hooks.c.aoz.values().toArray(new Set[0])) {
             Xk[] var22 = var21.toArray(new Xk[0]);
 
             for (Xk var26 : var22) {

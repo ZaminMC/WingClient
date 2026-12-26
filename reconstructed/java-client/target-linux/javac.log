@@ -46,11 +46,6 @@
          ^
   symbol:   class adm
   location: class mc
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02242/aQ.java:20: error: cannot find symbol
-   public aQ(ave var1, adm var2, bcy var3, mc.nb var4) {
-                                             ^
-  symbol:   class nb
-  location: class mc
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02255/aQM.java:8: error: cannot find symbol
    aQM(aQJ var1, mc.atp var2, ato var3, anm var4, nt var5, boolean var6) {
                    ^
@@ -361,6 +356,9 @@ import sun.misc.Unsafe;
       (argument mismatch; Map<mc.jy,bgl> cannot be converted to bmh)
     method ad.a(Map<mc.jy,bgl>,bot,net.badlion.a.jy,bov,Phaser) is not applicable
       (argument mismatch; mc.jy cannot be converted to net.badlion.a.jy)
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05994/bda.java:352: error: incompatible types: net.badlion.a.nb cannot be converted to mc.nb
+      return (bew)(db.getInstance().fC().ayv() ? new aQ(this.a, var1, this.b, var2) : new bew(this.a, var1, this.b, var2));
+                                                                              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05994/bda.java:352: error: incompatible types: net.badlion.a.nb cannot be converted to mc.nb
       return (bew)(db.getInstance().fC().ayv() ? new aQ(this.a, var1, this.b, var2) : new bew(this.a, var1, this.b, var2));
                                                                                                                     ^
@@ -879,6 +877,24 @@ public class PK implements Comparator<PJ> {
     V#3 extends Object declared in method <V#3>b(Qa,a,V#3[],Um<V#3>,Ui<V#3>)
     V#4 extends Object declared in method <V#4>b(String,Qa,a,V#4[],Ui<V#4>)
     V#5 extends Object declared in method <V#5>b(Ui<V#5>)
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03799/cq.java:80: error: float cannot be dereferenced
+      return new bgr(this.a(bgr.b.b), this.a(bgr.b.c), this.a(bgr.b.d), this.a(bgr.b.e), this.a(bgr.b.f), this.a(bgr.b.g));
+                                 ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03799/cq.java:80: error: float cannot be dereferenced
+      return new bgr(this.a(bgr.b.b), this.a(bgr.b.c), this.a(bgr.b.d), this.a(bgr.b.e), this.a(bgr.b.f), this.a(bgr.b.g));
+                                                  ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03799/cq.java:80: error: float cannot be dereferenced
+      return new bgr(this.a(bgr.b.b), this.a(bgr.b.c), this.a(bgr.b.d), this.a(bgr.b.e), this.a(bgr.b.f), this.a(bgr.b.g));
+                                                                   ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03799/cq.java:80: error: float cannot be dereferenced
+      return new bgr(this.a(bgr.b.b), this.a(bgr.b.c), this.a(bgr.b.d), this.a(bgr.b.e), this.a(bgr.b.f), this.a(bgr.b.g));
+                                                                                    ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03799/cq.java:80: error: float cannot be dereferenced
+      return new bgr(this.a(bgr.b.b), this.a(bgr.b.c), this.a(bgr.b.d), this.a(bgr.b.e), this.a(bgr.b.f), this.a(bgr.b.g));
+                                                                                                     ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03799/cq.java:80: error: float cannot be dereferenced
+      return new bgr(this.a(bgr.b.b), this.a(bgr.b.c), this.a(bgr.b.d), this.a(bgr.b.e), this.a(bgr.b.f), this.a(bgr.b.g));
+                                                                                                                      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00069/Az.java:15: error: recursive constructor invocation
       this("", var1);
       ^
@@ -1528,24 +1544,6 @@ public class Iz extends Iw implements Iv<Iz, Iw> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00494/J.java:8: error: J is not abstract and does not override abstract method a(cq) in boq
 public final class J implements boq {
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03799/cq.java:80: error: float cannot be dereferenced
-      return new bgr(this.a(bgr.b.b), this.a(bgr.b.c), this.a(bgr.b.d), this.a(bgr.b.e), this.a(bgr.b.f), this.a(bgr.b.g));
-                                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03799/cq.java:80: error: float cannot be dereferenced
-      return new bgr(this.a(bgr.b.b), this.a(bgr.b.c), this.a(bgr.b.d), this.a(bgr.b.e), this.a(bgr.b.f), this.a(bgr.b.g));
-                                                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03799/cq.java:80: error: float cannot be dereferenced
-      return new bgr(this.a(bgr.b.b), this.a(bgr.b.c), this.a(bgr.b.d), this.a(bgr.b.e), this.a(bgr.b.f), this.a(bgr.b.g));
-                                                                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03799/cq.java:80: error: float cannot be dereferenced
-      return new bgr(this.a(bgr.b.b), this.a(bgr.b.c), this.a(bgr.b.d), this.a(bgr.b.e), this.a(bgr.b.f), this.a(bgr.b.g));
-                                                                                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03799/cq.java:80: error: float cannot be dereferenced
-      return new bgr(this.a(bgr.b.b), this.a(bgr.b.c), this.a(bgr.b.d), this.a(bgr.b.e), this.a(bgr.b.f), this.a(bgr.b.g));
-                                                                                                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03799/cq.java:80: error: float cannot be dereferenced
-      return new bgr(this.a(bgr.b.b), this.a(bgr.b.c), this.a(bgr.b.d), this.a(bgr.b.e), this.a(bgr.b.f), this.a(bgr.b.g));
-                                                                                                                      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00510/JP.java:7: error: JP is not abstract and does not override abstract method apply(Nd) in Function
 class JP implements Function<Nd, Nd> {
 ^
@@ -3320,27 +3318,6 @@ class jy implements net.badlion.clientcommon.util.cx<String> {
                    ^
   symbol:   variable bdeANames
   location: class aPs
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02242/aQ.java:133: error: non-static variable a cannot be referenced from a static context
-      if (var1 != null && var1.a == auh.a.c && var1.d != null && (var1.d instanceof wn || var1.d instanceof ps)) {
-                                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02242/aQ.java:160: error: method does not override or implement a method from a supertype
-   @Override
-   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02242/aQ.java:211: error: i() in aQ cannot override i() in bet
-   public jy i() {
-             ^
-  return type net.badlion.a.jy is not compatible with mc.jy
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02242/aQ.java:210: error: method does not override or implement a method from a supertype
-   @Override
-   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02242/aQ.java:213: error: incompatible types: bad type in conditional expression
-      return var1 != null && !var1.equals(this) && var1 instanceof bet ? ((bet)var1).i() : super.i();
-                                                                                      ^
-    mc.jy cannot be converted to net.badlion.a.jy
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02242/aQ.java:213: error: incompatible types: bad type in conditional expression
-      return var1 != null && !var1.equals(this) && var1 instanceof bet ? ((bet)var1).i() : super.i();
-                                                                                                  ^
-    mc.jy cannot be converted to net.badlion.a.jy
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02246/aQD.java:217: error: incompatible types: bdb cannot be converted to adm
          zw var3 = this.block.c((adm)ave.A().f, var2);
                                             ^
@@ -6971,9 +6948,6 @@ class aN implements Function<Boolean, Boolean> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05350/aP.java:5: error: aP is not abstract and does not override abstract method K(T) in a
 class aP implements aO.a<T> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05351/aQ.java:249: error: incompatible types: Object[] cannot be converted to Xk[]
-            Xk[] var22 = var21.toArray(new Xk[0]);
-                                      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05352/aR.java:7: error: aR is not abstract and does not override abstract method update(MutableBoolean) in cx
 class aR implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 ^
@@ -7371,9 +7345,6 @@ class cd implements Function<bY.b, String> {   public String apply(Object var1) 
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05470/cd.java:8: error: incompatible types: net.badlion.clientcommon.mods.render.b cannot be converted to net.badlion.clientcommon.mods.render.bY.b
       return this.b((b)var1);
                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05471/ce.java:5: error: ce is not abstract and does not override abstract method update(a) in cx
-class ce implements net.badlion.clientcommon.util.cx<bY.a> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05472/cf.java:7: error: name clash: apply(Object) in cf and apply(a) in Function have the same erasure, yet neither overrides the other
 class cf implements Function<bY.a, String> {   public String apply(Object var1) {
                                                              ^
@@ -9665,5 +9636,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-2274 errors
+2266 errors
 14 warnings

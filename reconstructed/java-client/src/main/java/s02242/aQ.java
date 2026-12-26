@@ -1,5 +1,8 @@
 package net.badlion.a;
 import mc.*;
+import mc.jy;
+import mc.nb;
+import mc.auh;
 import mc.adm;
 import mc.adp;
 import mc.arm;
@@ -17,7 +20,7 @@ import java.util.UUID;
 import org.joml.Vector3d;
 
 public class aQ extends bew implements ahX {
-   public aQ(ave var1, adm var2, bcy var3, mc.nb var4) {
+   public aQ(ave var1, adm var2, bcy var3, nb var4) {
       super(var1, var2, var3, var4);
       this.bA.c = true;
       this.bA.b = true;
@@ -130,7 +133,7 @@ public class aQ extends bew implements ahX {
    @Override
    public void dO() {
       auh var1 = ave.A().s;
-      if (var1 != null && var1.a == auh.a.c && var1.d != null && (var1.d instanceof wn || var1.d instanceof ps)) {
+      if (var1 != null && var1.a == Enum.valueOf(auh.a.class, "c") && var1.d != null && (var1.d instanceof wn || var1.d instanceof ps)) {
          db.getInstance().fC().wr().q(var1.d.getBadlionEntity());
       }
    }
@@ -157,7 +160,6 @@ public class aQ extends bew implements ahX {
       return false;
    }
 
-   @Override
    public boolean a(cj var1, cq var2, zx var3) {
       return false;
    }
