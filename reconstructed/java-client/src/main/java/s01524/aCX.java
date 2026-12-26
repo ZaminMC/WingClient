@@ -347,7 +347,7 @@ public class aCX {
    }
 
    public void N(aCU var1) {
-      this.a(var1, null);
+      this.a(var1, (net.badlion.clientcommon.util.cx<Boolean>)null);
    }
 
    public void a(aCU var1, net.badlion.clientcommon.util.cx<Boolean> var2) {

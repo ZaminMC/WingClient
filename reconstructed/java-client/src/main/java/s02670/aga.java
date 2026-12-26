@@ -233,7 +233,7 @@ public class aga {
             db.jp.b(() -> {
                sA var0 = db.getInstance().fI().r(sA.class);
                if (var0 != null) {
-                  var0.f(null);
+                  var0.f((Class)null);
                }
             }, 100L);
          }

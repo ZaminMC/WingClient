@@ -448,7 +448,7 @@ public class iE extends yM {
       }
 
       if (!var2) {
-         var1.a(10, null, new Ah(LC.b("No blocked users")).bT("chat-dm-menu-chat-add-text"));
+         var1.a(10, (At.a)null, new Ah(LC.b("No blocked users")).bT("chat-dm-menu-chat-add-text"));
       }
    }
 

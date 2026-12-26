@@ -432,10 +432,6 @@ import sun.misc.Unsafe;
                              ^
   first type:  Object
   second type: StringBuilder
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05772/l.java:160: error: reference to i is ambiguous
-         db.getInstance().getModProfileManager().i(null);
-                                                ^
-  both method i(YB) in YC and method i(Map<String,aGE>) in YC match
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05909/avw.java:76: error: int cannot be dereferenced
       String var3 = f.a(var1);
                      ^
@@ -564,10 +560,6 @@ import sun.misc.Unsafe;
                                                                                                      ^
   symbol:   method bru()
   location: variable var1xx of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01524/aCX.java:350: error: reference to a is ambiguous
-      this.a(var1, null);
-          ^
-  both method a(aCU,cx<Boolean>) in aCX and method a(aCU,aDl) in aCX match
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01524/aCX.java:1205: error: incompatible types: invalid method reference
       Set var2 = ((List)var1).stream().map(aCU::brK).collect(Collectors.toSet());
                                            ^
@@ -693,10 +685,6 @@ import sun.misc.Unsafe;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01530/aCd.java:13: error: non-static variable this cannot be referenced from a static context
       this.bqh();
       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02670/aga.java:236: error: reference to f is ambiguous
-                  var0.f(null);
-                      ^
-  both method f(sA) in sA and method f(Class<? extends yM>) in sA match
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05659/ag.java:63: error: cannot infer type arguments for a<>
       this.a(new ag.a<>(var2, var1, null));
              ^
@@ -819,10 +807,6 @@ import sun.misc.Unsafe;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01024/T.java:14: error: dW has private access in S
       this.dZ.dW.reconnect();
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04079/iE.java:451: error: reference to a is ambiguous
-         var1.a(10, null, new Ah(LC.b("No blocked users")).bT("chat-dm-menu-chat-add-text"));
-             ^
-  both method a(int,a,zu<?>...) in HJ and method a(int,zu<?>...) in HJ match
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00043/AZ.java:147: error: incompatible types: invalid method reference
             !var4 ? null : new IB(this.color.bqX(), aCN.c.values(), this.color::a).bT("color-picker-popup-effect-swipe"),
                                                                     ^
@@ -5445,5 +5429,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-1072 errors
+1068 errors
 14 warnings

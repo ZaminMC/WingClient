@@ -9,6 +9,7 @@ import java.text.SimpleDateFormat;
 import java.util.ArrayList;
 import java.util.Date;
 import java.util.Locale;
+import java.util.Map;
 import java.util.Map.Entry;
 import java.util.concurrent.atomic.AtomicInteger;
 import net.badlion.a.LC;
@@ -157,7 +158,7 @@ public abstract class l implements Runnable {
             }
          }
       } else {
-         db.getInstance().getModProfileManager().i(null);
+         db.getInstance().getModProfileManager().i((Map)null);
       }
 
       if (var3.bxM() != null) {
