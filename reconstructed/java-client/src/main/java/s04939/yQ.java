@@ -858,7 +858,7 @@ public class yQ {
       if (db.minecraft.US() instanceof Ws) {
          if (!var2) {
             if (db.minecraft.kA() != null) {
-               db.minecraft.k(null);
+               db.minecraft.k((Wr)null);
             }
          } else {
             ((Ws)db.minecraft.US()).aG(var1);
@@ -953,7 +953,7 @@ public class yQ {
 
    public static Class<? extends yM> Am() {
       boolean var0 = db.eX() && db.getInstance().getWrapper().getActiveModProfile().getBetterframesConfig().getLiteShowVanillaEscapeMenu().booleanValue();
-      Class<hL> var1 = var0 ? hL.class : hm.class;
+      Class<? extends yM> var1 = var0 ? hL.class : hm.class;
       return db.getInstance().fC().wr().aBP() ? hS.class : var1;
    }
 
