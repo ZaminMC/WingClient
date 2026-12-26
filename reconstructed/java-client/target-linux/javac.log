@@ -6097,71 +6097,6 @@ class jO implements net.badlion.clientcommon.util.cx<Boolean> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04150/jW.java:5: error: jW is not abstract and does not override abstract method update(String) in cx
 class jW implements net.badlion.clientcommon.util.cx<String> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04151/jX.java:22: error: no suitable constructor found for EN(this.BJ::aK)
-      this.BI = new EN(this.BJ::aK);
-                ^
-    constructor EN.EN(String) is not applicable
-      (argument mismatch; String is not a functional interface)
-    constructor EN.EN(cx) is not applicable
-      (argument mismatch; invalid method reference
-          incompatible types: Object cannot be converted to String)
-  where T is a type-variable:
-    T extends Object declared in class zN
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04151/jX.java:137: error: cannot find symbol
-                     aDa var1x = var0.brR();
-                                     ^
-  symbol:   method brR()
-  location: variable var0 of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04151/jX.java:138: error: cannot find symbol
-                     return var0.getName() == null
-                                ^
-  symbol:   method getName()
-  location: variable var0 of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04151/jX.java:140: error: cannot find symbol
-                        || var0.isLocked() && var0.brQ();
-                               ^
-  symbol:   method isLocked()
-  location: variable var0 of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04151/jX.java:140: error: cannot find symbol
-                        || var0.isLocked() && var0.brQ();
-                                                  ^
-  symbol:   method brQ()
-  location: variable var0 of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04151/jX.java:145: error: cannot find symbol
-                  var1x -> var1x.getName() == null
-                                ^
-  symbol:   method getName()
-  location: variable var1x of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04151/jX.java:146: error: cannot find symbol
-                     || var1x.isLocked() && var1x.brQ()
-                             ^
-  symbol:   method isLocked()
-  location: variable var1x of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04151/jX.java:146: error: cannot find symbol
-                     || var1x.isLocked() && var1x.brQ()
-                                                 ^
-  symbol:   method brQ()
-  location: variable var1x of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04151/jX.java:147: error: cannot find symbol
-                     || var1x.brv().getCategory() == aNG.OTHER
-                             ^
-  symbol:   method brv()
-  location: variable var1x of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04151/jX.java:148: error: cannot find symbol
-                     || this.BL != aNG.OTHER && var1x.brv().getCategory() != this.BL
-                                                     ^
-  symbol:   method brv()
-  location: variable var1x of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04151/jX.java:152: error: cannot find symbol
-            var4.sort((var0, var1x) -> Boolean.compare(var1x.isActive(), var0.isActive()));
-                                                            ^
-  symbol:   method isActive()
-  location: variable var1x of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04151/jX.java:152: error: cannot find symbol
-            var4.sort((var0, var1x) -> Boolean.compare(var1x.isActive(), var0.isActive()));
-                                                                             ^
-  symbol:   method isActive()
-  location: variable var0 of type Object
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04157/jd.java:9: error: cannot find symbol
          if (!((List)var0).contains("/checkout/quick")) {
                 ^
@@ -12030,5 +11965,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-2549 errors
+2537 errors
 14 warnings

@@ -1,10 +1,10 @@
 {
   "java_sources": 6356,
-  "source_files_with_errors": 1496,
-  "source_files_clean": 4860,
+  "source_files_with_errors": 1495,
+  "source_files_clean": 4861,
   "classpath_entries": 55,
   "javac_exit": 1,
-  "error_lines": 2549,
+  "error_lines": 2537,
   "failed_files": {
     "s00022/AE.java": 3,
     "s00025/AH.java": 1,
@@ -837,7 +837,6 @@
     "s04137/jJ.java": 2,
     "s04142/jO.java": 1,
     "s04150/jW.java": 1,
-    "s04151/jX.java": 12,
     "s04157/jd.java": 1,
     "s04162/ji.java": 1,
     "s04163/jj.java": 1,

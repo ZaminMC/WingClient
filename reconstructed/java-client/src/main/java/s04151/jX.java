@@ -19,7 +19,7 @@ public class jX extends yM {
       OP.aEk = true;
       this.BJ = new zN<>(50, 4, this.pU(), var1x -> new BK(var1x).f(() -> this.BN = var1x))
          .b((var0, var1x) -> var0.getName().toLowerCase(Locale.ROOT).contains(var1x.toLowerCase(Locale.ROOT)));
-      this.BI = new EN(this.BJ::aK);
+      this.BI = new EN((net.badlion.clientcommon.util.cx<String>)(var1x -> this.BJ.aK(var1x)));
       this.BZ = new BW(-0.4F, true).bT("cosmetics-menu-player-preview");
       zu var2 = new zt()
          .bT("cosmetics-store-menu-root")
@@ -134,22 +134,22 @@ public class jX extends yM {
             if (this.BL == aNG.PREMIUM) {
                var4.removeIf(
                   var0 -> {
-                     aDa var1x = var0.brR();
-                     return var0.getName() == null
+                     aDa var1x = ((aCU)var0).brR();
+                     return ((aCU)var0).getName() == null
                         || var1x != aDa.PREMIUM && var1x != aDa.PREMIUM_PLUS && var1x != aDa.COSMETIC_ROTATION
-                        || var0.isLocked() && var0.brQ();
+                        || ((aCU)var0).isLocked() && ((aCU)var0).brQ();
                   }
                );
             } else {
                var4.removeIf(
-                  var1x -> var1x.getName() == null
-                     || var1x.isLocked() && var1x.brQ()
-                     || var1x.brv().getCategory() == aNG.OTHER
-                     || this.BL != aNG.OTHER && var1x.brv().getCategory() != this.BL
+                  var1x -> ((aCU)var1x).getName() == null
+                     || ((aCU)var1x).isLocked() && ((aCU)var1x).brQ()
+                     || ((aCU)var1x).brv().getCategory() == aNG.OTHER
+                     || this.BL != aNG.OTHER && ((aCU)var1x).brv().getCategory() != this.BL
                );
             }
 
-            var4.sort((var0, var1x) -> Boolean.compare(var1x.isActive(), var0.isActive()));
+            var4.sort((var0, var1x) -> Boolean.compare(((aCU)var1x).isActive(), ((aCU)var0).isActive()));
             return var4;
          }
       }
