@@ -1637,9 +1637,6 @@ class Xr implements Iterator<Xl.a> {
                                   ^
   symbol:   method setActive(boolean)
   location: variable var0 of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01500/aC.java:10: error: aC is not abstract and does not override abstract method read(JsonReader) in TypeAdapter
-public class aC extends TypeAdapter<bgk> {
-       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01515/aCO.java:25: error: cannot find symbol
       csv = new int[aCN.values().length];
                        ^
@@ -1659,42 +1656,6 @@ public class aC extends TypeAdapter<bgk> {
                 ^
   where T is a type-variable:
     T extends Object declared in method <T>create(Gson,TypeToken<T>)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01725/aGM.java:12: error: aGM is not abstract and does not override abstract method read(JsonReader) in TypeAdapter
-public class aGM extends TypeAdapter<net.badlion.clientcommon.util.az> {
-       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01725/aGM.java:13: error: read(JsonReader) in aGM cannot override read(JsonReader) in TypeAdapter
-   public az read(JsonReader var1) {
-             ^
-  return type net.badlion.a.az is not compatible with net.badlion.clientcommon.util.az
-  where T is a type-variable:
-    T extends Object declared in class TypeAdapter
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01725/aGM.java:14: error: incompatible types: net.badlion.clientcommon.util.az cannot be converted to net.badlion.a.az
-      return this.D(var1);
-                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01727/aGO.java:9: error: aGO is not abstract and does not override abstract method read(JsonReader) in TypeAdapter
-public class aGO extends TypeAdapter<Xv.a> {
-       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01727/aGO.java:10: error: read(JsonReader) in aGO cannot override read(JsonReader) in TypeAdapter
-   public a read(JsonReader var1) {
-            ^
-  return type net.badlion.a.a is not compatible with net.badlion.a.Xv.a
-  where T is a type-variable:
-    T extends Object declared in class TypeAdapter
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01727/aGO.java:11: error: incompatible types: net.badlion.a.Xv.a cannot be converted to net.badlion.a.a
-      return this.E(var1);
-                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01729/aGQ.java:9: error: aGQ is not abstract and does not override abstract method read(JsonReader) in TypeAdapter
-public class aGQ extends TypeAdapter<gD.a> {
-       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01729/aGQ.java:10: error: read(JsonReader) in aGQ cannot override read(JsonReader) in TypeAdapter
-   public a read(JsonReader var1) {
-            ^
-  return type net.badlion.a.a is not compatible with net.badlion.a.gD.a
-  where T is a type-variable:
-    T extends Object declared in class TypeAdapter
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01729/aGQ.java:11: error: incompatible types: net.badlion.a.gD.a cannot be converted to net.badlion.a.a
-      return this.F(var1);
-                   ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01736/aGX.java:16: error: incompatible types: aGY cannot be converted to TypeAdapter<T>
          return new aGY(this, var3);
                 ^
@@ -1751,18 +1712,6 @@ class aHa extends TypeAdapter<T> {
   required: no arguments
   found:    <null>
   reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01818/aI.java:12: error: aI is not abstract and does not override abstract method read(JsonReader) in TypeAdapter
-public class aI extends TypeAdapter<bgm.c> {
-       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01818/aI.java:13: error: read(JsonReader) in aI cannot override read(JsonReader) in TypeAdapter
-   public c read(JsonReader var1) {
-            ^
-  return type net.badlion.a.c is not compatible with mc.bgm.c
-  where T is a type-variable:
-    T extends Object declared in class TypeAdapter
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01818/aI.java:14: error: incompatible types: mc.bgm.c cannot be converted to net.badlion.a.c
-      return this.p(var1);
-                   ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01886/aJO.java:8: error: aJO is not abstract and does not override abstract method getResult() in aKd
 public class aJO extends aKd<aJO.a, aJQ> {
        ^
@@ -2269,12 +2218,6 @@ public class adc extends acY<acf> {
                                      ^
   symbol:   method aMm()
   location: variable var1x of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05227/aC.java:36: error: incompatible types: net.badlion.a.f cannot be converted to net.badlion.clientcommon.mods.misc.skyblockaddons.mods.f
-      return var0.defaultBox;
-                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05227/aC.java:40: error: incompatible types: net.badlion.a.f cannot be converted to net.badlion.clientcommon.mods.misc.skyblockaddons.mods.f
-      return var0.defaultBox;
-                 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05259/ay.java:33: error: incompatible types: net.badlion.a.eh cannot be converted to mc.eh
       return var0.textModeSettings;
                  ^
@@ -3397,16 +3340,6 @@ class c implements FileVisitor<Path> {
           ^
   symbol:   method access$000()
   location: class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05228/aD.java:24: error: cannot find symbol
-            aC.c(this.bLR).setSize(aC.a(this.bLR), aC.b(this.bLR));
-                          ^
-  symbol:   method setSize(int,int)
-  location: class f
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05228/aD.java:30: error: cannot find symbol
-            aC.d(this.bLR).setSize(aC.a(this.bLR), aC.b(this.bLR));
-                          ^
-  symbol:   method setSize(int,int)
-  location: class f
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05268/d.java:13: error: bRa has private access in c
       a.a(this.bRb.bRa);
                   ^
@@ -5040,5 +4973,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-971 errors
+954 errors
 14 warnings

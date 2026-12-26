@@ -3,6 +3,7 @@ import mc.*;
 
 
 import com.google.gson.TypeAdapter;
+import net.badlion.clientcommon.util.az;
 import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonToken;
 import com.google.gson.stream.JsonWriter;
@@ -17,7 +18,7 @@ public class aGM extends TypeAdapter<net.badlion.clientcommon.util.az> {
 
    private static final Logger LOGGER = LogManager.getLogger(aGM.class);
 
-   public void a(JsonWriter var1, net.badlion.clientcommon.util.az var2) {
+   public void write(JsonWriter var1, net.badlion.clientcommon.util.az var2) {
       if (var2 == null) {
          var1.nullValue();
       } else {

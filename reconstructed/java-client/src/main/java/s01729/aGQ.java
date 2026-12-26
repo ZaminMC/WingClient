@@ -3,6 +3,7 @@ import mc.*;
 
 
 import com.google.gson.TypeAdapter;
+import net.badlion.a.gD.a;
 import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 
@@ -14,7 +15,7 @@ public class aGQ extends TypeAdapter<gD.a> {
 
    private static final gD.a[] czN = gD.a.values();
 
-   public void a(JsonWriter var1, gD.a var2) {
+   public void write(JsonWriter var1, gD.a var2) {
       if (var2 != gD.a.NONE && var2 != null) {
          var1.value(var2.ordinal());
       } else {

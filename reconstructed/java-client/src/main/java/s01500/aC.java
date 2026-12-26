@@ -8,11 +8,11 @@ import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 
 public class aC extends TypeAdapter<bgk> {
-   public void a(JsonWriter var1, bgk var2) {
+   public void write(JsonWriter var1, bgk var2) {
       throw new UnsupportedOperationException("Not implemented");
    }
 
-   public bgk a(JsonReader var1) {
+   public bgk read(JsonReader var1) {
       return b(var1);
    }
 

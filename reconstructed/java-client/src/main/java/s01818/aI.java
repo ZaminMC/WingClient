@@ -5,6 +5,7 @@ import mc.jy;
 
 import com.google.gson.JsonParseException;
 import com.google.gson.TypeAdapter;
+import mc.bgm.c;
 import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonToken;
 import com.google.gson.stream.JsonWriter;
@@ -15,7 +16,7 @@ public class aI extends TypeAdapter<bgm.c> {
    }
 
 
-   public void a(JsonWriter var1, bgm.c var2) {
+   public void write(JsonWriter var1, bgm.c var2) {
       throw new UnsupportedOperationException("Not implemented");
    }
 

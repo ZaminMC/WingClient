@@ -32,11 +32,11 @@ public class aC extends ait {
       return var0.bGH;
    }
 
-   static f c(aC var0) {
+   static net.badlion.a.f c(aC var0) {
       return var0.defaultBox;
    }
 
-   static f d(aC var0) {
+   static net.badlion.a.f d(aC var0) {
       return var0.defaultBox;
    }
 
