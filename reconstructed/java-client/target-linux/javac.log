@@ -2055,25 +2055,6 @@ public class aM extends SimpleChannelInboundHandler<ff> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02086/aNC.java:7: error: aNC is not abstract and does not override abstract method setTarget(Quaternionf) in aNE
 public class aNC implements aNE<Quaternionf> {
        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05349/aO.java:129: error: incompatible types: aP cannot be converted to a<T>
-      this.lock(var1);
-                ^
-  where T is a type-variable:
-    T extends bF declared in class aO
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05349/aO.java:142: error: incompatible types: bF cannot be converted to T
-         if (var1.K(var5)) {
-                    ^
-  where T is a type-variable:
-    T extends bF declared in class aO
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05349/aO.java:166: error: incompatible types: List<net.badlion.a.b> cannot be converted to List<net.badlion.clientcommon.mods.render.b>
-         List<b> var3 = net.badlion.a.g.a(var1);
-                                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05349/aO.java:167: error: incompatible types: List<b> cannot be converted to List<? extends f>
-         this.updateBoxes(var3);
-                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05349/aO.java:169: error: incompatible types: List<net.badlion.clientcommon.mods.render.b> cannot be converted to Iterable<net.badlion.a.b>
-         for (net.badlion.a.b var5 : (Iterable<net.badlion.a.b>)(var3)) {
-                                                                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02144/aOH.java:40: error: aOH.a is not abstract and does not override abstract method get(int) in AbstractList
    protected class a extends AbstractList<Vg> {
              ^
@@ -2751,6 +2732,9 @@ class amj implements FileVisitor<Path> {
                      ^
   symbol:   method update(Boolean)
   location: class cx
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03337/atE.java:297: error: incompatible types: a<atO> cannot be converted to a<bF>
+         this.lock(this.cfn);
+                       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03348/atP.java:30: error: cannot find symbol
       cfz = new int[atE.values().length];
                        ^
@@ -5641,5 +5625,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-1110 errors
+1106 errors
 14 warnings
