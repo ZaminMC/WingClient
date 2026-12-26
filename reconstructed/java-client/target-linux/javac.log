@@ -205,6 +205,24 @@ import sun.misc.Unsafe;
                                          ^
   first type:  a
   second type: Object
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06237/wn.java:1034: error: incompatible types: mc.a cannot be converted to mc.wn.a
+            return WnNames.re();
+                             ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06237/wn.java:1038: error: incompatible types: mc.a cannot be converted to mc.wn.a
+            return WnNames.rb();
+                             ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06237/wn.java:1042: error: incompatible types: mc.a cannot be converted to mc.wn.a
+            return WnNames.rc();
+                             ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06237/wn.java:1046: error: incompatible types: mc.a cannot be converted to mc.wn.a
+            return WnNames.rd();
+                             ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06237/wn.java:1053: error: incompatible types: mc.a cannot be converted to mc.wn.a
+            return WnNames.rf();
+                             ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06237/wn.java:1099: error: incompatible types: mc.a cannot be converted to mc.wn.a
+      return WnNames.ra();
+                       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06188/eu.java:150: error: incompatible types: eu cannot be converted to JsonElement
                   var5.add(this.deserialize(var7, var7.getClass(), var3));
                                             ^
@@ -2898,36 +2916,6 @@ public class aJO extends aKd<aJO.a, aJQ> {
   return type Object is not compatible with a
   where V is a type-variable:
     V extends Object declared in class aKd
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01891/aJT.java:28: error: cannot find symbol
-            while (var6 < var1.length() && Character.isWhitespace(var13 = var1.charAt(var6))) {
-                                                                  ^
-  symbol:   variable var13
-  location: class aJT
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01891/aJT.java:36: error: cannot find symbol
-                  if (var13 == '=') {
-                      ^
-  symbol:   variable var13
-  location: class aJT
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01891/aJT.java:64: error: cannot find symbol
-                  if (var13 != '&') {
-                      ^
-  symbol:   variable var13
-  location: class aJT
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01891/aJT.java:118: error: cannot find symbol
-                  if (var13 == '=') {
-                      ^
-  symbol:   variable var13
-  location: class aJT
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01891/aJT.java:128: error: cannot find symbol
-                  if (var13 != '=') {
-                      ^
-  symbol:   variable var13
-  location: class aJT
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01891/aJT.java:136: error: cannot find symbol
-                  if (var13 != '|') {
-                      ^
-  symbol:   variable var13
-  location: class aJT
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01942/aKR.java:7: error: aKR is not abstract and does not override abstract method compare(aKP,aKP) in Comparator
 final class aKR implements Comparator<aKP> {
       ^
@@ -9161,36 +9149,6 @@ public class aRv implements Ut {
   where V,U are type-variables:
     V extends pr declared in method <V,U>a(U)
     U extends blb<V> declared in method <V,U>a(U)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9986/WnNames.java:10: error: cannot find symbol
-      return a.a.a();
-                ^
-  symbol:   method a()
-  location: variable a of type a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9986/WnNames.java:14: error: cannot find symbol
-      return a.b.a();
-                ^
-  symbol:   method a()
-  location: variable b of type a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9986/WnNames.java:18: error: cannot find symbol
-      return a.c.a();
-                ^
-  symbol:   method a()
-  location: variable c of type a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9986/WnNames.java:22: error: cannot find symbol
-      return a.d.a();
-                ^
-  symbol:   method a()
-  location: variable d of type a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9986/WnNames.java:26: error: cannot find symbol
-      return a.e.a();
-                ^
-  symbol:   method a()
-  location: variable e of type a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9986/WnNames.java:30: error: cannot find symbol
-      return a.f.a();
-                ^
-  symbol:   method a()
-  location: variable f of type a
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9987/GzNames.java:10: error: cannot find symbol
       return a.a.a();
                 ^
@@ -9226,36 +9184,6 @@ public class aRv implements Ut {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9991/CqNames.java:18: error: incompatible types: String cannot be converted to int
       return a.c.a();
                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9992/BgrNamesB.java:10: error: cannot find symbol
-      return b.b.a();
-                ^
-  symbol:   method a()
-  location: variable b of type b
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9992/BgrNamesB.java:14: error: cannot find symbol
-      return b.c.a();
-                ^
-  symbol:   method a()
-  location: variable c of type b
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9992/BgrNamesB.java:18: error: cannot find symbol
-      return b.d.a();
-                ^
-  symbol:   method a()
-  location: variable d of type b
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9992/BgrNamesB.java:22: error: cannot find symbol
-      return b.e.a();
-                ^
-  symbol:   method a()
-  location: variable e of type b
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9992/BgrNamesB.java:26: error: cannot find symbol
-      return b.f.a();
-                ^
-  symbol:   method a()
-  location: variable f of type b
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9992/BgrNamesB.java:30: error: cannot find symbol
-      return b.g.a();
-                ^
-  symbol:   method a()
-  location: variable g of type b
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9993/BfjNames.java:34: error: incompatible types: int cannot be converted to a
       return a.a;
               ^
@@ -9346,5 +9274,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-2202 errors
+2190 errors
 14 warnings

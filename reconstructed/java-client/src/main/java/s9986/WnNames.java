@@ -1,33 +1,32 @@
 package mc;
 
-import mc.wn.a;
 
 final class WnNames {
    private WnNames() {
    }
 
    static int ca() {
-      return a.a.a();
+      return Enum.valueOf(wn.a.class, "a").ordinal();
    }
 
    static int cb() {
-      return a.b.a();
+      return Enum.valueOf(wn.a.class, "b").ordinal();
    }
 
    static int cc() {
-      return a.c.a();
+      return Enum.valueOf(wn.a.class, "c").ordinal();
    }
 
    static int cd() {
-      return a.d.a();
+      return Enum.valueOf(wn.a.class, "d").ordinal();
    }
 
    static int ce() {
-      return a.e.a();
+      return Enum.valueOf(wn.a.class, "e").ordinal();
    }
 
    static int cf() {
-      return a.f.a();
+      return Enum.valueOf(wn.a.class, "f").ordinal();
    }
 
    static a ra() {

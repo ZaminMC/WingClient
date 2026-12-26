@@ -24,6 +24,7 @@ public class aJT implements aKg<aJR> {
          if (!Character.isWhitespace(var5)) {
             int var6 = var4 + 1;
             byte var7 = 32;
+            char var13 = var5;
 
             while (var6 < var1.length() && Character.isWhitespace(var13 = var1.charAt(var6))) {
                var6++;
