@@ -67,7 +67,7 @@ final class aRy implements Runnable {
                   }
                }
 
-               for (int var30 : (Iterable<int>)(var7)) {
+               for (int var30 : (java.util.List<Integer>)var7) {
                   if (var30 > 0 && var30 < var3.length - 1 && var3[var30] == null) {
                      jy var10 = this.d.a(this.g, var30);
 

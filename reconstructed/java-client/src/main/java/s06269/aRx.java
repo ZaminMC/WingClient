@@ -19,4 +19,8 @@ public class aRx {
          db.jp.m(new aRz(var0));
       }
    }
+
+   public static org.apache.logging.log4j.Logger a() {
+      return a;
+   }
 }

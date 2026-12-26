@@ -16,11 +16,6 @@
                                                ^
   symbol:   class axh
   location: class mc
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01289/Y.java:15: error: cannot find symbol
-   public static void processTexture(mc.jy var0, jy var1, BufferedImage[] var2) {
-                                       ^
-  symbol:   class jy
-  location: class mc
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03713/bJ.java:10: error: cannot find symbol
    public bJ(mc.adm var1, int var2, bfr var3, bR var4) {
                ^
@@ -2771,16 +2766,6 @@ final class Xs implements Function<Xl, Iterator<Xl>> {
       (actual and formal argument lists differ in length)
     method Xl.b(net.badlion.a.UV.a,String) is not applicable
       (actual and formal argument lists differ in length)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01289/Y.java:16: error: no suitable constructor found for aQl(net.badlion.a.jy)
-      aQl var3 = new aQl(var1);
-                 ^
-    constructor aQl.aQl(mc.jy) is not applicable
-      (argument mismatch; net.badlion.a.jy cannot be converted to mc.jy)
-    constructor aQl.aQl(String) is not applicable
-      (argument mismatch; net.badlion.a.jy cannot be converted to String)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04178/jy.java:5: error: jy is not abstract and does not override abstract method update(String) in cx
-class jy implements net.badlion.clientcommon.util.cx<String> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01292/YD.java:35: error: no suitable method found for a(YC)
                   YC.a(this.aRP).add(var6);
                     ^
@@ -3419,6 +3404,9 @@ class aPj implements bnp.a {
       (argument mismatch; net.badlion.a.jy cannot be converted to mc.jy)
     constructor aQl.aQl(String) is not applicable
       (argument mismatch; net.badlion.a.jy cannot be converted to String)
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04178/jy.java:5: error: jy is not abstract and does not override abstract method update(String) in cx
+class jy implements net.badlion.clientcommon.util.cx<String> {
+^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02226/aPk.java:70: error: incompatible types: mc.jy cannot be converted to net.badlion.a.jy
       jy var3 = ((aQl)var1).getResourceLocation();
                                                ^
@@ -4064,9 +4052,6 @@ final class adx implements adK<adF, adk> {
                        ^
   symbol:   method access$000()
   location: class ad
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02537/ae.java:61: error: incompatible types: mc.jy cannot be converted to net.badlion.a.jy
-         Y.processTexture(var2, var3, var5);
-                                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02537/ae.java:68: error: cannot find symbol
          ad.access$000().error("Unable to parse metadata from " + var3, var22);
            ^
@@ -9855,53 +9840,6 @@ public class aRv implements Ut {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06269/aRx.java:14: error: incompatible types: net.badlion.a.jy cannot be converted to mc.jy
       db.jp.l(new aRy(var2, var1, var4, var0, var7, var5, var3, var6));
                                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06270/aRy.java:46: error: method scaleToGrid in class TextureUtils cannot be applied to given types;
-               int var6 = this.d.n > 0 ? TextureUtils.scaleToGrid(var4, this.f) : TextureUtils.scaleToMin(var4, this.f);
-                                                     ^
-  required: Object,int,int
-  found:    int,int
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06270/aRy.java:46: error: cannot find symbol
-               int var6 = this.d.n > 0 ? TextureUtils.scaleToGrid(var4, this.f) : TextureUtils.scaleToMin(var4, this.f);
-                                                                                              ^
-  symbol:   method scaleToMin(int,int)
-  location: class TextureUtils
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06270/aRy.java:70: error: unexpected type
-               for (int var30 : (Iterable<int>)(var7)) {
-                                          ^
-  required: reference
-  found:    int
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06270/aRy.java:77: error: no suitable method found for a(no arguments)
-                        aRx.a().error("Unable to load miplevel {} from: {}", new Object[]{var30, var10, var21});
-                           ^
-    method aRx.a(bmh,bni,Entry<String,bmi>,jy,jy,int,bmf,CountDownLatch) is not applicable
-      (actual and formal argument lists differ in length)
-    method aRx.a(bfm) is not applicable
-      (actual and formal argument lists differ in length)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06270/aRy.java:83: error: incompatible types: mc.jy cannot be converted to net.badlion.a.jy
-            Y.processTexture(this.g, this.c, var3);
-                                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06270/aRy.java:95: error: no suitable method found for a(no arguments)
-         aRx.a().error("Unable to parse metadata from " + this.c, var22);
-            ^
-    method aRx.a(bmh,bni,Entry<String,bmi>,jy,jy,int,bmf,CountDownLatch) is not applicable
-      (actual and formal argument lists differ in length)
-    method aRx.a(bfm) is not applicable
-      (actual and formal argument lists differ in length)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06270/aRy.java:98: error: no suitable method found for a(no arguments)
-         aRx.a().error("Using missing texture, unable to load " + this.c + ", " + var23.getClass().getName());
-            ^
-    method aRx.a(bmh,bni,Entry<String,bmi>,jy,jy,int,bmf,CountDownLatch) is not applicable
-      (actual and formal argument lists differ in length)
-    method aRx.a(bfm) is not applicable
-      (actual and formal argument lists differ in length)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06270/aRy.java:101: error: no suitable method found for a(no arguments)
-         aRx.a().error("Failed to load sprite {}", this.c, var24);
-            ^
-    method aRx.a(bmh,bni,Entry<String,bmi>,jy,jy,int,bmf,CountDownLatch) is not applicable
-      (actual and formal argument lists differ in length)
-    method aRx.a(bfm) is not applicable
-      (actual and formal argument lists differ in length)
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06271/aRz.java:17: error: cannot find symbol
          ((CapeImageBuffer)this.a).cleanup();
                                   ^
@@ -10185,5 +10123,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-2379 errors
+2368 errors
 14 warnings
