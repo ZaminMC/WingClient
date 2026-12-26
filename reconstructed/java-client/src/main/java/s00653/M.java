@@ -1,5 +1,6 @@
 package net.badlion.a;
 import mc.*;
+import mc.axu;
 import mc.ave;
 import mc.axn;
 import mc.axw;
@@ -45,7 +46,7 @@ public class M extends Vo {
 
    @Override
    public void cR() {
-      this.mc.a(null);
+      this.mc.a((Runnable)null);
       this.mc.n();
    }
 

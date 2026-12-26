@@ -1602,27 +1602,6 @@ class Lm implements Function<Nd, Nd> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00640/Ln.java:7: error: Ln is not abstract and does not override abstract method apply(Nd) in Function
 class Ln implements Function<Nd, Nd> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00653/M.java:28: error: incompatible types: net.badlion.a.axu cannot be converted to mc.axu
-      this.mc.a(new ayf(this.cU(), this.mc.h.x()));
-                               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00653/M.java:33: error: incompatible types: net.badlion.a.axu cannot be converted to mc.axu
-      this.mc.a(new aye(this.cU(), this.mc.h.x()));
-                               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00653/M.java:38: error: incompatible types: net.badlion.a.axu cannot be converted to mc.axu
-      this.mc.a(new axw(this.cU()));
-                               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00653/M.java:43: error: incompatible types: net.badlion.a.axu cannot be converted to mc.axu
-      this.mc.a(new axn(this.cU(), this.mc.t));
-                               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00653/M.java:48: error: reference to a is ambiguous
-      this.mc.a(null);
-             ^
-  both method <V>a(Callable<V>) in ave and method a(Runnable) in ave match
-  where V is a type-variable:
-    V extends Object declared in method <V>a(Callable<V>)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00653/M.java:75: error: incompatible types: aPT cannot be converted to axu
-      return new aPT(yQ.Am());
-             ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00660/MG.java:42: error: cannot find symbol
                   var1.run();
                       ^
@@ -2517,24 +2496,6 @@ class Ty implements Ui<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01076/Tz.java:7: error: Tz is not abstract and does not override abstract method onChange(String) in Ui
 class Tz implements Ui<String> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01077/U.java:167: error: incompatible types: mc.zw cannot be converted to net.badlion.a.zw
-            if (var13 != null && (var17 = var13.b()) != null && var17 == zy.bX) {
-                                                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01077/U.java:167: error: incomparable types: net.badlion.a.zw and mc.zw
-            if (var13 != null && (var17 = var13.b()) != null && var17 == zy.bX) {
-                                                                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01077/U.java:214: error: incompatible types: mc.zw cannot be converted to net.badlion.a.zw
-                  if (var2 != null && (var16 = var2.b()) != null && var16 == zy.bX) {
-                                                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01077/U.java:214: error: incomparable types: net.badlion.a.zw and mc.zw
-                  if (var2 != null && (var16 = var2.b()) != null && var16 == zy.bX) {
-                                                                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01077/U.java:278: error: incompatible types: mc.zw cannot be converted to net.badlion.a.zw
-            if (var2 != null && (var5 = var2.b()) != null && var5 == zy.bX) {
-                                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01077/U.java:278: error: incomparable types: net.badlion.a.zw and mc.zw
-            if (var2 != null && (var5 = var2.b()) != null && var5 == zy.bX) {
-                                                                  ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01105/Ub.java:7: error: Ub is not abstract and does not override abstract method onChange(Integer) in Ui
 final class Ub implements Ui<Integer> {
       ^
@@ -6673,9 +6634,6 @@ class E implements cx<net.badlion.clientcommon.util.t.a> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05206/I.java:9: error: I is not abstract and does not override abstract method update(a) in cx
 class I implements cx<net.badlion.clientcommon.util.t.a> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05218/U.java:7: error: U is not abstract and does not override abstract method update(String) in cx
-class U implements cx<String> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05228/aD.java:24: error: cannot find symbol
             aC.c(this.bLR).setSize(aC.a(this.bLR), aC.b(this.bLR));
                           ^
@@ -6747,9 +6705,6 @@ class L implements Function<Boolean, Boolean> {
   location: class M
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05325/R.java:7: error: R is not abstract and does not override abstract method update(MutableBoolean) in cx
 class R implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05328/U.java:7: error: U is not abstract and does not override abstract method update(MutableBoolean) in cx
-class U implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05333/Z.java:60: error: incompatible types: net.badlion.clientcommon.util.cx cannot be converted to net.badlion.clientcommon.mods.render.cx
       return var0.aTQ;
@@ -7479,9 +7434,6 @@ class K extends H<Vector2i> {
 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05610/L.java:7: error: L is not abstract and does not override abstract method bAI() in H
 class L extends H<Vector3f> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05611/M.java:7: error: M is not abstract and does not override abstract method bAI() in H
-class M extends H<Vector3i> {
 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05612/N.java:7: error: N is not abstract and does not override abstract method bAI() in H
 class N extends H<Vector3d> {
@@ -9464,5 +9416,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-2230 errors
+2215 errors
 14 warnings

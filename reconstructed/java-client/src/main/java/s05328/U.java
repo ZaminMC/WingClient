@@ -11,7 +11,7 @@ class U implements net.badlion.clientcommon.util.cx<MutableBoolean> {
       this.caQ = var1;
    }
 
-   public void g(MutableBoolean var1) {
+   public void update(MutableBoolean var1) {
       this.caQ.gk(true);
       this.caQ.refreshSettingsPage();
    }

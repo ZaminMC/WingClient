@@ -10,7 +10,7 @@ class M extends H<Vector3i> {
       this.cDP = var1;
    }
 
-   protected Vector3i bAM() {
+   protected Vector3i bAI() {
       return new Vector3i();
    }
 }

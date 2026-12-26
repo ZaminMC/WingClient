@@ -11,7 +11,7 @@ class U implements cx<String> {
       this.bIM = var1;
    }
 
-   public void av(String var1) {
+   public void update(String var1) {
       Q.b(this.bIM);
    }
 }
