@@ -619,7 +619,7 @@ public class arN {
       }
    }
 
-   private static enum a {
+   static enum a {
       UP,
       DOWN,
       LEFT,

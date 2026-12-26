@@ -11,6 +11,8 @@ class aut implements net.badlion.clientcommon.util.cx<String> {
    private final auq chL;
    private final auv chM;
    private final String chN;
+   private final String[] chO;
+   private final Enum[] chP;
    aut(auq var1, auv var2, String var3, String[] var4, Enum[] var5) {
       this.chL = var1;
       this.chM = var2;
@@ -19,7 +21,7 @@ class aut implements net.badlion.clientcommon.util.cx<String> {
       this.chP = var5;
    }
 
-   public void av(String var1) {
+   public void update(String var1) {
       this.chM.gE(var1.equals(this.chN));
       if (!this.chM.biF()) {
          int var2 = 0;

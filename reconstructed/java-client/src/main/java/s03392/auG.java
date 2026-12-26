@@ -3,6 +3,7 @@ import mc.*;
 
 
 import java.util.ArrayList;
+import java.util.LinkedList;
 import java.util.List;
 import java.util.Map;
 
@@ -127,12 +128,12 @@ public class auG extends net.badlion.clientcommon.mods.render.aO<auV> {
       if (!this.isEnabled()) {
          return null;
       } else {
-         List<bF> var1 = this.biH();
+         List<auV> var1 = this.biH();
          ArrayList var2 = new ArrayList();
          float var3 = 1.0F / var1.size();
          float var4 = 0.0F;
 
-         for (net.badlion.clientcommon.mods.render.bF var6 : (Iterable<net.badlion.clientcommon.mods.render.bF>)(var1)) {
+         for (auV var6 : var1) {
             i var7 = new i(var4, 0.0F, var3, 1.0F);
             var7.setIdentifier(var6.getBoxId());
             var2.add(var7);

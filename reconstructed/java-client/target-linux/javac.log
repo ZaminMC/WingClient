@@ -74,21 +74,6 @@ public class gzANames {
                                  ^
   symbol:   class ahA$a
   location: package net.badlion.a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03392/auG.java:14: error: cannot find symbol
-   static LinkedList b(auG var0) {
-          ^
-  symbol:   class LinkedList
-  location: class auG
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03392/auG.java:22: error: cannot find symbol
-   static LinkedList c(auG var0) {
-          ^
-  symbol:   class LinkedList
-  location: class auG
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03392/auG.java:30: error: cannot find symbol
-   static LinkedList e(auG var0) {
-          ^
-  symbol:   class LinkedList
-  location: class auG
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03559/axO.java:18: error: variable cng is already defined in class axO
    private int cng = -1;
                ^
@@ -4019,21 +4004,6 @@ final class aoR implements Function<List<String>, Boolean> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03239/arM.java:7: error: arM is not abstract and does not override abstract method compare(UI,UI) in Comparator
 class arM implements Comparator<UI> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03241/arO.java:7: error: a has private access in arN
-   static final int[] bUx = new int[arN.a.UP.values().length];
-                                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03241/arO.java:12: error: a has private access in arN
-         bUx[arN.a.UP.ordinal()] = 1;
-                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03241/arO.java:17: error: a has private access in arN
-         bUx[arN.a.DOWN.ordinal()] = 2;
-                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03241/arO.java:22: error: a has private access in arN
-         bUx[arN.a.LEFT.ordinal()] = 3;
-                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03241/arO.java:27: error: a has private access in arN
-         bUx[arN.a.RIGHT.ordinal()] = 4;
-                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03260/arh.java:7: error: b has private access in arg
    static final int[] bSq = new int[arg.b.values().length];
                                        ^
@@ -4208,12 +4178,6 @@ class atz implements net.badlion.clientcommon.util.cx<String> {
                                                                              ^
   symbol:   method getAsInt()
   location: variable var19 of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03392/auG.java:130: error: incompatible types: List<auV> cannot be converted to List<bF>
-         List<bF> var1 = this.biH();
-                                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03392/auG.java:135: error: incompatible types: List<net.badlion.a.bF> cannot be converted to Iterable<net.badlion.clientcommon.mods.render.bF>
-         for (net.badlion.clientcommon.mods.render.bF var6 : (Iterable<net.badlion.clientcommon.mods.render.bF>)(var1)) {
-                                                                                                                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03394/auI.java:7: error: auI is not abstract and does not override abstract method update(MutableBoolean) in cx
 class auI implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 ^
@@ -4246,12 +4210,18 @@ class auQ implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03402/auQ.java:21: error: cie has private access in auK
       for (auV var3 : auG.c(this.cig.cie)) {
                                     ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03402/auQ.java:21: error: incompatible types: Object cannot be converted to auV
+      for (auV var3 : auG.c(this.cig.cie)) {
+                           ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03403/auR.java:5: error: auR is not abstract and does not override abstract method update(aHf) in cx
 class auR implements net.badlion.clientcommon.util.cx<aHf> {
 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03406/auU.java:7: error: auU is not abstract and does not override abstract method update(MutableBoolean) in cx
 class auU implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03406/auU.java:21: error: incompatible types: Object cannot be converted to auV
+      for (auV var3 : auG.e(this.cie)) {
+                           ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03408/auW.java:5: error: auW is not abstract and does not override abstract method compareTo(auW) in Comparable
 public class auW implements Comparable<auW> {
        ^
@@ -4264,25 +4234,6 @@ final class auZ implements Comparator<auW> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03429/aur.java:7: error: aur is not abstract and does not override abstract method update(MutableBoolean) in cx
 class aur implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03431/aut.java:5: error: aut is not abstract and does not override abstract method update(String) in cx
-class aut implements net.badlion.clientcommon.util.cx<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03431/aut.java:18: error: cannot find symbol
-      this.chO = var4;
-          ^
-  symbol: variable chO
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03431/aut.java:19: error: cannot find symbol
-      this.chP = var5;
-          ^
-  symbol: variable chP
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03431/aut.java:27: error: cannot find symbol
-         for (String var6 : this.chO) {
-                                ^
-  symbol: variable chO
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03431/aut.java:29: error: cannot find symbol
-               this.chM.b(this.chP[var2]);
-                              ^
-  symbol: variable chP
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03452/avN.java:7: error: avN is not abstract and does not override abstract method apply(Boolean) in Function
 class avN implements Function<Boolean, Boolean> {
 ^
@@ -8917,5 +8868,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-2114 errors
+2101 errors
 14 warnings
