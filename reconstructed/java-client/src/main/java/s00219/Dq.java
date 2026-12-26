@@ -5,6 +5,10 @@ import mc.*;
 class Dq implements At.a {
    final Dm acE;
    private final IR Si;
+
+   static IR access_Si(Dq var0) {
+      return var0.Si;
+   }
    Dq(Dm var1, IR var2) {
       this.acE = var1;
       this.Si = var2;

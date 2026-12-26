@@ -22,26 +22,48 @@ class YH implements Callable<Yl> {
    }
 
    public Yl aot() {
-      Pair var1 = YC.a(this.aRP, this.acT);
+      Pair var1 = YHBridge.loadProfile(this.aRP, this.acT);
       if ((Boolean)var1.getA()) {
          return (Yl)var1.getB();
       } else {
-         YC.vV().info("Failed to load mod profile, trying to load a backup if there is one.");
+         YHBridge.logger().info("Failed to load mod profile, trying to load a backup if there is one.");
 
          for (File var3 : (Iterable<File>) this.aRU) {
             if (var3.getName().startsWith(this.acT.getName())) {
-               YC.vV().info("Found backup mod profile trying to load that...");
-               var1 = YC.a(this.aRP, var3);
+               YHBridge.logger().info("Found backup mod profile trying to load that...");
+               var1 = YHBridge.loadProfile(this.aRP, var3);
                if ((Boolean)var1.getA()) {
-                  YC.vV().info("Successfully loaded backup mod profile: " + var3.getName());
+                  YHBridge.logger().info("Successfully loaded backup mod profile: " + var3.getName());
                   return (Yl)var1.getB();
                }
 
-               YC.vV().info("Failed to load backup mod profile: " + var3.getName());
+               YHBridge.logger().info("Failed to load backup mod profile: " + var3.getName());
             }
          }
 
          return null;
+      }
+   }
+
+   static final class YHBridge {
+      private static org.apache.logging.log4j.Logger logger() {
+         try {
+            return (org.apache.logging.log4j.Logger)Class.forName("net.badlion.a.YC")
+               .getDeclaredMethod("vV")
+               .invoke(null);
+         } catch (Throwable var1) {
+            throw new RuntimeException(var1);
+         }
+      }
+
+      private static Pair loadProfile(YC var0, File var1) {
+         try {
+            return (Pair)Class.forName("net.badlion.a.YC")
+               .getDeclaredMethod("a", Class.forName("net.badlion.a.YC"), File.class)
+               .invoke(null, var0, var1);
+         } catch (Throwable var2) {
+            throw new RuntimeException(var2);
+         }
       }
    }
 }

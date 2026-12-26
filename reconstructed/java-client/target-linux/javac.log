@@ -1220,24 +1220,6 @@ class Dp implements net.badlion.clientcommon.util.cx<Boolean> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00218/Dp.java:18: error: acE has private access in Do
          Dm.a(this.acF.acE).yl();
                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00220/Dr.java:5: error: Dr is not abstract and does not override abstract method update(Boolean) in cx
-class Dr implements net.badlion.clientcommon.util.cx<Boolean> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00220/Dr.java:17: error: Si has private access in Dq
-         boolean var2 = Dm.b(this.acG.acE).HX() == this.acG.Si;
-                                                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00220/Dr.java:18: error: Si has private access in Dq
-         IR var3 = Dm.b(this.acG.acE).cD(this.acG.Si.Hy().getName());
-                                                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00220/Dr.java:27: error: Si has private access in Dq
-            var6.setName(this.acG.Si.getName());
-                                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00220/Dr.java:33: error: Si has private access in Dq
-            Dm.b(this.acG.acE).k(this.acG.Si);
-                                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00220/Dr.java:37: error: Si has private access in Dq
-               Dm.b(this.acG.acE).cE(this.acG.Si.getName());
-                                             ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00222/Dt.java:5: error: Dt is not abstract and does not override abstract method update(Boolean) in cx
 class Dt implements net.badlion.clientcommon.util.cx<Boolean> {
 ^
@@ -1339,9 +1321,6 @@ class GJ implements net.badlion.clientcommon.util.cx<Integer> {
                db.getInstance().getWrapper().getModProfileManager().b(this.Mi, null);
                                                                    ^
   both method b(YB,Yl) in YC and method b(YB,String) in YC match
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00361/GZ.java:5: error: GZ is not abstract and does not override abstract method accept(Void) in adM
-class GZ implements adM<Void> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00364/Gc.java:231: error: constructor a in class a cannot be applied to given types;
       Gc.a var2 = new Gc.a(null);
                   ^
@@ -1427,24 +1406,6 @@ class HX implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.ty
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00414/HZ.java:13: error: ajX has private access in HV
       HT.d(this.akc.akb.aka.ajY.ajX).xW();
                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00415/Ha.java:21: error: aiJ has private access in GZ
-         if (GU.g(this.aiL.aiJ)) {
-                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00415/Ha.java:24: error: aiJ has private access in GZ
-            GU.a(this.aiL.aiJ, true);
-                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00415/Ha.java:25: error: aiK has private access in GZ
-            BufferedImage var1 = net.badlion.clientcommon.util.j.kK(this.aiL.aiK);
-                                                                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00415/Ha.java:35: error: aiJ has private access in GZ
-               db.jl.e(GU.d(this.aiL.aiJ), var1);
-                                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00415/Ha.java:42: error: aiJ has private access in GZ
-               "Failed to load mod profile icon for '" + GU.e(this.aiL.aiJ).getName() + "' (" + GU.e(this.aiL.aiJ).randomUUID() + "): " + var3.getMessage(),
-                                                                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00415/Ha.java:42: error: aiJ has private access in GZ
-               "Failed to load mod profile icon for '" + GU.e(this.aiL.aiJ).getName() + "' (" + GU.e(this.aiL.aiJ).randomUUID() + "): " + var3.getMessage(),
-                                                                                                             ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00416/Hb.java:5: error: Hb is not abstract and does not override abstract method update(Boolean) in cx
 class Hb implements net.badlion.clientcommon.util.cx<Boolean> {
 ^
@@ -2700,70 +2661,6 @@ final class Xs implements Function<Xl, Iterator<Xl>> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01294/YF.java:7: error: YF is not abstract and does not override abstract method compare(YB,YB) in Comparator
 class YF implements Comparator<YB> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01296/YH.java:25: error: no suitable method found for a(YC,File)
-      Pair var1 = YC.a(this.aRP, this.acT);
-                    ^
-    method YC.a(Yl,Yl) is not applicable
-      (argument mismatch; YC cannot be converted to Yl)
-    method YC.a(YB,Yl) is not applicable
-      (argument mismatch; YC cannot be converted to YB)
-    method YC.a(YB,BufferedImage) is not applicable
-      (argument mismatch; YC cannot be converted to YB)
-    method YC.a(File,ZipFile) is not applicable
-      (argument mismatch; YC cannot be converted to File)
-    method YC.a(ZipFile,YB) is not applicable
-      (argument mismatch; YC cannot be converted to ZipFile)
-    method YC.<T>a(InputStream,Class<T>) is not applicable
-      (cannot infer type-variable(s) T
-        (argument mismatch; YC cannot be converted to InputStream))
-    method YC.a(int,JsonObject) is not applicable
-      (argument mismatch; YC cannot be converted to int)
-    method YC.a(Object,int) is not applicable
-      (argument mismatch; File cannot be converted to int)
-  where T is a type-variable:
-    T extends Object declared in method <T>a(InputStream,Class<T>)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01296/YH.java:29: error: cannot find symbol
-         YC.vV().info("Failed to load mod profile, trying to load a backup if there is one.");
-           ^
-  symbol:   method vV()
-  location: class YC
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01296/YH.java:33: error: cannot find symbol
-               YC.vV().info("Found backup mod profile trying to load that...");
-                 ^
-  symbol:   method vV()
-  location: class YC
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01296/YH.java:34: error: no suitable method found for a(YC,File)
-               var1 = YC.a(this.aRP, var3);
-                        ^
-    method YC.a(Yl,Yl) is not applicable
-      (argument mismatch; YC cannot be converted to Yl)
-    method YC.a(YB,Yl) is not applicable
-      (argument mismatch; YC cannot be converted to YB)
-    method YC.a(YB,BufferedImage) is not applicable
-      (argument mismatch; YC cannot be converted to YB)
-    method YC.a(File,ZipFile) is not applicable
-      (argument mismatch; YC cannot be converted to File)
-    method YC.a(ZipFile,YB) is not applicable
-      (argument mismatch; YC cannot be converted to ZipFile)
-    method YC.<T>a(InputStream,Class<T>) is not applicable
-      (cannot infer type-variable(s) T
-        (argument mismatch; YC cannot be converted to InputStream))
-    method YC.a(int,JsonObject) is not applicable
-      (argument mismatch; YC cannot be converted to int)
-    method YC.a(Object,int) is not applicable
-      (argument mismatch; File cannot be converted to int)
-  where T is a type-variable:
-    T extends Object declared in method <T>a(InputStream,Class<T>)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01296/YH.java:36: error: cannot find symbol
-                  YC.vV().info("Successfully loaded backup mod profile: " + var3.getName());
-                    ^
-  symbol:   method vV()
-  location: class YC
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01296/YH.java:40: error: cannot find symbol
-               YC.vV().info("Failed to load backup mod profile: " + var3.getName());
-                 ^
-  symbol:   method vV()
-  location: class YC
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01307/YS.java:7: error: incompatible types: net.badlion.clientcommon.util.cx<Boolean> cannot be converted to net.badlion.a.cx
       return aSg;
              ^
@@ -9567,5 +9464,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-2249 errors
+2230 errors
 14 warnings

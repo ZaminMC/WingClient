@@ -18,11 +18,11 @@ class Ha implements Callable<BufferedImage> {
 
    public BufferedImage Fr() {
       try {
-         if (GU.g(this.aiL.aiJ)) {
+         if (GU.g(GZ.access_aiJ(this.aiL))) {
             return null;
          } else {
-            GU.a(this.aiL.aiJ, true);
-            BufferedImage var1 = net.badlion.clientcommon.util.j.kK(this.aiL.aiK);
+            GU.a(GZ.access_aiJ(this.aiL), true);
+            BufferedImage var1 = net.badlion.clientcommon.util.j.kK(GZ.access_aiK(this.aiL));
             if (var1 == null) {
                throw new IOException("ImageIO#read() returned null");
             } else {
@@ -32,14 +32,14 @@ class Ha implements Callable<BufferedImage> {
                   var1 = var2;
                }
 
-               db.jl.e(GU.d(this.aiL.aiJ), var1);
+               db.jl.e(GU.d(GZ.access_aiJ(this.aiL)), var1);
                return var1;
             }
          }
       } catch (Exception var3) {
          GU.Fp()
             .warn(
-               "Failed to load mod profile icon for '" + GU.e(this.aiL.aiJ).getName() + "' (" + GU.e(this.aiL.aiJ).randomUUID() + "): " + var3.getMessage(),
+               "Failed to load mod profile icon for '" + GU.e(GZ.access_aiJ(this.aiL)).getName() + "' (" + GU.e(GZ.access_aiJ(this.aiL)).randomUUID() + "): " + var3.getMessage(),
                var3
             );
          return null;
