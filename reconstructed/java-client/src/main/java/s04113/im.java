@@ -130,7 +130,7 @@ public class im extends yM {
          );
       this.AY = new zt()
          .bT("friends-menu-friends-parent-container")
-         .d(new zu[]{this.AW = new zV().bT("friends-menu-friends-request-search-container").n(this.pq())});
+         .d(new zu[]{this.AW = new zV().bT("friends-menu-friends-request-search-container").n((java.util.Collection<net.badlion.a.zV.a>)this.pq())});
       this.zy().be(true).v(this.AP);
       this.p(this.AP);
       this.init();
@@ -209,7 +209,7 @@ public class im extends yM {
       }
 
       if (var1 != null) {
-         this.AZ = new HJ(250, 400, () -> this.a(null, 0, 0)).a(new Ku(var2), new Ku(var3 + 10)).bT("right-click-right-margin");
+         this.AZ = new HJ(250, 400, () -> this.a((aGa)null, 0, 0)).a(new Ku(var2), new Ku(var3 + 10)).bT("right-click-right-margin");
          this.AZ.a(() -> db.getInstance().eZ().c(var1), new Ah(LC.b("Accept")).bT("right-click-option-text"));
          this.AZ.FZ();
          this.AZ.a(() -> db.getInstance().eZ().d(var1), new Ah(LC.b("Deny")).bT("right-click-option-text"));
@@ -291,7 +291,7 @@ public class im extends yM {
       }
 
       if (var1 != null) {
-         this.AZ = new HJ(250, 400, () -> this.a(null, 0, 0)).a(new Ku(var2), new Ku(var3 + 10)).bT("right-click-right-margin");
+         this.AZ = new HJ(250, 400, () -> this.a((aGa)null, 0, 0)).a(new Ku(var2), new Ku(var3 + 10)).bT("right-click-right-margin");
          this.AZ
             .a(
                () -> this.b(var1),

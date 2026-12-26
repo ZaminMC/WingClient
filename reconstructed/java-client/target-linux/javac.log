@@ -950,17 +950,6 @@ import sun.misc.Unsafe;
                     db.getInstance().getModProfileManager().b(this.AJ, null);
                                                            ^
   both method b(YB,Yl) in YC and method b(YB,String) in YC match
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04113/im.java:133: error: incompatible types: void cannot be converted to zV
-         .d(new zu[]{this.AW = new zV().bT("friends-menu-friends-request-search-container").n(this.pq())});
-                                                                                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04113/im.java:212: error: reference to a is ambiguous
-         this.AZ = new HJ(250, 400, () -> this.a(null, 0, 0)).a(new Ku(var2), new Ku(var3 + 10)).bT("right-click-right-margin");
-                                              ^
-  both method a(aGf,int,int) in im and method a(aGa,int,int) in im match
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04113/im.java:294: error: reference to a is ambiguous
-         this.AZ = new HJ(250, 400, () -> this.a(null, 0, 0)).a(new Ku(var2), new Ku(var3 + 10)).bT("right-click-right-margin");
-                                              ^
-  both method a(aGf,int,int) in im and method a(aGa,int,int) in im match
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00209/Dg.java:15: error: incompatible types: Dh cannot be converted to Function<T,String>
       this((T)var1, (T[])var2, var3, new Dh());
                                      ^
@@ -5520,5 +5509,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-1082 errors
+1079 errors
 14 warnings
