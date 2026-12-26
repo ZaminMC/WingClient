@@ -385,55 +385,14 @@ import sun.misc.Unsafe;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06048/bgd.java:63: error: incompatible types: c cannot be converted to boq
          c.a(var7, var2, var1.c(), var1.c().c(var1));
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:1079: error: method a in class fh cannot be applied to given types;
-      fh.a(var1, this, this.f);
-        ^
-  required: ff<T>,T,od
-  found:    hv,bcy,ave
-  reason: cannot infer type-variable(s) T
-    (argument mismatch; hv cannot be converted to ff<T>)
-  where T is a type-variable:
-    T extends ep declared in method <T>a(ff<T>,T,od)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:1080: error: cannot find symbol
-      hv.a var2 = var1.a();
-                      ^
-  symbol:   method a()
-  location: variable var1 of type hv
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:1083: error: cannot find symbol
-      String var5 = var1.b() != null ? var1.b().d() : "";
-                        ^
-  symbol:   method b()
-  location: variable var1 of type hv
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:1083: error: cannot find symbol
-      String var5 = var1.b() != null ? var1.b().d() : "";
-                                           ^
-  symbol:   method b()
-  location: variable var1 of type hv
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:1098: error: cannot find symbol
-      db.getInstance().getWrapper().getActiveModProfile().passEvent(new fU(var1.b() == null ? null : new aQu(var1.b()), fU.a.valueOf(var2.name())));
-                                                                               ^
-  symbol:   method b()
-  location: variable var1 of type hv
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:1098: error: cannot find symbol
-      db.getInstance().getWrapper().getActiveModProfile().passEvent(new fU(var1.b() == null ? null : new aQu(var1.b()), fU.a.valueOf(var2.name())));
-                                                                                                                 ^
-  symbol:   method b()
-  location: variable var1 of type hv
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:1099: error: cannot find symbol
-      this.f.q.a(var3, var4, var1.c(), var1.d(), var1.e());
-                                 ^
-  symbol:   method c()
-  location: variable var1 of type hv
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:1099: error: cannot find symbol
-      this.f.q.a(var3, var4, var1.c(), var1.d(), var1.e());
-                                           ^
-  symbol:   method d()
-  location: variable var1 of type hv
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:1099: error: cannot find symbol
-      this.f.q.a(var3, var4, var1.c(), var1.d(), var1.e());
-                                                     ^
-  symbol:   method e()
-  location: variable var1 of type hv
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06170/hv.java:38: error: name clash: class hv has two methods with the same erasure, yet neither overrides the other
+   public void a(fj var1) {
+               ^
+  first method:  a(fj) in ff
+  second method: a(ep) in hv
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06170/hv.java:61: error: name clash: a(ep) in hv and a(fj) in ff have the same erasure, yet neither overrides the other
+   public void a(ep var1) {
+               ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06199/hr.java:35: error: cannot find symbol
          if (var1.l() != null) {
                  ^
@@ -9127,1436 +9086,262 @@ class b$7 implements Callable<String> {
       (argument mismatch; bcx cannot be converted to jj)
     method bcx.a(ji) is not applicable
       (argument mismatch; bcx cannot be converted to ji)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05986/bcy$1.java:19: error: no suitable method found for a(bcy)
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05986/bcy$1.java:19: error: no suitable method found for a(iu)
       bcy.a(this.this$0).a(new iu(this.val$s1, a.a));
-         ^
-    method bcy.a(gt) is not applicable
-      (argument mismatch; bcy cannot be converted to gt)
-    method bcy.a(fk) is not applicable
-      (argument mismatch; bcy cannot be converted to fk)
-    method bcy.a(fl) is not applicable
-      (argument mismatch; bcy cannot be converted to fl)
-    method bcy.a(fm) is not applicable
-      (argument mismatch; bcy cannot be converted to fm)
-    method bcy.a(fo) is not applicable
-      (argument mismatch; bcy cannot be converted to fo)
-    method bcy.a(hm) is not applicable
-      (argument mismatch; bcy cannot be converted to hm)
-    method bcy.a(hk) is not applicable
-      (argument mismatch; bcy cannot be converted to hk)
-    method bcy.a(fp) is not applicable
-      (argument mismatch; bcy cannot be converted to fp)
-    method bcy.a(hz) is not applicable
-      (argument mismatch; bcy cannot be converted to hz)
-    method bcy.a(hi) is not applicable
-      (argument mismatch; bcy cannot be converted to hi)
-    method bcy.a(gv) is not applicable
-      (argument mismatch; bcy cannot be converted to gv)
-    method bcy.a(hf) is not applicable
-      (argument mismatch; bcy cannot be converted to hf)
-    method bcy.a(hb) is not applicable
-      (argument mismatch; bcy cannot be converted to hb)
-    method bcy.a(fi) is not applicable
-      (argument mismatch; bcy cannot be converted to fi)
-    method bcy.a(fz) is not applicable
-      (argument mismatch; bcy cannot be converted to fz)
-    method bcy.a(go) is not applicable
-      (argument mismatch; bcy cannot be converted to go)
-    method bcy.a(fv) is not applicable
-      (argument mismatch; bcy cannot be converted to fv)
-    method bcy.a(gh) is not applicable
-      (argument mismatch; bcy cannot be converted to gh)
-    method bcy.a(eu) is not applicable
-      (argument mismatch; bcy cannot be converted to eu)
-    method bcy.a(ff) is not applicable
-      (argument mismatch; bcy cannot be converted to ff)
-    method bcy.a(hy) is not applicable
-      (argument mismatch; bcy cannot be converted to hy)
-    method bcy.a(fy) is not applicable
-      (argument mismatch; bcy cannot be converted to fy)
-    method bcy.a(fq) is not applicable
-      (argument mismatch; bcy cannot be converted to fq)
-    method bcy.a(ha) is not applicable
-      (argument mismatch; bcy cannot be converted to ha)
-    method bcy.a(fn) is not applicable
-      (argument mismatch; bcy cannot be converted to fn)
-    method bcy.a(hu) is not applicable
-      (argument mismatch; bcy cannot be converted to hu)
-    method bcy.a(ht) is not applicable
-      (argument mismatch; bcy cannot be converted to ht)
-    method bcy.a(hl) is not applicable
-      (argument mismatch; bcy cannot be converted to hl)
-    method bcy.a(gi) is not applicable
-      (argument mismatch; bcy cannot be converted to gi)
-    method bcy.a(hp) is not applicable
-      (argument mismatch; bcy cannot be converted to hp)
-    method bcy.a(ho) is not applicable
-      (argument mismatch; bcy cannot be converted to ho)
-    method bcy.a(he) is not applicable
-      (argument mismatch; bcy cannot be converted to he)
-    method bcy.a(gk) is not applicable
-      (argument mismatch; bcy cannot be converted to gk)
-    method bcy.a(gc) is not applicable
-      (argument mismatch; bcy cannot be converted to gc)
-    method bcy.a(gf) is not applicable
-      (argument mismatch; bcy cannot be converted to gf)
-    method bcy.a(ga) is not applicable
-      (argument mismatch; bcy cannot be converted to ga)
-    method bcy.a(gd) is not applicable
-      (argument mismatch; bcy cannot be converted to gd)
-    method bcy.a(gw) is not applicable
-      (argument mismatch; bcy cannot be converted to gw)
-    method bcy.a(hw) is not applicable
-      (argument mismatch; bcy cannot be converted to hw)
-    method bcy.a(ft) is not applicable
-      (argument mismatch; bcy cannot be converted to ft)
-    method bcy.a(ge) is not applicable
-      (argument mismatch; bcy cannot be converted to ge)
-    method bcy.a(hn) is not applicable
-      (argument mismatch; bcy cannot be converted to hn)
-    method bcy.a(gb) is not applicable
-      (argument mismatch; bcy cannot be converted to gb)
-    method bcy.a(fu) is not applicable
-      (argument mismatch; bcy cannot be converted to fu)
-    method bcy.a(fs) is not applicable
-      (argument mismatch; bcy cannot be converted to fs)
-    method bcy.a(gp) is not applicable
-      (argument mismatch; bcy cannot be converted to gp)
-    method bcy.a(gm) is not applicable
-      (argument mismatch; bcy cannot be converted to gm)
-    method bcy.a(gu) is not applicable
-      (argument mismatch; bcy cannot be converted to gu)
-    method bcy.a(gq) is not applicable
-      (argument mismatch; bcy cannot be converted to gq)
-    method bcy.a(fr) is not applicable
-      (argument mismatch; bcy cannot be converted to fr)
-    method bcy.a(ib) is not applicable
-      (argument mismatch; bcy cannot be converted to ib)
-    method bcy.a(gy) is not applicable
-      (argument mismatch; bcy cannot be converted to gy)
-    method bcy.a(fw) is not applicable
-      (argument mismatch; bcy cannot be converted to fw)
-    method bcy.a(hh) is not applicable
-      (argument mismatch; bcy cannot be converted to hh)
-    method bcy.a(hg) is not applicable
-      (argument mismatch; bcy cannot be converted to hg)
-    method bcy.a(hv) is not applicable
-      (argument mismatch; bcy cannot be converted to hv)
-    method bcy.a(gl) is not applicable
-      (argument mismatch; bcy cannot be converted to gl)
-    method bcy.a(hx) is not applicable
-      (argument mismatch; bcy cannot be converted to hx)
-    method bcy.a(hc) is not applicable
-      (argument mismatch; bcy cannot be converted to hc)
-    method bcy.a(gz) is not applicable
-      (argument mismatch; bcy cannot be converted to gz)
-    method bcy.a(gn) is not applicable
-      (argument mismatch; bcy cannot be converted to gn)
-    method bcy.a(gx) is not applicable
-      (argument mismatch; bcy cannot be converted to gx)
-    method bcy.a(fx) is not applicable
-      (argument mismatch; bcy cannot be converted to fx)
-    method bcy.a(gs) is not applicable
-      (argument mismatch; bcy cannot be converted to gs)
-    method bcy.a(hd) is not applicable
-      (argument mismatch; bcy cannot be converted to hd)
-    method bcy.a(gj) is not applicable
-      (argument mismatch; bcy cannot be converted to gj)
-    method bcy.a(gg) is not applicable
-      (argument mismatch; bcy cannot be converted to gg)
-    method bcy.a(hq) is not applicable
-      (argument mismatch; bcy cannot be converted to hq)
-    method bcy.a(hs) is not applicable
-      (argument mismatch; bcy cannot be converted to hs)
-    method bcy.a(hj) is not applicable
-      (argument mismatch; bcy cannot be converted to hj)
-    method bcy.a(hr) is not applicable
-      (argument mismatch; bcy cannot be converted to hr)
-    method bcy.a(gr) is not applicable
-      (argument mismatch; bcy cannot be converted to gr)
-    method bcy.a(ia) is not applicable
-      (argument mismatch; bcy cannot be converted to ia)
-    method bcy.a(UUID) is not applicable
-      (argument mismatch; bcy cannot be converted to UUID)
-    method bcy.a(String) is not applicable
-      (argument mismatch; bcy cannot be converted to String)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05986/bcy$1.java:23: error: no suitable method found for a(bcy)
+                        ^
+    method ave.a(b) is not applicable
+      (argument mismatch; iu cannot be converted to b)
+    method ave.a(InputStream) is not applicable
+      (argument mismatch; iu cannot be converted to InputStream)
+    method ave.a(bmj) is not applicable
+      (argument mismatch; iu cannot be converted to bmj)
+    method ave.a(axu) is not applicable
+      (argument mismatch; iu cannot be converted to axu)
+    method ave.a(long) is not applicable
+      (argument mismatch; iu cannot be converted to long)
+    method ave.a(bdb) is not applicable
+      (argument mismatch; iu cannot be converted to bdb)
+    method ave.a(int) is not applicable
+      (argument mismatch; iu cannot be converted to int)
+    method ave.a(or) is not applicable
+      (argument mismatch; iu cannot be converted to or)
+    method ave.a(bde) is not applicable
+      (argument mismatch; iu cannot be converted to bde)
+    method ave.a(pk) is not applicable
+      (argument mismatch; iu cannot be converted to pk)
+    method ave.<V>a(Callable<V>) is not applicable
+      (cannot infer type-variable(s) V
+        (argument mismatch; iu cannot be converted to Callable<V>))
+    method ave.a(Runnable) is not applicable
+      (argument mismatch; iu cannot be converted to Runnable)
+    method ave.a(boolean) is not applicable
+      (argument mismatch; iu cannot be converted to boolean)
+  where V is a type-variable:
+    V extends Object declared in method <V>a(Callable<V>)
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05986/bcy$1.java:23: error: no suitable method found for a(iu)
       bcy.a(this.this$0).a(new iu(this.val$s1, a.c));
-         ^
-    method bcy.a(gt) is not applicable
-      (argument mismatch; bcy cannot be converted to gt)
-    method bcy.a(fk) is not applicable
-      (argument mismatch; bcy cannot be converted to fk)
-    method bcy.a(fl) is not applicable
-      (argument mismatch; bcy cannot be converted to fl)
-    method bcy.a(fm) is not applicable
-      (argument mismatch; bcy cannot be converted to fm)
-    method bcy.a(fo) is not applicable
-      (argument mismatch; bcy cannot be converted to fo)
-    method bcy.a(hm) is not applicable
-      (argument mismatch; bcy cannot be converted to hm)
-    method bcy.a(hk) is not applicable
-      (argument mismatch; bcy cannot be converted to hk)
-    method bcy.a(fp) is not applicable
-      (argument mismatch; bcy cannot be converted to fp)
-    method bcy.a(hz) is not applicable
-      (argument mismatch; bcy cannot be converted to hz)
-    method bcy.a(hi) is not applicable
-      (argument mismatch; bcy cannot be converted to hi)
-    method bcy.a(gv) is not applicable
-      (argument mismatch; bcy cannot be converted to gv)
-    method bcy.a(hf) is not applicable
-      (argument mismatch; bcy cannot be converted to hf)
-    method bcy.a(hb) is not applicable
-      (argument mismatch; bcy cannot be converted to hb)
-    method bcy.a(fi) is not applicable
-      (argument mismatch; bcy cannot be converted to fi)
-    method bcy.a(fz) is not applicable
-      (argument mismatch; bcy cannot be converted to fz)
-    method bcy.a(go) is not applicable
-      (argument mismatch; bcy cannot be converted to go)
-    method bcy.a(fv) is not applicable
-      (argument mismatch; bcy cannot be converted to fv)
-    method bcy.a(gh) is not applicable
-      (argument mismatch; bcy cannot be converted to gh)
-    method bcy.a(eu) is not applicable
-      (argument mismatch; bcy cannot be converted to eu)
-    method bcy.a(ff) is not applicable
-      (argument mismatch; bcy cannot be converted to ff)
-    method bcy.a(hy) is not applicable
-      (argument mismatch; bcy cannot be converted to hy)
-    method bcy.a(fy) is not applicable
-      (argument mismatch; bcy cannot be converted to fy)
-    method bcy.a(fq) is not applicable
-      (argument mismatch; bcy cannot be converted to fq)
-    method bcy.a(ha) is not applicable
-      (argument mismatch; bcy cannot be converted to ha)
-    method bcy.a(fn) is not applicable
-      (argument mismatch; bcy cannot be converted to fn)
-    method bcy.a(hu) is not applicable
-      (argument mismatch; bcy cannot be converted to hu)
-    method bcy.a(ht) is not applicable
-      (argument mismatch; bcy cannot be converted to ht)
-    method bcy.a(hl) is not applicable
-      (argument mismatch; bcy cannot be converted to hl)
-    method bcy.a(gi) is not applicable
-      (argument mismatch; bcy cannot be converted to gi)
-    method bcy.a(hp) is not applicable
-      (argument mismatch; bcy cannot be converted to hp)
-    method bcy.a(ho) is not applicable
-      (argument mismatch; bcy cannot be converted to ho)
-    method bcy.a(he) is not applicable
-      (argument mismatch; bcy cannot be converted to he)
-    method bcy.a(gk) is not applicable
-      (argument mismatch; bcy cannot be converted to gk)
-    method bcy.a(gc) is not applicable
-      (argument mismatch; bcy cannot be converted to gc)
-    method bcy.a(gf) is not applicable
-      (argument mismatch; bcy cannot be converted to gf)
-    method bcy.a(ga) is not applicable
-      (argument mismatch; bcy cannot be converted to ga)
-    method bcy.a(gd) is not applicable
-      (argument mismatch; bcy cannot be converted to gd)
-    method bcy.a(gw) is not applicable
-      (argument mismatch; bcy cannot be converted to gw)
-    method bcy.a(hw) is not applicable
-      (argument mismatch; bcy cannot be converted to hw)
-    method bcy.a(ft) is not applicable
-      (argument mismatch; bcy cannot be converted to ft)
-    method bcy.a(ge) is not applicable
-      (argument mismatch; bcy cannot be converted to ge)
-    method bcy.a(hn) is not applicable
-      (argument mismatch; bcy cannot be converted to hn)
-    method bcy.a(gb) is not applicable
-      (argument mismatch; bcy cannot be converted to gb)
-    method bcy.a(fu) is not applicable
-      (argument mismatch; bcy cannot be converted to fu)
-    method bcy.a(fs) is not applicable
-      (argument mismatch; bcy cannot be converted to fs)
-    method bcy.a(gp) is not applicable
-      (argument mismatch; bcy cannot be converted to gp)
-    method bcy.a(gm) is not applicable
-      (argument mismatch; bcy cannot be converted to gm)
-    method bcy.a(gu) is not applicable
-      (argument mismatch; bcy cannot be converted to gu)
-    method bcy.a(gq) is not applicable
-      (argument mismatch; bcy cannot be converted to gq)
-    method bcy.a(fr) is not applicable
-      (argument mismatch; bcy cannot be converted to fr)
-    method bcy.a(ib) is not applicable
-      (argument mismatch; bcy cannot be converted to ib)
-    method bcy.a(gy) is not applicable
-      (argument mismatch; bcy cannot be converted to gy)
-    method bcy.a(fw) is not applicable
-      (argument mismatch; bcy cannot be converted to fw)
-    method bcy.a(hh) is not applicable
-      (argument mismatch; bcy cannot be converted to hh)
-    method bcy.a(hg) is not applicable
-      (argument mismatch; bcy cannot be converted to hg)
-    method bcy.a(hv) is not applicable
-      (argument mismatch; bcy cannot be converted to hv)
-    method bcy.a(gl) is not applicable
-      (argument mismatch; bcy cannot be converted to gl)
-    method bcy.a(hx) is not applicable
-      (argument mismatch; bcy cannot be converted to hx)
-    method bcy.a(hc) is not applicable
-      (argument mismatch; bcy cannot be converted to hc)
-    method bcy.a(gz) is not applicable
-      (argument mismatch; bcy cannot be converted to gz)
-    method bcy.a(gn) is not applicable
-      (argument mismatch; bcy cannot be converted to gn)
-    method bcy.a(gx) is not applicable
-      (argument mismatch; bcy cannot be converted to gx)
-    method bcy.a(fx) is not applicable
-      (argument mismatch; bcy cannot be converted to fx)
-    method bcy.a(gs) is not applicable
-      (argument mismatch; bcy cannot be converted to gs)
-    method bcy.a(hd) is not applicable
-      (argument mismatch; bcy cannot be converted to hd)
-    method bcy.a(gj) is not applicable
-      (argument mismatch; bcy cannot be converted to gj)
-    method bcy.a(gg) is not applicable
-      (argument mismatch; bcy cannot be converted to gg)
-    method bcy.a(hq) is not applicable
-      (argument mismatch; bcy cannot be converted to hq)
-    method bcy.a(hs) is not applicable
-      (argument mismatch; bcy cannot be converted to hs)
-    method bcy.a(hj) is not applicable
-      (argument mismatch; bcy cannot be converted to hj)
-    method bcy.a(hr) is not applicable
-      (argument mismatch; bcy cannot be converted to hr)
-    method bcy.a(gr) is not applicable
-      (argument mismatch; bcy cannot be converted to gr)
-    method bcy.a(ia) is not applicable
-      (argument mismatch; bcy cannot be converted to ia)
-    method bcy.a(UUID) is not applicable
-      (argument mismatch; bcy cannot be converted to UUID)
-    method bcy.a(String) is not applicable
-      (argument mismatch; bcy cannot be converted to String)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05987/bcy$2.java:14: error: no suitable method found for a(bcy)
+                        ^
+    method ave.a(b) is not applicable
+      (argument mismatch; iu cannot be converted to b)
+    method ave.a(InputStream) is not applicable
+      (argument mismatch; iu cannot be converted to InputStream)
+    method ave.a(bmj) is not applicable
+      (argument mismatch; iu cannot be converted to bmj)
+    method ave.a(axu) is not applicable
+      (argument mismatch; iu cannot be converted to axu)
+    method ave.a(long) is not applicable
+      (argument mismatch; iu cannot be converted to long)
+    method ave.a(bdb) is not applicable
+      (argument mismatch; iu cannot be converted to bdb)
+    method ave.a(int) is not applicable
+      (argument mismatch; iu cannot be converted to int)
+    method ave.a(or) is not applicable
+      (argument mismatch; iu cannot be converted to or)
+    method ave.a(bde) is not applicable
+      (argument mismatch; iu cannot be converted to bde)
+    method ave.a(pk) is not applicable
+      (argument mismatch; iu cannot be converted to pk)
+    method ave.<V>a(Callable<V>) is not applicable
+      (cannot infer type-variable(s) V
+        (argument mismatch; iu cannot be converted to Callable<V>))
+    method ave.a(Runnable) is not applicable
+      (argument mismatch; iu cannot be converted to Runnable)
+    method ave.a(boolean) is not applicable
+      (argument mismatch; iu cannot be converted to boolean)
+  where V is a type-variable:
+    V extends Object declared in method <V>a(Callable<V>)
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05987/bcy$2.java:14: error: no suitable method found for a(iu)
       bcy.a(this.this$0).a(new iu(this.val$s1, a.a));
-         ^
-    method bcy.a(gt) is not applicable
-      (argument mismatch; bcy cannot be converted to gt)
-    method bcy.a(fk) is not applicable
-      (argument mismatch; bcy cannot be converted to fk)
-    method bcy.a(fl) is not applicable
-      (argument mismatch; bcy cannot be converted to fl)
-    method bcy.a(fm) is not applicable
-      (argument mismatch; bcy cannot be converted to fm)
-    method bcy.a(fo) is not applicable
-      (argument mismatch; bcy cannot be converted to fo)
-    method bcy.a(hm) is not applicable
-      (argument mismatch; bcy cannot be converted to hm)
-    method bcy.a(hk) is not applicable
-      (argument mismatch; bcy cannot be converted to hk)
-    method bcy.a(fp) is not applicable
-      (argument mismatch; bcy cannot be converted to fp)
-    method bcy.a(hz) is not applicable
-      (argument mismatch; bcy cannot be converted to hz)
-    method bcy.a(hi) is not applicable
-      (argument mismatch; bcy cannot be converted to hi)
-    method bcy.a(gv) is not applicable
-      (argument mismatch; bcy cannot be converted to gv)
-    method bcy.a(hf) is not applicable
-      (argument mismatch; bcy cannot be converted to hf)
-    method bcy.a(hb) is not applicable
-      (argument mismatch; bcy cannot be converted to hb)
-    method bcy.a(fi) is not applicable
-      (argument mismatch; bcy cannot be converted to fi)
-    method bcy.a(fz) is not applicable
-      (argument mismatch; bcy cannot be converted to fz)
-    method bcy.a(go) is not applicable
-      (argument mismatch; bcy cannot be converted to go)
-    method bcy.a(fv) is not applicable
-      (argument mismatch; bcy cannot be converted to fv)
-    method bcy.a(gh) is not applicable
-      (argument mismatch; bcy cannot be converted to gh)
-    method bcy.a(eu) is not applicable
-      (argument mismatch; bcy cannot be converted to eu)
-    method bcy.a(ff) is not applicable
-      (argument mismatch; bcy cannot be converted to ff)
-    method bcy.a(hy) is not applicable
-      (argument mismatch; bcy cannot be converted to hy)
-    method bcy.a(fy) is not applicable
-      (argument mismatch; bcy cannot be converted to fy)
-    method bcy.a(fq) is not applicable
-      (argument mismatch; bcy cannot be converted to fq)
-    method bcy.a(ha) is not applicable
-      (argument mismatch; bcy cannot be converted to ha)
-    method bcy.a(fn) is not applicable
-      (argument mismatch; bcy cannot be converted to fn)
-    method bcy.a(hu) is not applicable
-      (argument mismatch; bcy cannot be converted to hu)
-    method bcy.a(ht) is not applicable
-      (argument mismatch; bcy cannot be converted to ht)
-    method bcy.a(hl) is not applicable
-      (argument mismatch; bcy cannot be converted to hl)
-    method bcy.a(gi) is not applicable
-      (argument mismatch; bcy cannot be converted to gi)
-    method bcy.a(hp) is not applicable
-      (argument mismatch; bcy cannot be converted to hp)
-    method bcy.a(ho) is not applicable
-      (argument mismatch; bcy cannot be converted to ho)
-    method bcy.a(he) is not applicable
-      (argument mismatch; bcy cannot be converted to he)
-    method bcy.a(gk) is not applicable
-      (argument mismatch; bcy cannot be converted to gk)
-    method bcy.a(gc) is not applicable
-      (argument mismatch; bcy cannot be converted to gc)
-    method bcy.a(gf) is not applicable
-      (argument mismatch; bcy cannot be converted to gf)
-    method bcy.a(ga) is not applicable
-      (argument mismatch; bcy cannot be converted to ga)
-    method bcy.a(gd) is not applicable
-      (argument mismatch; bcy cannot be converted to gd)
-    method bcy.a(gw) is not applicable
-      (argument mismatch; bcy cannot be converted to gw)
-    method bcy.a(hw) is not applicable
-      (argument mismatch; bcy cannot be converted to hw)
-    method bcy.a(ft) is not applicable
-      (argument mismatch; bcy cannot be converted to ft)
-    method bcy.a(ge) is not applicable
-      (argument mismatch; bcy cannot be converted to ge)
-    method bcy.a(hn) is not applicable
-      (argument mismatch; bcy cannot be converted to hn)
-    method bcy.a(gb) is not applicable
-      (argument mismatch; bcy cannot be converted to gb)
-    method bcy.a(fu) is not applicable
-      (argument mismatch; bcy cannot be converted to fu)
-    method bcy.a(fs) is not applicable
-      (argument mismatch; bcy cannot be converted to fs)
-    method bcy.a(gp) is not applicable
-      (argument mismatch; bcy cannot be converted to gp)
-    method bcy.a(gm) is not applicable
-      (argument mismatch; bcy cannot be converted to gm)
-    method bcy.a(gu) is not applicable
-      (argument mismatch; bcy cannot be converted to gu)
-    method bcy.a(gq) is not applicable
-      (argument mismatch; bcy cannot be converted to gq)
-    method bcy.a(fr) is not applicable
-      (argument mismatch; bcy cannot be converted to fr)
-    method bcy.a(ib) is not applicable
-      (argument mismatch; bcy cannot be converted to ib)
-    method bcy.a(gy) is not applicable
-      (argument mismatch; bcy cannot be converted to gy)
-    method bcy.a(fw) is not applicable
-      (argument mismatch; bcy cannot be converted to fw)
-    method bcy.a(hh) is not applicable
-      (argument mismatch; bcy cannot be converted to hh)
-    method bcy.a(hg) is not applicable
-      (argument mismatch; bcy cannot be converted to hg)
-    method bcy.a(hv) is not applicable
-      (argument mismatch; bcy cannot be converted to hv)
-    method bcy.a(gl) is not applicable
-      (argument mismatch; bcy cannot be converted to gl)
-    method bcy.a(hx) is not applicable
-      (argument mismatch; bcy cannot be converted to hx)
-    method bcy.a(hc) is not applicable
-      (argument mismatch; bcy cannot be converted to hc)
-    method bcy.a(gz) is not applicable
-      (argument mismatch; bcy cannot be converted to gz)
-    method bcy.a(gn) is not applicable
-      (argument mismatch; bcy cannot be converted to gn)
-    method bcy.a(gx) is not applicable
-      (argument mismatch; bcy cannot be converted to gx)
-    method bcy.a(fx) is not applicable
-      (argument mismatch; bcy cannot be converted to fx)
-    method bcy.a(gs) is not applicable
-      (argument mismatch; bcy cannot be converted to gs)
-    method bcy.a(hd) is not applicable
-      (argument mismatch; bcy cannot be converted to hd)
-    method bcy.a(gj) is not applicable
-      (argument mismatch; bcy cannot be converted to gj)
-    method bcy.a(gg) is not applicable
-      (argument mismatch; bcy cannot be converted to gg)
-    method bcy.a(hq) is not applicable
-      (argument mismatch; bcy cannot be converted to hq)
-    method bcy.a(hs) is not applicable
-      (argument mismatch; bcy cannot be converted to hs)
-    method bcy.a(hj) is not applicable
-      (argument mismatch; bcy cannot be converted to hj)
-    method bcy.a(hr) is not applicable
-      (argument mismatch; bcy cannot be converted to hr)
-    method bcy.a(gr) is not applicable
-      (argument mismatch; bcy cannot be converted to gr)
-    method bcy.a(ia) is not applicable
-      (argument mismatch; bcy cannot be converted to ia)
-    method bcy.a(UUID) is not applicable
-      (argument mismatch; bcy cannot be converted to UUID)
-    method bcy.a(String) is not applicable
-      (argument mismatch; bcy cannot be converted to String)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05987/bcy$2.java:18: error: no suitable method found for a(bcy)
+                        ^
+    method ave.a(b) is not applicable
+      (argument mismatch; iu cannot be converted to b)
+    method ave.a(InputStream) is not applicable
+      (argument mismatch; iu cannot be converted to InputStream)
+    method ave.a(bmj) is not applicable
+      (argument mismatch; iu cannot be converted to bmj)
+    method ave.a(axu) is not applicable
+      (argument mismatch; iu cannot be converted to axu)
+    method ave.a(long) is not applicable
+      (argument mismatch; iu cannot be converted to long)
+    method ave.a(bdb) is not applicable
+      (argument mismatch; iu cannot be converted to bdb)
+    method ave.a(int) is not applicable
+      (argument mismatch; iu cannot be converted to int)
+    method ave.a(or) is not applicable
+      (argument mismatch; iu cannot be converted to or)
+    method ave.a(bde) is not applicable
+      (argument mismatch; iu cannot be converted to bde)
+    method ave.a(pk) is not applicable
+      (argument mismatch; iu cannot be converted to pk)
+    method ave.<V>a(Callable<V>) is not applicable
+      (cannot infer type-variable(s) V
+        (argument mismatch; iu cannot be converted to Callable<V>))
+    method ave.a(Runnable) is not applicable
+      (argument mismatch; iu cannot be converted to Runnable)
+    method ave.a(boolean) is not applicable
+      (argument mismatch; iu cannot be converted to boolean)
+  where V is a type-variable:
+    V extends Object declared in method <V>a(Callable<V>)
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05987/bcy$2.java:18: error: no suitable method found for a(iu)
       bcy.a(this.this$0).a(new iu(this.val$s1, a.c));
-         ^
-    method bcy.a(gt) is not applicable
-      (argument mismatch; bcy cannot be converted to gt)
-    method bcy.a(fk) is not applicable
-      (argument mismatch; bcy cannot be converted to fk)
-    method bcy.a(fl) is not applicable
-      (argument mismatch; bcy cannot be converted to fl)
-    method bcy.a(fm) is not applicable
-      (argument mismatch; bcy cannot be converted to fm)
-    method bcy.a(fo) is not applicable
-      (argument mismatch; bcy cannot be converted to fo)
-    method bcy.a(hm) is not applicable
-      (argument mismatch; bcy cannot be converted to hm)
-    method bcy.a(hk) is not applicable
-      (argument mismatch; bcy cannot be converted to hk)
-    method bcy.a(fp) is not applicable
-      (argument mismatch; bcy cannot be converted to fp)
-    method bcy.a(hz) is not applicable
-      (argument mismatch; bcy cannot be converted to hz)
-    method bcy.a(hi) is not applicable
-      (argument mismatch; bcy cannot be converted to hi)
-    method bcy.a(gv) is not applicable
-      (argument mismatch; bcy cannot be converted to gv)
-    method bcy.a(hf) is not applicable
-      (argument mismatch; bcy cannot be converted to hf)
-    method bcy.a(hb) is not applicable
-      (argument mismatch; bcy cannot be converted to hb)
-    method bcy.a(fi) is not applicable
-      (argument mismatch; bcy cannot be converted to fi)
-    method bcy.a(fz) is not applicable
-      (argument mismatch; bcy cannot be converted to fz)
-    method bcy.a(go) is not applicable
-      (argument mismatch; bcy cannot be converted to go)
-    method bcy.a(fv) is not applicable
-      (argument mismatch; bcy cannot be converted to fv)
-    method bcy.a(gh) is not applicable
-      (argument mismatch; bcy cannot be converted to gh)
-    method bcy.a(eu) is not applicable
-      (argument mismatch; bcy cannot be converted to eu)
-    method bcy.a(ff) is not applicable
-      (argument mismatch; bcy cannot be converted to ff)
-    method bcy.a(hy) is not applicable
-      (argument mismatch; bcy cannot be converted to hy)
-    method bcy.a(fy) is not applicable
-      (argument mismatch; bcy cannot be converted to fy)
-    method bcy.a(fq) is not applicable
-      (argument mismatch; bcy cannot be converted to fq)
-    method bcy.a(ha) is not applicable
-      (argument mismatch; bcy cannot be converted to ha)
-    method bcy.a(fn) is not applicable
-      (argument mismatch; bcy cannot be converted to fn)
-    method bcy.a(hu) is not applicable
-      (argument mismatch; bcy cannot be converted to hu)
-    method bcy.a(ht) is not applicable
-      (argument mismatch; bcy cannot be converted to ht)
-    method bcy.a(hl) is not applicable
-      (argument mismatch; bcy cannot be converted to hl)
-    method bcy.a(gi) is not applicable
-      (argument mismatch; bcy cannot be converted to gi)
-    method bcy.a(hp) is not applicable
-      (argument mismatch; bcy cannot be converted to hp)
-    method bcy.a(ho) is not applicable
-      (argument mismatch; bcy cannot be converted to ho)
-    method bcy.a(he) is not applicable
-      (argument mismatch; bcy cannot be converted to he)
-    method bcy.a(gk) is not applicable
-      (argument mismatch; bcy cannot be converted to gk)
-    method bcy.a(gc) is not applicable
-      (argument mismatch; bcy cannot be converted to gc)
-    method bcy.a(gf) is not applicable
-      (argument mismatch; bcy cannot be converted to gf)
-    method bcy.a(ga) is not applicable
-      (argument mismatch; bcy cannot be converted to ga)
-    method bcy.a(gd) is not applicable
-      (argument mismatch; bcy cannot be converted to gd)
-    method bcy.a(gw) is not applicable
-      (argument mismatch; bcy cannot be converted to gw)
-    method bcy.a(hw) is not applicable
-      (argument mismatch; bcy cannot be converted to hw)
-    method bcy.a(ft) is not applicable
-      (argument mismatch; bcy cannot be converted to ft)
-    method bcy.a(ge) is not applicable
-      (argument mismatch; bcy cannot be converted to ge)
-    method bcy.a(hn) is not applicable
-      (argument mismatch; bcy cannot be converted to hn)
-    method bcy.a(gb) is not applicable
-      (argument mismatch; bcy cannot be converted to gb)
-    method bcy.a(fu) is not applicable
-      (argument mismatch; bcy cannot be converted to fu)
-    method bcy.a(fs) is not applicable
-      (argument mismatch; bcy cannot be converted to fs)
-    method bcy.a(gp) is not applicable
-      (argument mismatch; bcy cannot be converted to gp)
-    method bcy.a(gm) is not applicable
-      (argument mismatch; bcy cannot be converted to gm)
-    method bcy.a(gu) is not applicable
-      (argument mismatch; bcy cannot be converted to gu)
-    method bcy.a(gq) is not applicable
-      (argument mismatch; bcy cannot be converted to gq)
-    method bcy.a(fr) is not applicable
-      (argument mismatch; bcy cannot be converted to fr)
-    method bcy.a(ib) is not applicable
-      (argument mismatch; bcy cannot be converted to ib)
-    method bcy.a(gy) is not applicable
-      (argument mismatch; bcy cannot be converted to gy)
-    method bcy.a(fw) is not applicable
-      (argument mismatch; bcy cannot be converted to fw)
-    method bcy.a(hh) is not applicable
-      (argument mismatch; bcy cannot be converted to hh)
-    method bcy.a(hg) is not applicable
-      (argument mismatch; bcy cannot be converted to hg)
-    method bcy.a(hv) is not applicable
-      (argument mismatch; bcy cannot be converted to hv)
-    method bcy.a(gl) is not applicable
-      (argument mismatch; bcy cannot be converted to gl)
-    method bcy.a(hx) is not applicable
-      (argument mismatch; bcy cannot be converted to hx)
-    method bcy.a(hc) is not applicable
-      (argument mismatch; bcy cannot be converted to hc)
-    method bcy.a(gz) is not applicable
-      (argument mismatch; bcy cannot be converted to gz)
-    method bcy.a(gn) is not applicable
-      (argument mismatch; bcy cannot be converted to gn)
-    method bcy.a(gx) is not applicable
-      (argument mismatch; bcy cannot be converted to gx)
-    method bcy.a(fx) is not applicable
-      (argument mismatch; bcy cannot be converted to fx)
-    method bcy.a(gs) is not applicable
-      (argument mismatch; bcy cannot be converted to gs)
-    method bcy.a(hd) is not applicable
-      (argument mismatch; bcy cannot be converted to hd)
-    method bcy.a(gj) is not applicable
-      (argument mismatch; bcy cannot be converted to gj)
-    method bcy.a(gg) is not applicable
-      (argument mismatch; bcy cannot be converted to gg)
-    method bcy.a(hq) is not applicable
-      (argument mismatch; bcy cannot be converted to hq)
-    method bcy.a(hs) is not applicable
-      (argument mismatch; bcy cannot be converted to hs)
-    method bcy.a(hj) is not applicable
-      (argument mismatch; bcy cannot be converted to hj)
-    method bcy.a(hr) is not applicable
-      (argument mismatch; bcy cannot be converted to hr)
-    method bcy.a(gr) is not applicable
-      (argument mismatch; bcy cannot be converted to gr)
-    method bcy.a(ia) is not applicable
-      (argument mismatch; bcy cannot be converted to ia)
-    method bcy.a(UUID) is not applicable
-      (argument mismatch; bcy cannot be converted to UUID)
-    method bcy.a(String) is not applicable
-      (argument mismatch; bcy cannot be converted to String)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05988/bcy$3$1$1.java:12: error: no suitable method found for a(bcy)
+                        ^
+    method ave.a(b) is not applicable
+      (argument mismatch; iu cannot be converted to b)
+    method ave.a(InputStream) is not applicable
+      (argument mismatch; iu cannot be converted to InputStream)
+    method ave.a(bmj) is not applicable
+      (argument mismatch; iu cannot be converted to bmj)
+    method ave.a(axu) is not applicable
+      (argument mismatch; iu cannot be converted to axu)
+    method ave.a(long) is not applicable
+      (argument mismatch; iu cannot be converted to long)
+    method ave.a(bdb) is not applicable
+      (argument mismatch; iu cannot be converted to bdb)
+    method ave.a(int) is not applicable
+      (argument mismatch; iu cannot be converted to int)
+    method ave.a(or) is not applicable
+      (argument mismatch; iu cannot be converted to or)
+    method ave.a(bde) is not applicable
+      (argument mismatch; iu cannot be converted to bde)
+    method ave.a(pk) is not applicable
+      (argument mismatch; iu cannot be converted to pk)
+    method ave.<V>a(Callable<V>) is not applicable
+      (cannot infer type-variable(s) V
+        (argument mismatch; iu cannot be converted to Callable<V>))
+    method ave.a(Runnable) is not applicable
+      (argument mismatch; iu cannot be converted to Runnable)
+    method ave.a(boolean) is not applicable
+      (argument mismatch; iu cannot be converted to boolean)
+  where V is a type-variable:
+    V extends Object declared in method <V>a(Callable<V>)
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05988/bcy$3$1$1.java:12: error: no suitable method found for a(iu)
       bcy.a(this.this$2.this$1.this$0).a(new iu(this.this$2.this$1.val$s1, a.a));
-         ^
-    method bcy.a(gt) is not applicable
-      (argument mismatch; bcy cannot be converted to gt)
-    method bcy.a(fk) is not applicable
-      (argument mismatch; bcy cannot be converted to fk)
-    method bcy.a(fl) is not applicable
-      (argument mismatch; bcy cannot be converted to fl)
-    method bcy.a(fm) is not applicable
-      (argument mismatch; bcy cannot be converted to fm)
-    method bcy.a(fo) is not applicable
-      (argument mismatch; bcy cannot be converted to fo)
-    method bcy.a(hm) is not applicable
-      (argument mismatch; bcy cannot be converted to hm)
-    method bcy.a(hk) is not applicable
-      (argument mismatch; bcy cannot be converted to hk)
-    method bcy.a(fp) is not applicable
-      (argument mismatch; bcy cannot be converted to fp)
-    method bcy.a(hz) is not applicable
-      (argument mismatch; bcy cannot be converted to hz)
-    method bcy.a(hi) is not applicable
-      (argument mismatch; bcy cannot be converted to hi)
-    method bcy.a(gv) is not applicable
-      (argument mismatch; bcy cannot be converted to gv)
-    method bcy.a(hf) is not applicable
-      (argument mismatch; bcy cannot be converted to hf)
-    method bcy.a(hb) is not applicable
-      (argument mismatch; bcy cannot be converted to hb)
-    method bcy.a(fi) is not applicable
-      (argument mismatch; bcy cannot be converted to fi)
-    method bcy.a(fz) is not applicable
-      (argument mismatch; bcy cannot be converted to fz)
-    method bcy.a(go) is not applicable
-      (argument mismatch; bcy cannot be converted to go)
-    method bcy.a(fv) is not applicable
-      (argument mismatch; bcy cannot be converted to fv)
-    method bcy.a(gh) is not applicable
-      (argument mismatch; bcy cannot be converted to gh)
-    method bcy.a(eu) is not applicable
-      (argument mismatch; bcy cannot be converted to eu)
-    method bcy.a(ff) is not applicable
-      (argument mismatch; bcy cannot be converted to ff)
-    method bcy.a(hy) is not applicable
-      (argument mismatch; bcy cannot be converted to hy)
-    method bcy.a(fy) is not applicable
-      (argument mismatch; bcy cannot be converted to fy)
-    method bcy.a(fq) is not applicable
-      (argument mismatch; bcy cannot be converted to fq)
-    method bcy.a(ha) is not applicable
-      (argument mismatch; bcy cannot be converted to ha)
-    method bcy.a(fn) is not applicable
-      (argument mismatch; bcy cannot be converted to fn)
-    method bcy.a(hu) is not applicable
-      (argument mismatch; bcy cannot be converted to hu)
-    method bcy.a(ht) is not applicable
-      (argument mismatch; bcy cannot be converted to ht)
-    method bcy.a(hl) is not applicable
-      (argument mismatch; bcy cannot be converted to hl)
-    method bcy.a(gi) is not applicable
-      (argument mismatch; bcy cannot be converted to gi)
-    method bcy.a(hp) is not applicable
-      (argument mismatch; bcy cannot be converted to hp)
-    method bcy.a(ho) is not applicable
-      (argument mismatch; bcy cannot be converted to ho)
-    method bcy.a(he) is not applicable
-      (argument mismatch; bcy cannot be converted to he)
-    method bcy.a(gk) is not applicable
-      (argument mismatch; bcy cannot be converted to gk)
-    method bcy.a(gc) is not applicable
-      (argument mismatch; bcy cannot be converted to gc)
-    method bcy.a(gf) is not applicable
-      (argument mismatch; bcy cannot be converted to gf)
-    method bcy.a(ga) is not applicable
-      (argument mismatch; bcy cannot be converted to ga)
-    method bcy.a(gd) is not applicable
-      (argument mismatch; bcy cannot be converted to gd)
-    method bcy.a(gw) is not applicable
-      (argument mismatch; bcy cannot be converted to gw)
-    method bcy.a(hw) is not applicable
-      (argument mismatch; bcy cannot be converted to hw)
-    method bcy.a(ft) is not applicable
-      (argument mismatch; bcy cannot be converted to ft)
-    method bcy.a(ge) is not applicable
-      (argument mismatch; bcy cannot be converted to ge)
-    method bcy.a(hn) is not applicable
-      (argument mismatch; bcy cannot be converted to hn)
-    method bcy.a(gb) is not applicable
-      (argument mismatch; bcy cannot be converted to gb)
-    method bcy.a(fu) is not applicable
-      (argument mismatch; bcy cannot be converted to fu)
-    method bcy.a(fs) is not applicable
-      (argument mismatch; bcy cannot be converted to fs)
-    method bcy.a(gp) is not applicable
-      (argument mismatch; bcy cannot be converted to gp)
-    method bcy.a(gm) is not applicable
-      (argument mismatch; bcy cannot be converted to gm)
-    method bcy.a(gu) is not applicable
-      (argument mismatch; bcy cannot be converted to gu)
-    method bcy.a(gq) is not applicable
-      (argument mismatch; bcy cannot be converted to gq)
-    method bcy.a(fr) is not applicable
-      (argument mismatch; bcy cannot be converted to fr)
-    method bcy.a(ib) is not applicable
-      (argument mismatch; bcy cannot be converted to ib)
-    method bcy.a(gy) is not applicable
-      (argument mismatch; bcy cannot be converted to gy)
-    method bcy.a(fw) is not applicable
-      (argument mismatch; bcy cannot be converted to fw)
-    method bcy.a(hh) is not applicable
-      (argument mismatch; bcy cannot be converted to hh)
-    method bcy.a(hg) is not applicable
-      (argument mismatch; bcy cannot be converted to hg)
-    method bcy.a(hv) is not applicable
-      (argument mismatch; bcy cannot be converted to hv)
-    method bcy.a(gl) is not applicable
-      (argument mismatch; bcy cannot be converted to gl)
-    method bcy.a(hx) is not applicable
-      (argument mismatch; bcy cannot be converted to hx)
-    method bcy.a(hc) is not applicable
-      (argument mismatch; bcy cannot be converted to hc)
-    method bcy.a(gz) is not applicable
-      (argument mismatch; bcy cannot be converted to gz)
-    method bcy.a(gn) is not applicable
-      (argument mismatch; bcy cannot be converted to gn)
-    method bcy.a(gx) is not applicable
-      (argument mismatch; bcy cannot be converted to gx)
-    method bcy.a(fx) is not applicable
-      (argument mismatch; bcy cannot be converted to fx)
-    method bcy.a(gs) is not applicable
-      (argument mismatch; bcy cannot be converted to gs)
-    method bcy.a(hd) is not applicable
-      (argument mismatch; bcy cannot be converted to hd)
-    method bcy.a(gj) is not applicable
-      (argument mismatch; bcy cannot be converted to gj)
-    method bcy.a(gg) is not applicable
-      (argument mismatch; bcy cannot be converted to gg)
-    method bcy.a(hq) is not applicable
-      (argument mismatch; bcy cannot be converted to hq)
-    method bcy.a(hs) is not applicable
-      (argument mismatch; bcy cannot be converted to hs)
-    method bcy.a(hj) is not applicable
-      (argument mismatch; bcy cannot be converted to hj)
-    method bcy.a(hr) is not applicable
-      (argument mismatch; bcy cannot be converted to hr)
-    method bcy.a(gr) is not applicable
-      (argument mismatch; bcy cannot be converted to gr)
-    method bcy.a(ia) is not applicable
-      (argument mismatch; bcy cannot be converted to ia)
-    method bcy.a(UUID) is not applicable
-      (argument mismatch; bcy cannot be converted to UUID)
-    method bcy.a(String) is not applicable
-      (argument mismatch; bcy cannot be converted to String)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05988/bcy$3$1$1.java:16: error: no suitable method found for a(bcy)
+                                      ^
+    method ave.a(b) is not applicable
+      (argument mismatch; iu cannot be converted to b)
+    method ave.a(InputStream) is not applicable
+      (argument mismatch; iu cannot be converted to InputStream)
+    method ave.a(bmj) is not applicable
+      (argument mismatch; iu cannot be converted to bmj)
+    method ave.a(axu) is not applicable
+      (argument mismatch; iu cannot be converted to axu)
+    method ave.a(long) is not applicable
+      (argument mismatch; iu cannot be converted to long)
+    method ave.a(bdb) is not applicable
+      (argument mismatch; iu cannot be converted to bdb)
+    method ave.a(int) is not applicable
+      (argument mismatch; iu cannot be converted to int)
+    method ave.a(or) is not applicable
+      (argument mismatch; iu cannot be converted to or)
+    method ave.a(bde) is not applicable
+      (argument mismatch; iu cannot be converted to bde)
+    method ave.a(pk) is not applicable
+      (argument mismatch; iu cannot be converted to pk)
+    method ave.<V>a(Callable<V>) is not applicable
+      (cannot infer type-variable(s) V
+        (argument mismatch; iu cannot be converted to Callable<V>))
+    method ave.a(Runnable) is not applicable
+      (argument mismatch; iu cannot be converted to Runnable)
+    method ave.a(boolean) is not applicable
+      (argument mismatch; iu cannot be converted to boolean)
+  where V is a type-variable:
+    V extends Object declared in method <V>a(Callable<V>)
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05988/bcy$3$1$1.java:16: error: no suitable method found for a(iu)
       bcy.a(this.this$2.this$1.this$0).a(new iu(this.this$2.this$1.val$s1, a.c));
-         ^
-    method bcy.a(gt) is not applicable
-      (argument mismatch; bcy cannot be converted to gt)
-    method bcy.a(fk) is not applicable
-      (argument mismatch; bcy cannot be converted to fk)
-    method bcy.a(fl) is not applicable
-      (argument mismatch; bcy cannot be converted to fl)
-    method bcy.a(fm) is not applicable
-      (argument mismatch; bcy cannot be converted to fm)
-    method bcy.a(fo) is not applicable
-      (argument mismatch; bcy cannot be converted to fo)
-    method bcy.a(hm) is not applicable
-      (argument mismatch; bcy cannot be converted to hm)
-    method bcy.a(hk) is not applicable
-      (argument mismatch; bcy cannot be converted to hk)
-    method bcy.a(fp) is not applicable
-      (argument mismatch; bcy cannot be converted to fp)
-    method bcy.a(hz) is not applicable
-      (argument mismatch; bcy cannot be converted to hz)
-    method bcy.a(hi) is not applicable
-      (argument mismatch; bcy cannot be converted to hi)
-    method bcy.a(gv) is not applicable
-      (argument mismatch; bcy cannot be converted to gv)
-    method bcy.a(hf) is not applicable
-      (argument mismatch; bcy cannot be converted to hf)
-    method bcy.a(hb) is not applicable
-      (argument mismatch; bcy cannot be converted to hb)
-    method bcy.a(fi) is not applicable
-      (argument mismatch; bcy cannot be converted to fi)
-    method bcy.a(fz) is not applicable
-      (argument mismatch; bcy cannot be converted to fz)
-    method bcy.a(go) is not applicable
-      (argument mismatch; bcy cannot be converted to go)
-    method bcy.a(fv) is not applicable
-      (argument mismatch; bcy cannot be converted to fv)
-    method bcy.a(gh) is not applicable
-      (argument mismatch; bcy cannot be converted to gh)
-    method bcy.a(eu) is not applicable
-      (argument mismatch; bcy cannot be converted to eu)
-    method bcy.a(ff) is not applicable
-      (argument mismatch; bcy cannot be converted to ff)
-    method bcy.a(hy) is not applicable
-      (argument mismatch; bcy cannot be converted to hy)
-    method bcy.a(fy) is not applicable
-      (argument mismatch; bcy cannot be converted to fy)
-    method bcy.a(fq) is not applicable
-      (argument mismatch; bcy cannot be converted to fq)
-    method bcy.a(ha) is not applicable
-      (argument mismatch; bcy cannot be converted to ha)
-    method bcy.a(fn) is not applicable
-      (argument mismatch; bcy cannot be converted to fn)
-    method bcy.a(hu) is not applicable
-      (argument mismatch; bcy cannot be converted to hu)
-    method bcy.a(ht) is not applicable
-      (argument mismatch; bcy cannot be converted to ht)
-    method bcy.a(hl) is not applicable
-      (argument mismatch; bcy cannot be converted to hl)
-    method bcy.a(gi) is not applicable
-      (argument mismatch; bcy cannot be converted to gi)
-    method bcy.a(hp) is not applicable
-      (argument mismatch; bcy cannot be converted to hp)
-    method bcy.a(ho) is not applicable
-      (argument mismatch; bcy cannot be converted to ho)
-    method bcy.a(he) is not applicable
-      (argument mismatch; bcy cannot be converted to he)
-    method bcy.a(gk) is not applicable
-      (argument mismatch; bcy cannot be converted to gk)
-    method bcy.a(gc) is not applicable
-      (argument mismatch; bcy cannot be converted to gc)
-    method bcy.a(gf) is not applicable
-      (argument mismatch; bcy cannot be converted to gf)
-    method bcy.a(ga) is not applicable
-      (argument mismatch; bcy cannot be converted to ga)
-    method bcy.a(gd) is not applicable
-      (argument mismatch; bcy cannot be converted to gd)
-    method bcy.a(gw) is not applicable
-      (argument mismatch; bcy cannot be converted to gw)
-    method bcy.a(hw) is not applicable
-      (argument mismatch; bcy cannot be converted to hw)
-    method bcy.a(ft) is not applicable
-      (argument mismatch; bcy cannot be converted to ft)
-    method bcy.a(ge) is not applicable
-      (argument mismatch; bcy cannot be converted to ge)
-    method bcy.a(hn) is not applicable
-      (argument mismatch; bcy cannot be converted to hn)
-    method bcy.a(gb) is not applicable
-      (argument mismatch; bcy cannot be converted to gb)
-    method bcy.a(fu) is not applicable
-      (argument mismatch; bcy cannot be converted to fu)
-    method bcy.a(fs) is not applicable
-      (argument mismatch; bcy cannot be converted to fs)
-    method bcy.a(gp) is not applicable
-      (argument mismatch; bcy cannot be converted to gp)
-    method bcy.a(gm) is not applicable
-      (argument mismatch; bcy cannot be converted to gm)
-    method bcy.a(gu) is not applicable
-      (argument mismatch; bcy cannot be converted to gu)
-    method bcy.a(gq) is not applicable
-      (argument mismatch; bcy cannot be converted to gq)
-    method bcy.a(fr) is not applicable
-      (argument mismatch; bcy cannot be converted to fr)
-    method bcy.a(ib) is not applicable
-      (argument mismatch; bcy cannot be converted to ib)
-    method bcy.a(gy) is not applicable
-      (argument mismatch; bcy cannot be converted to gy)
-    method bcy.a(fw) is not applicable
-      (argument mismatch; bcy cannot be converted to fw)
-    method bcy.a(hh) is not applicable
-      (argument mismatch; bcy cannot be converted to hh)
-    method bcy.a(hg) is not applicable
-      (argument mismatch; bcy cannot be converted to hg)
-    method bcy.a(hv) is not applicable
-      (argument mismatch; bcy cannot be converted to hv)
-    method bcy.a(gl) is not applicable
-      (argument mismatch; bcy cannot be converted to gl)
-    method bcy.a(hx) is not applicable
-      (argument mismatch; bcy cannot be converted to hx)
-    method bcy.a(hc) is not applicable
-      (argument mismatch; bcy cannot be converted to hc)
-    method bcy.a(gz) is not applicable
-      (argument mismatch; bcy cannot be converted to gz)
-    method bcy.a(gn) is not applicable
-      (argument mismatch; bcy cannot be converted to gn)
-    method bcy.a(gx) is not applicable
-      (argument mismatch; bcy cannot be converted to gx)
-    method bcy.a(fx) is not applicable
-      (argument mismatch; bcy cannot be converted to fx)
-    method bcy.a(gs) is not applicable
-      (argument mismatch; bcy cannot be converted to gs)
-    method bcy.a(hd) is not applicable
-      (argument mismatch; bcy cannot be converted to hd)
-    method bcy.a(gj) is not applicable
-      (argument mismatch; bcy cannot be converted to gj)
-    method bcy.a(gg) is not applicable
-      (argument mismatch; bcy cannot be converted to gg)
-    method bcy.a(hq) is not applicable
-      (argument mismatch; bcy cannot be converted to hq)
-    method bcy.a(hs) is not applicable
-      (argument mismatch; bcy cannot be converted to hs)
-    method bcy.a(hj) is not applicable
-      (argument mismatch; bcy cannot be converted to hj)
-    method bcy.a(hr) is not applicable
-      (argument mismatch; bcy cannot be converted to hr)
-    method bcy.a(gr) is not applicable
-      (argument mismatch; bcy cannot be converted to gr)
-    method bcy.a(ia) is not applicable
-      (argument mismatch; bcy cannot be converted to ia)
-    method bcy.a(UUID) is not applicable
-      (argument mismatch; bcy cannot be converted to UUID)
-    method bcy.a(String) is not applicable
-      (argument mismatch; bcy cannot be converted to String)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05989/bcy$3$1.java:12: error: no suitable method found for a(bcy,ave)
-      bcy.a(this.this$1.this$0, ave.A());
-         ^
-    method bcy.a(gt) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(fk) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(fl) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(fm) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(fo) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(hm) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(hk) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(fp) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(hz) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(hi) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(gv) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(hf) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(hb) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(fi) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(fz) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(go) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(fv) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(gh) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(eu) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(ff) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(hy) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(fy) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(fq) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(ha) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(fn) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(hu) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(ht) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(hl) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(gi) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(hp) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(ho) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(he) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(gk) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(gc) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(gf) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(ga) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(gd) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(gw) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(hw) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(ft) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(ge) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(hn) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(gb) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(fu) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(fs) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(gp) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(gm) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(gu) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(gq) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(fr) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(ib) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(gy) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(fw) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(hh) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(hg) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(hv) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(gl) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(hx) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(hc) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(gz) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(gn) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(gx) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(fx) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(gs) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(hd) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(gj) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(gg) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(hq) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(hs) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(hj) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(hr) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(gr) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(ia) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a() is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(UUID) is not applicable
-      (actual and formal argument lists differ in length)
-    method bcy.a(String) is not applicable
-      (actual and formal argument lists differ in length)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05989/bcy$3$1.java:14: error: method b in class bcy cannot be applied to given types;
-         if (bcy.b(this.this$1.this$0).D() != null) {
-                ^
-  required: no arguments
-  found:    bcy
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05989/bcy$3$1.java:15: error: method b in class bcy cannot be applied to given types;
-            bcy.b(this.this$1.this$0).D().a(bdeANames.a);
-               ^
-  required: no arguments
-  found:    bcy
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05989/bcy$3$1.java:18: error: no suitable method found for a(bcy)
+                                      ^
+    method ave.a(b) is not applicable
+      (argument mismatch; iu cannot be converted to b)
+    method ave.a(InputStream) is not applicable
+      (argument mismatch; iu cannot be converted to InputStream)
+    method ave.a(bmj) is not applicable
+      (argument mismatch; iu cannot be converted to bmj)
+    method ave.a(axu) is not applicable
+      (argument mismatch; iu cannot be converted to axu)
+    method ave.a(long) is not applicable
+      (argument mismatch; iu cannot be converted to long)
+    method ave.a(bdb) is not applicable
+      (argument mismatch; iu cannot be converted to bdb)
+    method ave.a(int) is not applicable
+      (argument mismatch; iu cannot be converted to int)
+    method ave.a(or) is not applicable
+      (argument mismatch; iu cannot be converted to or)
+    method ave.a(bde) is not applicable
+      (argument mismatch; iu cannot be converted to bde)
+    method ave.a(pk) is not applicable
+      (argument mismatch; iu cannot be converted to pk)
+    method ave.<V>a(Callable<V>) is not applicable
+      (cannot infer type-variable(s) V
+        (argument mismatch; iu cannot be converted to Callable<V>))
+    method ave.a(Runnable) is not applicable
+      (argument mismatch; iu cannot be converted to Runnable)
+    method ave.a(boolean) is not applicable
+      (argument mismatch; iu cannot be converted to boolean)
+  where V is a type-variable:
+    V extends Object declared in method <V>a(Callable<V>)
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05989/bcy$3$1.java:18: error: no suitable method found for a(iu)
          bcy.a(this.this$1.this$0).a(new iu(this.this$1.val$s1, a.d));
-            ^
-    method bcy.a(gt) is not applicable
-      (argument mismatch; bcy cannot be converted to gt)
-    method bcy.a(fk) is not applicable
-      (argument mismatch; bcy cannot be converted to fk)
-    method bcy.a(fl) is not applicable
-      (argument mismatch; bcy cannot be converted to fl)
-    method bcy.a(fm) is not applicable
-      (argument mismatch; bcy cannot be converted to fm)
-    method bcy.a(fo) is not applicable
-      (argument mismatch; bcy cannot be converted to fo)
-    method bcy.a(hm) is not applicable
-      (argument mismatch; bcy cannot be converted to hm)
-    method bcy.a(hk) is not applicable
-      (argument mismatch; bcy cannot be converted to hk)
-    method bcy.a(fp) is not applicable
-      (argument mismatch; bcy cannot be converted to fp)
-    method bcy.a(hz) is not applicable
-      (argument mismatch; bcy cannot be converted to hz)
-    method bcy.a(hi) is not applicable
-      (argument mismatch; bcy cannot be converted to hi)
-    method bcy.a(gv) is not applicable
-      (argument mismatch; bcy cannot be converted to gv)
-    method bcy.a(hf) is not applicable
-      (argument mismatch; bcy cannot be converted to hf)
-    method bcy.a(hb) is not applicable
-      (argument mismatch; bcy cannot be converted to hb)
-    method bcy.a(fi) is not applicable
-      (argument mismatch; bcy cannot be converted to fi)
-    method bcy.a(fz) is not applicable
-      (argument mismatch; bcy cannot be converted to fz)
-    method bcy.a(go) is not applicable
-      (argument mismatch; bcy cannot be converted to go)
-    method bcy.a(fv) is not applicable
-      (argument mismatch; bcy cannot be converted to fv)
-    method bcy.a(gh) is not applicable
-      (argument mismatch; bcy cannot be converted to gh)
-    method bcy.a(eu) is not applicable
-      (argument mismatch; bcy cannot be converted to eu)
-    method bcy.a(ff) is not applicable
-      (argument mismatch; bcy cannot be converted to ff)
-    method bcy.a(hy) is not applicable
-      (argument mismatch; bcy cannot be converted to hy)
-    method bcy.a(fy) is not applicable
-      (argument mismatch; bcy cannot be converted to fy)
-    method bcy.a(fq) is not applicable
-      (argument mismatch; bcy cannot be converted to fq)
-    method bcy.a(ha) is not applicable
-      (argument mismatch; bcy cannot be converted to ha)
-    method bcy.a(fn) is not applicable
-      (argument mismatch; bcy cannot be converted to fn)
-    method bcy.a(hu) is not applicable
-      (argument mismatch; bcy cannot be converted to hu)
-    method bcy.a(ht) is not applicable
-      (argument mismatch; bcy cannot be converted to ht)
-    method bcy.a(hl) is not applicable
-      (argument mismatch; bcy cannot be converted to hl)
-    method bcy.a(gi) is not applicable
-      (argument mismatch; bcy cannot be converted to gi)
-    method bcy.a(hp) is not applicable
-      (argument mismatch; bcy cannot be converted to hp)
-    method bcy.a(ho) is not applicable
-      (argument mismatch; bcy cannot be converted to ho)
-    method bcy.a(he) is not applicable
-      (argument mismatch; bcy cannot be converted to he)
-    method bcy.a(gk) is not applicable
-      (argument mismatch; bcy cannot be converted to gk)
-    method bcy.a(gc) is not applicable
-      (argument mismatch; bcy cannot be converted to gc)
-    method bcy.a(gf) is not applicable
-      (argument mismatch; bcy cannot be converted to gf)
-    method bcy.a(ga) is not applicable
-      (argument mismatch; bcy cannot be converted to ga)
-    method bcy.a(gd) is not applicable
-      (argument mismatch; bcy cannot be converted to gd)
-    method bcy.a(gw) is not applicable
-      (argument mismatch; bcy cannot be converted to gw)
-    method bcy.a(hw) is not applicable
-      (argument mismatch; bcy cannot be converted to hw)
-    method bcy.a(ft) is not applicable
-      (argument mismatch; bcy cannot be converted to ft)
-    method bcy.a(ge) is not applicable
-      (argument mismatch; bcy cannot be converted to ge)
-    method bcy.a(hn) is not applicable
-      (argument mismatch; bcy cannot be converted to hn)
-    method bcy.a(gb) is not applicable
-      (argument mismatch; bcy cannot be converted to gb)
-    method bcy.a(fu) is not applicable
-      (argument mismatch; bcy cannot be converted to fu)
-    method bcy.a(fs) is not applicable
-      (argument mismatch; bcy cannot be converted to fs)
-    method bcy.a(gp) is not applicable
-      (argument mismatch; bcy cannot be converted to gp)
-    method bcy.a(gm) is not applicable
-      (argument mismatch; bcy cannot be converted to gm)
-    method bcy.a(gu) is not applicable
-      (argument mismatch; bcy cannot be converted to gu)
-    method bcy.a(gq) is not applicable
-      (argument mismatch; bcy cannot be converted to gq)
-    method bcy.a(fr) is not applicable
-      (argument mismatch; bcy cannot be converted to fr)
-    method bcy.a(ib) is not applicable
-      (argument mismatch; bcy cannot be converted to ib)
-    method bcy.a(gy) is not applicable
-      (argument mismatch; bcy cannot be converted to gy)
-    method bcy.a(fw) is not applicable
-      (argument mismatch; bcy cannot be converted to fw)
-    method bcy.a(hh) is not applicable
-      (argument mismatch; bcy cannot be converted to hh)
-    method bcy.a(hg) is not applicable
-      (argument mismatch; bcy cannot be converted to hg)
-    method bcy.a(hv) is not applicable
-      (argument mismatch; bcy cannot be converted to hv)
-    method bcy.a(gl) is not applicable
-      (argument mismatch; bcy cannot be converted to gl)
-    method bcy.a(hx) is not applicable
-      (argument mismatch; bcy cannot be converted to hx)
-    method bcy.a(hc) is not applicable
-      (argument mismatch; bcy cannot be converted to hc)
-    method bcy.a(gz) is not applicable
-      (argument mismatch; bcy cannot be converted to gz)
-    method bcy.a(gn) is not applicable
-      (argument mismatch; bcy cannot be converted to gn)
-    method bcy.a(gx) is not applicable
-      (argument mismatch; bcy cannot be converted to gx)
-    method bcy.a(fx) is not applicable
-      (argument mismatch; bcy cannot be converted to fx)
-    method bcy.a(gs) is not applicable
-      (argument mismatch; bcy cannot be converted to gs)
-    method bcy.a(hd) is not applicable
-      (argument mismatch; bcy cannot be converted to hd)
-    method bcy.a(gj) is not applicable
-      (argument mismatch; bcy cannot be converted to gj)
-    method bcy.a(gg) is not applicable
-      (argument mismatch; bcy cannot be converted to gg)
-    method bcy.a(hq) is not applicable
-      (argument mismatch; bcy cannot be converted to hq)
-    method bcy.a(hs) is not applicable
-      (argument mismatch; bcy cannot be converted to hs)
-    method bcy.a(hj) is not applicable
-      (argument mismatch; bcy cannot be converted to hj)
-    method bcy.a(hr) is not applicable
-      (argument mismatch; bcy cannot be converted to hr)
-    method bcy.a(gr) is not applicable
-      (argument mismatch; bcy cannot be converted to gr)
-    method bcy.a(ia) is not applicable
-      (argument mismatch; bcy cannot be converted to ia)
-    method bcy.a(UUID) is not applicable
-      (argument mismatch; bcy cannot be converted to UUID)
-    method bcy.a(String) is not applicable
-      (argument mismatch; bcy cannot be converted to String)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05989/bcy$3$1.java:19: error: method b in class bcy cannot be applied to given types;
-         Futures.addCallback(bcy.b(this.this$1.this$0).R().a(this.this$1.val$s, this.this$1.val$s1), new bcy$3$1$1(this));
-                                ^
-  required: no arguments
-  found:    bcy
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05989/bcy$3$1.java:21: error: method b in class bcy cannot be applied to given types;
-         if (bcy.b(this.this$1.this$0).D() != null) {
-                ^
-  required: no arguments
-  found:    bcy
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05989/bcy$3$1.java:22: error: method b in class bcy cannot be applied to given types;
-            bcy.b(this.this$1.this$0).D().a(bdeANames.b);
-               ^
-  required: no arguments
-  found:    bcy
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05989/bcy$3$1.java:25: error: no suitable method found for a(bcy)
+                                  ^
+    method ave.a(b) is not applicable
+      (argument mismatch; iu cannot be converted to b)
+    method ave.a(InputStream) is not applicable
+      (argument mismatch; iu cannot be converted to InputStream)
+    method ave.a(bmj) is not applicable
+      (argument mismatch; iu cannot be converted to bmj)
+    method ave.a(axu) is not applicable
+      (argument mismatch; iu cannot be converted to axu)
+    method ave.a(long) is not applicable
+      (argument mismatch; iu cannot be converted to long)
+    method ave.a(bdb) is not applicable
+      (argument mismatch; iu cannot be converted to bdb)
+    method ave.a(int) is not applicable
+      (argument mismatch; iu cannot be converted to int)
+    method ave.a(or) is not applicable
+      (argument mismatch; iu cannot be converted to or)
+    method ave.a(bde) is not applicable
+      (argument mismatch; iu cannot be converted to bde)
+    method ave.a(pk) is not applicable
+      (argument mismatch; iu cannot be converted to pk)
+    method ave.<V>a(Callable<V>) is not applicable
+      (cannot infer type-variable(s) V
+        (argument mismatch; iu cannot be converted to Callable<V>))
+    method ave.a(Runnable) is not applicable
+      (argument mismatch; iu cannot be converted to Runnable)
+    method ave.a(boolean) is not applicable
+      (argument mismatch; iu cannot be converted to boolean)
+  where V is a type-variable:
+    V extends Object declared in method <V>a(Callable<V>)
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05989/bcy$3$1.java:25: error: no suitable method found for a(iu)
          bcy.a(this.this$1.this$0).a(new iu(this.this$1.val$s1, a.b));
-            ^
-    method bcy.a(gt) is not applicable
-      (argument mismatch; bcy cannot be converted to gt)
-    method bcy.a(fk) is not applicable
-      (argument mismatch; bcy cannot be converted to fk)
-    method bcy.a(fl) is not applicable
-      (argument mismatch; bcy cannot be converted to fl)
-    method bcy.a(fm) is not applicable
-      (argument mismatch; bcy cannot be converted to fm)
-    method bcy.a(fo) is not applicable
-      (argument mismatch; bcy cannot be converted to fo)
-    method bcy.a(hm) is not applicable
-      (argument mismatch; bcy cannot be converted to hm)
-    method bcy.a(hk) is not applicable
-      (argument mismatch; bcy cannot be converted to hk)
-    method bcy.a(fp) is not applicable
-      (argument mismatch; bcy cannot be converted to fp)
-    method bcy.a(hz) is not applicable
-      (argument mismatch; bcy cannot be converted to hz)
-    method bcy.a(hi) is not applicable
-      (argument mismatch; bcy cannot be converted to hi)
-    method bcy.a(gv) is not applicable
-      (argument mismatch; bcy cannot be converted to gv)
-    method bcy.a(hf) is not applicable
-      (argument mismatch; bcy cannot be converted to hf)
-    method bcy.a(hb) is not applicable
-      (argument mismatch; bcy cannot be converted to hb)
-    method bcy.a(fi) is not applicable
-      (argument mismatch; bcy cannot be converted to fi)
-    method bcy.a(fz) is not applicable
-      (argument mismatch; bcy cannot be converted to fz)
-    method bcy.a(go) is not applicable
-      (argument mismatch; bcy cannot be converted to go)
-    method bcy.a(fv) is not applicable
-      (argument mismatch; bcy cannot be converted to fv)
-    method bcy.a(gh) is not applicable
-      (argument mismatch; bcy cannot be converted to gh)
-    method bcy.a(eu) is not applicable
-      (argument mismatch; bcy cannot be converted to eu)
-    method bcy.a(ff) is not applicable
-      (argument mismatch; bcy cannot be converted to ff)
-    method bcy.a(hy) is not applicable
-      (argument mismatch; bcy cannot be converted to hy)
-    method bcy.a(fy) is not applicable
-      (argument mismatch; bcy cannot be converted to fy)
-    method bcy.a(fq) is not applicable
-      (argument mismatch; bcy cannot be converted to fq)
-    method bcy.a(ha) is not applicable
-      (argument mismatch; bcy cannot be converted to ha)
-    method bcy.a(fn) is not applicable
-      (argument mismatch; bcy cannot be converted to fn)
-    method bcy.a(hu) is not applicable
-      (argument mismatch; bcy cannot be converted to hu)
-    method bcy.a(ht) is not applicable
-      (argument mismatch; bcy cannot be converted to ht)
-    method bcy.a(hl) is not applicable
-      (argument mismatch; bcy cannot be converted to hl)
-    method bcy.a(gi) is not applicable
-      (argument mismatch; bcy cannot be converted to gi)
-    method bcy.a(hp) is not applicable
-      (argument mismatch; bcy cannot be converted to hp)
-    method bcy.a(ho) is not applicable
-      (argument mismatch; bcy cannot be converted to ho)
-    method bcy.a(he) is not applicable
-      (argument mismatch; bcy cannot be converted to he)
-    method bcy.a(gk) is not applicable
-      (argument mismatch; bcy cannot be converted to gk)
-    method bcy.a(gc) is not applicable
-      (argument mismatch; bcy cannot be converted to gc)
-    method bcy.a(gf) is not applicable
-      (argument mismatch; bcy cannot be converted to gf)
-    method bcy.a(ga) is not applicable
-      (argument mismatch; bcy cannot be converted to ga)
-    method bcy.a(gd) is not applicable
-      (argument mismatch; bcy cannot be converted to gd)
-    method bcy.a(gw) is not applicable
-      (argument mismatch; bcy cannot be converted to gw)
-    method bcy.a(hw) is not applicable
-      (argument mismatch; bcy cannot be converted to hw)
-    method bcy.a(ft) is not applicable
-      (argument mismatch; bcy cannot be converted to ft)
-    method bcy.a(ge) is not applicable
-      (argument mismatch; bcy cannot be converted to ge)
-    method bcy.a(hn) is not applicable
-      (argument mismatch; bcy cannot be converted to hn)
-    method bcy.a(gb) is not applicable
-      (argument mismatch; bcy cannot be converted to gb)
-    method bcy.a(fu) is not applicable
-      (argument mismatch; bcy cannot be converted to fu)
-    method bcy.a(fs) is not applicable
-      (argument mismatch; bcy cannot be converted to fs)
-    method bcy.a(gp) is not applicable
-      (argument mismatch; bcy cannot be converted to gp)
-    method bcy.a(gm) is not applicable
-      (argument mismatch; bcy cannot be converted to gm)
-    method bcy.a(gu) is not applicable
-      (argument mismatch; bcy cannot be converted to gu)
-    method bcy.a(gq) is not applicable
-      (argument mismatch; bcy cannot be converted to gq)
-    method bcy.a(fr) is not applicable
-      (argument mismatch; bcy cannot be converted to fr)
-    method bcy.a(ib) is not applicable
-      (argument mismatch; bcy cannot be converted to ib)
-    method bcy.a(gy) is not applicable
-      (argument mismatch; bcy cannot be converted to gy)
-    method bcy.a(fw) is not applicable
-      (argument mismatch; bcy cannot be converted to fw)
-    method bcy.a(hh) is not applicable
-      (argument mismatch; bcy cannot be converted to hh)
-    method bcy.a(hg) is not applicable
-      (argument mismatch; bcy cannot be converted to hg)
-    method bcy.a(hv) is not applicable
-      (argument mismatch; bcy cannot be converted to hv)
-    method bcy.a(gl) is not applicable
-      (argument mismatch; bcy cannot be converted to gl)
-    method bcy.a(hx) is not applicable
-      (argument mismatch; bcy cannot be converted to hx)
-    method bcy.a(hc) is not applicable
-      (argument mismatch; bcy cannot be converted to hc)
-    method bcy.a(gz) is not applicable
-      (argument mismatch; bcy cannot be converted to gz)
-    method bcy.a(gn) is not applicable
-      (argument mismatch; bcy cannot be converted to gn)
-    method bcy.a(gx) is not applicable
-      (argument mismatch; bcy cannot be converted to gx)
-    method bcy.a(fx) is not applicable
-      (argument mismatch; bcy cannot be converted to fx)
-    method bcy.a(gs) is not applicable
-      (argument mismatch; bcy cannot be converted to gs)
-    method bcy.a(hd) is not applicable
-      (argument mismatch; bcy cannot be converted to hd)
-    method bcy.a(gj) is not applicable
-      (argument mismatch; bcy cannot be converted to gj)
-    method bcy.a(gg) is not applicable
-      (argument mismatch; bcy cannot be converted to gg)
-    method bcy.a(hq) is not applicable
-      (argument mismatch; bcy cannot be converted to hq)
-    method bcy.a(hs) is not applicable
-      (argument mismatch; bcy cannot be converted to hs)
-    method bcy.a(hj) is not applicable
-      (argument mismatch; bcy cannot be converted to hj)
-    method bcy.a(hr) is not applicable
-      (argument mismatch; bcy cannot be converted to hr)
-    method bcy.a(gr) is not applicable
-      (argument mismatch; bcy cannot be converted to gr)
-    method bcy.a(ia) is not applicable
-      (argument mismatch; bcy cannot be converted to ia)
-    method bcy.a(UUID) is not applicable
-      (argument mismatch; bcy cannot be converted to UUID)
-    method bcy.a(String) is not applicable
-      (argument mismatch; bcy cannot be converted to String)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05989/bcy$3$1.java:28: error: non-static method b(int) cannot be referenced from a static context
-      bdf.b(bcy.b(this.this$1.this$0).D());
-         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05989/bcy$3$1.java:28: error: method b in class bcy cannot be applied to given types;
-      bdf.b(bcy.b(this.this$1.this$0).D());
-               ^
-  required: no arguments
-  found:    bcy
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05989/bcy$3$1.java:29: error: method b in class bcy cannot be applied to given types;
-      bcy.b(this.this$1.this$0).a((axu)null);
-         ^
-  required: no arguments
-  found:    bcy
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05990/bcy$3.java:14: error: method b in class bcy cannot be applied to given types;
-      bcy.b(this.this$0)
-         ^
-  required: no arguments
-  found:    bcy
-  reason: actual and formal argument lists differ in length
+                                  ^
+    method ave.a(b) is not applicable
+      (argument mismatch; iu cannot be converted to b)
+    method ave.a(InputStream) is not applicable
+      (argument mismatch; iu cannot be converted to InputStream)
+    method ave.a(bmj) is not applicable
+      (argument mismatch; iu cannot be converted to bmj)
+    method ave.a(axu) is not applicable
+      (argument mismatch; iu cannot be converted to axu)
+    method ave.a(long) is not applicable
+      (argument mismatch; iu cannot be converted to long)
+    method ave.a(bdb) is not applicable
+      (argument mismatch; iu cannot be converted to bdb)
+    method ave.a(int) is not applicable
+      (argument mismatch; iu cannot be converted to int)
+    method ave.a(or) is not applicable
+      (argument mismatch; iu cannot be converted to or)
+    method ave.a(bde) is not applicable
+      (argument mismatch; iu cannot be converted to bde)
+    method ave.a(pk) is not applicable
+      (argument mismatch; iu cannot be converted to pk)
+    method ave.<V>a(Callable<V>) is not applicable
+      (cannot infer type-variable(s) V
+        (argument mismatch; iu cannot be converted to Callable<V>))
+    method ave.a(Runnable) is not applicable
+      (argument mismatch; iu cannot be converted to Runnable)
+    method ave.a(boolean) is not applicable
+      (argument mismatch; iu cannot be converted to boolean)
+  where V is a type-variable:
+    V extends Object declared in method <V>a(Callable<V>)
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05995/bdb$1.java:4: error: bdb$1 is not abstract and does not override abstract method call() in Callable
 class bdb$1 implements Callable<String> {
 ^
@@ -11965,5 +10750,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-2537 errors
+2520 errors
 14 warnings

@@ -1513,4 +1513,17 @@ public class bcy implements fj {
          var1.a(this);
       }
    }
+
+   static ave a(bcy var0, ave var1) {
+      var0.f = var1;
+      return var1;
+   }
+
+   static ave b(bcy var0) {
+      return var0.f;
+   }
+
+   static ave a(bcy var0) {
+      return var0.f;
+   }
 }
