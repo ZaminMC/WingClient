@@ -162,9 +162,6 @@ import sun.awt.FwDispatcher;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05120/Launch.java:37: warning: Unsafe is internal proprietary API and may be removed in a future release
 import sun.misc.Unsafe;
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05365/ae.java:12: error: method update(aui) is already defined in class ae
-   public void update(net.badlion.a.aui var1) {
-               ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05441/cA.java:12: error: method update(b) is already defined in class cA
    public void update(net.badlion.clientcommon.mods.render.cz.b var1) {
                ^
@@ -1413,11 +1410,6 @@ public class Px extends Pk<FloatBuffer> {
                    ^
   where V is a type-variable:
     V extends Object declared in method <V>a(String,String[],boolean,Um<V>,Ui<V>,V[],V)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00991/ST.java:57: error: cannot find symbol
-               var15.c(var14);
-                    ^
-  symbol:   method c(Float)
-  location: variable var15 of type Qi
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00991/ST.java:59: error: no suitable method found for a(Qa,a,V#1[],SW,Ui<Object>)
                Qh var10 = (Qh)this.aJB.a(var8, PP.a.aGH, var6, new SW(this, var4, var1), (Ui<Object>)var5).Tp();
                                       ^
@@ -1519,31 +1511,6 @@ public class Px extends Pk<FloatBuffer> {
       return this.aHG.c(this.aIa, this.aIb[var1]);
                                       ^
   symbol: variable aIb
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01003/Sf.java:74: error: cannot find symbol
-      ((Qi)var4).c((float)db.minecraft.getGameSettings().agq());
-                ^
-  symbol:   method c(float)
-  location: class Qi
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01003/Sf.java:76: error: cannot find symbol
-      ((Qi)var6).c((float)db.minecraft.getGameSettings().agr());
-                ^
-  symbol:   method c(float)
-  location: class Qi
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01003/Sf.java:77: error: cannot find symbol
-      ((Qi)var7).c(db.getInstance().fK().f("ofAoLevel", 1.0F) * 100.0F);
-                ^
-  symbol:   method c(float)
-  location: class Qi
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01003/Sf.java:78: error: cannot find symbol
-      ((Qi)var8).c(db.minecraft.getGameSettings().ahJ() ? 0.0F : db.minecraft.getGameSettings().agp());
-                ^
-  symbol:   method c(float)
-  location: class Qi
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01003/Sf.java:81: error: cannot find symbol
-      ((Qi)var14).c(db.minecraft.getGameSettings().ahn() * 100.0F);
-                 ^
-  symbol:   method c(float)
-  location: class Qi
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00906/Qo.java:21: error: cannot find symbol
       this.aHF.k(Qm.a.access$000(this.aHD), var1);
                      ^
@@ -4169,9 +4136,6 @@ class c implements FileVisitor<Path> {
       net.badlion.a.db.minecraft.k(null);
                                 ^
   both method k(File) in Us and method k(WJ) in Us match
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05365/ae.java:6: error: incompatible types: net.badlion.a.aui cannot be converted to mc.aui
-      this.a((aui)var1);
-                  ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05378/ar.java:31: error: cannot find symbol
       cbm = new int[aq.values().length];
                       ^
@@ -5963,5 +5927,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-1172 errors
+1164 errors
 14 warnings

@@ -29,6 +29,10 @@ public class Qi extends Qg<Float> {
       super.bT((this.value - this.aeQ) / (this.aeR - this.aeQ));
    }
 
+   public void c(Float var1) {
+      this.u(var1);
+   }
+
    public Float TT() {
       return this.value;
    }
