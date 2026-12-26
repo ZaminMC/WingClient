@@ -1,6 +1,3 @@
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s99995/gzANames.java:3: error: duplicate class: mc.gzANames
-public class gzANames {
-       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00642/Lp.java:63: error: cannot find symbol
       a(net.badlion.a.Xv$a v0,  net.badlion.a.Lp$b v1,  net.badlion.a.Lq v2) {
                      ^
@@ -54,6 +51,21 @@ public class gzANames {
                    ^
   symbol:   class atp
   location: class mc
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02329/aaD.java:12: error: method update(b) is already defined in class aaD
+   public void update(net.badlion.a.aaz.b var1) {
+               ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02330/aaE.java:10: error: method apply(b) is already defined in class aaE
+   public String apply(net.badlion.a.aaz.b var1) {
+                 ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02386/abH.java:12: error: method update(b) is already defined in class abH
+   public void update(net.badlion.a.abF.b var1) {
+               ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02387/abI.java:10: error: method apply(b) is already defined in class abI
+   public String apply(net.badlion.a.abF.b var1) {
+                 ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02389/abK.java:10: error: method apply(a) is already defined in class abK
+   public String apply(net.badlion.a.abF.a var1) {
+                 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02484/ad.java:34: error: cannot find symbol
    public static void a(bot var0, Entry<bov, bgm.d> var1, mc.dd var2, CountDownLatch var3) {
                                                             ^
@@ -74,6 +86,9 @@ public class gzANames {
                                  ^
   symbol:   class ahA$a
   location: package net.badlion.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03467/avc.java:12: error: method update(b) is already defined in class avc
+   public void update(net.badlion.a.ava.b var1) {
+               ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03559/axO.java:18: error: variable cng is already defined in class axO
    private int cng = -1;
                ^
@@ -120,6 +135,24 @@ public class gzANames {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04106/_if.java:32: error: method get() is already defined in class _if
     public /* synthetic */ Object get() {
                                   ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04492/pu.java:12: error: method update(b) is already defined in class pu
+   public void update(net.badlion.a.VJ.b var1) {
+               ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04493/pv.java:10: error: method apply(b) is already defined in class pv
+   public String apply(net.badlion.a.VJ.b var1) {
+                 ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04691/th.java:10: error: method apply(a) is already defined in class th
+   public String apply(net.badlion.a.aic.a var1) {
+                 ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04720/uJ.java:10: error: method apply(a) is already defined in class uJ
+   public String apply(net.badlion.a.uT.a var1) {
+                 ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04798/vi.java:10: error: method apply(a) is already defined in class vi
+   public String apply(net.badlion.a.uT.a var1) {
+                 ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04859/wq.java:10: error: method apply(a) is already defined in class wq
+   public String apply(net.badlion.a.wf.a var1) {
+                 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05049/b.java:33: warning: FwDispatcher is internal proprietary API and may be removed in a future release
 import sun.awt.FwDispatcher;
               ^
@@ -129,11 +162,32 @@ import sun.awt.FwDispatcher;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05120/Launch.java:37: warning: Unsafe is internal proprietary API and may be removed in a future release
 import sun.misc.Unsafe;
                ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05365/ae.java:12: error: method update(aui) is already defined in class ae
+   public void update(net.badlion.a.aui var1) {
+               ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05441/cA.java:12: error: method update(b) is already defined in class cA
+   public void update(net.badlion.clientcommon.mods.render.cz.b var1) {
+               ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05469/cc.java:12: error: method update(b) is already defined in class cc
+   public void update(net.badlion.clientcommon.mods.render.bY.b var1) {
+               ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05470/cd.java:10: error: method apply(b) is already defined in class cd
+   public String apply(net.badlion.clientcommon.mods.render.bY.b var1) {
+                 ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05472/cf.java:10: error: method apply(a) is already defined in class cf
+   public String apply(net.badlion.clientcommon.mods.render.bY.a var1) {
+                 ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05474/ch.java:10: error: method apply(a) is already defined in class ch
+   public String apply(net.badlion.clientcommon.mods.render.bY.a var1) {
+                 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05537/f.java:8: error: cannot find symbol
    public void update(DotType var1) {
                       ^
   symbol:   class DotType
   location: class f
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05543/s.java:10: error: method apply(a) is already defined in class s
+   public String apply(net.badlion.clientcommon.mods.render.g.a var1) {
+                 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05607/Internals.java:9: warning: Unsafe is internal proprietary API and may be removed in a future release
 import sun.misc.Unsafe;
                ^
@@ -2359,18 +2413,12 @@ public class aQu extends Xl {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02377/aaz.java:37: error: incompatible types: net.badlion.clientcommon.util.cx<MutableBoolean> cannot be converted to net.badlion.a.cx
       return var0.refreshSettings;
                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02329/aaD.java:5: error: name clash: update(Object) in aaD and update(b) in cx have the same erasure, yet neither overrides the other
-class aaD implements net.badlion.clientcommon.util.cx<aaz.b> {   public void update(Object var1) {
-                                                                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02329/aaD.java:6: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.a.aaz.b
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02329/aaD.java:6: error: incompatible types: net.badlion.a.aaz.b cannot be converted to net.badlion.a.b
       this.a((b)var1);
-             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02330/aaE.java:7: error: name clash: apply(Object) in aaE and apply(b) in Function have the same erasure, yet neither overrides the other
-class aaE implements Function<aaz.b, String> {   public String apply(Object var1) {
-                                                               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02330/aaE.java:8: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.a.aaz.b
+                ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02330/aaE.java:8: error: incompatible types: net.badlion.a.aaz.b cannot be converted to net.badlion.a.b
       return this.b((b)var1);
-                    ^
+                       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02334/aaI.java:17: error: aTn has private access in aaH
       aaz.b(this.aTp.aTn).update(null);
                     ^
@@ -2459,29 +2507,20 @@ class aaE implements Function<aaz.b, String> {   public String apply(Object var1
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02382/abD.java:20: error: aUT has private access in abB
             this.aUV.aUT.refreshSettingsPage();
                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02386/abH.java:5: error: name clash: update(Object) in abH and update(b) in cx have the same erasure, yet neither overrides the other
-class abH implements net.badlion.clientcommon.util.cx<abF.b> {   public void update(Object var1) {
-                                                                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02386/abH.java:6: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.a.abF.b
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02386/abH.java:6: error: incompatible types: net.badlion.a.abF.b cannot be converted to net.badlion.a.b
       this.a((b)var1);
-             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02387/abI.java:7: error: name clash: apply(Object) in abI and apply(b) in Function have the same erasure, yet neither overrides the other
-class abI implements Function<abF.b, String> {   public String apply(Object var1) {
-                                                               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02387/abI.java:8: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.a.abF.b
+                ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02387/abI.java:8: error: incompatible types: net.badlion.a.abF.b cannot be converted to net.badlion.a.b
       return this.b((b)var1);
-                    ^
+                       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02387/abI.java:19: error: cannot find symbol
       return abF.b.access$100(var1);
                   ^
   symbol:   method access$100(b)
   location: class b
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02389/abK.java:7: error: name clash: apply(Object) in abK and apply(a) in Function have the same erasure, yet neither overrides the other
-class abK implements Function<abF.a, String> {   public String apply(Object var1) {
-                                                               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02389/abK.java:8: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.abF.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02389/abK.java:8: error: incompatible types: net.badlion.a.abF.a cannot be converted to net.badlion.a.a
       return this.b((a)var1);
-                    ^
+                       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02389/abK.java:19: error: cannot find symbol
       return abF.a.access$300(var1);
                   ^
@@ -2975,12 +3014,9 @@ class amj implements FileVisitor<Path> {
                        ^
   symbol:   method values()
   location: class avQ
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03467/avc.java:5: error: name clash: update(Object) in avc and update(b) in cx have the same erasure, yet neither overrides the other
-class avc implements net.badlion.clientcommon.util.cx<net.badlion.a.ava.b> {   public void update(Object var1) {
-                                                                                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03467/avc.java:6: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.a.ava.b
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03467/avc.java:6: error: incompatible types: net.badlion.a.ava.b cannot be converted to net.badlion.a.b
       this.a((b)var1);
-             ^
+                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03569/axY.java:38: error: incompatible types: Object cannot be converted to axS
                axS var17 = var1.computeIfAbsent(var9, var0 -> {
                                                ^
@@ -3640,18 +3676,12 @@ public class ne extends nc {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04472/pa.java:30: error: incompatible types: List<zu> cannot be converted to List<? extends zu<?>>
       return Arrays.asList(
                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04492/pu.java:5: error: name clash: update(Object) in pu and update(b) in cx have the same erasure, yet neither overrides the other
-class pu implements net.badlion.clientcommon.util.cx<VJ.b> {   public void update(Object var1) {
-                                                                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04492/pu.java:6: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.a.VJ.b
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04492/pu.java:6: error: incompatible types: net.badlion.a.VJ.b cannot be converted to net.badlion.a.b
       this.a((b)var1);
-             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04493/pv.java:7: error: name clash: apply(Object) in pv and apply(b) in Function have the same erasure, yet neither overrides the other
-class pv implements Function<VJ.b, String> {   public String apply(Object var1) {
-                                                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04493/pv.java:8: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.a.VJ.b
+                ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04493/pv.java:8: error: incompatible types: net.badlion.a.VJ.b cannot be converted to net.badlion.a.b
       return this.b((b)var1);
-                    ^
+                       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04526/qb.java:17: error: Lc has private access in qa
       pY.a(this.Ld.Lc, var1, null);
                   ^
@@ -3737,24 +3767,18 @@ class pv implements Function<VJ.b, String> {   public String apply(Object var1) 
       db.minecraft.k(null);
                   ^
   both method k(File) in Us and method k(WJ) in Us match
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04691/th.java:7: error: name clash: apply(Object) in th and apply(a) in Function have the same erasure, yet neither overrides the other
-class th implements Function<aic.a, String> {   public String apply(Object var1) {
-                                                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04691/th.java:8: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.aic.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04691/th.java:8: error: incompatible types: net.badlion.a.aic.a cannot be converted to net.badlion.a.a
       return this.b((a)var1);
-                    ^
+                       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04699/tp.java:23: error: NY has private access in to
          sZ.a(this.Oa.NY).ge(var2.getFile());
                      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04699/tp.java:25: error: NY has private access in to
          sZ.b(this.Oa.NY).DD().Eg().cf(var2.getFile());
                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04720/uJ.java:7: error: name clash: apply(Object) in uJ and apply(a) in Function have the same erasure, yet neither overrides the other
-class uJ implements Function<uT.a, String> {   public String apply(Object var1) {
-                                                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04720/uJ.java:8: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.uT.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04720/uJ.java:8: error: incompatible types: net.badlion.a.uT.a cannot be converted to net.badlion.a.a
       return this.c((a)var1);
-                    ^
+                       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04735/uY.java:19: error: PZ has private access in uX
       File var2 = this.Qb.PZ.PK;
                          ^
@@ -3816,12 +3840,9 @@ public class un extends uv<aib> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04790/va.java:22: error: PZ has private access in uZ
             uT.a(this.Qc.PZ).remove(this.Qc.Qa);
                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04798/vi.java:7: error: name clash: apply(Object) in vi and apply(a) in Function have the same erasure, yet neither overrides the other
-class vi implements Function<uT.a, String> {   public String apply(Object var1) {
-                                                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04798/vi.java:8: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.uT.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04798/vi.java:8: error: incompatible types: net.badlion.a.uT.a cannot be converted to net.badlion.a.a
       return this.c((a)var1);
-                    ^
+                       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04807/vr.java:19: error: PZ has private access in vq
       if (!uT.i(this.Qe.PZ).containsKey(var1)) {
                        ^
@@ -3850,12 +3871,9 @@ class vi implements Function<uT.a, String> {   public String apply(Object var1) 
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04845/wc.java:18: error: QJ has private access in wb
          vY.a(this.QK.QJ, var1);
                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04859/wq.java:7: error: name clash: apply(Object) in wq and apply(a) in Function have the same erasure, yet neither overrides the other
-class wq implements Function<wf.a, String> {   public String apply(Object var1) {
-                                                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04859/wq.java:8: error: incompatible types: net.badlion.a.a cannot be converted to net.badlion.a.wf.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04859/wq.java:8: error: incompatible types: net.badlion.a.wf.a cannot be converted to net.badlion.a.a
       return this.b((a)var1);
-                    ^
+                       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04870/xA.java:35: error: cannot find symbol
             xw.a(this.Sf).update(true);
                          ^
@@ -4222,12 +4240,9 @@ class c implements FileVisitor<Path> {
       net.badlion.a.db.minecraft.k(null);
                                 ^
   both method k(File) in Us and method k(WJ) in Us match
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05365/ae.java:5: error: name clash: update(Object) in ae and update(aui) in cx have the same erasure, yet neither overrides the other
-class ae implements net.badlion.clientcommon.util.cx<net.badlion.a.aui> {   public void update(Object var1) {
-                                                                                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05365/ae.java:6: error: incompatible types: mc.aui cannot be converted to net.badlion.a.aui
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05365/ae.java:6: error: incompatible types: net.badlion.a.aui cannot be converted to mc.aui
       this.a((aui)var1);
-             ^
+                  ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05378/ar.java:31: error: cannot find symbol
       cbm = new int[aq.values().length];
                       ^
@@ -4349,12 +4364,9 @@ class ae implements net.badlion.clientcommon.util.cx<net.badlion.a.aui> {   publ
                       ^
   symbol:   method values()
   location: class bh
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05441/cA.java:5: error: name clash: update(Object) in cA and update(b) in cx have the same erasure, yet neither overrides the other
-class cA implements net.badlion.clientcommon.util.cx<cz.b> {   public void update(Object var1) {
-                                                                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05441/cA.java:6: error: incompatible types: net.badlion.clientcommon.mods.render.b cannot be converted to net.badlion.clientcommon.mods.render.cz.b
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05441/cA.java:6: error: incompatible types: net.badlion.clientcommon.mods.render.cz.b cannot be converted to net.badlion.clientcommon.mods.render.b
       this.a((b)var1);
-             ^
+                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05442/cB.java:42: error: cannot find symbol
       ceg = new int[cz.values().length];
                       ^
@@ -4370,30 +4382,18 @@ class cA implements net.badlion.clientcommon.util.cx<cz.b> {   public void updat
                       ^
   symbol:   method values()
   location: class cJ
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05469/cc.java:5: error: name clash: update(Object) in cc and update(b) in cx have the same erasure, yet neither overrides the other
-class cc implements net.badlion.clientcommon.util.cx<bY.b> {   public void update(Object var1) {
-                                                                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05469/cc.java:6: error: incompatible types: net.badlion.clientcommon.mods.render.b cannot be converted to net.badlion.clientcommon.mods.render.bY.b
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05469/cc.java:6: error: incompatible types: net.badlion.clientcommon.mods.render.bY.b cannot be converted to net.badlion.clientcommon.mods.render.b
       this.a((b)var1);
-             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05470/cd.java:7: error: name clash: apply(Object) in cd and apply(b) in Function have the same erasure, yet neither overrides the other
-class cd implements Function<bY.b, String> {   public String apply(Object var1) {
-                                                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05470/cd.java:8: error: incompatible types: net.badlion.clientcommon.mods.render.b cannot be converted to net.badlion.clientcommon.mods.render.bY.b
+                ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05470/cd.java:8: error: incompatible types: net.badlion.clientcommon.mods.render.bY.b cannot be converted to net.badlion.clientcommon.mods.render.b
       return this.b((b)var1);
-                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05472/cf.java:7: error: name clash: apply(Object) in cf and apply(a) in Function have the same erasure, yet neither overrides the other
-class cf implements Function<bY.a, String> {   public String apply(Object var1) {
-                                                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05472/cf.java:8: error: incompatible types: net.badlion.clientcommon.mods.render.a cannot be converted to net.badlion.clientcommon.mods.render.bY.a
+                       ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05472/cf.java:8: error: incompatible types: net.badlion.clientcommon.mods.render.bY.a cannot be converted to net.badlion.clientcommon.mods.render.a
       return this.b((a)var1);
-                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05474/ch.java:7: error: name clash: apply(Object) in ch and apply(a) in Function have the same erasure, yet neither overrides the other
-class ch implements Function<bY.a, String> {   public String apply(Object var1) {
-                                                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05474/ch.java:8: error: incompatible types: net.badlion.clientcommon.mods.render.a cannot be converted to net.badlion.clientcommon.mods.render.bY.a
+                       ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05474/ch.java:8: error: incompatible types: net.badlion.clientcommon.mods.render.bY.a cannot be converted to net.badlion.clientcommon.mods.render.a
       return this.b((a)var1);
-                    ^
+                       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05507/dj.java:238: error: unexpected type
             for (long var35 : (Iterable<long>)(var27)) {
                                         ^
@@ -4470,12 +4470,9 @@ class _do
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05542/r.java:18: error: bZw has private access in o
       this.bZA.bZw.refreshSettingsPage();
               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05543/s.java:7: error: name clash: apply(Object) in s and apply(a) in Function have the same erasure, yet neither overrides the other
-class s implements Function<g.a, String> {   public String apply(Object var1) {
-                                                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05543/s.java:8: error: incompatible types: net.badlion.clientcommon.mods.render.a cannot be converted to net.badlion.clientcommon.mods.render.g.a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05543/s.java:8: error: incompatible types: net.badlion.clientcommon.mods.render.g.a cannot be converted to net.badlion.clientcommon.mods.render.a
       return this.b((a)var1);
-                    ^
+                       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05544/t.java:15: error: method a in class b cannot be applied to given types;
       g.b.a(this.bZz, var1.trim());
          ^
@@ -5178,21 +5175,9 @@ final class y extends aY<CloseableHttpClient> {
       (argument mismatch; iu cannot be converted to boolean)
   where V is a type-variable:
     V extends Object declared in method <V>a(Callable<V>)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05991/bcy$4.java:6: error: cannot find symbol
-   static final int[] $SwitchMap$net$minecraft$network$play$server$S38PacketPlayerListItem$Action = new int[gzANames.values().length];
-                                                                                                                    ^
-  symbol:   method values()
-  location: class gzANames
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05991/bcy$4.java:14: error: cannot find symbol
-         $SwitchMap$net$minecraft$network$play$server$S38PacketPlayerListItem$Action[gzANames.b.ordinal()] = 2;
-                                                                                             ^
-  symbol:   variable b
-  location: class gzANames
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05991/bcy$4.java:24: error: cannot find symbol
-         $SwitchMap$net$minecraft$network$play$server$S38PacketPlayerListItem$Action[gzANames.d.ordinal()] = 4;
-                                                                                             ^
-  symbol:   variable d
-  location: class gzANames
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05991/bcy$4.java:6: error: non-static variable a cannot be referenced from a static context
+   static final int[] $SwitchMap$net$minecraft$network$play$server$S38PacketPlayerListItem$Action = new int[gz.a.values().length];
+                                                                                                              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05995/bdb$1.java:11: error: no suitable method found for a(bdb)
       return bdb.a(this.this$0).size() + " total; " + bdb.a(this.this$0).toString();
                 ^
@@ -5771,26 +5756,9 @@ final class ek$3 extends no<LocalEventLoopGroup> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06186/eo.java:17: error: eo is not abstract and does not override abstract method encode(ChannelHandlerContext,ff,ByteBuf) in MessageToByteEncoder
 public class eo extends MessageToByteEncoder<ff> {
        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06197/gz$1.java:4: error: cannot find symbol
-   static final int[] $SwitchMap$net$minecraft$network$play$server$S38PacketPlayerListItem$Action = new int[gzANames.values().length];
-                                                                                                                    ^
-  symbol:   method values()
-  location: class gzANames
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06197/gz$1.java:12: error: cannot find symbol
-         $SwitchMap$net$minecraft$network$play$server$S38PacketPlayerListItem$Action[gzANames.b.ordinal()] = 2;
-                                                                                             ^
-  symbol:   variable b
-  location: class gzANames
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06197/gz$1.java:22: error: cannot find symbol
-         $SwitchMap$net$minecraft$network$play$server$S38PacketPlayerListItem$Action[gzANames.d.ordinal()] = 4;
-                                                                                             ^
-  symbol:   variable d
-  location: class gzANames
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06197/gz$1.java:27: error: cannot find symbol
-         $SwitchMap$net$minecraft$network$play$server$S38PacketPlayerListItem$Action[gzANames.e.ordinal()] = 5;
-                                                                                             ^
-  symbol:   variable e
-  location: class gzANames
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06197/gz$1.java:4: error: non-static variable a cannot be referenced from a static context
+   static final int[] $SwitchMap$net$minecraft$network$play$server$S38PacketPlayerListItem$Action = new int[gz.a.values().length];
+                                                                                                              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06204/ll$1.java:5: error: ll$1 is not abstract and does not override abstract method b() in no
 final class ll$1 extends no<NioEventLoopGroup> {
       ^
@@ -6066,5 +6034,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-1189 errors
+1183 errors
 14 warnings

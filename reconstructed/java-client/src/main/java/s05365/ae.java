@@ -2,7 +2,7 @@ package net.badlion.clientcommon.mods.render;
 import mc.*;
 
 
-class ae implements net.badlion.clientcommon.util.cx<net.badlion.a.aui> {   public void update(Object var1) {
+class ae implements net.badlion.clientcommon.util.cx<net.badlion.a.aui> {   public void update(net.badlion.a.aui var1) {
       this.a((aui)var1);
    }
 

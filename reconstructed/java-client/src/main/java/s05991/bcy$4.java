@@ -3,7 +3,7 @@ import mc.hv;
 
 // $VF: synthetic class
 class bcy$4 {
-   static final int[] $SwitchMap$net$minecraft$network$play$server$S38PacketPlayerListItem$Action = new int[gzANames.values().length];
+   static final int[] $SwitchMap$net$minecraft$network$play$server$S38PacketPlayerListItem$Action = new int[gz.a.values().length];
    static {
       try {
          $SwitchMap$net$minecraft$network$play$server$S38PacketPlayerListItem$Action[gzANames.a.ordinal()] = 1;

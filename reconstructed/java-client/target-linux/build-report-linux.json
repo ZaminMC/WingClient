@@ -1,10 +1,10 @@
 {
-  "java_sources": 6361,
-  "source_files_with_errors": 686,
+  "java_sources": 6360,
+  "source_files_with_errors": 685,
   "source_files_clean": 5675,
   "classpath_entries": 55,
   "javac_exit": 1,
-  "error_lines": 1189,
+  "error_lines": 1183,
   "failed_files": {
     "s00022/AE.java": 3,
     "s00025/AH.java": 1,
@@ -598,7 +598,7 @@
     "s05987/bcy$2.java": 2,
     "s05988/bcy$3$1$1.java": 2,
     "s05989/bcy$3$1.java": 2,
-    "s05991/bcy$4.java": 3,
+    "s05991/bcy$4.java": 1,
     "s05994/bda.java": 2,
     "s05995/bdb$1.java": 2,
     "s05996/bdb$2.java": 2,
@@ -657,7 +657,7 @@
     "s06181/ek$4.java": 3,
     "s06186/eo.java": 1,
     "s06188/eu.java": 1,
-    "s06197/gz$1.java": 4,
+    "s06197/gz$1.java": 1,
     "s06198/gz.java": 2,
     "s06199/hr.java": 2,
     "s06204/ll$1.java": 1,
@@ -690,7 +690,6 @@
     "s99971/AuuNames.java": 1,
     "s9998/AjuNames.java": 1,
     "s9999/AhhNames.java": 1,
-    "s99995/AuhNames.java": 3,
-    "s99995/gzANames.java": 1
+    "s99995/AuhNames.java": 3
   }
 }
