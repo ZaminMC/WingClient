@@ -34,7 +34,7 @@ public class bnd extends bmx {
       HashSet var1 = Sets.newHashSet();
       File var2 = new File(this.a, "assets/");
       if (var2.isDirectory()) {
-         for (File var6 : var2.listFiles(DirectoryFileFilter.DIRECTORY)) {
+         for (File var6 : var2.listFiles((java.io.FileFilter)DirectoryFileFilter.DIRECTORY)) {
             String var7 = a(var2, var6);
             if (!var7.equals(var7.toLowerCase())) {
                this.c(var7);

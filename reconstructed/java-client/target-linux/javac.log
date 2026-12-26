@@ -3436,10 +3436,6 @@ class e implements FwDispatcher {
                                                             ^
   symbol:   method brv()
   location: variable var0x of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05117/m.java:444: error: reference to a is ambiguous
-         var0.a(null);
-             ^
-  both method a(Vector3ic) in UI and method a(Vector3dc) in UI match
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05120/Launch.java:189: error: incompatible types: Object[] cannot be converted to String[]
       return var1.toArray(new String[0]);
                          ^
@@ -4057,10 +4053,6 @@ final class y extends aY<CloseableHttpClient> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05941/ayi.java:55: error: incompatible types: Object[] cannot be converted to a[]
       this.w = var5.toArray(new awd.a[0]);
                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05943/ayl.java:123: error: reference to a is ambiguous
-            ais.bhk.a(null);
-                   ^
-  both method a(Vk) in r and method a(ais) in r match
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05943/ayl.java:231: error: cannot find symbol
                   var34 = "" + a.o + "0";
                                 ^
@@ -4087,10 +4079,11 @@ final class y extends aY<CloseableHttpClient> {
                                ^
   first type:  WY
   second type: Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05946/ayo.java:331: error: reference to a is ambiguous
-                        var15.b().a(null);
-                                 ^
-  both method a(String) in ez and method a(ez) in ez match
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05946/ayo.java:331: error: cannot find symbol
+                        var15.b().a((mc.ew)null);
+                                       ^
+  symbol:   class ew
+  location: class mc
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05948/ayr.java:231: error: cannot find symbol
                   if (var11.q().startsWith(a.k + "Enchant Item")) {
                                             ^
@@ -4619,10 +4612,6 @@ final class y extends aY<CloseableHttpClient> {
       (argument mismatch; bdb cannot be converted to Collection<pk>)
     method adm.c(int) is not applicable
       (argument mismatch; bdb cannot be converted to int)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06006/bdg$1.java:77: error: reference to a is ambiguous
-            this.val$server.a(null);
-                           ^
-  both method a(String) in bde and method a(bde) in bde match
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06006/bdg$1.java:99: error: no suitable method found for a(bdg,bde)
          bdg.a(this.this$0, this.val$server);
             ^
@@ -4793,10 +4782,6 @@ public class bhl extends bhd<alp> {
       for (int[] var5 : this.val$aint) {
                             ^
   symbol: variable val$aint
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06132/bnd.java:37: error: reference to listFiles is ambiguous
-         for (File var6 : var2.listFiles(DirectoryFileFilter.DIRECTORY)) {
-                              ^
-  both method listFiles(FilenameFilter) in File and method listFiles(FileFilter) in File match
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06147/bnp$3.java:28: error: incompatible types: bnp cannot be converted to GameProfile
          var1.putAll(bnp.a(this.this$0).getTextures(this.val$profile, this.val$requireSecure));
                                ^
@@ -5199,5 +5184,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-1021 errors
+1017 errors
 14 warnings

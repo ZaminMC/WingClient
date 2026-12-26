@@ -441,7 +441,7 @@ public class m {
    public static void a(UI var0) {
       bK var1 = var0.XI();
       if (var1 != null) {
-         var0.a(null);
+         var0.a((net.badlion.clientcommon.util.bK)null);
          var1.delete();
       }
    }

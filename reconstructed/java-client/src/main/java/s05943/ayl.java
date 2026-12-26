@@ -120,7 +120,7 @@ public abstract class ayl extends axu {
          short var9 = 240;
          ais.bhk.fn(-1);
          if (!ais.bhk.aEZ()) {
-            ais.bhk.a(null);
+            ais.bhk.a((net.badlion.a.Vk)null);
          }
 
          ais var10 = db.getInstance().getWrapper().getActiveModProfile().getSkyblockAddons();

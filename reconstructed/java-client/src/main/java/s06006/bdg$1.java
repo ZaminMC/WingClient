@@ -74,7 +74,7 @@ class bdg$1 implements jp {
                bdg.c().error("Invalid server icon (unknown format)");
             }
          } else {
-            this.val$server.a(null);
+            this.val$server.a((String)null);
          }
 
          this.f = ave.J();

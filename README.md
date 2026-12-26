@@ -4,7 +4,7 @@ Wing reconstructs **Badlion Client 4.5.12** into a maintainable, independently b
 
 ## Progress
 
-Java client recompile — current state: **5,695 / 6,360 staged sources compile clean (89.5%)**, 665 left.
+Java client recompile — current state: **5,747 / 6,360 staged sources compile clean (90.4%)**, 613 left.
 
 | Session | Failing sources | Compiler errors |
 |---|---|---|
@@ -16,9 +16,10 @@ Java client recompile — current state: **5,695 / 6,360 staged sources compile 
 | S22 | 1,408 | 2,091 |
 | S23 | 676 | 1,144 |
 | S24 | 665 | 1,096 |
+| S25 | 613 | 1,017 |
 
-- Rate: ~30–100 sources per session while families dominate; slows to a few dozen per session once only hard per-file cases remain.
-- Remaining estimate: **~10–15 sessions** to a clean full recompile of the Java client.
+- Rate: ~30–100 sources per session while error families dominate (S25 cleared 63, incl. the whole 48-file ambiguous-null family).
+- Remaining estimate: **~8–12 sessions** to a clean full recompile of the Java client.
 - After that: packaging the jar, then runtime/behavior verification against the original, then the Wing transformation phase.
 
 Already done: launcher shell, renderer app, gRPC protocol layer, native-core bridge and cross-package contract suite are reconstructed and tested; CI gates every push. Still open: the 665 Java sources above, plus flows that depend on them (token exchange, launch execution, backend transport) — see [LIMITATIONS.md](documentation/LIMITATIONS.md).

@@ -328,7 +328,7 @@ public class ayo extends axu {
                         eu var14 = (eu)((Xl)var27.getB()).ajt();
                         fa var15 = (fa)var14;
                         var15.b = var15.b.replace(var29, "HIDDEN");
-                        var15.b().a(null);
+                        var15.b().a((mc.ew)null);
                      }
                   }
 
