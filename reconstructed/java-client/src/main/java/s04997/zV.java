@@ -153,7 +153,7 @@ public class zV extends zu<zV> {
 
    public void n(List<zV.a> var1) {
       this.BN();
-      this.n(var1);
+      this.n((Collection<zV.a>)var1);
    }
 
    public zV B(zu<?> var1) {

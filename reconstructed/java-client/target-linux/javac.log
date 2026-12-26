@@ -3187,27 +3187,6 @@ final class cl extends Recycler<ck> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04115/io.java:17: error: a has private access in im
       if (im.c(this.Bb) == im.a.FRIENDS) {
                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04136/jI.java:68: error: incompatible types: void cannot be converted to zV
-                                 this.BX = new zV().bT("cosmetics-store-menu-content-container-cosmetic-search").n(this.qh()),
-                                                                                                                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04136/jI.java:139: error: cannot find symbol
-               List var7 = (List) var1.stream().filter(var1x -> var1x.brv().getCategory().equals(var6)).collect(Collectors.toList());
-                                                                     ^
-  symbol:   method brv()
-  location: variable var1x of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04136/jI.java:142: error: incompatible types: invalid method reference
-                  var7.stream().map(this::e).forEach(var2::add);
-                                    ^
-    incompatible types: Object cannot be converted to aCU
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04136/jI.java:149: error: cannot find symbol
-         return var1.stream().filter(var1x -> var1x.brv().getCategory().equals(this.category)).map(this::e).collect(Collectors.toList());
-                                                   ^
-  symbol:   method brv()
-  location: variable var1x of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04136/jI.java:149: error: incompatible types: invalid method reference
-         return var1.stream().filter(var1x -> var1x.brv().getCategory().equals(this.category)).map(this::e).collect(Collectors.toList());
-                                                                                                   ^
-    incompatible types: Object cannot be converted to aCU
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04137/jJ.java:91: error: no suitable method found for a(zN<CAP#1>,boolean)
                                           this.Ca = new zN<zN<?>>(30, 4, var2, var1x -> this.a(var1x, false))
                                                                                             ^
@@ -5585,5 +5564,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-1096 errors
+1091 errors
 14 warnings

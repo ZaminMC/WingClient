@@ -65,7 +65,7 @@ public class jI extends yM {
                            .d(
                               new zu[]{
                                  ((Ab)new Ab().bT("cosmetics-store-menu-content-container-cosmetic-selector")).l(this.qg()),
-                                 this.BX = new zV().bT("cosmetics-store-menu-content-container-cosmetic-search").n(this.qh()),
+                                 this.BX = new zV().bT("cosmetics-store-menu-content-container-cosmetic-search").n((java.util.Collection<net.badlion.a.zV.a>)this.qh()),
                                  ((Ab)new Ab().bT("cosmetics-store-menu-content-container-player-viewer-container"))
                                     .d(new zu[]{this.BZ = new BW().bT("cosmetics-store-menu-content-container-player-viewer")})
                               }
@@ -130,13 +130,13 @@ public class jI extends yM {
    }
 
    private List<zV.a> qh() {
-      List var1 = db.getInstance().eY().bsi().buK();
+      List<aCU> var1 = db.getInstance().eY().bsi().buK();
       if (Objects.requireNonNull(this.category) == aNG.OTHER) {
          ArrayList var2 = new ArrayList();
 
          for (aNG var6 : aNG.values()) {
             if (var6 != aNG.OTHER && var6 != aNG.NAMETAG_ICONS) {
-               List var7 = (List) var1.stream().filter(var1x -> var1x.brv().getCategory().equals(var6)).collect(Collectors.toList());
+               List<aCU> var7 = var1.stream().filter(var1x -> var1x.brv().getCategory().equals(var6)).collect(Collectors.toList());
                if (!var7.isEmpty()) {
                   var2.add(this.d(var6));
                   var7.stream().map(this::e).forEach(var2::add);
