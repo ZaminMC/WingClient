@@ -7413,16 +7413,6 @@ class ave$7 implements Callable<String> {
          avh.a var10 = var8 < var7.length - 1 ? var7[var8 + 1] : null;
                                                     ^
     avhANames cannot be converted to a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05911/awf.java:76: error: cannot find symbol
-               this.b.j = this.a.t.c(avhANames.a(this.b.k));
-                                              ^
-  symbol:   method a(int)
-  location: class avhANames
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05911/awf.java:83: error: cannot find symbol
-               this.c.j = this.a.t.c(avhANames.a(this.c.k));
-                                              ^
-  symbol:   method a(int)
-  location: class avhANames
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05915/awv.java:201: error: no suitable method found for a(Object[])
             this.a(var3.toArray(new String[0]));
                 ^
@@ -7455,11 +7445,6 @@ class axd$1 implements Predicate<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05924/axi$1.java:5: error: axi$1 is not abstract and does not override abstract method apply(String) in Predicate
 class axi$1 implements Predicate<String> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05929/axn.java:95: error: cannot find symbol
-            var1.j = this.h.c(avhANames.a(var1.k));
-                                       ^
-  symbol:   method a(int)
-  location: class avhANames
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05935/ayb.java:39: error: constructor awf in class awf cannot be applied to given types;
          this.h = new awf(this.j, this.l, this.m, 32, this.m - 32, 25, var1);
                   ^
@@ -7501,11 +7486,6 @@ class ayf$c$1 implements Comparator<mu> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05941/ayi.java:55: error: incompatible types: Object[] cannot be converted to a[]
       this.w = var5.toArray(new awd.a[0]);
                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05942/ayj.java:52: error: cannot find symbol
-         var1.j = this.r.c(avhANames.a(var1.k));
-                                    ^
-  symbol:   method a(int)
-  location: class avhANames
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05943/ayl.java:123: error: reference to a is ambiguous
             ais.bhk.a(null);
                    ^
@@ -8779,36 +8759,6 @@ public class aRv implements Ut {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06274/RenderEnv.java:29: error: incompatible types: List cannot be converted to bgg[][]
       this.arrayQuadsCtmMultipass = var1;
                                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:27: error: cannot find symbol
-   private TooltipManager tooltipManager = new TooltipManager(this, new TooltipProviderOptions());
-                                                                        ^
-  symbol:   class TooltipProviderOptions
-  location: class GuiOtherSettingsOF
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:45: error: cannot find symbol
-            GuiOptionButtonOF var5 = new GuiOptionButtonOF(var2.c(), var3, var4, var2, this.settings.c(var2));
-            ^
-  symbol:   class GuiOptionButtonOF
-  location: class GuiOtherSettingsOF
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:45: error: cannot find symbol
-            GuiOptionButtonOF var5 = new GuiOptionButtonOF(var2.c(), var3, var4, var2, this.settings.c(var2));
-                                         ^
-  symbol:   class GuiOptionButtonOF
-  location: class GuiOtherSettingsOF
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:53: error: cannot find symbol
-            this.n.add(new GuiOptionSliderOF(var2.c(), var3, var4, var2));
-                           ^
-  symbol:   class GuiOptionSliderOF
-  location: class GuiOtherSettingsOF
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:65: error: cannot find symbol
-            var1.j = this.settings.c(avhANames.a(var1.k));
-                                              ^
-  symbol:   method a(int)
-  location: class avhANames
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:83: error: cannot find symbol
-         this.j.t.resetSettings();
-                 ^
-  symbol:   method resetSettings()
-  location: variable t of type avh
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06278/HttpPipelineReceiver.java:40: error: cannot find symbol
          HttpPipelineRequest var1 = null;
          ^
@@ -8967,5 +8917,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-2124 errors
+2114 errors
 14 warnings

@@ -57,4 +57,9 @@ public class avhANames {
    public static final avh.a AUTOSAVE_TICKS = java.lang.Enum.valueOf(avh.a.class, "bA");
    public static final avh.a SCREENSHOT_SIZE = java.lang.Enum.valueOf(avh.a.class, "bB");
    public static final avh.a SHOW_GL_ERRORS = java.lang.Enum.valueOf(avh.a.class, "bC");
+
+   public static avh.a a(int var0) {
+      avh.a[] var1 = avh.a.class.getEnumConstants();
+      return var0 >= 0 && var0 < var1.length ? var1[var0] : null;
+   }
 }

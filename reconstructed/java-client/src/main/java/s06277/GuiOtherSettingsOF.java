@@ -80,7 +80,7 @@ public class GuiOtherSettingsOF extends axu implements awx {
 
    public void a(boolean var1, int var2) {
       if (var1) {
-         this.j.t.resetSettings();
+         this.j.t.a();
       }
 
       this.j.a(this);
