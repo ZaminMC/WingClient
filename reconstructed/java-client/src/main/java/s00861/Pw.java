@@ -22,7 +22,7 @@ public class Pw extends Pk<Vector4f[]> {
       }
    }
 
-   protected void a(int var1, Vector4f[] var2) {
+   protected void d(int var1, Vector4f[] var2) {
       for (int var3 = 0; var3 < var2.length; var3++) {
          this.aFH[var3].a(var1, var2[var3]);
       }

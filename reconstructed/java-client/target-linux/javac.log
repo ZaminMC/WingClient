@@ -1124,12 +1124,6 @@ final class ND implements Xg<NB> {
                                                           ^
   symbol:   method replaceFirst(String,String)
   location: variable var0x of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00856/Pr.java:10: error: Pr is not abstract and does not override abstract method d(int,Matrix4f) in Pk
-public class Pr extends Pk<Matrix4f> {
-       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00859/Pu.java:8: error: Pu is not abstract and does not override abstract method d(int,Vector3fc) in Pk
-public class Pu extends Pk<Vector3fc> {
-       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00834/PV.java:12: error: cannot find symbol
       this.aGF = var2;
           ^
@@ -1150,39 +1144,30 @@ public class Pu extends Pk<Vector3fc> {
       return this.aHe;
                  ^
   symbol: variable aHe
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00850/Pl.java:7: error: Pl is not abstract and does not override abstract method d(int,Boolean) in Pk
-public class Pl extends Pk<Boolean> {
-       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00851/Pm.java:7: error: Pm is not abstract and does not override abstract method d(int,Float) in Pk
-public class Pm extends Pk<Float> {
-       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00852/Pn.java:5: error: Pn is not abstract and does not override abstract method d(int,Float[]) in Pk
-public class Pn extends Pk<Float[]> {
-       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00853/Po.java:7: error: Po is not abstract and does not override abstract method d(int,Integer) in Pk
-public class Po extends Pk<Integer> {
-       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00854/Pp.java:5: error: Pp is not abstract and does not override abstract method d(int,Integer[]) in Pk
-public class Pp extends Pk<Integer[]> {
-       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00855/Pq.java:7: error: Pq is not abstract and does not override abstract method d(int,Matrix4f[]) in Pk
-public class Pq extends Pk<Matrix4f[]> {
-       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00857/Ps.java:7: error: Ps is not abstract and does not override abstract method d(int,FloatBuffer) in Pk
-public class Ps extends Pk<FloatBuffer> {
-       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00858/Pt.java:8: error: Pt is not abstract and does not override abstract method d(int,Vector2f) in Pk
-public class Pt extends Pk<Vector2f> {
-       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00860/Pv.java:8: error: Pv is not abstract and does not override abstract method d(int,Vector4f) in Pk
-public class Pv extends Pk<Vector4f> {
-       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00861/Pw.java:7: error: Pw is not abstract and does not override abstract method d(int,Vector4f[]) in Pk
-public class Pw extends Pk<Vector4f[]> {
-       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00862/Px.java:7: error: Px is not abstract and does not override abstract method d(int,FloatBuffer) in Pk
-public class Px extends Pk<FloatBuffer> {
-       ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00852/Pn.java:25: error: cannot find symbol
+         this.aFC[var3].a(var1, var2[var3]);
+                       ^
+  symbol:   method a(int,Float)
+  location: class Pm
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00854/Pp.java:25: error: cannot find symbol
+         this.aFD[var3].a(var1, var2[var3]);
+                       ^
+  symbol:   method a(int,Integer)
+  location: class Po
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00855/Pq.java:27: error: method b in class Pk<T> cannot be applied to given types;
+         this.aFE[var3].b(var1, var2[var3]);
+                       ^
+  required: OR
+  found:    int,Matrix4f
+  reason: actual and formal argument lists differ in length
+  where T is a type-variable:
+    T extends Object declared in class Pk
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00861/Pw.java:27: error: method a in class Pv cannot be applied to given types;
+         this.aFH[var3].a(var1, var2[var3]);
+                       ^
+  required: int,Float,Float,Float,Float
+  found:    int,Vector4f
+  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00866/QA.java:18: error: cannot find symbol
       this.aHP = var4;
           ^
@@ -5097,5 +5082,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-994 errors
+985 errors
 14 warnings

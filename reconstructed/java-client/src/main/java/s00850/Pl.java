@@ -15,7 +15,7 @@ public class Pl extends Pk<Boolean> {
       super(var1);
    }
 
-   protected void b(int var1, Boolean var2) {
+   protected void d(int var1, Boolean var2) {
       GL20.glUniform1f(var1, var2 ? 1.0F : 0.0F);
    }
 }

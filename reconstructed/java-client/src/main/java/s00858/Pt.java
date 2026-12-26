@@ -22,7 +22,7 @@ public class Pt extends Pk<Vector2f> {
       }
    }
 
-   protected void a(int var1, Vector2f var2) {
+   protected void d(int var1, Vector2f var2) {
       this.a(var1, var2.x, var2.y);
    }
 

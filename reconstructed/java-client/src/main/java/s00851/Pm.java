@@ -15,7 +15,7 @@ public class Pm extends Pk<Float> {
       super(var1);
    }
 
-   protected void a(int var1, Float var2) {
+   protected void d(int var1, Float var2) {
       GL20.glUniform1f(var1, var2);
    }
 }

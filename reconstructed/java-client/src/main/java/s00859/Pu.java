@@ -22,7 +22,7 @@ public class Pu extends Pk<Vector3fc> {
       }
    }
 
-   protected void a(int var1, Vector3fc var2) {
+   protected void d(int var1, Vector3fc var2) {
       this.a(var1, var2.x(), var2.y(), var2.z());
    }
 

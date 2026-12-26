@@ -15,7 +15,7 @@ public class Px extends Pk<FloatBuffer> {
       super(var1);
    }
 
-   protected void e(int var1, FloatBuffer var2) {
+   protected void d(int var1, FloatBuffer var2) {
       db.jh.f(var1, var2);
    }
 }

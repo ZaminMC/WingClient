@@ -22,7 +22,7 @@ public class Ps extends Pk<FloatBuffer> {
       this.aFG = var2;
    }
 
-   protected void e(int var1, FloatBuffer var2) {
+   protected void d(int var1, FloatBuffer var2) {
       db.jh.glUniformMatrix4(var1, this.aFG, var2);
    }
 }
