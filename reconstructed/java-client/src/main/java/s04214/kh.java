@@ -35,7 +35,7 @@ public class kh extends qH {
       this.Cg = new MutableDouble(var1.Cv() * 100.0);
       boolean var3 = false;
       if (var2) {
-         List var4 = db.getInstance().eY().bsc().i(aNH.PET);
+         List<aCU> var4 = db.getInstance().eY().bsc().i(aNH.PET);
          var3 = var4.stream().anyMatch(aCU::isActive);
       }
 
@@ -132,7 +132,7 @@ public class kh extends qH {
                                                 this.b(null, var1x);
                                              }
                                           } else {
-                                             this.petData.a(null);
+                                             this.petData.a((aDn)null);
                                              this.qw();
                                           }
                                        }
@@ -265,7 +265,7 @@ public class kh extends qH {
       Yl var14 = db.getInstance().getModProfileManager().getActiveModProfile();
       dU var15 = var14.getPetEmoteSettings();
       aNM var16 = db.getInstance().eY().a(var1.bru(), aNH.PET);
-      Object var17 = new ArrayList();
+      List<aNS> var17 = new ArrayList<>();
       if (var16 != null) {
          aNP var18 = var16.bHB();
          if (var18 != null) {
@@ -273,9 +273,9 @@ public class kh extends qH {
          }
       }
 
-      if (var17 != null && !((List)var17).isEmpty()) {
+      if (var17 != null && !var17.isEmpty()) {
          var12.l(
-            ((List)var17).stream()
+            var17.stream()
                .map(
                   var3x -> new zt()
                      .bT("popup-menu-anchor-spaced")
@@ -307,7 +307,7 @@ public class kh extends qH {
    }
 
    private String[] ae(boolean var1) {
-      ArrayList var2 = new ArrayList();
+      ArrayList<String> var2 = new ArrayList<>();
 
       for (aDm.a var6 : aDm.a.values()) {
          if (var6.isSideChangeable() && !var1) {

@@ -5298,33 +5298,6 @@ class kS implements net.badlion.clientcommon.util.cx<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04206/kZ.java:5: error: kZ is not abstract and does not override abstract method update(String) in cx
 class kZ implements net.badlion.clientcommon.util.cx<String> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04214/kh.java:39: error: incompatible types: invalid method reference
-         var3 = var4.stream().anyMatch(aCU::isActive);
-                                       ^
-    method isActive in class aCU cannot be applied to given types
-      required: no arguments
-      found:    Object
-      reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04214/kh.java:135: error: reference to a is ambiguous
-                                             this.petData.a(null);
-                                                         ^
-  both method a(a) in aDm and method a(aDn) in aDm match
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04214/kh.java:291: error: incompatible types: Object cannot be converted to Collection<? extends zu<?>>
-               .collect(Collectors.toList())
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04214/kh.java:284: error: cannot find symbol
-                           ((Ah)new Ah(LC.b(var3x.getDisplayName())).bT("popup-menu-label")).bT(var11 + "-popup-menu-label"),
-                                                 ^
-  symbol:   method getDisplayName()
-  location: variable var3x of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04214/kh.java:287: error: cannot find symbol
-                              .d(new zu[]{new Fe(var15.jy().get(new dT(this.Cf.bru(), var3x.getDisplayName())), LC.b("Pet Emote")).bT("popup-menu-slider")})
-                                                                                           ^
-  symbol:   method getDisplayName()
-  location: variable var3x of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04214/kh.java:322: error: incompatible types: Object[] cannot be converted to String[]
-      return var2.toArray(new String[0]);
-                         ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04216/kj.java:196: error: cannot find symbol
                Optional var9 = var1.stream().filter(var1x -> var1x.bru() == var8).findFirst();
                                                                   ^
@@ -9085,5 +9058,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-2147 errors
+2141 errors
 14 warnings
