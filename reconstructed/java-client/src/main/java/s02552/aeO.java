@@ -130,13 +130,13 @@ public class aeO extends Ys {
                String var10 = var8.kC().aap() + "_" + var9;
                aeN var11 = this.fI(var10);
                if (var11 != null) {
-                  db.minecraft.k(null);
+                  db.minecraft.k((Wr)null);
                   db.getInstance().fI().f(new ny(var11));
                } else {
                   var10 = var8.kC().aap() + "_" + 0;
                   var11 = this.fI(var10);
                   if (var11 != null) {
-                     db.minecraft.k(null);
+                     db.minecraft.k((Wr)null);
                      db.getInstance().fI().f(new ny(var11));
                   }
                }

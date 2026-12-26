@@ -2409,14 +2409,6 @@ public class adc extends acY<acf> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02513/adc.java:10: error: incompatible types: acf cannot be converted to JsonElement
       return this.d((JsonElement)var1);
                                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02552/aeO.java:133: error: reference to k is ambiguous
-                  db.minecraft.k(null);
-                              ^
-  both method k(File) in Us and method k(WJ) in Us match
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02552/aeO.java:139: error: reference to k is ambiguous
-                     db.minecraft.k(null);
-                                 ^
-  both method k(File) in Us and method k(WJ) in Us match
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02562/aeY.java:11: error: cannot find symbol
       this.baP = var2;
           ^
@@ -5453,5 +5445,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-1074 errors
+1072 errors
 14 warnings
