@@ -1957,21 +1957,6 @@ class aHa extends TypeAdapter<T> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01792/aHa.java:34: error: incompatible types: net.badlion.a.bF cannot be converted to net.badlion.clientcommon.mods.render.bF
             this.czP.a((net.badlion.clientcommon.mods.render.bF)var2, var5);
                                                                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03709/bF.java:392: error: incompatible types: mc.aug cannot be converted to net.badlion.a.aug
-            aug var14 = var13.getRenderBoundingBox();
-                                                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03709/bF.java:394: error: incompatible types: net.badlion.a.aug cannot be converted to mc.aug
-            if (var2.a(var14)) {
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03709/bF.java:715: error: method does not override or implement a method from a supertype
-   @Override
-   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03709/bF.java:755: error: method does not override or implement a method from a supertype
-   @Override
-   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03709/bF.java:779: error: method does not override or implement a method from a supertype
-   @Override
-   ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03713/bJ.java:25: error: incompatible types: mc.adm cannot be converted to net.badlion.a.adm
                this.gx[var7] = var1.b(this.b, this.a, var8, var3++);
                                           ^
@@ -5877,5 +5862,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-1154 errors
+1149 errors
 14 warnings

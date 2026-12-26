@@ -1,5 +1,6 @@
 package net.badlion.a;
 import mc.*;
+import mc.aug;
 import mc.adf;
 import mc.afh;
 import mc.akw;
@@ -712,8 +713,7 @@ public class bF extends bfr implements awC {
    public void a(bfx var1, bfd var2, pk var3, float var4) {
    }
 
-   @Override
-   public void a(wn var1, auh var2, int var3, float var4) {
+      public void a(wn var1, auh var2, int var3, float var4) {
    }
 
    @Override
@@ -752,8 +752,7 @@ public class bF extends bfr implements awC {
    public void a(String var1, double var2, double var4, double var6, float var8, float var9) {
    }
 
-   @Override
-   public void a(wn var1, String var2, double var3, double var5, double var7, float var9, float var10) {
+      public void a(wn var1, String var2, double var3, double var5, double var7, float var9, float var10) {
    }
 
    @Override
@@ -776,8 +775,7 @@ public class bF extends bfr implements awC {
    public void a(int var1, cj var2, int var3) {
    }
 
-   @Override
-   public void a(wn var1, int var2, cj var3, int var4) {
+      public void a(wn var1, int var2, cj var3, int var4) {
    }
 
    @Override
