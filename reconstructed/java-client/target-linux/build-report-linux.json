@@ -1,10 +1,10 @@
 {
   "java_sources": 6360,
-  "source_files_with_errors": 677,
-  "source_files_clean": 5683,
+  "source_files_with_errors": 676,
+  "source_files_clean": 5684,
   "classpath_entries": 55,
   "javac_exit": 1,
-  "error_lines": 1149,
+  "error_lines": 1144,
   "failed_files": {
     "s00022/AE.java": 3,
     "s00025/AH.java": 1,
@@ -676,7 +676,6 @@
     "s9987/GzNames.java": 2,
     "s9988/GyNames.java": 2,
     "s9991/CqNames.java": 3,
-    "s9994/BdeNames.java": 5,
     "s9996/AvhNames.java": 1,
     "s9997/AmyNames.java": 3,
     "s99971/AuuNames.java": 1,

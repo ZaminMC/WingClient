@@ -5790,25 +5790,6 @@ public class aRv implements Ut {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9991/CqNames.java:18: error: incompatible types: String cannot be converted to int
       return a.c.a();
                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9994/BdeNames.java:10: error: incompatible types: eu cannot be converted to int
-      return a.a.a();
-                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9994/BdeNames.java:14: error: incompatible types: eu cannot be converted to int
-      return a.b.a();
-                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9994/BdeNames.java:18: error: incompatible types: eu cannot be converted to int
-      return a.c.a();
-                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9994/BdeNames.java:22: error: cannot find symbol
-      return a.v.a();
-              ^
-  symbol:   variable v
-  location: class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9994/BdeNames.java:40: error: cannot find symbol
-      return a.v;
-              ^
-  symbol:   variable v
-  location: class a
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9996/AvhNames.java:46: error: incompatible types: possible lossy conversion from float to int
       return a.i.f();
                   ^
@@ -5862,5 +5843,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-1149 errors
+1144 errors
 14 warnings

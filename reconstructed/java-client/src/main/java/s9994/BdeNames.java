@@ -6,20 +6,16 @@ final class BdeNames {
    private BdeNames() {
    }
 
-   static int ca() {
+   static eu ca() {
       return a.a.a();
    }
 
-   static int cb() {
+   static eu cb() {
       return a.b.a();
    }
 
-   static int cc() {
+   static eu cc() {
       return a.c.a();
-   }
-
-   static int cv() {
-      return a.v.a();
    }
 
 
@@ -35,8 +31,5 @@ final class BdeNames {
    }
    static a rc() {
       return a.c;
-   }
-   static a rv() {
-      return a.v;
    }
 }
