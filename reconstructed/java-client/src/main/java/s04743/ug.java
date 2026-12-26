@@ -14,7 +14,7 @@ public abstract class ug<T> extends tU {
    @Override
    public void close(boolean var1) {
       super.close(var1);
-      db.minecraft.k(null);
+      db.minecraft.k((Wr)null);
    }
 
    @Override

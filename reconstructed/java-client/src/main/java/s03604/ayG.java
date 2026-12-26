@@ -83,7 +83,7 @@ public class ayG extends qH {
                if (var1.isTrue()) {
                   this.waypoint.a(this.coa.bmx().blY());
                } else {
-                  this.waypoint.a(null);
+                  this.waypoint.a((axP)null);
                }
 
                this.waypoint.bmr();

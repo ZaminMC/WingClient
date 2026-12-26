@@ -173,7 +173,7 @@ public class ls extends yM implements lC {
    @Override
    public void close(boolean var1) {
       super.close(var1);
-      db.minecraft.k(null);
+      db.minecraft.k((Wr)null);
       if (db.getInstance().fD().isOpen()) {
          db.getInstance().fD().close();
       }

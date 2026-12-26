@@ -2604,10 +2604,6 @@ class amj implements FileVisitor<Path> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03569/axY.java:38: error: incompatible types: Object cannot be converted to axS
                axS var17 = var1.computeIfAbsent(var9, var0 -> {
                                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03604/ayG.java:86: error: reference to a is ambiguous
-                  this.waypoint.a(null);
-                               ^
-  both method a(axQ) in axR and method a(axP) in axR match
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03606/ayI.java:88: error: no suitable method found for z(var6::accept)
       var8.z(var6::accept);
           ^
@@ -2924,10 +2920,6 @@ final class cl extends Recycler<ck> {
                               ^
   symbol:   method a(ed)
   location: class ed
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04033/hL.java:92: error: reference to k is ambiguous
-      db.minecraft.k(null);
-                  ^
-  both method k(File) in Us and method k(WJ) in Us match
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04056/hi.java:18: error: Ah has private access in hh
          this.Ai.Ah.mr().reset();
                 ^
@@ -3002,14 +2994,6 @@ final class cl extends Recycler<ck> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04222/kp.java:19: error: incompatible types: kj cannot be converted to int
       kj.a(this.CK, var2);
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04278/ls.java:176: error: reference to k is ambiguous
-      db.minecraft.k(null);
-                  ^
-  both method k(File) in Us and method k(WJ) in Us match
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04237/lD.java:113: error: reference to k is ambiguous
-         db.minecraft.k(null);
-                     ^
-  both method k(File) in Us and method k(WJ) in Us match
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04253/lT.java:23: error: d has private access in lQ
                this.Ee.add(new lQ.d(var7));
                                  ^
@@ -3151,10 +3135,6 @@ public class ne extends nc {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04528/qd.java:17: error: Lc has private access in qc
          pY.a(this.Le.Lc, null, null);
                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04602/ry.java:55: error: reference to b is ambiguous
-      db.getInstance().getModProfileManager().b(var1, null);
-                                             ^
-  both method b(YB,Yl) in YC and method b(YB,String) in YC match
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04564/rM.java:47: error: no suitable method found for B(this::bq)
                      .d(new zu[]{this.BI = new EN().B(this::bq).bT("profile-search-modal-search"), new Dz<>(aHx.a.MOST_POPULAR, aHx.a.values(), var1 -> {
                                                    ^
@@ -3198,35 +3178,15 @@ public class ne extends nc {
                                              ^
   symbol:   method z()
   location: variable var2 of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04622/sR.java:22: error: reference to k is ambiguous
-      db.minecraft.k(null);
-                  ^
-  both method k(File) in Us and method k(WJ) in Us match
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04630/sZ.java:215: error: reference to k is ambiguous
-      db.minecraft.k(null);
-                  ^
-  both method k(File) in Us and method k(WJ) in Us match
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04634/sd.java:17: error: MH has private access in sc
       rQ.e(this.MK.MH);
                   ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04635/se.java:17: error: MH has private access in sc
       rQ.e(this.MK.MH);
                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04652/sv.java:124: error: reference to k is ambiguous
-      db.minecraft.k(null);
-                  ^
-  both method k(File) in Us and method k(WJ) in Us match
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04678/tU.java:51: error: reference to k is ambiguous
-      db.minecraft.k(null);
-                  ^
-  both method k(File) in Us and method k(WJ) in Us match
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04682/tY.java:13: error: incompatible types: tX cannot be converted to int
       tX.a(this.Ov, true);
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04743/ug.java:17: error: reference to k is ambiguous
-      db.minecraft.k(null);
-                  ^
-  both method k(File) in Us and method k(WJ) in Us match
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04691/th.java:8: error: incompatible types: net.badlion.a.aic.a cannot be converted to net.badlion.a.a
       return this.b((a)var1);
                        ^
@@ -3312,10 +3272,6 @@ public class un extends uv<aib> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04807/vr.java:21: error: PZ has private access in vq
          uT.b(this.Qe.PZ, var1);
                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04830/wN.java:60: error: reference to k is ambiguous
-            db.minecraft.k(null);
-                        ^
-  both method k(File) in Us and method k(WJ) in Us match
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04836/wT.java:23: error: RF has private access in wS
          wQ.a(this.RG.RF).DD().Eg().cf(var2.getFile());
                      ^
@@ -3401,54 +3357,6 @@ public class un extends uv<aib> {
                                                  ^
   symbol:   method bnE()
   location: variable var0 of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04928/yF.java:62: error: reference to b is ambiguous
-                                 (zu)((AC)((AC)((AC)((AC)((AC)new AC(gP.wN).b(null)).a(aCN.csq)).oq()).f(() -> {
-                                                                           ^
-  both method b(IR) in zu and method b(a) in AC match
-  where T is a type-variable:
-    T extends AC<?> declared in class AC
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04928/yF.java:62: error: incompatible types: void cannot be converted to AC
-                                 (zu)((AC)((AC)((AC)((AC)((AC)new AC(gP.wN).b(null)).a(aCN.csq)).oq()).f(() -> {
-                                                                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04928/yF.java:139: error: no suitable method found for a(Object)
-            var3.a(var2x);
-                ^
-    method bF.a(aY) is not applicable
-      (argument mismatch; Object cannot be converted to aY)
-    method bF.a(dq) is not applicable
-      (argument mismatch; Object cannot be converted to dq)
-    method bF.a(gb...) is not applicable
-      (varargs mismatch; Object cannot be converted to gb)
-    method bF.a(boolean,gp...) is not applicable
-      (argument mismatch; Object cannot be converted to boolean)
-    method bF.a(boolean,boolean,gp...) is not applicable
-      (argument mismatch; Object cannot be converted to boolean)
-    method bF.a(cq...) is not applicable
-      (varargs mismatch; Object cannot be converted to cq)
-    method bF.a(int,cq...) is not applicable
-      (argument mismatch; Object cannot be converted to int)
-    method bF.a(int,int,cq...) is not applicable
-      (argument mismatch; Object cannot be converted to int)
-    method bF.a(int,int,boolean,cq...) is not applicable
-      (argument mismatch; Object cannot be converted to int)
-    method bF.a(int,int,boolean,boolean,cq...) is not applicable
-      (argument mismatch; Object cannot be converted to int)
-    method bF.a(int,int,int,int,cq...) is not applicable
-      (argument mismatch; Object cannot be converted to int)
-    method bF.a(int,int,int,int,boolean,boolean,cq...) is not applicable
-      (argument mismatch; Object cannot be converted to int)
-    method bF.a(int,int,int,boolean,cq...) is not applicable
-      (argument mismatch; Object cannot be converted to int)
-    method bF.a(YO,float,bF...) is not applicable
-      (argument mismatch; Object cannot be converted to YO)
-    method bF.a(YO) is not applicable
-      (argument mismatch; Object cannot be converted to YO)
-    method bF.a(gr) is not applicable
-      (argument mismatch; Object cannot be converted to gr)
-    method aza.a(ayW) is not applicable
-      (argument mismatch; Object cannot be converted to ayW)
-    method aza.a(ayY) is not applicable
-      (argument mismatch; Object cannot be converted to ayY)
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04931/yI.java:15: error: cannot find symbol
          if (!((List)var2x).isEmpty() && TD.matcher((CharSequence)(var2x)).matches()) {
                 ^
@@ -5315,5 +5223,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-1041 errors
+1027 errors
 14 warnings

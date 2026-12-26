@@ -121,7 +121,7 @@ public class sv extends yM {
       this.Np.stop();
       super.close(var1);
       No = false;
-      db.minecraft.k(null);
+      db.minecraft.k((Wr)null);
    }
 
    private String formatTime(long var1) {

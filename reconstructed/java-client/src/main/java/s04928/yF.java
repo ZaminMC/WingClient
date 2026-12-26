@@ -59,7 +59,7 @@ public class yF extends yu {
                            .Z(27.0F)
                            .d(
                               new zu[]{
-                                 (zu)((AC)((AC)((AC)((AC)((AC)new AC(gP.wN).b(null)).a(aCN.csq)).oq()).f(() -> {
+                                 (zu)((AC)((AC)((AC)((AC)((AC)new AC(gP.wN).b((aCN)null)).a(aCN.csq)).oq()).f(() -> {
                                     if (var1 instanceof nc) {
                                        ((nc)var1).sa();
                                     }
@@ -136,7 +136,7 @@ public class yF extends yu {
       return Arrays.asList(
          this.N(var1, var2).d(new zu[]{this.bN(LC.b("Proximity Chat")), new Aw(var3.bnw(), var1x -> var3.gT(var1x.booleanValue())).p(52.0F, 26.0F)}),
          this.N(var1, var2).d(new zu[]{this.bN(LC.b("Microphone Mode")), (zu)new IB(var3.bnq(), ayW.values(), var2x -> {
-            var3.a(var2x);
+            var3.a((ayW)var2x);
             this.zl();
          }).p(210.0F, 33.0F)}).X(25.0F),
          var3.bnq() != ayW.PUSH_TO_TALK ? null : this.N(var1, var2).d(new zu[]{this.bN(LC.b("Push To Talk")), new Fe(var3.bnl(), "").p(149.0F, 33.0F)}),

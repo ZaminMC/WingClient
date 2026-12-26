@@ -19,6 +19,6 @@ class sR implements net.badlion.clientcommon.util.cx<Boolean> {
          db.getInstance().fC().ayj().a(agf.bdz.aAu());
       }
 
-      db.minecraft.k(null);
+      db.minecraft.k((Wr)null);
    }
 }

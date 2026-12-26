@@ -48,7 +48,7 @@ public abstract class tU extends qH {
    @Override
    public void close(boolean var1) {
       super.close(var1);
-      db.minecraft.k(null);
+      db.minecraft.k((Wr)null);
    }
 
    public abstract Collection<zu<?>> wI();

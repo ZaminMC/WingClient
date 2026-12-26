@@ -57,7 +57,7 @@ public class wN extends wO {
          ((IH)new IH("side-settings-tab", gP.uM, xa.RK).f(() -> db.jg.abF())).c(Ae.a.BOTH),
          ((IH)new IH("side-settings-tab", gP.uN, LC.b("Sprays")).f(() -> db.jg.abG())).c(Ae.a.BOTH),
          new IH("side-settings-tab", gP.wf, "Voice").f(() -> {
-            db.minecraft.k(null);
+            db.minecraft.k((Wr)null);
             if (net.badlion.a.aza.bnA().bng()) {
                this.close(false);
             }

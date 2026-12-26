@@ -212,7 +212,7 @@ public class sZ extends qH {
    public void close(boolean var1) {
       super.close(var1);
       db.getInstance().getModProfileManager().aoe();
-      db.minecraft.k(null);
+      db.minecraft.k((Wr)null);
    }
 
    private void reset() {

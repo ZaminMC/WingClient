@@ -89,7 +89,7 @@ public class hL extends yM {
 
    @Override
    public void Y(boolean var1) {
-      db.minecraft.k(null);
+      db.minecraft.k((Wr)null);
    }
 
    public Ec<?> pa() {

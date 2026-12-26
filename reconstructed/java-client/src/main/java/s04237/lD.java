@@ -110,7 +110,7 @@ public class lD extends yM implements lC {
    public void close(boolean var1) {
       super.close(var1);
       if (this.DQ) {
-         db.minecraft.k(null);
+         db.minecraft.k((Wr)null);
       }
 
       if (db.getInstance().fD().isOpen()) {

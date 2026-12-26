@@ -52,7 +52,7 @@ public class ry extends rD {
    }
 
    private void f(YB var1) {
-      db.getInstance().getModProfileManager().b(var1, null);
+      db.getInstance().getModProfileManager().b(var1, (Yl)null);
       this.close();
       qW var2 = db.getInstance().fI().r(qW.rb());
       if (var2 != null) {
