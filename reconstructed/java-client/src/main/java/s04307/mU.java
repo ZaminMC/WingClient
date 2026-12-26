@@ -15,7 +15,7 @@ class mU implements Function<Yv, String> {
       this.Gd = var1;
    }
 
-   public String e(Yv var1) {
+   public String apply(Yv var1) {
       return var1.getName();
    }
 }

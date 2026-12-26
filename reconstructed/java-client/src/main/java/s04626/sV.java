@@ -15,7 +15,7 @@ class sV implements Function<Hp<?>, Boolean> {
       this.NK = var1;
    }
 
-   public Boolean a(Hp<?> var1) {
+   public Boolean apply(Hp<?> var1) {
       return sA.a(this.NK) == var1;
    }
 }

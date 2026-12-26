@@ -17,7 +17,7 @@ class xY implements net.badlion.clientcommon.util.cx<aCN> {
       this.Si = var3;
    }
 
-   public void f(aCN var1) {
+   public void update(aCN var1) {
       this.Sg.l(this.Si);
       this.St.yl();
    }

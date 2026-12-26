@@ -13,7 +13,7 @@ class atM implements net.badlion.clientcommon.util.cx<auj> {
       this.cfo = var1;
    }
 
-   public void a(auj var1) {
+   public void update(auj var1) {
       atE.a(this.cfo, var1);
       this.cfo.bgA();
    }

@@ -15,7 +15,7 @@ class atG implements net.badlion.clientcommon.util.cx<MutableBoolean> {
       this.cfo = var1;
    }
 
-   public void g(MutableBoolean var1) {
+   public void update(MutableBoolean var1) {
       this.cfo.bgA();
 
       for (atO var3 : (Iterable<atO>) atE.a(this.cfo)) {

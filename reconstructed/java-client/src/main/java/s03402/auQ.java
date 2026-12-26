@@ -15,7 +15,7 @@ class auQ implements net.badlion.clientcommon.util.cx<MutableBoolean> {
       this.cig = var1;
    }
 
-   public void g(MutableBoolean var1) {
+   public void update(MutableBoolean var1) {
       db.jn.clearCache();
 
       for (auV var3 : auG.c(this.cig.cie)) {

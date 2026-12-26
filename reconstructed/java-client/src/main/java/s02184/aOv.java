@@ -11,7 +11,7 @@ final class aOv implements Function<pf, Xy> {
 
 
 
-   public Xy e(pf var1) {
+   public Xy apply(pf var1) {
       return new aQA(var1);
    }
 }

@@ -11,7 +11,7 @@ final class aoR implements Function<List<String>, Boolean> {
 
 
 
-   public Boolean an(List<String> var1) {
+   public Boolean apply(List<String> var1) {
       return true;
    }
 }

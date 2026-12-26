@@ -45,7 +45,7 @@ public class auW implements Comparable<auW> {
       this.count = var1;
    }
 
-   public int a(auW var1) {
+   public int compareTo(auW var1) {
       int var2 = this.cii.kC().aap() - var1.cii.kC().aap();
       if (var2 != 0) {
          return var2;

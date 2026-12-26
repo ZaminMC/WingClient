@@ -11,7 +11,7 @@ class aR implements net.badlion.clientcommon.util.cx<MutableBoolean> {
       this.cbP = var1;
    }
 
-   public void g(MutableBoolean var1) {
+   public void update(MutableBoolean var1) {
       if (var1.getValue()) {
          this.cbP.H(230, 1, 180, 30);
       } else {

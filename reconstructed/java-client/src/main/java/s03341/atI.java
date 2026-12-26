@@ -15,7 +15,7 @@ class atI implements net.badlion.clientcommon.util.cx<MutableBoolean> {
       this.cfo = var1;
    }
 
-   public void g(MutableBoolean var1) {
+   public void update(MutableBoolean var1) {
       this.cfo.bgA();
    }
 }

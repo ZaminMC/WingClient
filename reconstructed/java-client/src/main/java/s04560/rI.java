@@ -15,7 +15,7 @@ class rI implements net.badlion.clientcommon.util.cx<gc> {
       this.Mw = var2;
    }
 
-   public void b(gc var1) {
+   public void update(gc var1) {
       this.Mw.jO().setValue(var1);
    }
 }

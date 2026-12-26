@@ -13,7 +13,7 @@ class BF implements net.badlion.clientcommon.util.cx<aCN> {
       this.ZY = var1;
    }
 
-   public void f(aCN var1) {
+   public void update(aCN var1) {
       this.ZY.ZF.b(this.ZY.Cf);
    }
 }

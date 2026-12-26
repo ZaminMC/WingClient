@@ -13,7 +13,7 @@ class avU implements net.badlion.clientcommon.util.cx<awa> {
       this.cjs = var1;
    }
 
-   public void a(awa var1) {
+   public void update(awa var1) {
       avQ.a(this.cjs).b(var1);
    }
 }

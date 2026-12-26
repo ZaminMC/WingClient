@@ -9,7 +9,7 @@ class aP implements aO.a<T> {
       this.cbC = var1;
    }
 
-   public boolean a(T var1) {
+   public boolean K(T var1) {
       return true;
    }
 }

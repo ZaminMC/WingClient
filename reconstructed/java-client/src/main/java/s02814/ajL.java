@@ -19,7 +19,7 @@ class ajL implements adM<JsonObject> {
       this.bqb = var2;
    }
 
-   public void l(JsonObject var1) {
+   public void accept(JsonObject var1) {
       if (var1 != null) {
          if (var1.get("success").getAsBoolean()) {
             if (ajI.c(this.bpY) == null) {

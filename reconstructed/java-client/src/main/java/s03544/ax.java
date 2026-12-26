@@ -9,7 +9,7 @@ class ax implements net.badlion.clientcommon.util.ac<Qf> {
       this.eQ = var1;
    }
 
-   public void a(Qf var1) {
+   public void accept(Qf var1) {
       var1.render(this.eQ.l, this.eQ.m);
    }
 }

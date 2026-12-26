@@ -11,7 +11,7 @@ class cR implements net.badlion.clientcommon.util.cx<WY> {
       this.ceC = var1;
    }
 
-   public void P(WY var1) {
+   public void update(WY var1) {
       cN.a(this.ceC, var1);
    }
 }

@@ -15,7 +15,7 @@ class aby implements net.badlion.clientcommon.util.cx<MutableBoolean> {
       this.aUT = var1;
    }
 
-   public void g(MutableBoolean var1) {
+   public void update(MutableBoolean var1) {
       this.aUT.refreshSettingsPage();
    }
 }

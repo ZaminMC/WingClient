@@ -18,7 +18,7 @@ class CH implements net.badlion.clientcommon.util.cx<Preset> {
       this.abo = var2;
    }
 
-   public void a(Preset var1) {
+   public void update(Preset var1) {
       boolean var2 = this.abo.contains(var1);
       if (var2) {
          this.abo.remove(var1);

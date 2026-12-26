@@ -21,7 +21,7 @@ class uS implements net.badlion.clientcommon.util.cx<List<aIM>> {
       this.PB = var4;
    }
 
-   public void l(List<aIM> var1) {
+   public void update(List<aIM> var1) {
       if (var1 != null) {
          this.Pz.addAll(var1);
          if (this.PA.page < this.PB && var1.size() >= 9) {

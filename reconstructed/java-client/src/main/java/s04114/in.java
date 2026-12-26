@@ -13,7 +13,7 @@ class in implements net.badlion.clientcommon.util.cx<aGe> {
       this.Bb = var1;
    }
 
-   public void a(aGe var1) {
+   public void update(aGe var1) {
       aGe var2 = im.a(this.Bb).LD().bxo();
       im.a(this.Bb).b(var1);
       im.b(this.Bb);

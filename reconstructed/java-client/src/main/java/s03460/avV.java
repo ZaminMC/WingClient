@@ -15,7 +15,7 @@ class avV implements net.badlion.clientcommon.util.cx<MutableBoolean> {
       this.cjs = var1;
    }
 
-   public void g(MutableBoolean var1) {
+   public void update(MutableBoolean var1) {
       avQ.a(this.cjs, true);
       this.cjs.refreshSettingsPage();
    }

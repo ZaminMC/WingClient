@@ -15,7 +15,7 @@ class wm implements Function<Xe, String> {
       this.QT = var1;
    }
 
-   public String b(Xe var1) {
+   public String apply(Xe var1) {
       return var1.getDisplayName();
    }
 }

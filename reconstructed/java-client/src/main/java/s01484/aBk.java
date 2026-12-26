@@ -15,7 +15,7 @@ class aBk implements Predicate<ye> {
       this.crt = var1;
    }
 
-   public boolean c(ye var1) {
+   public boolean apply(ye var1) {
       return var1.yR();
    }
 }

@@ -18,7 +18,7 @@ class mj implements Predicate<aeN> {
       this.EX = var2;
    }
 
-   public boolean b(aeN var1) {
+   public boolean apply(aeN var1) {
       return var1.BB().getDisplayName().toLowerCase(Locale.ROOT).contains(this.EX);
    }
 }

@@ -13,7 +13,7 @@ class ro implements net.badlion.clientcommon.util.ac<Yl> {
       this.Mc = var1;
    }
 
-   public void f(Yl var1) {
+   public void accept(Yl var1) {
       ri.c(this.Mc, var1.getModProfileInfo());
    }
 }

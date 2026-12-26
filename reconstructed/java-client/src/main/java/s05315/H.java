@@ -11,7 +11,7 @@ class H implements net.badlion.clientcommon.util.cx<MutableBoolean> {
       this.caj = var1;
    }
 
-   public void g(MutableBoolean var1) {
+   public void update(MutableBoolean var1) {
       net.badlion.a.db.jn.clearCache();
    }
 }

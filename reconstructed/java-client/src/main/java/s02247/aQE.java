@@ -120,7 +120,7 @@ public class aQE implements XX {
          return false;
       } else {
          amo var2 = bY.a(this.cXv, "variant");
-         return var2 == null ? false : this.cXv.b(var2) == ajz.a.c;
+         return var2 == null ? false : this.cXv.b(var2) == Enum.valueOf(ajz.a.class, "c");
       }
    }
 
@@ -131,7 +131,7 @@ public class aQE implements XX {
          return false;
       } else {
          amo var2 = bY.a(this.cXv, "variant");
-         return var2 == null ? false : this.cXv.b(var2) == ajz.a.a;
+         return var2 == null ? false : this.cXv.b(var2) == Enum.valueOf(ajz.a.class, "a");
       }
    }
 
@@ -142,7 +142,7 @@ public class aQE implements XX {
          return false;
       } else {
          amo var2 = bY.a(this.cXv, "variant");
-         return var2 == null ? false : this.cXv.b(var2) == ajy.a.g;
+         return var2 == null ? false : this.cXv.b(var2) == Enum.valueOf(ajy.a.class, "g");
       }
    }
 
@@ -208,7 +208,7 @@ public class aQE implements XX {
    @Override
    public boolean amm() {
       afh var1 = this.cXv.c();
-      return var1 instanceof ajy && this.cXv.b(ajy.a) == ajy.a.e;
+      return var1 instanceof ajy && this.cXv.b(ajy.a) == Enum.valueOf(ajy.a.class, "e");
    }
 
    @Override

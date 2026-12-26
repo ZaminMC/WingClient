@@ -11,7 +11,7 @@ class cT implements net.badlion.clientcommon.util.cx<WY> {
       this.ceC = var1;
    }
 
-   public void P(WY var1) {
+   public void update(WY var1) {
       cN.c(this.ceC, var1);
    }
 }

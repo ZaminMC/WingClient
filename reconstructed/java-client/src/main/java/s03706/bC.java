@@ -13,6 +13,6 @@ class bC implements bg {
    @Override
    public float e(alz var1) {
       aju.a var2 = (aju.a)var1.b(aju.b);
-      return var2 == aju.a.a ? 1.0F : 0.0F;
+      return var2 == Enum.valueOf(aju.a.class, "a") ? 1.0F : 0.0F;
    }
 }

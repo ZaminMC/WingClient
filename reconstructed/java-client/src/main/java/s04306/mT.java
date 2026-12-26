@@ -13,7 +13,7 @@ class mT implements net.badlion.clientcommon.util.cx<Yv> {
       this.Gd = var1;
    }
 
-   public void d(Yv var1) {
+   public void update(Yv var1) {
       mR.a(this.Gd, var1);
       this.Gd.refresh();
    }

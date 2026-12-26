@@ -18,7 +18,7 @@ class mq implements net.badlion.clientcommon.util.ac<Vector2ic> {
       this.FE = var2;
    }
 
-   public void a(Vector2ic var1) {
+   public void accept(Vector2ic var1) {
       mo var2 = mp.a(this.FF);
       Yc var3 = db.minecraft.kA();
       Vector2f var4 = this.FE.b(new Vector2f(var1.x(), var1.y()), (int)var2.width, (int)var2.height);

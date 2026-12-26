@@ -17,7 +17,7 @@ class FY implements net.badlion.clientcommon.util.cx<MutableBoolean> {
       this.agj = var2;
    }
 
-   public void g(MutableBoolean var1) {
+   public void update(MutableBoolean var1) {
       this.ahb.GR.setEnabled(var1.getValue());
       if (this.agj != null) {
          this.agj.sh();

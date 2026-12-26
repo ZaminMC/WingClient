@@ -11,7 +11,7 @@ class aj implements net.badlion.clientcommon.util.cx<MutableBoolean> {
       this.cba = var1;
    }
 
-   public void g(MutableBoolean var1) {
+   public void update(MutableBoolean var1) {
       if (var1.isTrue()) {
          Z.a(this.cba, net.badlion.a.aui.HORIZONTAL);
       } else {

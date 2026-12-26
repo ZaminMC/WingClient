@@ -97,16 +97,6 @@ public class gzANames {
                ^
   symbol:   class adm
   location: class mc
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03724/bU.java:7: error: cannot find symbol
-   public bU(mc.adm var1, bfr var2, cj var3, int var4) {
-               ^
-  symbol:   class adm
-  location: class mc
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03724/bU.java:34: error: cannot find symbol
-   protected bff createRegionRenderCache(mc.adm var1, cj var2, cj var3, int var4) {
-                                           ^
-  symbol:   class adm
-  location: class mc
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03725/bV.java:7: error: cannot find symbol
    public bV(mc.adm var1, bfr var2, cj var3, int var4) {
                ^
@@ -127,6 +117,9 @@ public class gzANames {
                  ^
   symbol:   class adm
   location: class mc
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04106/_if.java:32: error: method get() is already defined in class _if
+    public /* synthetic */ Object get() {
+                                  ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05049/b.java:33: warning: FwDispatcher is internal proprietary API and may be removed in a future release
 import sun.awt.FwDispatcher;
               ^
@@ -825,15 +818,6 @@ public class PK implements Comparator<PJ> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00052/Ai.java:5: error: Ai is not abstract and does not override abstract method f(String) in cu
 class Ai implements net.badlion.clientcommon.util.cu<String> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00055/Al.java:7: error: Al is not abstract and does not override abstract method apply(VL) in Function
-class Al implements Function<VL, String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00057/An.java:5: error: An is not abstract and does not override abstract method update(VL) in cx
-class An implements net.badlion.clientcommon.util.cx<VL> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00059/Ap.java:5: error: Ap is not abstract and does not override abstract method update(VL) in cx
-class Ap implements net.badlion.clientcommon.util.cx<VL> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00062/As.java:8: error: As is not abstract and does not override abstract method apply(Boolean) in Function
 class As implements Function<Boolean, Boolean> {
 ^
@@ -841,12 +825,6 @@ class As implements Function<Boolean, Boolean> {
          this.ZY.ZF.b(null);
                    ^
   both method b(jn) in jn and method b(aCU) in jn match
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00075/BE.java:5: error: BE is not abstract and does not override abstract method update(aCN) in cx
-class BE implements net.badlion.clientcommon.util.cx<aCN> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00076/BF.java:5: error: BF is not abstract and does not override abstract method update(aCN) in cx
-class BF implements net.badlion.clientcommon.util.cx<aCN> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00080/BJ.java:5: error: BJ is not abstract and does not override abstract method update(Boolean) in cx
 class BJ implements net.badlion.clientcommon.util.cx<Boolean> {
 ^
@@ -893,21 +871,12 @@ class Ba implements net.badlion.clientcommon.util.cx<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00099/Bc.java:49: error: int cannot be dereferenced
          db.ja.a(4, Wf.a.POSITION);
                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00108/Bl.java:7: error: Bl is not abstract and does not override abstract method update(MutableBoolean) in cx
-class Bl implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00109/Bm.java:5: error: Bm is not abstract and does not override abstract method update(Boolean) in cx
 class Bm implements net.badlion.clientcommon.util.cx<Boolean> {
 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00109/Bm.java:17: error: ZI has private access in Bl
       this.ZJ.ZI.ZF.pV();
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00114/Br.java:5: error: Br is not abstract and does not override abstract method update(aCN) in cx
-class Br implements net.badlion.clientcommon.util.cx<aCN> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00115/Bs.java:5: error: Bs is not abstract and does not override abstract method update(aCN) in cx
-class Bs implements net.badlion.clientcommon.util.cx<aCN> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00119/Bw.java:5: error: Bw is not abstract and does not override abstract method update(Boolean) in cx
 class Bw implements net.badlion.clientcommon.util.cx<Boolean> {
 ^
@@ -960,12 +929,6 @@ class Bw implements net.badlion.clientcommon.util.cx<Boolean> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00130/CG.java:9: error: CG is not abstract and does not override abstract method compare(Preset,Preset) in Comparator
 class CG implements Comparator<Preset> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00131/CH.java:8: error: CH is not abstract and does not override abstract method update(Preset) in cx
-class CH implements net.badlion.clientcommon.util.cx<Preset> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00134/CK.java:5: error: CK is not abstract and does not override abstract method accept(Void) in adM
-class CK implements adM<Void> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00136/CM.java:5: error: CM is not abstract and does not override abstract method update(String) in cx
 class CM implements net.badlion.clientcommon.util.cx<String> {
 ^
@@ -989,12 +952,6 @@ final class CS implements Comparator<UD> {
          this.aal.ZF.b(null);
                     ^
   both method b(jn) in jn and method b(aCU) in jn match
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00155/Cf.java:5: error: Cf is not abstract and does not override abstract method update(aCN) in cx
-class Cf implements net.badlion.clientcommon.util.cx<aCN> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00156/Cg.java:5: error: Cg is not abstract and does not override abstract method update(aCN) in cx
-class Cg implements net.badlion.clientcommon.util.cx<aCN> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03818/dI.java:216: error: no suitable method found for a(Object[])
          db.jI.a(var6.toArray(new gn[0]));
               ^
@@ -1072,9 +1029,6 @@ class Co implements net.badlion.clientcommon.util.cx<Integer> {
   where T#1,T#2 are type-variables:
     T#1 extends Object declared in class DD
     T#2 extends Object declared in class Dj
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00216/Dn.java:5: error: Dn is not abstract and does not override abstract method update(IR) in cx
-class Dn implements net.badlion.clientcommon.util.cx<IR> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00218/Dp.java:5: error: Dp is not abstract and does not override abstract method update(Boolean) in cx
 class Dp implements net.badlion.clientcommon.util.cx<Boolean> {
 ^
@@ -1134,12 +1088,6 @@ class FM implements net.badlion.clientcommon.util.cx<Boolean> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00301/FS.java:5: error: FS is not abstract and does not override abstract method update(Boolean) in cx
 class FS implements net.badlion.clientcommon.util.cx<Boolean> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00304/FV.java:7: error: FV is not abstract and does not override abstract method update(MutableBoolean) in cx
-class FV implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00307/FY.java:7: error: FY is not abstract and does not override abstract method update(MutableBoolean) in cx
-class FY implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00313/Fe.java:269: error: reference to q is ambiguous
       db.getInstance().fI().q(null);
                            ^
@@ -1151,9 +1099,6 @@ class Ff implements net.badlion.clientcommon.util.cu<String> {
       db.getInstance().fI().q(null);
                            ^
   both method q(Class<? extends yM>) in yQ and method q(zu<?>) in yQ match
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00332/Fx.java:7: error: Fx is not abstract and does not override abstract method update(MutableBoolean) in cx
-class Fx implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00335/G.java:89: error: float cannot be dereferenced
                      if (var2 == bgr.b.c) {
                                       ^
@@ -1243,9 +1188,6 @@ class HH implements net.badlion.clientcommon.util.cx<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04896/xa.java:121: error: incompatible types: xa cannot be converted to a
                ((IH)new IH("skin-changer-menu-submenu", (String)null, LC.b("All")).f(new xf(this))).s(new xe(this)),
                                                                                                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00409/HU.java:7: error: HU is not abstract and does not override abstract method update(MutableBoolean) in cx
-class HU implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00411/HW.java:5: error: HW is not abstract and does not override abstract method update(Boolean) in cx
 class HW implements net.badlion.clientcommon.util.cx<Boolean> {
 ^
@@ -1369,12 +1311,6 @@ public class Iz extends Iw implements Iv<Iz, Iw> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00494/J.java:8: error: J is not abstract and does not override abstract method a(cq) in boq
 public final class J implements boq {
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00510/JP.java:7: error: JP is not abstract and does not override abstract method apply(Nd) in Function
-class JP implements Function<Nd, Nd> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00513/JS.java:7: error: JS is not abstract and does not override abstract method apply(Nd) in Function
-class JS implements Function<Nd, Nd> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00556/KI.java:7: error: KI is not abstract and does not override abstract method bq(float) in KB
 public class KI extends Kx<KI> implements KB {
        ^
@@ -1411,15 +1347,6 @@ public class KI extends Kx<KI> implements KB {
     E extends Object declared in class f
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00627/La.java:7: error: La is not abstract and does not override abstract method compare(aGa,aGa) in Comparator
 class La implements Comparator<aGa> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00638/Ll.java:7: error: Ll is not abstract and does not override abstract method apply(Nd) in Function
-class Ll implements Function<Nd, Nd> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00639/Lm.java:7: error: Lm is not abstract and does not override abstract method apply(Nd) in Function
-class Lm implements Function<Nd, Nd> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00640/Ln.java:7: error: Ln is not abstract and does not override abstract method apply(Nd) in Function
-class Ln implements Function<Nd, Nd> {
 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00660/MG.java:42: error: cannot find symbol
                   var1.run();
@@ -1484,12 +1411,6 @@ public class Pr extends Pk<Matrix4f> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00859/Pu.java:8: error: Pu is not abstract and does not override abstract method d(int,Vector3fc) in Pk
 public class Pu extends Pk<Vector3fc> {
        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00779/OT.java:7: error: OT is not abstract and does not override abstract method apply(Nd) in Function
-final class OT implements Function<Nd, Nd> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00813/PA.java:7: error: PA is not abstract and does not override abstract method apply(Nd) in Function
-class PA implements Function<Nd, Nd> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00831/PS.java:7: error: PS is not abstract and does not override abstract method format(Float) in Um
 class PS implements Um<Float> {
 ^
@@ -2454,9 +2375,6 @@ class YV implements net.badlion.clientcommon.util.cx<Boolean> {
               ^
   symbol:   method update(Boolean)
   location: class cx
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01311/YW.java:7: error: YW is not abstract and does not override abstract method update(MutableBoolean) in cx
-class YW implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01311/YW.java:21: error: cannot find symbol
       YS.aoz().update(var1.booleanValue());
               ^
@@ -2487,17 +2405,11 @@ class Zb implements net.badlion.clientcommon.util.cx<Boolean> {
               ^
   symbol:   method update(Boolean)
   location: class cx
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01369/Zc.java:7: error: Zc is not abstract and does not override abstract method update(MutableBoolean) in cx
-class Zc implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01369/Zc.java:21: error: cannot find symbol
       YY.aoz().update(var1.booleanValue());
               ^
   symbol:   method update(boolean)
   location: class cx
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01394/aA.java:6: error: aA is not abstract and does not override abstract method accept(Qd) in ac
-class aA implements net.badlion.clientcommon.util.ac<Qd> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01432/aAl.java:20: error: cqe has private access in aAk
       aAj.b(this.cqh.cqe).put(this.cqf.getId(), var1);
                     ^
@@ -2507,9 +2419,6 @@ class aA implements net.badlion.clientcommon.util.ac<Qd> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01483/aBj.java:27: error: a has private access in aBi
          aBi.a(this.crs, new aBi.a(var3));
                                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01484/aBk.java:7: error: aBk is not abstract and does not override abstract method apply(ye) in Predicate
-class aBk implements Predicate<ye> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01491/aBr.java:155: error: cannot find symbol
                var18.forEach((var1x, var2x) -> var33.computeIfAbsent(var1x, var0xx -> new HashSet()).addAll(var2x));
                                                                                                     ^
@@ -2571,9 +2480,6 @@ public class aGM extends TypeAdapter<net.badlion.clientcommon.util.az> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01725/aGM.java:14: error: incompatible types: net.badlion.clientcommon.util.az cannot be converted to net.badlion.a.az
       return this.D(var1);
                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03650/az.java:7: error: az is not abstract and does not override abstract method accept(PW) in ac
-class az implements net.badlion.clientcommon.util.ac<PW> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01727/aGO.java:9: error: aGO is not abstract and does not override abstract method read(JsonReader) in TypeAdapter
 public class aGO extends TypeAdapter<Xv.a> {
        ^
@@ -2664,9 +2570,6 @@ class aHa extends TypeAdapter<T> {
       (argument mismatch; net.badlion.a.adf cannot be converted to bfd)
     method bT.a(mc.adf,bhq) is not applicable
       (argument mismatch; net.badlion.a.adf cannot be converted to mc.adf)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04856/wn.java:5: error: wn is not abstract and does not override abstract method update(Xe) in cx
-class wn implements net.badlion.clientcommon.util.cx<Xe> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02536/adz.java:153: error: incompatible types: Object cannot be converted to CAP#1
       Object var6 = var5 == null ? var3 : var4.apply(var5, var3);
                                                      ^
@@ -2870,18 +2773,12 @@ public class aPH implements Wd {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02214/aPY.java:18: error: incompatible types: Collection<auu> cannot be converted to a[]
    private static final auu.a[] cWm = auu.a.values();
                                                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02184/aOv.java:8: error: aOv is not abstract and does not override abstract method apply(pf) in Function
-final class aOv implements Function<pf, Xy> {
-      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05959/aze.java:78: error: int cannot be dereferenced
       if (f.a(var1) && this.q.a(var3 + var1) <= 90) {
            ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02209/aPT.java:5: error: aPT is not abstract and does not override abstract method afV() in Wr
 public class aPT extends aPQ implements Ws {
        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02215/aPZ.java:8: error: aPZ is not abstract and does not override abstract method apply(aum) in Function
-final class aPZ implements Function<aum, Ww> {
-      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02216/aPa.java:41: error: incompatible types: Object[] cannot be converted to zx[]
                   var17 = var18.toArray(new zx[9]);
                                        ^
@@ -2916,24 +2813,6 @@ class jy implements net.badlion.clientcommon.util.cx<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02246/aQD.java:217: error: incompatible types: bdb cannot be converted to adm
          zw var3 = this.block.c((adm)ave.A().f, var2);
                                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02247/aQE.java:123: error: cannot find symbol
-         return var2 == null ? false : this.cXv.b(var2) == ajz.a.c;
-                                                                ^
-  symbol:   variable c
-  location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02247/aQE.java:134: error: a has private access in amm
-         return var2 == null ? false : this.cXv.b(var2) == ajz.a.a;
-                                                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02247/aQE.java:145: error: cannot find symbol
-         return var2 == null ? false : this.cXv.b(var2) == ajy.a.g;
-                                                                ^
-  symbol:   variable g
-  location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02247/aQE.java:211: error: cannot find symbol
-      return var1 instanceof ajy && this.cXv.b(ajy.a) == ajy.a.e;
-                                                              ^
-  symbol:   variable e
-  location: variable a of type amm<a>
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02249/aQG.java:131: error: incompatible types: inference variable T has incompatible bounds
       return Lists.transform(this.fj.j, cXD);
                             ^
@@ -2988,9 +2867,6 @@ class aQK implements atp {
    public ato d() {
               ^
   return type net.badlion.a.ato is not compatible with mc.ato
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03373/ato.java:5: error: ato is not abstract and does not override abstract method update(aCN) in cx
-class ato implements net.badlion.clientcommon.util.cx<aCN> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03383/aty.java:5: error: aty is not abstract and does not override abstract method update(Boolean) in cx
 class aty implements net.badlion.clientcommon.util.cx<Boolean> {
 ^
@@ -3071,9 +2947,6 @@ public class aQu extends Xl {
                    ^
   symbol:   variable var2
   location: class aQu
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02290/aQv.java:8: error: aQv is not abstract and does not override abstract method apply(eu) in Function
-final class aQv implements Function<eu, Xl> {
-      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02295/aR.java:57: error: reference to a is ambiguous
          ave.A().a(null);
                 ^
@@ -3096,9 +2969,6 @@ final class aQv implements Function<eu, Xl> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02325/aa.java:14: error: ei has private access in Z
       return this.el.ei.i();
                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02326/aaA.java:7: error: aaA is not abstract and does not override abstract method update(MutableBoolean) in cx
-class aaA implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02377/aaz.java:37: error: incompatible types: net.badlion.clientcommon.util.cx<MutableBoolean> cannot be converted to net.badlion.a.cx
       return var0.refreshSettings;
                  ^
@@ -3117,9 +2987,6 @@ class aaE implements Function<aaz.b, String> {   public String apply(Object var1
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02330/aaE.java:8: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.a.aaz.b
       return this.b((b)var1);
                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02332/aaG.java:5: error: aaG is not abstract and does not override abstract method update(aHf) in cx
-class aaG implements net.badlion.clientcommon.util.cx<aHf> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02333/aaH.java:9: error: name clash: class aaH has two methods with the same erasure, yet neither overrides the other
    public List<zu<?>> apply(aHf var1, Float var2) {
                       ^
@@ -3158,21 +3025,9 @@ class aaJ implements net.badlion.clientcommon.util.cx<String> {
       (actual and formal argument lists differ in length)
     constructor a.a(String,String) is not applicable
       (actual and formal argument lists differ in length)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02342/aaQ.java:7: error: aaQ is not abstract and does not override abstract method update(MutableBoolean) in cx
-class aaQ implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02343/aaR.java:398: error: incompatible types: Object[] cannot be converted to String[]
          return var2.toArray(new String[0]);
                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02344/aaS.java:7: error: aaS is not abstract and does not override abstract method update(MutableBoolean) in cx
-class aaS implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02363/aal.java:7: error: aal is not abstract and does not override abstract method update(MutableBoolean) in cx
-class aal implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02364/aam.java:5: error: aam is not abstract and does not override abstract method update(aHf) in cx
-class aam implements net.badlion.clientcommon.util.cx<aHf> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02365/aan.java:10: error: name clash: class aan has two methods with the same erasure, yet neither overrides the other
    public List<zu<?>> apply(aHf var1, Float var2) {
                       ^
@@ -3190,9 +3045,6 @@ class aao implements net.badlion.clientcommon.util.cx<String> {
   required: String,String
   found:    String,String,<null>
   reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02372/aau.java:5: error: aau is not abstract and does not override abstract method update(aHf) in cx
-class aau implements net.badlion.clientcommon.util.cx<aHf> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02373/aav.java:9: error: name clash: class aav has two methods with the same erasure, yet neither overrides the other
    public List<zu<?>> apply(aHf var1, Float var2) {
                       ^
@@ -3235,18 +3087,12 @@ class aaw implements net.badlion.clientcommon.util.cx<String> {
             ^
   symbol:   method eD(boolean)
   location: class aas
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02376/aay.java:5: error: aay is not abstract and does not override abstract method update(aHf) in cx
-class aay implements net.badlion.clientcommon.util.cx<aHf> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02378/ab.java:14: error: ei has private access in Z
       return this.el.ei.c() + " x " + this.el.ei.d();
                     ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02378/ab.java:14: error: ei has private access in Z
       return this.el.ei.c() + " x " + this.el.ei.d();
                                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02379/abA.java:5: error: abA is not abstract and does not override abstract method update(aHf) in cx
-class abA implements net.badlion.clientcommon.util.cx<aHf> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02421/abq.java:21: error: incompatible types: net.badlion.clientcommon.util.az cannot be converted to net.badlion.a.az
       return var0.customSky;
                  ^
@@ -3307,12 +3153,6 @@ class abK implements Function<abF.a, String> {   public String apply(Object var1
                   ^
   symbol:   method access$300(a)
   location: class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02391/abM.java:7: error: abM is not abstract and does not override abstract method update(MutableBoolean) in cx
-class abM implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02395/abQ.java:7: error: abQ is not abstract and does not override abstract method apply(aHF) in Function
-class abQ implements Function<aHF, Float> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02395/abQ.java:22: error: abP.b has private access in abP
          double var2 = abP.a(this.aVf, (abP.b)var1);
                                            ^
@@ -3321,9 +3161,6 @@ class abV implements net.badlion.clientcommon.util.cx<abU.a> {
 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02402/abX.java:7: error: abX is not abstract and does not override abstract method apply(Boolean) in Function
 class abX implements Function<Boolean, Boolean> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02403/abY.java:7: error: abY is not abstract and does not override abstract method update(MutableBoolean) in cx
-class abY implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02404/abZ.java:5: error: abZ is not abstract and does not override abstract method update(Integer) in cx
 class abZ implements net.badlion.clientcommon.util.cx<Integer> {
@@ -3338,35 +3175,17 @@ class abZ implements net.badlion.clientcommon.util.cx<Integer> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02416/abl.java:7: error: abl is not abstract and does not override abstract method apply(Boolean) in Function
 class abl implements Function<Boolean, Boolean> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02422/abr.java:7: error: abr is not abstract and does not override abstract method update(MutableBoolean) in cx
-class abr implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02423/abs.java:13: error: constructor a in class a cannot be applied to given types;
       abq.d(this.aUT).add(new abq.a(null));
                           ^
   required: no arguments
   found:    <null>
   reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02425/abu.java:7: error: abu is not abstract and does not override abstract method update(MutableBoolean) in cx
-class abu implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02425/abu.java:19: error: cannot find symbol
       abq.a(this.aUT).setValue(var1.getValue());
                      ^
   symbol:   method setValue(Boolean)
   location: class az
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02426/abv.java:7: error: abv is not abstract and does not override abstract method update(MutableBoolean) in cx
-class abv implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02427/abw.java:7: error: abw is not abstract and does not override abstract method update(MutableBoolean) in cx
-class abw implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02429/aby.java:7: error: aby is not abstract and does not override abstract method update(MutableBoolean) in cx
-class aby implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02430/abz.java:7: error: abz is not abstract and does not override abstract method update(MutableBoolean) in cx
-class abz implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02431/ac.java:14: error: ei has private access in Z
       return this.el.ei.k() + " frames";
                     ^
@@ -3382,9 +3201,6 @@ class acJ implements FileVisitor<Path> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02457/acZ.java:10: error: acZ is not abstract and does not override abstract method serialize(Date) in acY
 public class acZ extends acY<Date> {
        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02458/aca.java:7: error: aca is not abstract and does not override abstract method update(MutableBoolean) in cx
-class aca implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06117/bmf.java:162: error: a is not abstract and does not override abstract method compareTo(a) in Comparable
    public static class a implements Comparable<bmf.a> {
                  ^
@@ -3600,20 +3416,11 @@ class afJ implements Function<Boolean, Boolean> {
   required: no arguments
   found:    <null>
   reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02618/afb.java:5: error: afb is not abstract and does not override abstract method update(aCN) in cx
-final class afb implements net.badlion.clientcommon.util.cx<aCN> {
-      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02619/afc.java:7: error: afc is not abstract and does not override abstract method apply(Boolean) in Function
 class afc implements Function<Boolean, Boolean> {
 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02620/afd.java:7: error: afd is not abstract and does not override abstract method apply(Boolean) in Function
 class afd implements Function<Boolean, Boolean> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02621/afe.java:7: error: afe is not abstract and does not override abstract method update(MutableBoolean) in cx
-class afe implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02622/aff.java:7: error: aff is not abstract and does not override abstract method update(MutableBoolean) in cx
-class aff implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02991/amd.java:353: error: cannot find symbol
          var4.removeIf(var1x -> var1x.aMm().equals(var2));
@@ -3786,9 +3593,6 @@ class ahu implements Comparator<ahG> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02813/ajK.java:17: error: bpY has private access in ajJ
       ajI.a(this.bqa.bpY, this.bpZ);
                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02814/ajL.java:9: error: ajL is not abstract and does not override abstract method accept(JsonObject) in adM
-class ajL implements adM<JsonObject> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02829/aja.java:83: error: cannot find symbol
                var21.sort((var0, var1x) -> Double.compare(var1x.cZh, var0.cZh));
                                                                ^
@@ -3799,9 +3603,6 @@ class ajL implements adM<JsonObject> {
                                                                          ^
   symbol:   variable cZh
   location: variable var0 of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02832/ajd.java:5: error: ajd is not abstract and does not override abstract method update(String[]) in cx
-class ajd implements net.badlion.clientcommon.util.cx<String[]> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02867/akL.java:7: error: b has private access in akK
    static final int[] btr = new int[akK.b.a.values().length];
                                        ^
@@ -3860,30 +3661,6 @@ class amj implements FileVisitor<Path> {
            ^
   symbol:   method access$000()
   location: class an
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03078/aoK.java:8: error: aoK is not abstract and does not override abstract method apply(List<String>) in Function
-final class aoK implements Function<List<String>, Boolean> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03079/aoL.java:8: error: aoL is not abstract and does not override abstract method apply(List<String>) in Function
-final class aoL implements Function<List<String>, Boolean> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03080/aoM.java:8: error: aoM is not abstract and does not override abstract method apply(List<String>) in Function
-final class aoM implements Function<List<String>, Boolean> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03081/aoN.java:8: error: aoN is not abstract and does not override abstract method apply(List<String>) in Function
-final class aoN implements Function<List<String>, Boolean> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03082/aoO.java:8: error: aoO is not abstract and does not override abstract method apply(List<String>) in Function
-final class aoO implements Function<List<String>, Boolean> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03083/aoP.java:8: error: aoP is not abstract and does not override abstract method apply(List<String>) in Function
-final class aoP implements Function<List<String>, Boolean> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03084/aoQ.java:8: error: aoQ is not abstract and does not override abstract method apply(List<String>) in Function
-final class aoQ implements Function<List<String>, Boolean> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03085/aoR.java:8: error: aoR is not abstract and does not override abstract method apply(List<String>) in Function
-final class aoR implements Function<List<String>, Boolean> {
-      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03138/apR.java:20: error: cannot find symbol
          apQ.fU(false);
             ^
@@ -3968,32 +3745,11 @@ class atB implements net.badlion.clientcommon.util.cx<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03336/atD.java:5: error: atD is not abstract and does not override abstract method update(a) in cx
 class atD implements net.badlion.clientcommon.util.cx<atn.a> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03338/atF.java:5: error: atF is not abstract and does not override abstract method K(atO) in a
-class atF implements net.badlion.clientcommon.mods.render.aO.a<atO> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03339/atG.java:7: error: atG is not abstract and does not override abstract method update(MutableBoolean) in cx
-class atG implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03340/atH.java:7: error: atH is not abstract and does not override abstract method update(MutableBoolean) in cx
-class atH implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03341/atI.java:7: error: atI is not abstract and does not override abstract method update(MutableBoolean) in cx
-class atI implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03342/atJ.java:7: error: atJ is not abstract and does not override abstract method update(MutableBoolean) in cx
-class atJ implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03343/atK.java:5: error: atK is not abstract and does not override abstract method update(a) in cx
 class atK implements net.badlion.clientcommon.util.cx<atE.a> {
 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03344/atL.java:5: error: atL is not abstract and does not override abstract method update(aui) in cx
 class atL implements net.badlion.clientcommon.util.cx<net.badlion.a.aui> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03345/atM.java:5: error: atM is not abstract and does not override abstract method update(auj) in cx
-class atM implements net.badlion.clientcommon.util.cx<auj> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03346/atN.java:5: error: atN is not abstract and does not override abstract method update(aHf) in cx
-class atN implements net.badlion.clientcommon.util.cx<aHf> {
 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03348/atP.java:30: error: cannot find symbol
       cfz = new int[atE.values().length];
@@ -4012,12 +3768,6 @@ class atN implements net.badlion.clientcommon.util.cx<aHf> {
       required: no arguments
       found:    Object
       reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03359/ata.java:7: error: ata is not abstract and does not override abstract method apply(Ve) in Function
-class ata implements Function<Ve, aeN> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03360/atb.java:7: error: atb is not abstract and does not override abstract method apply(Ve) in Predicate
-class atb implements Predicate<Ve> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03361/atc.java:7: error: atc is not abstract and does not override abstract method compare(aeN,aeN) in Comparator
 class atc implements Comparator<aeN> {
 ^
@@ -4032,15 +3782,6 @@ class ate implements net.badlion.clientcommon.util.cx<String> {
                                                       ^
   first type:  Object
   second type: int
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03366/ath.java:5: error: ath is not abstract and does not override abstract method update(aCN) in cx
-class ath implements net.badlion.clientcommon.util.cx<aCN> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03375/atq.java:7: error: atq is not abstract and does not override abstract method update(MutableBoolean) in cx
-class atq implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03376/atr.java:7: error: atr is not abstract and does not override abstract method update(MutableBoolean) in cx
-class atr implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03377/ats.java:5: error: ats is not abstract and does not override abstract method update(Boolean) in cx
 class ats implements net.badlion.clientcommon.util.cx<Boolean> {
 ^
@@ -4051,12 +3792,6 @@ class ats implements net.badlion.clientcommon.util.cx<Boolean> {
   location: class cx
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03378/att.java:5: error: att is not abstract and does not override abstract method update(String) in cx
 class att implements net.badlion.clientcommon.util.cx<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03381/atw.java:5: error: atw is not abstract and does not override abstract method update(aCN) in cx
-class atw implements net.badlion.clientcommon.util.cx<aCN> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03382/atx.java:7: error: atx is not abstract and does not override abstract method update(MutableBoolean) in cx
-class atx implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03384/atz.java:5: error: atz is not abstract and does not override abstract method update(String) in cx
 class atz implements net.badlion.clientcommon.util.cx<String> {
@@ -4069,12 +3804,6 @@ class atz implements net.badlion.clientcommon.util.cx<String> {
                                                                              ^
   symbol:   method getAsInt()
   location: variable var19 of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03394/auI.java:7: error: auI is not abstract and does not override abstract method update(MutableBoolean) in cx
-class auI implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03395/auJ.java:5: error: auJ is not abstract and does not override abstract method update(aHf) in cx
-class auJ implements net.badlion.clientcommon.util.cx<aHf> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03396/auK.java:9: error: name clash: class auK has two methods with the same erasure, yet neither overrides the other
    public List<zu<?>> apply(aHf var1, Float var2) {
                       ^
@@ -4092,39 +3821,18 @@ class auM implements net.badlion.clientcommon.util.cx<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03400/auO.java:7: error: auO is not abstract and does not override abstract method apply(Boolean) in Function
 class auO implements Function<Boolean, Boolean> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03401/auP.java:7: error: auP is not abstract and does not override abstract method update(MutableBoolean) in cx
-class auP implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03402/auQ.java:7: error: auQ is not abstract and does not override abstract method update(MutableBoolean) in cx
-class auQ implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03402/auQ.java:21: error: cie has private access in auK
       for (auV var3 : auG.c(this.cig.cie)) {
                                     ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03402/auQ.java:21: error: incompatible types: Object cannot be converted to auV
       for (auV var3 : auG.c(this.cig.cie)) {
                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03403/auR.java:5: error: auR is not abstract and does not override abstract method update(aHf) in cx
-class auR implements net.badlion.clientcommon.util.cx<aHf> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03406/auU.java:7: error: auU is not abstract and does not override abstract method update(MutableBoolean) in cx
-class auU implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03406/auU.java:21: error: incompatible types: Object cannot be converted to auV
       for (auV var3 : auG.e(this.cie)) {
                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03408/auW.java:5: error: auW is not abstract and does not override abstract method compareTo(auW) in Comparable
-public class auW implements Comparable<auW> {
-       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03410/auY.java:7: error: auY is not abstract and does not override abstract method update(MutableBoolean) in cx
-class auY implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03411/auZ.java:7: error: auZ is not abstract and does not override abstract method compare(auW,auW) in Comparator
 final class auZ implements Comparator<auW> {
       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03429/aur.java:7: error: aur is not abstract and does not override abstract method update(MutableBoolean) in cx
-class aur implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03452/avN.java:7: error: avN is not abstract and does not override abstract method apply(Boolean) in Function
 class avN implements Function<Boolean, Boolean> {
 ^
@@ -4140,29 +3848,14 @@ class avN implements Function<Boolean, Boolean> {
   required: int,int,int[]
   found:    int,int,int[],<null>
   reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03456/avR.java:7: error: avR is not abstract and does not override abstract method update(MutableBoolean) in cx
-class avR implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03457/avS.java:5: error: avS is not abstract and does not override abstract method update(a) in cx
 class avS implements net.badlion.clientcommon.util.cx<avQ.a> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03458/avT.java:5: error: avT is not abstract and does not override abstract method update(awa) in cx
-class avT implements net.badlion.clientcommon.util.cx<awa> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03459/avU.java:5: error: avU is not abstract and does not override abstract method update(awa) in cx
-class avU implements net.badlion.clientcommon.util.cx<awa> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03460/avV.java:7: error: avV is not abstract and does not override abstract method update(MutableBoolean) in cx
-class avV implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03463/avY.java:38: error: cannot find symbol
       cjt = new int[avQ.values().length];
                        ^
   symbol:   method values()
   location: class avQ
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03466/avb.java:5: error: avb is not abstract and does not override abstract method update(aHf) in cx
-class avb implements net.badlion.clientcommon.util.cx<aHf> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03467/avc.java:5: error: name clash: update(Object) in avc and update(b) in cx have the same erasure, yet neither overrides the other
 class avc implements net.badlion.clientcommon.util.cx<net.badlion.a.ava.b> {   public void update(Object var1) {
                                                                                            ^
@@ -4172,20 +3865,8 @@ class avc implements net.badlion.clientcommon.util.cx<net.badlion.a.ava.b> {   p
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03471/avg.java:5: error: avg is not abstract and does not override abstract method update(a) in cx
 class avg implements net.badlion.clientcommon.util.cx<net.badlion.a.ava.a> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03475/avk.java:7: error: avk is not abstract and does not override abstract method update(MutableBoolean) in cx
-class avk implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03476/avl.java:5: error: avl is not abstract and does not override abstract method update(a) in cx
 class avl implements net.badlion.clientcommon.util.cx<net.badlion.a.ava.a> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03477/avm.java:7: error: avm is not abstract and does not override abstract method update(MutableBoolean) in cx
-class avm implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03478/avn.java:7: error: avn is not abstract and does not override abstract method update(MutableBoolean) in cx
-class avn implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03491/aw.java:5: error: aw is not abstract and does not override abstract method accept(PW) in ac
-class aw implements net.badlion.clientcommon.util.ac<PW> {
 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03502/awK.java:7: error: awK is not abstract and does not override abstract method compare(awO,awO) in Comparator
 final class awK implements Comparator<awO> {
@@ -4199,12 +3880,6 @@ final class awM implements Comparator<awO> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03505/awN.java:7: error: awN is not abstract and does not override abstract method compare(awO,awO) in Comparator
 final class awN implements Comparator<awO> {
       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03538/awu.java:7: error: awu is not abstract and does not override abstract method apply(Nd) in Function
-class awu implements Function<Nd, Nd> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03544/ax.java:5: error: ax is not abstract and does not override abstract method accept(Qf) in ac
-class ax implements net.badlion.clientcommon.util.ac<Qf> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03569/axY.java:38: error: incompatible types: Object cannot be converted to axS
                axS var17 = var1.computeIfAbsent(var9, var0 -> {
                                                ^
@@ -4218,9 +3893,6 @@ class axd implements net.badlion.clientcommon.util.cx<Float> {
                db.minecraft.k(null);
                            ^
   both method k(File) in Us and method k(WJ) in Us match
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03597/ay.java:5: error: ay is not abstract and does not override abstract method accept(Qe) in ac
-class ay implements net.badlion.clientcommon.util.ac<Qe> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03604/ayG.java:86: error: reference to a is ambiguous
                   this.waypoint.a(null);
                                ^
@@ -4337,18 +4009,6 @@ class bA implements bi {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03704/bA.java:11: error: method does not override or implement a method from a supertype
    @Override
    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03705/bB.java:17: error: a has private access in amm
-         return var2 == ahh.a.a ? 1.0F : 0.0F;
-                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03705/bB.java:17: error: incomparable types: a and ImmutableSet<a>
-         return var2 == ahh.a.a ? 1.0F : 0.0F;
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03706/bC.java:16: error: a has private access in amm
-      return var2 == aju.a.a ? 1.0F : 0.0F;
-                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03706/bC.java:16: error: incomparable types: a and ImmutableSet<cq>
-      return var2 == aju.a.a ? 1.0F : 0.0F;
-                  ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03710/bG.java:5: error: bG is not abstract and does not override abstract method a(adm,bfr,cj,int) in bhu
 class bG implements bR {
 ^
@@ -4370,7 +4030,7 @@ class bH implements bR {
          return !var5.d(var4) ? afi.a.Q() : super.p(var1);
                                                    ^
     mc.alz cannot be converted to net.badlion.a.alz
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03724/bU.java:17: error: d has private access in bhs
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03724/bU.java:18: error: d has private access in bhs
             ce var6 = (ce)this.d;
                               ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03729/bZ.java:19: error: cannot find symbol
@@ -4378,12 +4038,6 @@ class bH implements bR {
                              ^
   symbol:   class adm
   location: class mc
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03742/bm.java:16: error: a has private access in amm
-      return var2 == akh.a.a ? 1.0F : 0.0F;
-                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03742/bm.java:16: error: incomparable types: a and ImmutableSet<cq>
-      return var2 == akh.a.a ? 1.0F : 0.0F;
-                  ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03743/bn.java:23: error: no suitable method found for a(mc.cq.a)
          if (var4 == ahw.a.a(var6.k())) {
                           ^
@@ -4458,9 +4112,6 @@ final class cH implements Function<amo, Iterable<Comparable>> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03908/et.java:96: error: incompatible types: Object[] cannot be converted to String[]
       return var1.toArray(new String[0]);
                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03768/cL.java:8: error: cL is not abstract and does not override abstract method apply(eu) in Function
-final class cL implements Function<eu, Xl> {
-      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03770/cN.java:50: error: a is not abstract and does not override abstract method channelRead0(ChannelHandlerContext,ff) in SimpleChannelInboundHandler
    private static class a extends SimpleChannelInboundHandler<ff> {
                   ^
@@ -4796,18 +4447,10 @@ class ic implements net.badlion.clientcommon.util.cx<Boolean> {
                 ^
   symbol:   variable FINISH
   location: class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04106/_if.java:20: error: _if is not abstract and does not override abstract method get() in co
-class _if
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04106/_if.java:32: error: get() in _if cannot implement get() in co
-    public /* synthetic */ Object get() {
-                                  ^
-  return type Object is not compatible with Boolean
-  where T is a type-variable:
-    T extends Object declared in interface co
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04114/in.java:5: error: in is not abstract and does not override abstract method update(aGe) in cx
-class in implements net.badlion.clientcommon.util.cx<aGe> {
-^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04106/_if.java:33: error: cannot find symbol
+        return this.oX();
+                   ^
+  symbol: method oX()
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04115/io.java:5: error: io is not abstract and does not override abstract method update(String) in cx
 class io implements net.badlion.clientcommon.util.cx<String> {
 ^
@@ -5083,12 +4726,6 @@ class mO implements net.badlion.clientcommon.util.cx<Boolean> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04301/mO.java:19: error: FX has private access in mN
          this.FZ.FX.rR();
                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04306/mT.java:5: error: mT is not abstract and does not override abstract method update(Yv) in cx
-class mT implements net.badlion.clientcommon.util.cx<Yv> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04307/mU.java:7: error: mU is not abstract and does not override abstract method apply(Yv) in Function
-class mU implements Function<Yv, String> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04308/mV.java:5: error: mV is not abstract and does not override abstract method update(String) in cx
 class mV implements net.badlion.clientcommon.util.cx<String> {
 ^
@@ -5103,9 +4740,6 @@ class mV implements net.badlion.clientcommon.util.cx<String> {
                                                                                                                                      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04321/mi.java:5: error: mi is not abstract and does not override abstract method update(String) in cx
 class mi implements net.badlion.clientcommon.util.cx<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04322/mj.java:8: error: mj is not abstract and does not override abstract method apply(aeN) in Predicate
-class mj implements Predicate<aeN> {
 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04325/mm.java:88: error: incompatible types: Object[] cannot be converted to zu<?>[]
       return var1.toArray(new zu[0]);
@@ -5123,9 +4757,6 @@ class mj implements Predicate<aeN> {
                                                                     ^
   symbol:   method getName()
   location: variable var0 of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04329/mq.java:8: error: mq is not abstract and does not override abstract method accept(Vector2ic) in ac
-class mq implements net.badlion.clientcommon.util.ac<Vector2ic> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04340/nA.java:5: error: nA is not abstract and does not override abstract method update(String) in cx
 class nA implements net.badlion.clientcommon.util.cx<String> {
 ^
@@ -5135,30 +4766,6 @@ class nD implements net.badlion.clientcommon.util.cx<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04348/nI.java:10: error: nI is not abstract and does not override abstract method apply(Boolean) in Function
 class nI implements Function<Boolean, Boolean> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04351/nL.java:7: error: nL is not abstract and does not override abstract method apply(aoH) in Predicate
-final class nL implements Predicate<aoH> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04352/nM.java:7: error: nM is not abstract and does not override abstract method apply(aoH) in Predicate
-final class nM implements Predicate<aoH> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04353/nN.java:7: error: nN is not abstract and does not override abstract method apply(aoH) in Predicate
-final class nN implements Predicate<aoH> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04354/nO.java:7: error: nO is not abstract and does not override abstract method apply(aoH) in Predicate
-final class nO implements Predicate<aoH> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04355/nP.java:7: error: nP is not abstract and does not override abstract method apply(aoH) in Predicate
-final class nP implements Predicate<aoH> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04356/nQ.java:7: error: nQ is not abstract and does not override abstract method apply(aoH) in Predicate
-final class nQ implements Predicate<aoH> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04357/nR.java:7: error: nR is not abstract and does not override abstract method apply(aoH) in Predicate
-final class nR implements Predicate<aoH> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04358/nS.java:7: error: nS is not abstract and does not override abstract method apply(aoH) in Predicate
-final class nS implements Predicate<aoH> {
-      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04362/nW.java:39: error: incompatible types: invalid method reference
       this.AP.y(((Ab)new Ab().bT("sim-search-container")).y(this.BI = ((EN)new EN().bT("sim-search")).B(this::aK)));
                                                                                                         ^
@@ -5219,9 +4826,6 @@ public class nv extends ns {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04389/nx.java:7: error: nx is not abstract and does not override abstract method b(nc) in nt
 public class nx extends ns {
        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04398/oF.java:7: error: oF is not abstract and does not override abstract method update(MutableBoolean) in cx
-class oF implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04405/oM.java:7: error: oM is not abstract and does not override abstract method update(String) in cx
 class oM implements net.badlion.clientcommon.util.cx<String> {
 ^
@@ -5249,9 +4853,6 @@ final class oe implements Comparator<aoH> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04424/of.java:7: error: of is not abstract and does not override abstract method compare(aoH,aoH) in Comparator
 final class of implements Comparator<aoH> {
       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04435/oq.java:5: error: oq is not abstract and does not override abstract method update(gm) in cx
-class oq implements net.badlion.clientcommon.util.cx<gm> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04456/pK.java:5: error: pK is not abstract and does not override abstract method update(String) in cx
 class pK implements net.badlion.clientcommon.util.cx<String> {
 ^
@@ -5340,23 +4941,11 @@ class rA implements Comparator<YB> {
       db.getInstance().getModProfileManager().b(var1, null);
                                              ^
   both method b(YB,Yl) in YC and method b(YB,String) in YC match
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04557/rF.java:7: error: rF is not abstract and does not override abstract method update(MutableBoolean) in cx
-class rF implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04558/rG.java:7: error: rG is not abstract and does not override abstract method apply(Boolean) in Function
 class rG implements Function<Boolean, Boolean> {
 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04559/rH.java:7: error: rH is not abstract and does not override abstract method apply(Boolean) in Function
 class rH implements Function<Boolean, Boolean> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04560/rI.java:5: error: rI is not abstract and does not override abstract method update(gc) in cx
-class rI implements net.badlion.clientcommon.util.cx<gc> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04561/rJ.java:7: error: rJ is not abstract and does not override abstract method apply(gc) in Function
-class rJ implements Function<gc, String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04562/rK.java:7: error: rK is not abstract and does not override abstract method update(MutableBoolean) in cx
-class rK implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04563/rL.java:7: error: rL is not abstract and does not override abstract method apply(Boolean) in Function
 class rL implements Function<Boolean, Boolean> {
@@ -5382,9 +4971,6 @@ class rL implements Function<Boolean, Boolean> {
             ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04589/rl.java:7: error: rl is not abstract and does not override abstract method compare(YB,YB) in Comparator
 class rl implements Comparator<YB> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04592/ro.java:5: error: ro is not abstract and does not override abstract method accept(Yl) in ac
-class ro implements net.badlion.clientcommon.util.ac<Yl> {
 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04601/rx.java:19: error: Mm has private access in rw
       rq.d(this.Mp.Mm).fb(var1);
@@ -5413,9 +4999,6 @@ class ro implements net.badlion.clientcommon.util.ac<Yl> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04608/sD.java:5: error: sD is not abstract and does not override abstract method update(Boolean) in cx
 class sD implements net.badlion.clientcommon.util.cx<Boolean> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04620/sP.java:7: error: sP is not abstract and does not override abstract method apply(Hp<?>) in Function
-class sP implements Function<Hp<?>, Boolean> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04622/sR.java:5: error: sR is not abstract and does not override abstract method update(Boolean) in cx
 class sR implements net.badlion.clientcommon.util.cx<Boolean> {
 ^
@@ -5425,9 +5008,6 @@ class sR implements net.badlion.clientcommon.util.cx<Boolean> {
   both method k(File) in Us and method k(WJ) in Us match
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04624/sT.java:5: error: sT is not abstract and does not override abstract method update(Float) in cx
 class sT implements net.badlion.clientcommon.util.cx<Float> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04626/sV.java:7: error: sV is not abstract and does not override abstract method apply(Hp<?>) in Function
-class sV implements Function<Hp<?>, Boolean> {
 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04630/sZ.java:215: error: reference to k is ambiguous
       db.minecraft.k(null);
@@ -5472,9 +5052,6 @@ class tA implements net.badlion.clientcommon.util.cx<String> {
 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04659/tB.java:5: error: tB is not abstract and does not override abstract method update(String) in cx
 class tB implements net.badlion.clientcommon.util.cx<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04664/tG.java:7: error: tG is not abstract and does not override abstract method update(MutableBoolean) in cx
-class tG implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04678/tU.java:51: error: reference to k is ambiguous
       db.minecraft.k(null);
@@ -5540,12 +5117,6 @@ class uN implements net.badlion.clientcommon.util.cx<String> {
 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04725/uO.java:5: error: uO is not abstract and does not override abstract method update(String) in cx
 class uO implements net.badlion.clientcommon.util.cx<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04729/uS.java:7: error: uS is not abstract and does not override abstract method update(List<aIM>) in cx
-class uS implements net.badlion.clientcommon.util.cx<List<aIM>> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04731/uU.java:7: error: uU is not abstract and does not override abstract method update(File) in cx
-class uU implements net.badlion.clientcommon.util.cx<File> {
 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04732/uV.java:5: error: uV is not abstract and does not override abstract method update(String) in cx
 class uV implements net.badlion.clientcommon.util.cx<String> {
@@ -5644,9 +5215,6 @@ class vN implements net.badlion.clientcommon.util.cx<Integer> {
                 ^
   symbol:   method a(vP.a,boolean)
   location: class vP.a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04789/vZ.java:5: error: vZ is not abstract and does not override abstract method update(awJ) in cx
-class vZ implements net.badlion.clientcommon.util.cx<awJ> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04790/va.java:7: error: va is not abstract and does not override abstract method update(Boolean) in cx
 class va implements net.badlion.clientcommon.util.cx<Boolean> {
 ^
@@ -5713,20 +5281,8 @@ class wA implements net.badlion.clientcommon.util.cx<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04821/wE.java:5: error: wE is not abstract and does not override abstract method update(Boolean) in cx
 class wE implements net.badlion.clientcommon.util.cx<Boolean> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04824/wH.java:5: error: wH is not abstract and does not override abstract method update(wF) in cx
-class wH implements net.badlion.clientcommon.util.cx<wF> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04825/wI.java:7: error: wI is not abstract and does not override abstract method apply(wF) in Function
-class wI implements Function<wF, String> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04826/wJ.java:5: error: wJ is not abstract and does not override abstract method update(String) in cx
 class wJ implements net.badlion.clientcommon.util.cx<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04827/wK.java:5: error: wK is not abstract and does not override abstract method update(wF) in cx
-class wK implements net.badlion.clientcommon.util.cx<wF> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04828/wL.java:7: error: wL is not abstract and does not override abstract method apply(wF) in Function
-class wL implements Function<wF, String> {
 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04830/wN.java:60: error: reference to k is ambiguous
             db.minecraft.k(null);
@@ -5744,24 +5300,12 @@ class wL implements Function<wF, String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04839/wW.java:19: error: RF has private access in wU
       this.RI.RH.RF.e(var1);
                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04843/wa.java:7: error: wa is not abstract and does not override abstract method apply(awJ) in Function
-class wa implements Function<awJ, String> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04845/wc.java:5: error: wc is not abstract and does not override abstract method update(String) in cx
 class wc implements net.badlion.clientcommon.util.cx<String> {
 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04845/wc.java:18: error: QJ has private access in wb
          vY.a(this.QK.QJ, var1);
                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04854/wl.java:5: error: wl is not abstract and does not override abstract method update(Xe) in cx
-class wl implements net.badlion.clientcommon.util.cx<Xe> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04855/wm.java:7: error: wm is not abstract and does not override abstract method apply(Xe) in Function
-class wm implements Function<Xe, String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04857/wo.java:7: error: wo is not abstract and does not override abstract method apply(Xe) in Function
-class wo implements Function<Xe, String> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04858/wp.java:5: error: wp is not abstract and does not override abstract method update(a) in cx
 class wp implements net.badlion.clientcommon.util.cx<wf.a> {
 ^
@@ -5820,27 +5364,12 @@ class xD implements net.badlion.clientcommon.util.cx<String> {
                       ^
   symbol:   method update(boolean)
   location: class cx
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04878/xI.java:5: error: xI is not abstract and does not override abstract method update(aCN) in cx
-class xI implements net.badlion.clientcommon.util.cx<aCN> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04879/xJ.java:5: error: xJ is not abstract and does not override abstract method update(aCN) in cx
-class xJ implements net.badlion.clientcommon.util.cx<aCN> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04883/xN.java:5: error: xN is not abstract and does not override abstract method update(Boolean) in cx
 class xN implements net.badlion.clientcommon.util.cx<Boolean> {
 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04883/xN.java:18: error: Sj has private access in xM
          this.Sn.Sj.yl();
                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04891/xV.java:5: error: xV is not abstract and does not override abstract method update(IR) in cx
-class xV implements net.badlion.clientcommon.util.cx<IR> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04894/xY.java:5: error: xY is not abstract and does not override abstract method update(aCN) in cx
-class xY implements net.badlion.clientcommon.util.cx<aCN> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04895/xZ.java:5: error: xZ is not abstract and does not override abstract method update(aCN) in cx
-class xZ implements net.badlion.clientcommon.util.cx<aCN> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04898/xc.java:5: error: xc is not abstract and does not override abstract method update(xo) in cx
 class xc implements net.badlion.clientcommon.util.cx<net.badlion.a.xo> {
 ^
@@ -6160,12 +5689,6 @@ class B implements Function<Boolean, Boolean> {
                             ^
   first type:  WY
   second type: Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05314/G.java:7: error: G is not abstract and does not override abstract method update(MutableBoolean) in cx
-class G implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05315/H.java:7: error: H is not abstract and does not override abstract method update(MutableBoolean) in cx
-class H implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05319/L.java:7: error: L is not abstract and does not override abstract method apply(Boolean) in Function
 class L implements Function<Boolean, Boolean> {
 ^
@@ -6189,9 +5712,6 @@ class L implements Function<Boolean, Boolean> {
               ^
   symbol:   method bdP()
   location: class M
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05325/R.java:7: error: R is not abstract and does not override abstract method update(MutableBoolean) in cx
-class R implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05333/Z.java:60: error: incompatible types: net.badlion.clientcommon.util.cx cannot be converted to net.badlion.clientcommon.mods.render.cx
       return var0.aTQ;
                  ^
@@ -6245,15 +5765,6 @@ class aJ implements Um<Integer> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05348/aN.java:7: error: aN is not abstract and does not override abstract method apply(Boolean) in Function
 class aN implements Function<Boolean, Boolean> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05350/aP.java:5: error: aP is not abstract and does not override abstract method K(T) in a
-class aP implements aO.a<T> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05352/aR.java:7: error: aR is not abstract and does not override abstract method update(MutableBoolean) in cx
-class aR implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05353/aS.java:7: error: aS is not abstract and does not override abstract method update(aCN) in cx
-class aS implements net.badlion.clientcommon.util.cx<aCN> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05354/aT.java:7: error: aT is not abstract and does not override abstract method update(a) in cx
 class aT implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.util.t.a> {
 ^
@@ -6265,17 +5776,11 @@ class ab implements net.badlion.clientcommon.util.cx<String> {
                    ^
   symbol:   method update(<null>)
   location: class cx
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05363/ac.java:7: error: ac is not abstract and does not override abstract method update(MutableBoolean) in cx
-class ac implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05363/ac.java:16: error: cannot find symbol
       Z.e(this.cba).update(null);
                    ^
   symbol:   method update(<null>)
   location: class cx
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05364/ad.java:7: error: ad is not abstract and does not override abstract method update(MutableBoolean) in cx
-class ad implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05364/ad.java:16: error: cannot find symbol
       Z.e(this.cba).update(null);
                    ^
@@ -6292,17 +5797,11 @@ class ae implements net.badlion.clientcommon.util.cx<net.badlion.a.aui> {   publ
                    ^
   symbol:   method update(<null>)
   location: class cx
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05366/af.java:7: error: af is not abstract and does not override abstract method update(MutableBoolean) in cx
-class af implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05366/af.java:16: error: cannot find symbol
       Z.e(this.cba).update(null);
                    ^
   symbol:   method update(<null>)
   location: class cx
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05367/ag.java:7: error: ag is not abstract and does not override abstract method update(MutableBoolean) in cx
-class ag implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05367/ag.java:16: error: cannot find symbol
       Z.e(this.cba).update(null);
                    ^
@@ -6313,17 +5812,11 @@ class ag implements net.badlion.clientcommon.util.cx<MutableBoolean> {
                    ^
   symbol:   method update(<null>)
   location: class cx
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05370/aj.java:7: error: aj is not abstract and does not override abstract method update(MutableBoolean) in cx
-class aj implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05370/aj.java:21: error: cannot find symbol
       Z.e(this.cba).update(null);
                    ^
   symbol:   method update(<null>)
   location: class cx
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05371/ak.java:9: error: ak is not abstract and does not override abstract method update(MutableBoolean) in cx
-class ak implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05371/ak.java:17: error: cannot find symbol
       Z.e(this.cba).update(null);
                    ^
@@ -6410,9 +5903,6 @@ class at implements net.badlion.clientcommon.util.cx<String> {
            ^
   symbol:   method ber()
   location: class aw
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05388/bA.java:7: error: bA is not abstract and does not override abstract method update(MutableBoolean) in cx
-class bA implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05432/bs.java:614: error: no suitable method found for a(boolean,boolean,Object[])
             this.a(this.ccN, true, var17.toArray(new gp[0]));
                 ^
@@ -6462,23 +5952,11 @@ class bA implements net.badlion.clientcommon.util.cx<MutableBoolean> {
                                                                                ^
   symbol:   method ajY()
   location: variable var2x of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05389/bB.java:7: error: bB is not abstract and does not override abstract method update(MutableBoolean) in cx
-class bB implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05392/bE.java:22: error: cannot find symbol
       ccI = new int[bC.values().length];
                       ^
   symbol:   method values()
   location: class bC
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05395/bH.java:7: error: bH is not abstract and does not override abstract method update(MutableBoolean) in cx
-class bH implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05396/bI.java:7: error: bI is not abstract and does not override abstract method update(MutableBoolean) in cx
-class bI implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05397/bJ.java:7: error: bJ is not abstract and does not override abstract method update(MutableBoolean) in cx
-class bJ implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05401/bN.java:22: error: cannot find symbol
       this.cdk = var6;
           ^
@@ -6495,9 +5973,6 @@ class bJ implements net.badlion.clientcommon.util.cx<MutableBoolean> {
             net.badlion.a.db.jn.a(this.cdk[this.cdl[0]++], var1, this.cdh + var2, 2, var3, this.cdi);
                                                ^
   symbol: variable cdl
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05402/bO.java:7: error: bO is not abstract and does not override abstract method update(gb) in cx
-class bO implements net.badlion.clientcommon.util.cx<gb> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05402/bO.java:12: error: cannot find symbol
       this.cdm = var2;
           ^
@@ -6506,27 +5981,6 @@ class bO implements net.badlion.clientcommon.util.cx<gb> {
       for (bF var5 : this.cdm) {
                          ^
   symbol: variable cdm
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05403/bP.java:7: error: bP is not abstract and does not override abstract method update(gc) in cx
-class bP implements net.badlion.clientcommon.util.cx<gc> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05404/bQ.java:8: error: bQ is not abstract and does not override abstract method apply(gc) in Function
-class bQ implements Function<gc, String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05405/bR.java:7: error: bR is not abstract and does not override abstract method update(MutableBoolean) in cx
-class bR implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05406/bS.java:7: error: bS is not abstract and does not override abstract method update(MutableBoolean) in cx
-class bS implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05407/bT.java:7: error: bT is not abstract and does not override abstract method update(MutableBoolean) in cx
-class bT implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05408/bU.java:7: error: bU is not abstract and does not override abstract method update(MutableBoolean) in cx
-class bU implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05414/ba.java:7: error: ba is not abstract and does not override abstract method update(MutableBoolean) in cx
-class ba implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05417/bd.java:5: error: bd is not abstract and does not override abstract method update(String) in cx
 class bd implements net.badlion.clientcommon.util.cx<String> {
 ^
@@ -6540,12 +5994,6 @@ class bl implements net.badlion.clientcommon.util.cx<bh.a> {
   location: class bh
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05433/bt.java:5: error: bt is not abstract and does not override abstract method update(a) in cx
 class bt implements net.badlion.clientcommon.util.cx<bs.a> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05434/bu.java:7: error: bu is not abstract and does not override abstract method update(MutableBoolean) in cx
-class bu implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05435/bv.java:7: error: bv is not abstract and does not override abstract method update(MutableBoolean) in cx
-class bv implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05436/bw.java:24: error: name clash: class bw has two methods with the same erasure, yet neither overrides the other
    public List<zu<?>> apply(aHf var1, Float var2) {
@@ -6580,9 +6028,6 @@ class cA implements net.badlion.clientcommon.util.cx<cz.b> {   public void updat
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05445/cE.java:7: error: cE is not abstract and does not override abstract method update(String) in cx
 class cE implements net.badlion.clientcommon.util.cx<String> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05446/cF.java:7: error: cF is not abstract and does not override abstract method update(MutableBoolean) in cx
-class cF implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05452/cL.java:22: error: cannot find symbol
       cew = new int[cJ.values().length];
                       ^
@@ -6590,21 +6035,6 @@ class cF implements net.badlion.clientcommon.util.cx<MutableBoolean> {
   location: class cJ
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05456/cP.java:7: error: cP is not abstract and does not override abstract method update(String) in cx
 class cP implements net.badlion.clientcommon.util.cx<String> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05457/cQ.java:7: error: cQ is not abstract and does not override abstract method update(MutableBoolean) in cx
-class cQ implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05458/cR.java:7: error: cR is not abstract and does not override abstract method update(WY) in cx
-class cR implements net.badlion.clientcommon.util.cx<WY> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05459/cS.java:7: error: cS is not abstract and does not override abstract method update(WY) in cx
-class cS implements net.badlion.clientcommon.util.cx<WY> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05460/cT.java:7: error: cT is not abstract and does not override abstract method update(WY) in cx
-class cT implements net.badlion.clientcommon.util.cx<WY> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05463/cW.java:8: error: cW is not abstract and does not override abstract method update(MutableBoolean) in cx
-class cW implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05465/cY.java:7: error: cY is not abstract and does not override abstract method apply(Boolean) in Function
 class cY implements Function<Boolean, Boolean> {
@@ -6636,20 +6066,8 @@ class ch implements Function<bY.a, String> {   public String apply(Object var1) 
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05474/ch.java:8: error: incompatible types: net.badlion.clientcommon.mods.render.a cannot be converted to net.badlion.clientcommon.mods.render.bY.a
       return this.b((a)var1);
                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05476/cj.java:7: error: cj is not abstract and does not override abstract method update(MutableBoolean) in cx
-class cj implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05477/ck.java:7: error: ck is not abstract and does not override abstract method update(MutableBoolean) in cx
-class ck implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05478/cl.java:7: error: cl is not abstract and does not override abstract method update(MutableBoolean) in cx
-class cl implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05492/cv.java:5: error: cv is not abstract and does not override abstract method update(a) in cx
 class cv implements net.badlion.clientcommon.util.cx<cr.a> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05493/cw.java:7: error: cw is not abstract and does not override abstract method update(MutableBoolean) in cx
-class cw implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05501/dd.java:7: error: dd is not abstract and does not override abstract method apply(Boolean) in Function
 class dd implements Function<Boolean, Boolean> {
@@ -6665,12 +6083,6 @@ class di implements Function<Boolean, Boolean> {
                                         ^
   required: reference
   found:    long
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05508/dk.java:7: error: dk is not abstract and does not override abstract method update(MutableBoolean) in cx
-class dk implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05509/dl.java:7: error: dl is not abstract and does not override abstract method update(MutableBoolean) in cx
-class dl implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05512/_do.java:19: error: _do is not abstract and does not override abstract method update(a) in cx
 class _do
 ^
@@ -6688,9 +6100,6 @@ class _do
                     ^
   symbol:   variable action
   location: variable var0 of type c
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05519/i.java:7: error: i is not abstract and does not override abstract method update(aHf) in cx
-class i implements net.badlion.clientcommon.util.cx<aHf> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05520/j.java:18: error: name clash: class j has two methods with the same erasure, yet neither overrides the other
    public List<zu<?>> apply(aHf var1, Float var2) {
                       ^
@@ -6741,21 +6150,12 @@ class l implements net.badlion.clientcommon.util.cx<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05531/MouseStrokes.java:57: error: incompatible types: net.badlion.a.f cannot be converted to net.badlion.clientcommon.mods.render.mousestrokes.f
       return var0.box;
                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05534/c.java:11: error: c is not abstract and does not override abstract method update(MutableBoolean) in cx
-class c implements cx<MutableBoolean> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05534/c.java:20: error: incompatible types: net.badlion.clientcommon.mods.render.mousestrokes.f cannot be converted to net.badlion.a.f
       net.badlion.a.f var3 = MouseStrokes.a(this.ckN);
                                            ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05534/c.java:30: error: incompatible types: net.badlion.clientcommon.mods.render.mousestrokes.f cannot be converted to net.badlion.a.f
          var2.registerBox(MouseStrokes.b(this.ckN));
                                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05536/e.java:9: error: e is not abstract and does not override abstract method update(MutableBoolean) in cx
-class e implements cx<MutableBoolean> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05538/n.java:7: error: n is not abstract and does not override abstract method update(aHf) in cx
-class n implements net.badlion.clientcommon.util.cx<aHf> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05539/o.java:45: error: incompatible types: MutableBoolean cannot be converted to String
                         .ck(g.b.a(var3))
                                  ^
@@ -8654,5 +8054,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-2039 errors
+1843 errors
 14 warnings

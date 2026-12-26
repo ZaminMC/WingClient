@@ -15,7 +15,7 @@ class xV implements net.badlion.clientcommon.util.cx<IR> {
       this.Sg = var2;
    }
 
-   public void d(IR var1) {
+   public void update(IR var1) {
       this.St.Sq.i(var1);
       this.St.Sq.setTitle(var1.getName());
       xU.a(this.St, var1);

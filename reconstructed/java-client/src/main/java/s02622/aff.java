@@ -15,7 +15,7 @@ class aff implements net.badlion.clientcommon.util.cx<MutableBoolean> {
       this.baX = var1;
    }
 
-   public void g(MutableBoolean var1) {
+   public void update(MutableBoolean var1) {
       db.jn.clearCache();
    }
 }

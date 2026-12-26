@@ -12,7 +12,7 @@ class bO implements net.badlion.clientcommon.util.cx<gb> {
       this.cdm = var2;
    }
 
-   public void c(gb var1) {
+   public void update(gb var1) {
       for (bF var5 : this.cdm) {
          var5.selectedRenderMode = var1;
          var5.aSw();

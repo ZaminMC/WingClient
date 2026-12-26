@@ -15,7 +15,7 @@ class aaQ implements net.badlion.clientcommon.util.cx<MutableBoolean> {
       this.aTR = var1;
    }
 
-   public void g(MutableBoolean var1) {
+   public void update(MutableBoolean var1) {
       this.aTR.dr();
       aaP.a(this.aTR);
       int var2 = aaP.b(this.aTR);

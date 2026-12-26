@@ -15,7 +15,7 @@ class abY implements net.badlion.clientcommon.util.cx<MutableBoolean> {
       this.aVU = var1;
    }
 
-   public void g(MutableBoolean var1) {
+   public void update(MutableBoolean var1) {
       this.aVU.refreshSettingsPage();
    }
 }

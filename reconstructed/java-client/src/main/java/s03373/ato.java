@@ -13,7 +13,7 @@ class ato implements net.badlion.clientcommon.util.cx<aCN> {
       this.bZf = var1;
    }
 
-   public void f(aCN var1) {
+   public void update(aCN var1) {
       atn.a(this.bZf, true);
    }
 }

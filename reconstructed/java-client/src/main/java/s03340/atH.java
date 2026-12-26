@@ -15,7 +15,7 @@ class atH implements net.badlion.clientcommon.util.cx<MutableBoolean> {
       this.cfo = var1;
    }
 
-   public void g(MutableBoolean var1) {
+   public void update(MutableBoolean var1) {
       if (var1.booleanValue()) {
          this.cfo.bgB();
       } else {

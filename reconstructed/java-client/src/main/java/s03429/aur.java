@@ -15,7 +15,7 @@ class aur implements net.badlion.clientcommon.util.cx<MutableBoolean> {
       this.chL = var1;
    }
 
-   public void g(MutableBoolean var1) {
+   public void update(MutableBoolean var1) {
       if (auq.a(this.chL).getValue()) {
          a var2 = db.getInstance().getModProfileManager().aon();
          if (var1.getValue()) {

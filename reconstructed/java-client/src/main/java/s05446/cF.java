@@ -11,7 +11,7 @@ class cF implements net.badlion.clientcommon.util.cx<MutableBoolean> {
       this.cek = var1;
    }
 
-   public void g(MutableBoolean var1) {
+   public void update(MutableBoolean var1) {
       cC.a(this.cek, var1.booleanValue());
    }
 }

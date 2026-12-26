@@ -9,7 +9,7 @@ class aw implements net.badlion.clientcommon.util.ac<PW> {
       this.eQ = var1;
    }
 
-   public void a(PW var1) {
+   public void accept(PW var1) {
       var1.aI(this.eQ.l, this.eQ.m);
    }
 }

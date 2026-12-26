@@ -17,7 +17,7 @@ class CK implements adM<Void> {
       this.Dl = var3;
    }
 
-   public void b(Void var1) {
+   public void accept(Void var1) {
       db.jl.d(CJ.a(this.abt), this.abs, true);
       this.Dl.bxj().put(this.abs, CJ.a(this.abt));
    }

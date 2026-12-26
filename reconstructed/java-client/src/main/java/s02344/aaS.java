@@ -15,7 +15,7 @@ class aaS implements net.badlion.clientcommon.util.cx<MutableBoolean> {
       this.aTZ = var1;
    }
 
-   public void g(MutableBoolean var1) {
+   public void update(MutableBoolean var1) {
       this.aTZ.refreshSettingsPage();
       this.aTZ.reloadTextures();
    }

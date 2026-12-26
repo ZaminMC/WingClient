@@ -13,7 +13,7 @@ class wK implements net.badlion.clientcommon.util.cx<wF> {
       this.Rx = var1;
    }
 
-   public void g(wF var1) {
+   public void update(wF var1) {
       this.Rx.b(var1);
    }
 }

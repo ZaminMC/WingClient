@@ -11,7 +11,7 @@ class cQ implements net.badlion.clientcommon.util.cx<MutableBoolean> {
       this.ceC = var1;
    }
 
-   public void g(MutableBoolean var1) {
+   public void update(MutableBoolean var1) {
       cN.a(this.ceC, var1.booleanValue());
    }
 }

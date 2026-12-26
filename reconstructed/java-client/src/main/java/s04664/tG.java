@@ -17,7 +17,7 @@ class tG implements net.badlion.clientcommon.util.cx<MutableBoolean> {
       this.Gk = var2;
    }
 
-   public void g(MutableBoolean var1) {
+   public void update(MutableBoolean var1) {
       this.Gk.setEnabled(var1.getValue());
    }
 }

@@ -15,7 +15,7 @@ class rJ implements Function<gc, String> {
       this.Mv = var1;
    }
 
-   public String c(gc var1) {
+   public String apply(gc var1) {
       return var1.getExampleString();
    }
 }

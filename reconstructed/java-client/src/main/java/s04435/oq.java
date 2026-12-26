@@ -15,7 +15,7 @@ class oq implements net.badlion.clientcommon.util.cx<gm> {
       this.HO = var2;
    }
 
-   public void d(gm var1) {
+   public void update(gm var1) {
       this.HO.bj(!var1.mn());
    }
 }

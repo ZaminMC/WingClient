@@ -15,7 +15,7 @@ class ata implements Function<Ve, aeN> {
       this.bYr = var1;
    }
 
-   public aeN f(Ve var1) {
+   public aeN apply(Ve var1) {
       return new aeN(db.minecraft.UW().b(var1));
    }
 }

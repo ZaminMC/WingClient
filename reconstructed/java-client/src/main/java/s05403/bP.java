@@ -11,7 +11,7 @@ class bP implements net.badlion.clientcommon.util.cx<gc> {
       this.cdg = var1;
    }
 
-   public void b(gc var1) {
+   public void update(gc var1) {
       this.cdg.textModeSettings.jO().setValue(var1);
    }
 }

@@ -11,7 +11,7 @@ class aS implements net.badlion.clientcommon.util.cx<aCN> {
       this.cbP = var1;
    }
 
-   public void f(aCN var1) {
+   public void update(aCN var1) {
       if (this.cbP.beE()) {
          net.badlion.a.db.minecraft.Vg();
       }

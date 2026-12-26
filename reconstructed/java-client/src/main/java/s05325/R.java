@@ -10,7 +10,7 @@ class R implements net.badlion.clientcommon.util.cx<MutableBoolean> {
       this.caL = var1;
    }
 
-   public void g(MutableBoolean var1) {
+   public void update(MutableBoolean var1) {
       M.a(this.caL, var1.booleanValue(), true);
    }
 }

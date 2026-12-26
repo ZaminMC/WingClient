@@ -25,7 +25,7 @@ implements co<Boolean> {
         this.AL = hX2;
     }
 
-    public Boolean oX() {
+    public Boolean get() {
         return this.AL.pk() == db.getInstance().fI().zX().cD("Transparent");
     }
 

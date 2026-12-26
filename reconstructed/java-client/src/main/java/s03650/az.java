@@ -15,7 +15,7 @@ class az implements net.badlion.clientcommon.util.ac<PW> {
       this.eS = var3;
    }
 
-   public void a(PW var1) {
+   public void accept(PW var1) {
       int var2 = 0;
       if (var1.aK(this.eR, this.eS)) {
          var2 = Mouse.getDWheel();

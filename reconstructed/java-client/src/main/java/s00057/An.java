@@ -15,7 +15,7 @@ class An implements net.badlion.clientcommon.util.cx<VL> {
       this.Yc = var2;
    }
 
-   public void d(VL var1) {
+   public void update(VL var1) {
       if (db.getInstance().fo().lW(var1.getUsername())) {
          Ak.a(this.Yb).c(this.Yc.getPlayerUUID());
          this.Yb.i(this.Yc);

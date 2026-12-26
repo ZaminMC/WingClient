@@ -15,7 +15,7 @@ class auU implements net.badlion.clientcommon.util.cx<MutableBoolean> {
       this.cie = var1;
    }
 
-   public void g(MutableBoolean var1) {
+   public void update(MutableBoolean var1) {
       db.jn.clearCache();
 
       for (auV var3 : auG.e(this.cie)) {

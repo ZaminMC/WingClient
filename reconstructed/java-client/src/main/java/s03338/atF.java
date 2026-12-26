@@ -13,7 +13,7 @@ class atF implements net.badlion.clientcommon.mods.render.aO.a<atO> {
       this.cfo = var1;
    }
 
-   public boolean a(atO var1) {
+   public boolean K(atO var1) {
       return var1.bgW().isTrue();
    }
 }

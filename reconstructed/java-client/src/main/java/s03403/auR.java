@@ -13,7 +13,7 @@ class auR implements net.badlion.clientcommon.util.cx<aHf> {
       this.cie = var1;
    }
 
-   public void c(aHf var1) {
+   public void update(aHf var1) {
       this.cie.gF(false);
    }
 }

@@ -15,7 +15,7 @@ class aal implements net.badlion.clientcommon.util.cx<MutableBoolean> {
       this.aSX = var1;
    }
 
-   public void g(MutableBoolean var1) {
+   public void update(MutableBoolean var1) {
       aak.access$000(this.aSX).setValue(var1.getValue());
    }
 }

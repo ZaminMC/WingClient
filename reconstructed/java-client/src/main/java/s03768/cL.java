@@ -7,7 +7,7 @@ import com.google.common.base.Function;
 
 final class cL implements Function<eu, Xl> {
 
-   public Xl c(eu var1) {
+   public Xl apply(eu var1) {
       return new aQu(var1);
    }
 }

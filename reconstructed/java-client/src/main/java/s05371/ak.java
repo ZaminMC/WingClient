@@ -13,7 +13,7 @@ class ak implements net.badlion.clientcommon.util.cx<MutableBoolean> {
       this.cba = var1;
    }
 
-   public void g(MutableBoolean var1) {
+   public void update(MutableBoolean var1) {
       Z.e(this.cba).update(null);
       yM var2 = net.badlion.a.db.getInstance().fI().r(nc.rb());
       if (var2 != null) {

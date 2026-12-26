@@ -15,7 +15,7 @@ class abM implements net.badlion.clientcommon.util.cx<MutableBoolean> {
       this.aUY = var1;
    }
 
-   public void g(MutableBoolean var1) {
+   public void update(MutableBoolean var1) {
       db.getInstance().fc().invalidateAll();
    }
 }

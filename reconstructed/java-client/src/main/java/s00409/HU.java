@@ -15,7 +15,7 @@ class HU implements net.badlion.clientcommon.util.cx<MutableBoolean> {
       this.ajX = var1;
    }
 
-   public void g(MutableBoolean var1) {
+   public void update(MutableBoolean var1) {
       if (var1.isTrue()) {
          for (aCU var3 : db.getInstance().eY().bsc().buK()) {
             if (var3.brv() == aNH.HD_SKIN && var3.bru() == HT.c(this.ajX).getId()) {

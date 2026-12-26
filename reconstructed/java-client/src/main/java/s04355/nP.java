@@ -10,7 +10,7 @@ final class nP implements Predicate<aoH> {
 
 
 
-   public boolean a(aoH var1) {
+   public boolean apply(aoH var1) {
       return var1.aSe().contains(nK.ARMOR.getCategory());
    }
 }

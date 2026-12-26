@@ -15,7 +15,7 @@ class atb implements Predicate<Ve> {
       this.bYr = var1;
    }
 
-   public boolean g(Ve var1) {
+   public boolean apply(Ve var1) {
       return var1.aal();
    }
 }

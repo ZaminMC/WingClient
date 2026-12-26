@@ -15,7 +15,7 @@ class atJ implements net.badlion.clientcommon.util.cx<MutableBoolean> {
       this.cfo = var1;
    }
 
-   public void g(MutableBoolean var1) {
+   public void update(MutableBoolean var1) {
       if (var1.isTrue()) {
          atE.b(this.cfo).jg().setEnabled(false);
       }

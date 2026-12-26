@@ -15,7 +15,7 @@ class atx implements net.badlion.clientcommon.util.cx<MutableBoolean> {
       this.bZf = var1;
    }
 
-   public void g(MutableBoolean var1) {
+   public void update(MutableBoolean var1) {
       atn.a(this.bZf).setEnabled(var1.booleanValue());
       this.bZf.refreshSettingsPage();
    }

@@ -15,7 +15,7 @@ class Dn implements net.badlion.clientcommon.util.cx<IR> {
       this.acD = var2;
    }
 
-   public void d(IR var1) {
+   public void update(IR var1) {
       if (this.acD) {
          this.acE.h(var1);
       }

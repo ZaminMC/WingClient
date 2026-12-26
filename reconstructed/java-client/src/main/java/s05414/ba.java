@@ -11,7 +11,7 @@ class ba implements net.badlion.clientcommon.util.cx<MutableBoolean> {
       this.cbU = var1;
    }
 
-   public void g(MutableBoolean var1) {
+   public void update(MutableBoolean var1) {
       net.badlion.clientcommon.util.E.bAE();
    }
 }

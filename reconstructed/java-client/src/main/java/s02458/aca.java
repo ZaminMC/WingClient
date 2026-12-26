@@ -15,7 +15,7 @@ class aca implements net.badlion.clientcommon.util.cx<MutableBoolean> {
       this.aVU = var1;
    }
 
-   public void g(MutableBoolean var1) {
+   public void update(MutableBoolean var1) {
       abW.a(this.aVU).setValue(var1.getValue());
       if (var1.isFalse()) {
          abW.a(this.aVU, false);

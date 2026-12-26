@@ -15,7 +15,7 @@ class abQ implements Function<aHF, Float> {
       this.aVf = var1;
    }
 
-   public Float a(aHF var1) {
+   public Float apply(aHF var1) {
       if (var1 == null) {
          return 1.0F;
       } else {

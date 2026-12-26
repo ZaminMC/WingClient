@@ -15,7 +15,7 @@ class Fx implements net.badlion.clientcommon.util.cx<MutableBoolean> {
       this.agg = var1;
    }
 
-   public void g(MutableBoolean var1) {
+   public void update(MutableBoolean var1) {
       this.agg.GR.setEnabled(var1.getValue());
       if (this.agg.GV != null) {
          this.agg.GV.sh();

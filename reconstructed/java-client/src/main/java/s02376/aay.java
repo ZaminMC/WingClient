@@ -13,7 +13,7 @@ class aay implements net.badlion.clientcommon.util.cx<aHf> {
       this.aTf = var1;
    }
 
-   public void c(aHf var1) {
+   public void update(aHf var1) {
       if (var1 instanceof aas.b && !aas.apu()) {
          aas.apt().remove(var1.getName());
       }

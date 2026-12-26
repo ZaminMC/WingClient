@@ -13,7 +13,7 @@ class ath implements net.badlion.clientcommon.util.cx<aCN> {
       this.bYG = var1;
    }
 
-   public void f(aCN var1) {
+   public void update(aCN var1) {
       atg.a(this.bYG, true);
    }
 }

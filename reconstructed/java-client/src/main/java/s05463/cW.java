@@ -12,7 +12,7 @@ class cW implements net.badlion.clientcommon.util.cx<MutableBoolean> {
       this.ceK = var1;
    }
 
-   public void g(MutableBoolean var1) {
+   public void update(MutableBoolean var1) {
       if (this.ceK.aSv() == gb.TEXT) {
          this.ceK.bC(180, cV.a(this.ceK).booleanValue() ? 2 : 1);
          this.ceK.mz().setSize(180.0F, cV.a(this.ceK).booleanValue() ? 46.0F : 23.0F);

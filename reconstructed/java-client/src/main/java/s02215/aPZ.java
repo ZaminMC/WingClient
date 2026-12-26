@@ -11,7 +11,7 @@ final class aPZ implements Function<aum, Ww> {
 
 
 
-   public Ww b(aum var1) {
+   public Ww apply(aum var1) {
       return new aPW(var1);
    }
 }

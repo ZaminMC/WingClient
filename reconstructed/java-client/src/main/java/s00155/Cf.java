@@ -13,7 +13,7 @@ class Cf implements net.badlion.clientcommon.util.cx<aCN> {
       this.aal = var1;
    }
 
-   public void f(aCN var1) {
+   public void update(aCN var1) {
       db.getInstance().eY().P(this.aal.Cf);
    }
 }

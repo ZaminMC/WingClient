@@ -13,7 +13,7 @@ class Ap implements net.badlion.clientcommon.util.cx<VL> {
       this.Yb = var1;
    }
 
-   public void d(VL var1) {
+   public void update(VL var1) {
       db.getInstance().fn().a(No.CLIENT_ADD_ACCOUNT_CLICKED, new Np().Qr());
       this.Yb.bX(false);
       this.Yb.Bl();

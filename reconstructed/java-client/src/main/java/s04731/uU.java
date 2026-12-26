@@ -15,7 +15,7 @@ class uU implements net.badlion.clientcommon.util.cx<File> {
       this.PZ = var1;
    }
 
-   public void g(File var1) {
+   public void update(File var1) {
       uT.a(this.PZ).clear();
       uT.a(this.PZ, var1);
    }

@@ -15,7 +15,7 @@ class Bl implements net.badlion.clientcommon.util.cx<MutableBoolean> {
       this.ZI = var1;
    }
 
-   public void g(MutableBoolean var1) {
+   public void update(MutableBoolean var1) {
       Bm var2 = new Bm(this);
       aCX var3 = db.getInstance().eY();
       if (var1.booleanValue()) {

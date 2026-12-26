@@ -11,7 +11,7 @@ class cS implements net.badlion.clientcommon.util.cx<WY> {
       this.ceC = var1;
    }
 
-   public void P(WY var1) {
+   public void update(WY var1) {
       cN.b(this.ceC, var1);
    }
 }

@@ -15,7 +15,7 @@ class wI implements Function<wF, String> {
       this.Rx = var1;
    }
 
-   public String h(wF var1) {
+   public String apply(wF var1) {
       return var1.getName();
    }
 }

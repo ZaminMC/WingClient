@@ -15,7 +15,7 @@ class c implements cx<MutableBoolean> {
       this.ckN = var1;
    }
 
-   public void g(MutableBoolean var1) {
+   public void update(MutableBoolean var1) {
       Yl var2 = db.getInstance().getWrapper().getActiveModProfile();
       net.badlion.a.f var3 = MouseStrokes.a(this.ckN);
       if (var3 != null) {

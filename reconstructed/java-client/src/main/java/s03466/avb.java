@@ -9,7 +9,7 @@ class avb implements net.badlion.clientcommon.util.cx<aHf> {
       this.civ = var1;
    }
 
-   public void c(aHf var1) {
+   public void update(aHf var1) {
       if (var1 instanceof net.badlion.a.avo) {
          this.civ.unlock();
          net.badlion.a.ava.a(this.civ).remove(var1);

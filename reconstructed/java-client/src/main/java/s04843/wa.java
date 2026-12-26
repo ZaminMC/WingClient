@@ -15,7 +15,7 @@ class wa implements Function<awJ, String> {
       this.QJ = var1;
    }
 
-   public String b(awJ var1) {
+   public String apply(awJ var1) {
       return var1.label;
    }
 }

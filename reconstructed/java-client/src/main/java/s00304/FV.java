@@ -19,7 +19,7 @@ class FV implements net.badlion.clientcommon.util.cx<MutableBoolean> {
       this.agj = var3;
    }
 
-   public void g(MutableBoolean var1) {
+   public void update(MutableBoolean var1) {
       this.Gk.setEnabled(var1.getValue());
       this.agj.sh();
    }

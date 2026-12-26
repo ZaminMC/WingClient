@@ -15,7 +15,7 @@ class aaA implements net.badlion.clientcommon.util.cx<MutableBoolean> {
       this.aTn = var1;
    }
 
-   public void g(MutableBoolean var1) {
+   public void update(MutableBoolean var1) {
       this.aTn.refreshSettingsPage();
    }
 }

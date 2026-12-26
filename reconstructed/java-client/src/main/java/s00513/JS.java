@@ -15,7 +15,7 @@ class JS implements Function<Nd, Nd> {
       this.anL = var1;
    }
 
-   public Nd a(Nd var1) {
+   public Nd apply(Nd var1) {
       db.jm.a(var1, Nc.b.TEXTURE, Nc.c.COLOR, new Nc.a(), 0);
       return var1;
    }

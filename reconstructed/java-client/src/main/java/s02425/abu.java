@@ -15,7 +15,7 @@ class abu implements net.badlion.clientcommon.util.cx<MutableBoolean> {
       this.aUT = var1;
    }
 
-   public void g(MutableBoolean var1) {
+   public void update(MutableBoolean var1) {
       abq.a(this.aUT).setValue(var1.getValue());
       if (var1.getValue()) {
          db.jz.SC();
