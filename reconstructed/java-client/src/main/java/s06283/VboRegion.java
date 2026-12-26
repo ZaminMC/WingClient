@@ -41,7 +41,7 @@ public class VboRegion {
          if (var3 >= 0) {
             var2.setPosition(-1);
             var2.setSize(0);
-            this.rangeList.remove((Node<VboRange>)(var2.getNode()));
+            this.rangeList.remove((LinkedList.Node<VboRange>)(var2.getNode()));
             this.sizeUsed -= var4;
          }
       } else {
@@ -50,10 +50,10 @@ public class VboRegion {
             var2.setSize(var5);
             this.positionTop += var5;
             if (var3 >= 0) {
-               this.rangeList.remove((Node<VboRange>)(var2.getNode()));
+               this.rangeList.remove((LinkedList.Node<VboRange>)(var2.getNode()));
             }
 
-            this.rangeList.addLast((Node<VboRange>)(var2.getNode()));
+            this.rangeList.addLast((LinkedList.Node<VboRange>)(var2.getNode()));
          }
 
          var2.setSize(var5);
@@ -72,7 +72,7 @@ public class VboRegion {
    private void compactRanges(int var1) {
       if (!this.rangeList.isEmpty()) {
          VboRange var2 = this.compactRangeLast;
-         if (var2 == null || !this.rangeList.contains((VboRange)(var2.getNode()))) {
+         if (var2 == null || !this.rangeList.contains(var2.getNode().getItem())) {
             var2 = (VboRange)this.rangeList.getFirst().getItem();
          }
 
@@ -104,8 +104,8 @@ public class VboRegion {
                   var2.setPosition(this.positionTop);
                   this.positionTop = this.positionTop + var2.getSize();
                   VboRange var7 = var2.getNext();
-                  this.rangeList.remove((Node<VboRange>)(var2.getNode()));
-                  this.rangeList.addLast((Node<VboRange>)(var2.getNode()));
+                  this.rangeList.remove((LinkedList.Node<VboRange>)(var2.getNode()));
+                  this.rangeList.addLast((LinkedList.Node<VboRange>)(var2.getNode()));
                   var2 = var7;
                }
             }

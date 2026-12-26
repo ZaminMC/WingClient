@@ -655,4 +655,8 @@ public class bfl {
    public static int glGetError() {
       return GL11.glGetError();
    }
+
+   public static void glMultiDrawArrays(int var0, java.nio.IntBuffer var1, java.nio.IntBuffer var2) {
+      org.lwjgl.opengl.GL14.glMultiDrawArrays(var0, var1, var2);
+   }
 }

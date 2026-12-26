@@ -10279,55 +10279,6 @@ public class aRv implements Ut {
   where V,U are type-variables:
     V extends pr declared in method <V,U>a(U)
     U extends blb<V> declared in method <V,U>a(U)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:44: error: cannot find symbol
-            this.rangeList.remove((Node<VboRange>)(var2.getNode()));
-                                   ^
-  symbol:   class Node
-  location: class VboRegion
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:53: error: cannot find symbol
-               this.rangeList.remove((Node<VboRange>)(var2.getNode()));
-                                      ^
-  symbol:   class Node
-  location: class VboRegion
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:56: error: cannot find symbol
-            this.rangeList.addLast((Node<VboRange>)(var2.getNode()));
-                                    ^
-  symbol:   class Node
-  location: class VboRegion
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:75: error: incompatible types: Node<VboRange> cannot be converted to VboRange
-         if (var2 == null || !this.rangeList.contains((VboRange)(var2.getNode()))) {
-                                                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:107: error: cannot find symbol
-                  this.rangeList.remove((Node<VboRange>)(var2.getNode()));
-                                         ^
-  symbol:   class Node
-  location: class VboRegion
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:108: error: cannot find symbol
-                  this.rangeList.addLast((Node<VboRange>)(var2.getNode()));
-                                          ^
-  symbol:   class Node
-  location: class VboRegion
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:217: error: method a in class bfy cannot be applied to given types;
-      var1.a();
-          ^
-  required: no arguments
-  found:    no arguments
-  reason: a() has private access in bfy
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:220: error: cannot find symbol
-      bfl.glMultiDrawArrays(this.drawMode, this.bufferIndexVertex, this.bufferCountVertex);
-         ^
-  symbol:   method glMultiDrawArrays(int,IntBuffer,IntBuffer)
-  location: class bfl
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:230: error: cannot find symbol
-      var1.setupArrayPointers();
-          ^
-  symbol:   method setupArrayPointers()
-  location: variable var1 of type bfh
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:233: error: cannot find symbol
-      bfl.glMultiDrawArrays(this.drawMode, this.bufferIndexVertex, this.bufferCountVertex);
-         ^
-  symbol:   method glMultiDrawArrays(int,IntBuffer,IntBuffer)
-  location: class bfl
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9986/WnNames.java:10: error: cannot find symbol
       return a.a.a();
                 ^
@@ -10513,5 +10464,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-2469 errors
+2459 errors
 14 warnings

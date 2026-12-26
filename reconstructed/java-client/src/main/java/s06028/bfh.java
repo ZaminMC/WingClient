@@ -30,4 +30,7 @@ public abstract class bfh {
 
    public void renderChunkLayer(List<?> var1, Object var2, Object var3) {
    }
+
+   public void setupArrayPointers() {
+   }
 }
