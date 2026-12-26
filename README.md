@@ -1,106 +1,60 @@
 # Wing Client
 
-Wing is an independent personal project that reconstructs **Badlion Client 4.5.12** into a maintainable, independently buildable source project. The original application is the reference implementation: the current milestone is a faithful reconstruction, and Wing-specific development begins only after it.
+Wing reconstructs **Badlion Client 4.5.12** into a maintainable, independently buildable source project. The original application is the reference; Wing-specific development starts only after the reconstruction milestone. [![Verify](https://github.com/ZaminMC/WingClient/actions/workflows/verify.yml/badge.svg?branch=integration)](https://github.com/ZaminMC/WingClient/actions/workflows/verify.yml?query=branch%3Aintegration)
 
-[![Reconstruction progress](https://zaminmc.github.io/WingClient/progress-badge.svg)](https://zaminmc.github.io/WingClient/progress.html)
-[![Verify](https://github.com/ZaminMC/WingClient/actions/workflows/verify.yml/badge.svg?branch=integration)](https://github.com/ZaminMC/WingClient/actions/workflows/verify.yml?query=branch%3Aintegration)
-[![Progress deployment](https://github.com/ZaminMC/WingClient/actions/workflows/progress.yml/badge.svg?branch=integration)](https://github.com/ZaminMC/WingClient/actions/workflows/progress.yml?query=branch%3Aintegration)
+## Progress
 
-## Status
+Java client recompile — current state: **5,695 / 6,360 staged sources compile clean (89.5%)**, 665 left.
 
-**Stage: reconstruction.** The launcher shell, renderer application, gRPC protocol layer, native-core bridge and the cross-package contract suite are reconstructed and exercised by executed test suites; CI gates every push to `integration`. Flows that depend on not-yet-reconstructed components (the Microsoft token exchange below the OAuth windows, launch execution inside the native core, live backend transport) reject with explicit errors instead of faking behavior. The reconstructed application cannot yet be packaged and run end-to-end; unresolved components are documented in [LIMITATIONS.md](documentation/LIMITATIONS.md).
+| Session | Failing sources | Compiler errors |
+|---|---|---|
+| S17 | 1,503 | 2,739 |
+| S18 | 1,496 | 2,549 |
+| S19 | 1,468 | 2,362 |
+| S20 | 1,451 | 2,274 |
+| S21 | 1,426 | 2,160 |
+| S22 | 1,408 | 2,091 |
+| S23 | 676 | 1,144 |
+| S24 | 665 | 1,096 |
 
-Reconstruction progress is tracked from an evidence-backed component inventory in which every tracked repository file is claimed by exactly one component:
+- Rate: ~30–100 sources per session while families dominate; slows to a few dozen per session once only hard per-file cases remain.
+- Remaining estimate: **~10–15 sessions** to a clean full recompile of the Java client.
+- After that: packaging the jar, then runtime/behavior verification against the original, then the Wing transformation phase.
 
-- [Progress dashboard](https://zaminmc.github.io/WingClient/progress.html) — per-component recovery, implementation and verification states with evidence links, executed test results per package, outstanding and blocked work.
-- [Progress history](https://zaminmc.github.io/WingClient/history.html) — dated snapshots keyed to commits.
+Already done: launcher shell, renderer app, gRPC protocol layer, native-core bridge and cross-package contract suite are reconstructed and tested; CI gates every push. Still open: the 665 Java sources above, plus flows that depend on them (token exchange, launch execution, backend transport) — see [LIMITATIONS.md](documentation/LIMITATIONS.md).
 
-The percentage counts the engineering components whose implementation is reconstructed and whose verification is an executed check. It never uses LOC, file counts or commit counts as proxies; full measurement definitions are on the dashboard.
+Per-session details: [documentation/PROGRESS.md](documentation/PROGRESS.md), session reports in [documentation/](documentation/).
 
 ## Objectives
 
-1. Reconstruct the original Badlion Client 4.5.12 application from the published installer.
+1. Reconstruct Badlion Client 4.5.12 from the published installer.
 2. Understand its architecture, dependencies, and update infrastructure.
 3. Produce a source project that builds independently and reproduces the original behavior.
-4. Only after the reconstruction milestone: implement Wing-specific changes.
-
-## Architecture
-
-The original client is an Electron shell that drives a Windows native core and a runtime-downloaded Java client. The verified component relationships, boot flow and full IPC surface are documented in [reconnaissance/ARCHITECTURE.md](reconnaissance/ARCHITECTURE.md):
-
-- The Electron main process manages the main UI, updater gate and chat windows over a whitelisted IPC bridge and drives the update system (`client-updates.badlion.net`).
-- A forked child process hosts the native `launcher.node` (C++ N-API core): Minecraft launch workers, Java management and gRPC stubs.
-- The Minecraft JVM process runs the Java client (`net.badlion.client.*`) with JNI bridges for rendering and a JVM TI agent.
-- Launcher and backend communicate over gRPC; the recovered service definitions are the contract source for the reconstructed protocol layer.
+4. Only then: implement Wing-specific changes.
 
 ## Reference artifact
 
-The original installer is preserved as a GitHub release asset and is not stored in the source tree:
-
-- Release: [`V4.5.12`](https://github.com/ZaminMC/WingClient/releases/tag/V4.5.12)
-- Asset: `Badlion.Client.Setup.4.5.12.exe` (155,026,640 bytes)
-- SHA-256: `2ad2ab5c346b84bcb66ac319a2b40644c4288e528e89948079708239d65440ce`
-- PE version metadata: `ProductName = Badlion Client`, `FileVersion = 4.5.12`
+Not stored in the tree; preserved as a release asset: [V4.5.12](https://github.com/ZaminMC/WingClient/releases/tag/V4.5.12) — `Badlion.Client.Setup.4.5.12.exe` (155,026,640 bytes, SHA-256 `2ad2ab5c…440ce`).
 
 ## Repository layout
 
 ```
-reconnaissance/   Installer, architecture, network and renderer findings
+reconnaissance/   Installer, architecture, network findings
 recovered/        Recovered source and resources (provenance documented)
-reconstructed/    Reconstructed buildable source: grpc, launcher, native-core, renderer, e2e
+reconstructed/    Buildable source: grpc, launcher, native-core, renderer, e2e, java-client
 scripts/          Extraction and analysis tooling
-tools/            Progress tracker: component inventory, generator, verification manifest
-docs/             Progress dashboards (GitHub Pages) and generated site data
-documentation/    Progress, limitations, engineering decisions
+tools/            Fixers and build tooling
+documentation/    Progress, limitations, decisions, session reports
 ```
-
-## Documentation
-
-| Document | Contents |
-| --- | --- |
-| [Progress dashboard](https://zaminmc.github.io/WingClient/progress.html) | Live reconstruction progress with per-component evidence links |
-| [Progress history](https://zaminmc.github.io/WingClient/history.html) | Dated progress snapshots keyed to commits |
-| [reconnaissance/INVENTORY.md](reconnaissance/INVENTORY.md) | Complete inventory of the original application |
-| [reconnaissance/ARCHITECTURE.md](reconnaissance/ARCHITECTURE.md) | Verified component relationships and IPC surface |
-| [reconnaissance/NETWORK.md](reconnaissance/NETWORK.md) | Discovered network destinations and update-system behavior |
-| [documentation/PROGRESS.md](documentation/PROGRESS.md) | Narrative status: completed milestones, current focus, blockers |
-| [documentation/LIMITATIONS.md](documentation/LIMITATIONS.md) | Unresolved components and incomplete functionality |
-| [documentation/DECISIONS.md](documentation/DECISIONS.md) | Engineering decisions and their reasoning |
 
 ## Development
 
-Reconstructed packages (standalone Node.js / TypeScript projects):
-
-- `reconstructed/grpc` — protocol layer over the recovered service definitions.
-- `reconstructed/launcher` — Electron main process, preload bridge, window and OAuth surface.
-- `reconstructed/native-core` — native bridge host, streams/auth/broker surface.
-- `reconstructed/renderer` — recovered UI application (zero-dependency test harness).
-- `reconstructed/e2e` — cross-package contract suite.
-
-Verified commands (the CI workflow executes exactly these):
-
-```
-npm ci --prefix reconstructed/<package>      # packages with a lockfile
-npm test --prefix reconstructed/<package>    # all five packages
-npm run typecheck --prefix reconstructed/grpc    # and launcher, native-core
-python3 scripts/verify_integration.py        # full lane ancestry + suite gate
-```
-
-The e2e suite builds its sibling packages from source first; see `.github/workflows/verify.yml` for the exact sequence.
-
-CI workflows:
-
-- **Verify** — package type-checks and test suites plus the lane ancestry gate, on every push. This is the repository's build and test status.
-- **Progress** — executes the suites, regenerates the progress data and badge, records the history ledger and deploys the dashboards to GitHub Pages from `integration`.
-
-The dashboards and the progress badge are generated deterministically by `tools/progress.py` from `tools/component_inventory.json` and `tools/verification.json`; the history ledger is `tools/history.json`. Regenerate locally with `python3 tools/progress.py`.
-
-Development branches are merged into `integration`; the dashboards and progress badge deploy from it.
+Reconstructed packages: `reconstructed/grpc`, `reconstructed/launcher`, `reconstructed/native-core`, `reconstructed/renderer`, `reconstructed/e2e` — each a standalone Node.js/TypeScript project (`npm ci && npm test`); CI runs all five plus the Java-client recompile gate (`python3 tools/fixers/build_full.py`). Development branches merge into `integration`.
 
 ## Issues
 
-The GitHub issue tracker is the project's task list: [Issues](https://github.com/ZaminMC/WingClient/issues). Templates are provided for bug reports, build problems, and reconstruction findings.
+The issue tracker is the project's task list: [Issues](https://github.com/ZaminMC/WingClient/issues).
 
 ## Acknowledgements
 
-[Badlion Client](https://www.badlion.net/) 4.5.12 is the reference implementation; the original installer is preserved as a release asset and all recovered material documents its provenance. Wing is an independent personal project, not affiliated with or endorsed by the Badlion Client developers. No license has been published yet.
+Badlion Client 4.5.12 is the reference implementation. Wing is an independent personal project, not affiliated with or endorsed by the Badlion Client developers. No license has been published yet.
