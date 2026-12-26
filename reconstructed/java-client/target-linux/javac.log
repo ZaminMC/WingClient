@@ -1,3 +1,6 @@
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s99995/gzANames.java:3: error: duplicate class: mc.gzANames
+public class gzANames {
+       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00642/Lp.java:63: error: cannot find symbol
       a(net.badlion.a.Xv$a v0,  net.badlion.a.Lp$b v1,  net.badlion.a.Lq v2) {
                      ^
@@ -8401,6 +8404,21 @@ class b$7 implements Callable<String> {
       (argument mismatch; iu cannot be converted to boolean)
   where V is a type-variable:
     V extends Object declared in method <V>a(Callable<V>)
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05991/bcy$4.java:6: error: cannot find symbol
+   static final int[] $SwitchMap$net$minecraft$network$play$server$S38PacketPlayerListItem$Action = new int[gzANames.values().length];
+                                                                                                                    ^
+  symbol:   method values()
+  location: class gzANames
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05991/bcy$4.java:14: error: cannot find symbol
+         $SwitchMap$net$minecraft$network$play$server$S38PacketPlayerListItem$Action[gzANames.b.ordinal()] = 2;
+                                                                                             ^
+  symbol:   variable b
+  location: class gzANames
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05991/bcy$4.java:24: error: cannot find symbol
+         $SwitchMap$net$minecraft$network$play$server$S38PacketPlayerListItem$Action[gzANames.d.ordinal()] = 4;
+                                                                                             ^
+  symbol:   variable d
+  location: class gzANames
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05995/bdb$1.java:4: error: bdb$1 is not abstract and does not override abstract method call() in Callable
 class bdb$1 implements Callable<String> {
 ^
@@ -9068,6 +9086,21 @@ final class ek$3 extends no<LocalEventLoopGroup> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06186/eo.java:17: error: eo is not abstract and does not override abstract method encode(ChannelHandlerContext,ff,ByteBuf) in MessageToByteEncoder
 public class eo extends MessageToByteEncoder<ff> {
        ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06197/gz$1.java:4: error: cannot find symbol
+   static final int[] $SwitchMap$net$minecraft$network$play$server$S38PacketPlayerListItem$Action = new int[gzANames.values().length];
+                                                                                                                    ^
+  symbol:   method values()
+  location: class gzANames
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06197/gz$1.java:12: error: cannot find symbol
+         $SwitchMap$net$minecraft$network$play$server$S38PacketPlayerListItem$Action[gzANames.b.ordinal()] = 2;
+                                                                                             ^
+  symbol:   variable b
+  location: class gzANames
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06197/gz$1.java:22: error: cannot find symbol
+         $SwitchMap$net$minecraft$network$play$server$S38PacketPlayerListItem$Action[gzANames.d.ordinal()] = 4;
+                                                                                             ^
+  symbol:   variable d
+  location: class gzANames
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06197/gz$1.java:27: error: cannot find symbol
          $SwitchMap$net$minecraft$network$play$server$S38PacketPlayerListItem$Action[gzANames.e.ordinal()] = 5;
                                                                                              ^
@@ -9134,34 +9167,6 @@ class ll$6 implements Callable<String> {
       this.val$agameprofile[0] = null;
           ^
   symbol: variable val$agameprofile
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06214/lt.java:53: error: constructor b in class lt.b cannot be applied to given types;
-      var3.registerTypeHierarchyAdapter(lt.a.class, new lt.b(null));
-                                                    ^
-  required: no arguments
-  found:    <null>
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06214/lt.java:126: error: incompatible types: Object[] cannot be converted to String[]
-      return var1.toArray(new String[var1.size()]);
-                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06214/lt.java:218: error: lt.b is not abstract and does not override abstract method deserialize(JsonElement,Type,JsonDeserializationContext) in JsonDeserializer
-   class b implements JsonDeserializer<lt.a>, JsonSerializer<lt.a> {
-   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06216/lx.java:52: error: incompatible types: lt cannot be converted to mc.lt
-      lt var4 = this.h.aF();
-                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06216/lx.java:87: error: cannot find symbol
-      var13.b().a(a.o);
-                   ^
-  symbol:   variable o
-  location: variable a of type File
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06216/lx.java:209: error: cannot find symbol
-      this.a(new gz(gzANames.e, var1));
-                            ^
-  symbol:   variable e
-  location: class gzANames
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06216/lx.java:214: error: incompatible types: String cannot be converted to md
-         md var5 = (md)this.k.b(var2);
-                               ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06217/ne$1.java:16: error: incompatible types: ne cannot be converted to Class
       List var1 = (List)ne.a(this.this$0).get(this.this$0.b(this.val$localvar_getByClass_0));
                                  ^

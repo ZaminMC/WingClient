@@ -1,4 +1,5 @@
 package mc;
+import mc.lt;
 import mc.adp.a;
 import com.google.common.collect.Lists;
 import com.google.common.collect.Maps;
@@ -49,10 +50,10 @@ public abstract class lx {
 
    public void a(ek var1, lf var2) {
       GameProfile var3 = var2.cd();
-      lt var4 = this.h.aF();
-      GameProfile var5 = var4.a(var3.getId());
+      java.util.function.Function<java.util.UUID, GameProfile> var4f = this.h.aF()::a;
+      GameProfile var5 = var4f.apply(var3.getId());
       String var6 = var5 == null ? var3.getName() : var5.getName();
-      var4.a(var3);
+      this.h.aF().a(var3);
       dn var7 = this.a(var2);
       var2.a(this.h.a(var2.am));
       var2.c.a((le)var2.o);
@@ -84,7 +85,7 @@ public abstract class lx {
          var13 = new fb("multiplayer.player.joined", var2.f_());
       }
 
-      var13.b().a(a.o);
+      var13.b().a(FmtNames.O);
       this.a(var13);
       this.c(var2);
       var12.a(var2.s, var2.t, var2.u, var2.y, var2.z);
@@ -206,12 +207,12 @@ public abstract class lx {
          this.o.remove(var3);
       }
 
-      this.a(new gz(gzANames.e, var1));
+      this.a(new gz(gzANames.E, var1));
    }
 
    public String a(SocketAddress var1, GameProfile var2) {
       if (this.k.a(var2)) {
-         md var5 = (md)this.k.b(var2);
+         md var5 = (md)((mb<GameProfile, md>)(Object)this.k).b(var2);
          String var6 = "You are banned from this server!\nReason: " + var5.d();
          if (var5.c() != null) {
             var6 = var6 + "\nYour ban will be removed on " + g.format(var5.c());

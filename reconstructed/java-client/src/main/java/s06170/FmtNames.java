@@ -8,4 +8,5 @@ public final class FmtNames {
    public static final String U = a.u.toString();
    public static final String M = a.m.toString();
    public static final String H = a.h.toString();
+   public static final String O = a.o.toString();
 }
