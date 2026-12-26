@@ -43,6 +43,10 @@ public class db {
    public static final Gson iQ;
    public static final Gson iR;
    private static final Logger LOGGER = LogManager.getLogger(db.class);
+
+   static Logger eR() {
+      return LOGGER;
+   }
    public static final aKv iS = new aKv();
    public static final boolean iT;
    public static long startTime;

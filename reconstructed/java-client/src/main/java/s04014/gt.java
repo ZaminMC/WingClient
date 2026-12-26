@@ -37,7 +37,7 @@ public class gt {
          this.s(var1, var2);
       } else if (!this.st && var3) {
          if (db.getInstance().getActiveModProfile().getBetterframesConfig().getEditAlignment().isTrue()) {
-            lC var4 = db.getInstance().fI().r(lB.qS());
+            lC var4 = (lC)db.getInstance().fI().r(lB.qS());
             if (var4 != null && var4.qR() != null && var4.qR().H(var1, var2)) {
                return;
             }
@@ -246,7 +246,7 @@ public class gt {
             int var9 = (int)var4.getWidth();
             if (net.badlion.clientcommon.util.ap.b(var1, var2, var8, var7, var6, var6)) {
                Object var16 = (Ys)db.getInstance().getWrapper().getActiveModProfile().getModFromBox(var4);
-               Optional var17 = db.getInstance().getWrapper().getActiveModProfile().getSkyblockAddons().f(var4);
+               Optional<aiQ> var17 = db.getInstance().getWrapper().getActiveModProfile().getSkyblockAddons().f(var4);
                if (var16 != null || var17.isPresent()) {
                   String var19 = var17.map(aiQ::aDP).orElse(null);
                   Ys var13 = var16 == null ? null : ((Ys)var16).getParentMod();
@@ -284,7 +284,7 @@ public class gt {
             var8 += var9 - var6 - var5;
             if (net.badlion.clientcommon.util.ap.b(var1, var2, var8, var7, var6, var6)) {
                Ys var10 = (Ys)db.getInstance().getWrapper().getActiveModProfile().getModFromBox(var4);
-               Optional var11 = db.getInstance().getWrapper().getActiveModProfile().getSkyblockAddons().f(var4);
+               Optional<aiQ> var11 = db.getInstance().getWrapper().getActiveModProfile().getSkyblockAddons().f(var4);
                if (var10 != null) {
                   Ys var12 = var10.getParentMod();
                   if (var12 != null && !(var12 instanceof ais) && !(var12 instanceof net.badlion.clientcommon.mods.render.aO)) {
@@ -415,7 +415,7 @@ public class gt {
    public void a(gq var1) {
       this.so.add(var1);
       if (!db.getInstance().getActiveModProfile().getBetterframesConfig().getEditAlignment().isFalse()) {
-         lC var2 = db.getInstance().fI().r(lB.qS());
+         lC var2 = (lC)db.getInstance().fI().r(lB.qS());
          if (var2 != null && var2.qR() != null) {
             var2.af(false);
             boolean var3 = false;
@@ -462,7 +462,7 @@ public class gt {
    public void mM() {
       this.so.clear();
       if (!db.getInstance().getActiveModProfile().getBetterframesConfig().getEditAlignment().isFalse()) {
-         lC var1 = db.getInstance().fI().r(lB.qS());
+         lC var1 = (lC)db.getInstance().fI().r(lB.qS());
          if (var1 != null && var1.qR() != null) {
             var1.qR().b(null, null);
             var1.af(true);

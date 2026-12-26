@@ -651,47 +651,6 @@ import sun.misc.Unsafe;
                                                                                                              ^
   symbol:   method aH(int)
   location: class gM
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04014/gt.java:40: error: incompatible types: inference variable T has incompatible bounds
-            lC var4 = db.getInstance().fI().r(lB.qS());
-                                             ^
-    equality constraints: CAP#1
-    upper bounds: lC,yM
-  where T is a type-variable:
-    T extends yM declared in method <T>r(Class<T>)
-  where CAP#1 is a fresh type-variable:
-    CAP#1 extends yM from capture of ? extends yM
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04014/gt.java:251: error: incompatible types: invalid method reference
-                  String var19 = var17.map(aiQ::aDP).orElse(null);
-                                           ^
-    method aDP in class aiQ cannot be applied to given types
-      required: no arguments
-      found:    Object
-      reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04014/gt.java:296: error: incompatible types: invalid method reference
-                  var11.ifPresent(aiQ::disable);
-                                  ^
-    method disable in class aiQ cannot be applied to given types
-      required: no arguments
-      found:    Object
-      reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04014/gt.java:418: error: incompatible types: inference variable T has incompatible bounds
-         lC var2 = db.getInstance().fI().r(lB.qS());
-                                          ^
-    equality constraints: CAP#1
-    upper bounds: lC,yM
-  where T is a type-variable:
-    T extends yM declared in method <T>r(Class<T>)
-  where CAP#1 is a fresh type-variable:
-    CAP#1 extends yM from capture of ? extends yM
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04014/gt.java:465: error: incompatible types: inference variable T has incompatible bounds
-         lC var1 = db.getInstance().fI().r(lB.qS());
-                                          ^
-    equality constraints: CAP#1
-    upper bounds: lC,yM
-  where T is a type-variable:
-    T extends yM declared in method <T>r(Class<T>)
-  where CAP#1 is a fresh type-variable:
-    CAP#1 extends yM from capture of ? extends yM
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04167/jn.java:147: error: cannot find symbol
       var2.removeIf(var0 -> var0.getName() == null || var0.isLocked() && var0.brQ());
                                 ^
@@ -3361,39 +3320,9 @@ final class cl extends Recycler<ck> {
                               ^
   symbol:   method a(dI)
   location: class dI
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03838/dc.java:44: error: cannot find symbol
-                     db.eR().info("Version supports Realms!");
-                       ^
-  symbol:   method eR()
-  location: class db
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03838/dc.java:46: error: cannot find symbol
-                     db.eR().info("Version doesn't support Realms!");
-                       ^
-  symbol:   method eR()
-  location: class db
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03838/dc.java:53: error: cannot find symbol
-               db.eR().error("Failed to verify realms support: " + var5.getStatusLine().getStatusCode() + " >> " + var5.getStatusLine().getReasonPhrase());
-                 ^
-  symbol:   method eR()
-  location: class db
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03838/dc.java:71: error: cannot find symbol
-            db.eR().error("Failed to verify if version supports realms! Attempts left: " + var1);
-              ^
-  symbol:   method eR()
-  location: class db
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03838/dc.java:72: error: cannot find symbol
-            db.eR().catching(var22);
-              ^
-  symbol:   method eR()
-  location: class db
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03839/dd.java:13: error: kU has private access in dc
       this.kV.kU.fI().m(yQ.Aj());
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03840/de.java:34: error: cannot find symbol
-         db.eR().error("Failed to check launcher node size", var5);
-           ^
-  symbol:   method eR()
-  location: class db
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03857/dv.java:22: error: cannot find symbol
       return Long.compare(dt.b.g(var2).getAverage(), dt.b.g(var1).getAverage());
                               ^
@@ -6034,5 +5963,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-1183 errors
+1172 errors
 14 warnings
