@@ -45,7 +45,7 @@ public class bgf {
          boolean var8 = false;
          float[] var9 = new float[cq.values().length * 2];
          BitSet var10 = new BitSet(3);
-         bgf.b var11 = new bgf.b();
+         bgf.bAO var11 = new bgf.bAO();
 
          for (cq var15 : cq.values()) {
             List var16 = var3.a(var15);
@@ -105,7 +105,7 @@ public class bgf {
       }
    }
 
-   private void renderModelAmbientOcclusionQuads(adq var1, alz var2, afh var3, cj var4, bfd var5, List<bgg> var6, float[] var7, BitSet var8, bgf.b var9) {
+   private void renderModelAmbientOcclusionQuads(adq var1, alz var2, afh var3, cj var4, bfd var5, List<bgg> var6, float[] var7, BitSet var8, bgf.bAO var9) {
       double var10 = var4.n();
       double var12 = var4.o();
       double var14 = var4.p();
@@ -155,7 +155,7 @@ public class bgf {
             int var25 = 0;
             if (var2.c() instanceof ajz) {
                amo var26 = bY.a(var2, "variant");
-               if (var26 != null && var2.b(var26) == ajz.a.c) {
+               if (var26 != null && var2.b(var26) == ajzNames.C) {
                   var25 = W.c(var24.cracakedStoneBrickColor.Ay());
                }
             } else {
@@ -283,7 +283,7 @@ public class bgf {
          if (var31.aDe() && (var2.c() instanceof agg || var2.c() instanceof ajz)) {
             if (var2.c() instanceof ajz) {
                amo var32 = bY.a(var2, "variant");
-               if (var32 != null && var2.b(var32) == ajz.a.c) {
+               if (var32 != null && var2.b(var32) == ajzNames.C) {
                   var30 = W.c(var31.cracakedStoneBrickColor.Ay());
                }
             } else {
@@ -445,7 +445,7 @@ public class bgf {
       }
    }
 
-   class b {
+   class bAO {
       private final float[] b = new float[4];
       private final int[] c = new int[4];
 
@@ -518,7 +518,7 @@ public class bgf {
          }
 
          float var34 = var6.get(0) ? var1.p(var7).c().h() : var1.p(var3).c().h();
-         bgf.c var35 = bgf.c.a(var4);
+         bgf.cAO var35 = bgf.cAO.a(var4);
          if (var6.get(1) && var8.i) {
             float var64 = (var20 + var17 + var60 + var34) * 0.25F;
             float var65 = (var19 + var17 + var25 + var34) * 0.25F;
@@ -591,7 +591,7 @@ public class bgf {
       }
    }
 
-   static enum c {
+   static enum cAO {
       a(0, 1, 2, 3),
       b(2, 3, 0, 1),
       c(3, 0, 1, 2),
@@ -603,16 +603,16 @@ public class bgf {
       private final int h;
       private final int i;
       private final int j;
-      private static final bgf.c[] k = new bgf.c[6];
+      private static final bgf.cAO[] k = new bgf.cAO[6];
 
-      private c(int var3, int var4, int var5, int var6) {
+      private cAO(int var3, int var4, int var5, int var6) {
          this.g = var3;
          this.h = var4;
          this.i = var5;
          this.j = var6;
       }
 
-      public static bgf.c a(cq var0) {
+      public static bgf.cAO a(cq var0) {
          return k[var0.a()];
       }
 

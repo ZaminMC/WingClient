@@ -1,10 +1,10 @@
 {
-  "java_sources": 6356,
-  "source_files_with_errors": 1455,
-  "source_files_clean": 4901,
+  "java_sources": 6357,
+  "source_files_with_errors": 1454,
+  "source_files_clean": 4903,
   "classpath_entries": 55,
   "javac_exit": 1,
-  "error_lines": 2298,
+  "error_lines": 2291,
   "failed_files": {
     "s00022/AE.java": 3,
     "s00025/AH.java": 1,
@@ -1339,7 +1339,6 @@
     "s06038/bfn.java": 3,
     "s06039/bfr$1.java": 1,
     "s06048/bgd.java": 1,
-    "s06051/bgf.java": 7,
     "s06053/bgl.java": 2,
     "s06054/bgm.java": 4,
     "s06055/bgo$1.java": 1,
