@@ -14,21 +14,21 @@ class nF implements Runnable {
 
    @Override
    public void run() {
-      for (zu var2 : (Iterable<zu>) nB.b(this.Hl.Hi).getChildren()) {
+      for (zu var2 : (Iterable<zu>) nB.b(nE.access_Hi(this.Hl)).getChildren()) {
          var2.rE();
       }
 
-      nB.b(this.Hl.Hi).getChildren().clear();
+      nB.b(nE.access_Hi(this.Hl)).getChildren().clear();
 
       for (aeW var6 : (Iterable<aeW>) this.Hk) {
          Object var3 = var6.awB() != null ? nB.sS().format(var6.awB()) : "";
          zt var4 = new zt()
             .bT("popup-menu-anchor-no-space")
-            .d(new zu[]{new Ah(" - " + var6.awA()).bT("popup-menu-label"), new Ah(WY.BOLD + var3).bT("popup-menu-label-right")});
-         nB.b(this.Hl.Hi).y(var4);
-         var4.k(this.Hl.Hi);
+            .d(new zu[]{new Ah(" - " + var6.awA()).bT("popup-menu-label"), new Ah(WY.BOLD.toString() + var3).bT("popup-menu-label-right")});
+         nB.b(nE.access_Hi(this.Hl)).y(var4);
+         var4.k(nE.access_Hi(this.Hl));
       }
 
-      this.Hl.Hi.getElements().get(0).Bl();
+      nE.access_Hi(this.Hl).getElements().get(0).Bl();
    }
 }

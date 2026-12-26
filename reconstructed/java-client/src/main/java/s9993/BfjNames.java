@@ -1,6 +1,6 @@
 package mc;
-
 import mc.bfj.a;
+
 
 final class BfjNames {
    private BfjNames() {
@@ -30,22 +30,22 @@ final class BfjNames {
       return a.f;
    }
 
-   static a ra() {
+   static int ra() {
       return a.a;
    }
-   static a rb() {
+   static int rb() {
       return a.b;
    }
-   static a rc() {
+   static int rc() {
       return a.c;
    }
-   static a rd() {
+   static int rd() {
       return a.d;
    }
-   static a re() {
+   static int re() {
       return a.e;
    }
-   static a rf() {
+   static int rf() {
       return a.f;
    }
 }

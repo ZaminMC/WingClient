@@ -8,6 +8,10 @@ import java.util.Date;
 
 class sm implements Runnable {
    private final sg MT;
+
+   static sg access_MT(sm var0) {
+      return var0.MT;
+   }
    sm(sg var1) {
       this.MT = var1;
    }

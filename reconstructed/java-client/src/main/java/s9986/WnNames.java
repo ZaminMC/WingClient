@@ -29,22 +29,22 @@ final class WnNames {
       return Enum.valueOf(wn.a.class, "f").ordinal();
    }
 
-   static a ra() {
-      return a.a;
+   static wn.a ra() {
+      return Enum.valueOf(wn.a.class, "a");
    }
-   static a rb() {
-      return a.b;
+   static wn.a rb() {
+      return Enum.valueOf(wn.a.class, "b");
    }
-   static a rc() {
-      return a.c;
+   static wn.a rc() {
+      return Enum.valueOf(wn.a.class, "c");
    }
-   static a rd() {
-      return a.d;
+   static wn.a rd() {
+      return Enum.valueOf(wn.a.class, "d");
    }
-   static a re() {
-      return a.e;
+   static wn.a re() {
+      return Enum.valueOf(wn.a.class, "e");
    }
-   static a rf() {
-      return a.f;
+   static wn.a rf() {
+      return Enum.valueOf(wn.a.class, "f");
    }
 }

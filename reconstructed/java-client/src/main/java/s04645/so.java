@@ -10,10 +10,10 @@ class so implements Runnable {
 
    @Override
    public void run() {
-      sg.a(this.MU.MT, false);
-      sg.b(this.MU.MT, true);
-      if (sg.a(this.MU.MT) == null && !sg.d(this.MU.MT).isEmpty()) {
-         sg.a(this.MU.MT, (sg.a)sg.d(this.MU.MT).get(0));
+      sg.a(sm.access_MT(this.MU), false);
+      sg.b(sm.access_MT(this.MU), true);
+      if (sg.a(sm.access_MT(this.MU)) == null && !sg.d(sm.access_MT(this.MU)).isEmpty()) {
+         sg.a(sm.access_MT(this.MU), (sg.a)sg.d(sm.access_MT(this.MU)).get(0));
       }
    }
 }

@@ -205,24 +205,6 @@ import sun.misc.Unsafe;
                                          ^
   first type:  a
   second type: Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06237/wn.java:1034: error: incompatible types: mc.a cannot be converted to mc.wn.a
-            return WnNames.re();
-                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06237/wn.java:1038: error: incompatible types: mc.a cannot be converted to mc.wn.a
-            return WnNames.rb();
-                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06237/wn.java:1042: error: incompatible types: mc.a cannot be converted to mc.wn.a
-            return WnNames.rc();
-                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06237/wn.java:1046: error: incompatible types: mc.a cannot be converted to mc.wn.a
-            return WnNames.rd();
-                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06237/wn.java:1053: error: incompatible types: mc.a cannot be converted to mc.wn.a
-            return WnNames.rf();
-                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06237/wn.java:1099: error: incompatible types: mc.a cannot be converted to mc.wn.a
-      return WnNames.ra();
-                       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06188/eu.java:150: error: incompatible types: eu cannot be converted to JsonElement
                   var5.add(this.deserialize(var7, var7.getClass(), var3));
                                             ^
@@ -5514,26 +5496,6 @@ class nA implements net.badlion.clientcommon.util.cx<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04343/nD.java:5: error: nD is not abstract and does not override abstract method update(String) in cx
 class nD implements net.badlion.clientcommon.util.cx<String> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04345/nF.java:17: error: Hi has private access in nE
-      for (zu var2 : (Iterable<zu>) nB.b(this.Hl.Hi).getChildren()) {
-                                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04345/nF.java:21: error: Hi has private access in nE
-      nB.b(this.Hl.Hi).getChildren().clear();
-                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04345/nF.java:27: error: bad operand types for binary operator '+'
-            .d(new zu[]{new Ah(" - " + var6.awA()).bT("popup-menu-label"), new Ah(WY.BOLD + var3).bT("popup-menu-label-right")});
-                                                                                          ^
-  first type:  WY
-  second type: Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04345/nF.java:28: error: Hi has private access in nE
-         nB.b(this.Hl.Hi).y(var4);
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04345/nF.java:29: error: Hi has private access in nE
-         var4.k(this.Hl.Hi);
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04345/nF.java:32: error: Hi has private access in nE
-      this.Hl.Hi.getElements().get(0).Bl();
-             ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04348/nI.java:10: error: nI is not abstract and does not override abstract method apply(Boolean) in Function
 class nI implements Function<Boolean, Boolean> {
 ^
@@ -5853,24 +5815,6 @@ class sk implements net.badlion.clientcommon.util.cx<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04642/sl.java:5: error: sl is not abstract and does not override abstract method update(Boolean) in cx
 class sl implements net.badlion.clientcommon.util.cx<Boolean> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04645/so.java:13: error: MT has private access in sm
-      sg.a(this.MU.MT, false);
-                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04645/so.java:14: error: MT has private access in sm
-      sg.b(this.MU.MT, true);
-                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04645/so.java:15: error: MT has private access in sm
-      if (sg.a(this.MU.MT) == null && !sg.d(this.MU.MT).isEmpty()) {
-                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04645/so.java:15: error: MT has private access in sm
-      if (sg.a(this.MU.MT) == null && !sg.d(this.MU.MT).isEmpty()) {
-                                                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04645/so.java:16: error: MT has private access in sm
-         sg.a(this.MU.MT, (sg.a)sg.d(this.MU.MT).get(0));
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04645/so.java:16: error: MT has private access in sm
-         sg.a(this.MU.MT, (sg.a)sg.d(this.MU.MT).get(0));
-                                            ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04650/st.java:7: error: st is not abstract and does not override abstract method apply(Boolean) in Function
 class st implements Function<Boolean, Boolean> {
 ^
@@ -9184,24 +9128,6 @@ public class aRv implements Ut {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9991/CqNames.java:18: error: incompatible types: String cannot be converted to int
       return a.c.a();
                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9993/BfjNames.java:34: error: incompatible types: int cannot be converted to a
-      return a.a;
-              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9993/BfjNames.java:37: error: incompatible types: int cannot be converted to a
-      return a.b;
-              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9993/BfjNames.java:40: error: incompatible types: int cannot be converted to a
-      return a.c;
-              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9993/BfjNames.java:43: error: incompatible types: int cannot be converted to a
-      return a.d;
-              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9993/BfjNames.java:46: error: incompatible types: int cannot be converted to a
-      return a.e;
-              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9993/BfjNames.java:49: error: incompatible types: int cannot be converted to a
-      return a.f;
-              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s9994/BdeNames.java:10: error: incompatible types: eu cannot be converted to int
       return a.a.a();
                   ^
@@ -9274,5 +9200,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-2190 errors
+2166 errors
 14 warnings
