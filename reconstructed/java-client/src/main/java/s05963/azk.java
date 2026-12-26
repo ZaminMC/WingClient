@@ -29,6 +29,14 @@ public class azk implements a {
    private blz j;
    private long k;
 
+   static azh access_e(azk var0) {
+      return var0.e;
+   }
+
+   static bde access_g(azk var0) {
+      return var0.g;
+   }
+
    protected azk(azh var1, bde var2) {
       this.e = var1;
       this.g = var2;

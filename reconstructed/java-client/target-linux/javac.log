@@ -7728,83 +7728,11 @@ class ayf$c$1 implements Comparator<mu> {
                                 ^
   symbol:   variable h
   location: variable a of type jy
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05963/azk.java:59: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05963/azk.java:67: error: cannot find symbol
       String var23 = var11 ? a.e + this.g.g : this.g.c;
                               ^
   symbol:   variable e
   location: variable a of type Logger
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05962/azk$1.java:13: error: no suitable method found for b(azk)
-         azk.b(this.this$0).g().a(azk.a(this.this$0));
-            ^
-    method azk.b() is not applicable
-      (actual and formal argument lists differ in length)
-    method azk.b(int,int,int,int,int,int) is not applicable
-      (actual and formal argument lists differ in length)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05962/azk$1.java:13: error: no suitable method found for a(azk)
-         azk.b(this.this$0).g().a(azk.a(this.this$0));
-                                     ^
-    method azk.a(int,int,int,int,int,int,int,boolean) is not applicable
-      (actual and formal argument lists differ in length)
-    method azk.a(int,int,jy) is not applicable
-      (actual and formal argument lists differ in length)
-    method azk.a(int,int,int,int,int,int) is not applicable
-      (actual and formal argument lists differ in length)
-    method azk.a(int,int,int) is not applicable
-      (actual and formal argument lists differ in length)
-    method azk.a() is not applicable
-      (actual and formal argument lists differ in length)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05962/azk$1.java:15: error: no suitable method found for a(azk)
-         azk.a(this.this$0).e = -1L;
-            ^
-    method azk.a(int,int,int,int,int,int,int,boolean) is not applicable
-      (actual and formal argument lists differ in length)
-    method azk.a(int,int,jy) is not applicable
-      (actual and formal argument lists differ in length)
-    method azk.a(int,int,int,int,int,int) is not applicable
-      (actual and formal argument lists differ in length)
-    method azk.a(int,int,int) is not applicable
-      (actual and formal argument lists differ in length)
-    method azk.a() is not applicable
-      (actual and formal argument lists differ in length)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05962/azk$1.java:16: error: no suitable method found for a(azk)
-         azk.a(this.this$0).d = a.e + "Can't resolve hostname";
-            ^
-    method azk.a(int,int,int,int,int,int,int,boolean) is not applicable
-      (actual and formal argument lists differ in length)
-    method azk.a(int,int,jy) is not applicable
-      (actual and formal argument lists differ in length)
-    method azk.a(int,int,int,int,int,int) is not applicable
-      (actual and formal argument lists differ in length)
-    method azk.a(int,int,int) is not applicable
-      (actual and formal argument lists differ in length)
-    method azk.a() is not applicable
-      (actual and formal argument lists differ in length)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05962/azk$1.java:18: error: no suitable method found for a(azk)
-         azk.a(this.this$0).e = -1L;
-            ^
-    method azk.a(int,int,int,int,int,int,int,boolean) is not applicable
-      (actual and formal argument lists differ in length)
-    method azk.a(int,int,jy) is not applicable
-      (actual and formal argument lists differ in length)
-    method azk.a(int,int,int,int,int,int) is not applicable
-      (actual and formal argument lists differ in length)
-    method azk.a(int,int,int) is not applicable
-      (actual and formal argument lists differ in length)
-    method azk.a() is not applicable
-      (actual and formal argument lists differ in length)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05962/azk$1.java:19: error: no suitable method found for a(azk)
-         azk.a(this.this$0).d = a.e + "Can't connect to server.";
-            ^
-    method azk.a(int,int,int,int,int,int,int,boolean) is not applicable
-      (actual and formal argument lists differ in length)
-    method azk.a(int,int,jy) is not applicable
-      (actual and formal argument lists differ in length)
-    method azk.a(int,int,int,int,int,int) is not applicable
-      (actual and formal argument lists differ in length)
-    method azk.a(int,int,int) is not applicable
-      (actual and formal argument lists differ in length)
-    method azk.a() is not applicable
-      (actual and formal argument lists differ in length)
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05965/azo.java:88: error: cannot find symbol
             if (g.a() == g.a.d) {
                  ^
@@ -9200,5 +9128,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-2166 errors
+2160 errors
 14 warnings

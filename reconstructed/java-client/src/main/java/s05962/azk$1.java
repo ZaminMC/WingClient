@@ -10,13 +10,13 @@ class azk$1 implements Runnable {
    @Override
    public void run() {
       try {
-         azk.b(this.this$0).g().a(azk.a(this.this$0));
+         azk.access_e(this.this$0).b();
       } catch (UnknownHostException var2) {
-         azk.a(this.this$0).e = -1L;
-         azk.a(this.this$0).d = a.e + "Can't resolve hostname";
+         azk.access_g(this.this$0).e = -1L;
+         azk.access_g(this.this$0).d = "Can't resolve hostname";
       } catch (Exception var3) {
-         azk.a(this.this$0).e = -1L;
-         azk.a(this.this$0).d = a.e + "Can't connect to server.";
+         azk.access_g(this.this$0).e = -1L;
+         azk.access_g(this.this$0).d = "Can't connect to server.";
       }
    }
 }
