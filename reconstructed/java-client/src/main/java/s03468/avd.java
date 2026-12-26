@@ -11,10 +11,7 @@ class avd implements adL<aHf, Float, List<zu<?>>> {
    public List<zu<?>> apply(aHf var1, Float var2) {
       return this.a(var1, var2);
    }
-   public List<zu<?>> apply(Object var1, Object var2) {
-      return this.a((aHf)var1, (Float)var2);
-   }
-
+   
    private final net.badlion.a.ava civ;
    avd(net.badlion.a.ava var1) {
       this.civ = var1;

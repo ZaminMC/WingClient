@@ -24,11 +24,4 @@ implements cx<dm.a> {
         this.cfm = dm2;
     }
 
-    public void update(dm.a a2) {
-        dm.a((dm)this.cfm, (dm.a)a2);
     }
-
-    public /* synthetic */ void update(Object object) {
-        this.a((dm.a)object);
-    }
-}

@@ -1701,22 +1701,6 @@ public class Px extends Pk<FloatBuffer> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01027/TC.java:23: error: incompatible types: Object cannot be converted to V
          var1 = this.aKn;
                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01035/TK.java:7: error: name clash: class TK has two methods with the same erasure, yet neither overrides the other
-final class TK implements Um<Tr.a> {   public String format(net.badlion.a.Tr.a var1) {
-                                                     ^
-  first method:  format(a) in Um
-  second method: format(Object) in TK
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01035/TK.java:9: error: name clash: format(Object) in TK and format(a) in Um have the same erasure, yet neither overrides the other
-   }   public String format(Object var1) {
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01037/TM.java:7: error: name clash: class TM has two methods with the same erasure, yet neither overrides the other
-final class TM implements Um<Tr.a> {   public String format(net.badlion.a.Tr.a var1) {
-                                                     ^
-  first method:  format(a) in Um
-  second method: format(Object) in TM
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01037/TM.java:9: error: name clash: format(Object) in TM and format(a) in Um have the same erasure, yet neither overrides the other
-   }   public String format(Object var1) {
-                     ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01056/Tf.java:26: error: reference to k is ambiguous
       db.minecraft.k(null);
                   ^
@@ -2121,14 +2105,6 @@ public class aM extends SimpleChannelInboundHandler<ff> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02086/aNC.java:7: error: aNC is not abstract and does not override abstract method setTarget(Quaternionf) in aNE
 public class aNC implements aNE<Quaternionf> {
        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03468/avd.java:11: error: name clash: class avd has two methods with the same erasure, yet neither overrides the other
-   public List<zu<?>> apply(aHf var1, Float var2) {
-                      ^
-  first method:  apply(aHf,Float) in adL
-  second method: apply(Object,Object) in avd
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03468/avd.java:14: error: name clash: apply(Object,Object) in avd and apply(aHf,Float) in adL have the same erasure, yet neither overrides the other
-   public List<zu<?>> apply(Object var1, Object var2) {
-                      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05349/aO.java:129: error: incompatible types: aP cannot be converted to a<T>
       this.lock(var1);
                 ^
@@ -2395,14 +2371,6 @@ class aaE implements Function<aaz.b, String> {   public String apply(Object var1
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02330/aaE.java:8: error: incompatible types: net.badlion.a.b cannot be converted to net.badlion.a.aaz.b
       return this.b((b)var1);
                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02333/aaH.java:9: error: name clash: class aaH has two methods with the same erasure, yet neither overrides the other
-   public List<zu<?>> apply(aHf var1, Float var2) {
-                      ^
-  first method:  apply(aHf,Float) in adL
-  second method: apply(Object,Object) in aaH
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02333/aaH.java:12: error: name clash: apply(Object,Object) in aaH and apply(aHf,Float) in adL have the same erasure, yet neither overrides the other
-   public List<zu<?>> apply(Object var1, Object var2) {
-                      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02334/aaI.java:17: error: aTn has private access in aaH
       aaz.b(this.aTp.aTn).update(null);
                     ^
@@ -2430,29 +2398,13 @@ class aaE implements Function<aaz.b, String> {   public String apply(Object var1
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02343/aaR.java:398: error: incompatible types: Object[] cannot be converted to String[]
          return var2.toArray(new String[0]);
                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02365/aan.java:10: error: name clash: class aan has two methods with the same erasure, yet neither overrides the other
-   public List<zu<?>> apply(aHf var1, Float var2) {
-                      ^
-  first method:  apply(aHf,Float) in adL
-  second method: apply(Object,Object) in aan
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02365/aan.java:13: error: name clash: apply(Object,Object) in aan and apply(aHf,Float) in adL have the same erasure, yet neither overrides the other
-   public List<zu<?>> apply(Object var1, Object var2) {
-                      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02371/aat.java:13: error: constructor a in class a cannot be applied to given types;
       aas.a var1 = new aas.a("XXXX", "XXXX", null);
                    ^
   required: String,String
   found:    String,String,<null>
   reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02373/aav.java:9: error: name clash: class aav has two methods with the same erasure, yet neither overrides the other
-   public List<zu<?>> apply(aHf var1, Float var2) {
-                      ^
-  first method:  apply(aHf,Float) in adL
-  second method: apply(Object,Object) in aav
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02373/aav.java:12: error: name clash: apply(Object,Object) in aav and apply(aHf,Float) in adL have the same erasure, yet neither overrides the other
-   public List<zu<?>> apply(Object var1, Object var2) {
-                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02373/aav.java:37: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02373/aav.java:34: error: cannot find symbol
                         .ck(aas.a.a(var3))
                                  ^
   symbol:   method a(a)
@@ -2492,14 +2444,6 @@ class aaE implements Function<aaz.b, String> {   public String apply(Object var1
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02421/abq.java:21: error: incompatible types: net.badlion.clientcommon.util.az cannot be converted to net.badlion.a.az
       return var0.customSky;
                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02380/abB.java:9: error: name clash: class abB has two methods with the same erasure, yet neither overrides the other
-   public List<zu<?>> apply(aHf var1, Float var2) {
-                      ^
-  first method:  apply(aHf,Float) in adL
-  second method: apply(Object,Object) in abB
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02380/abB.java:12: error: name clash: apply(Object,Object) in abB and apply(aHf,Float) in adL have the same erasure, yet neither overrides the other
-   public List<zu<?>> apply(Object var1, Object var2) {
-                      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02381/abC.java:25: error: aUT has private access in abB
             var2 = abq.a(this.aUV.aUT, var2);
                                  ^
@@ -3005,14 +2949,6 @@ class amj implements FileVisitor<Path> {
                                                                              ^
   symbol:   method getAsInt()
   location: variable var19 of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03396/auK.java:9: error: name clash: class auK has two methods with the same erasure, yet neither overrides the other
-   public List<zu<?>> apply(aHf var1, Float var2) {
-                      ^
-  first method:  apply(aHf,Float) in adL
-  second method: apply(Object,Object) in auK
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03396/auK.java:12: error: name clash: apply(Object,Object) in auK and apply(aHf,Float) in adL have the same erasure, yet neither overrides the other
-   public List<zu<?>> apply(Object var1, Object var2) {
-                      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03402/auQ.java:21: error: cie has private access in auK
       for (auV var3 : auG.c(this.cig.cie)) {
                                     ^
@@ -3453,38 +3389,6 @@ final class cl extends Recycler<ck> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04056/hi.java:18: error: Ah has private access in hh
          this.Ai.Ah.mr().reset();
                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04075/iA.java:8: error: name clash: class iA has two methods with the same erasure, yet neither overrides the other
-   public zu<?> apply(String var1) {
-                ^
-  first method:  apply(String) in Function
-  second method: apply(Object) in iA
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04075/iA.java:11: error: name clash: apply(Object) in iA and apply(String) in Function have the same erasure, yet neither overrides the other
-   public zu<?> apply(Object var1) {
-                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04076/iB.java:8: error: name clash: class iB has two methods with the same erasure, yet neither overrides the other
-   public zu<?> apply(String var1) {
-                ^
-  first method:  apply(String) in Function
-  second method: apply(Object) in iB
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04076/iB.java:11: error: name clash: apply(Object) in iB and apply(String) in Function have the same erasure, yet neither overrides the other
-   public zu<?> apply(Object var1) {
-                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04077/iC.java:8: error: name clash: class iC has two methods with the same erasure, yet neither overrides the other
-   public zu<?> apply(String var1) {
-                ^
-  first method:  apply(String) in Function
-  second method: apply(Object) in iC
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04077/iC.java:11: error: name clash: apply(Object) in iC and apply(String) in Function have the same erasure, yet neither overrides the other
-   public zu<?> apply(Object var1) {
-                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04078/iD.java:8: error: name clash: class iD has two methods with the same erasure, yet neither overrides the other
-   public zu<?> apply(String var1) {
-                ^
-  first method:  apply(String) in Function
-  second method: apply(Object) in iD
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04078/iD.java:11: error: name clash: apply(Object) in iD and apply(String) in Function have the same erasure, yet neither overrides the other
-   public zu<?> apply(Object var1) {
-                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04104/id.java:10: error: cannot find symbol
          AM[hX.a.WELCOME.ordinal()] = 1;
                 ^
@@ -3517,54 +3421,6 @@ final class cl extends Recycler<ck> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04115/io.java:17: error: a has private access in im
       if (im.c(this.Bb) == im.a.FRIENDS) {
                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04120/it.java:8: error: name clash: class it has two methods with the same erasure, yet neither overrides the other
-   public zu<?> apply(String var1) {
-                ^
-  first method:  apply(String) in Function
-  second method: apply(Object) in it
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04120/it.java:11: error: name clash: apply(Object) in it and apply(String) in Function have the same erasure, yet neither overrides the other
-   public zu<?> apply(Object var1) {
-                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04121/iu.java:8: error: name clash: class iu has two methods with the same erasure, yet neither overrides the other
-   public zu<?> apply(String var1) {
-                ^
-  first method:  apply(String) in Function
-  second method: apply(Object) in iu
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04121/iu.java:11: error: name clash: apply(Object) in iu and apply(String) in Function have the same erasure, yet neither overrides the other
-   public zu<?> apply(Object var1) {
-                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04122/iv.java:8: error: name clash: class iv has two methods with the same erasure, yet neither overrides the other
-   public zu<?> apply(String var1) {
-                ^
-  first method:  apply(String) in Function
-  second method: apply(Object) in iv
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04122/iv.java:11: error: name clash: apply(Object) in iv and apply(String) in Function have the same erasure, yet neither overrides the other
-   public zu<?> apply(Object var1) {
-                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04124/ix.java:8: error: name clash: class ix has two methods with the same erasure, yet neither overrides the other
-   public zu<?> apply(String var1) {
-                ^
-  first method:  apply(String) in Function
-  second method: apply(Object) in ix
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04124/ix.java:11: error: name clash: apply(Object) in ix and apply(String) in Function have the same erasure, yet neither overrides the other
-   public zu<?> apply(Object var1) {
-                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04125/iy.java:8: error: name clash: class iy has two methods with the same erasure, yet neither overrides the other
-   public zu<?> apply(String var1) {
-                ^
-  first method:  apply(String) in Function
-  second method: apply(Object) in iy
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04125/iy.java:11: error: name clash: apply(Object) in iy and apply(String) in Function have the same erasure, yet neither overrides the other
-   public zu<?> apply(Object var1) {
-                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04126/iz.java:8: error: name clash: class iz has two methods with the same erasure, yet neither overrides the other
-   public zu<?> apply(String var1) {
-                ^
-  first method:  apply(String) in Function
-  second method: apply(Object) in iz
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04126/iz.java:11: error: name clash: apply(Object) in iz and apply(String) in Function have the same erasure, yet neither overrides the other
-   public zu<?> apply(Object var1) {
-                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04136/jI.java:68: error: incompatible types: void cannot be converted to zV
                                  this.BX = new zV().bT("cosmetics-store-menu-content-container-cosmetic-search").n(this.qh()),
                                                                                                                   ^
@@ -4493,14 +4349,6 @@ class ae implements net.badlion.clientcommon.util.cx<net.badlion.a.aui> {   publ
                       ^
   symbol:   method values()
   location: class bh
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05436/bw.java:24: error: name clash: class bw has two methods with the same erasure, yet neither overrides the other
-   public List<zu<?>> apply(aHf var1, Float var2) {
-                      ^
-  first method:  apply(aHf,Float) in adL
-  second method: apply(Object,Object) in bw
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05436/bw.java:27: error: name clash: apply(Object,Object) in bw and apply(aHf,Float) in adL have the same erasure, yet neither overrides the other
-   public List<zu<?>> apply(Object var1, Object var2) {
-                      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05441/cA.java:5: error: name clash: update(Object) in cA and update(b) in cx have the same erasure, yet neither overrides the other
 class cA implements net.badlion.clientcommon.util.cx<cz.b> {   public void update(Object var1) {
                                                                            ^
@@ -4551,18 +4399,9 @@ class ch implements Function<bY.a, String> {   public String apply(Object var1) 
                                         ^
   required: reference
   found:    long
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05512/_do.java:27: error: name clash: class _do has two methods with the same erasure, yet neither overrides the other
-    public void update(dm.a a2) {
-                ^
-  first method:  update(a) in cx
-  second method: update(Object) in _do
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05512/_do.java:31: error: name clash: update(Object) in _do and update(a) in cx have the same erasure, yet neither overrides the other
-    public /* synthetic */ void update(Object object) {
-                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05512/_do.java:32: error: cannot find symbol
-        this.a((dm.a)object);
-            ^
-  symbol: method a(a)
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05512/_do.java:19: error: _do is not abstract and does not override abstract method update(a) in cx
+class _do
+^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05517/g.java:237: error: constructor u in class u cannot be applied to given types;
       Collections.sort(this.entries, new u(this));
                                      ^
@@ -4574,20 +4413,12 @@ class ch implements Function<bY.a, String> {   public String apply(Object var1) 
                     ^
   symbol:   variable action
   location: variable var0 of type c
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05520/j.java:18: error: name clash: class j has two methods with the same erasure, yet neither overrides the other
-   public List<zu<?>> apply(aHf var1, Float var2) {
-                      ^
-  first method:  apply(aHf,Float) in adL
-  second method: apply(Object,Object) in j
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05520/j.java:21: error: name clash: apply(Object,Object) in j and apply(aHf,Float) in adL have the same erasure, yet neither overrides the other
-   public List<zu<?>> apply(Object var1, Object var2) {
-                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05520/j.java:46: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05520/j.java:43: error: cannot find symbol
                         .ck(g.c.d(var3))
                                ^
   symbol:   method d(c)
   location: class c
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05520/j.java:61: error: incompatible types: a cannot be converted to String
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05520/j.java:58: error: incompatible types: a cannot be converted to String
                         .ck(g.c.e(var3))
                                  ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05521/k.java:15: error: cannot find symbol
@@ -6235,5 +6066,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-1231 errors
+1189 errors
 14 warnings
