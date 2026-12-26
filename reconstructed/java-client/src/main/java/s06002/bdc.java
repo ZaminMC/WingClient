@@ -55,6 +55,25 @@ public class bdc {
       return this.c;
    }
 
+   static jy a(bdc var0, jy var1) {
+      var0.e = var1;
+      return var1;
+   }
+
+   static String a(bdc var0, String var1) {
+      var0.g = var1;
+      return var1;
+   }
+
+   static String a(bdc var0) {
+      return var0.g;
+   }
+
+   static jy b(bdc var0, jy var1) {
+      var0.f = var1;
+      return var1;
+   }
+
    protected void a(a var1) {
       this.b = var1;
    }

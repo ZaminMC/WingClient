@@ -32,6 +32,18 @@ import org.apache.logging.log4j.Logger;
    bpW = "3.6"
 )
 public class aw extends Ys {
+   static org.apache.logging.log4j.Logger access$000() {
+      return LOGGER;
+   }
+
+   static void a(Clip var0) {
+      cbs = var0;
+   }
+
+   static Clip beq() {
+      return cbs;
+   }
+
    static boolean a(aw var0, boolean var1) {
       var0.cbt = var1;
       return var1;

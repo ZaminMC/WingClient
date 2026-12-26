@@ -60,6 +60,18 @@ public class t {
       }
    }
 
+   static String mi(String var0) {
+      return get(var0);
+   }
+
+   static org.apache.logging.log4j.Logger eR() {
+      return LOGGER;
+   }
+
+   static int cfr_renamed_0(int var0) {
+      return ie(var0);
+   }
+
    private static int ie(int var0) {
       if (var0 <= 1) {
          return var0;

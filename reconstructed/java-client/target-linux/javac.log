@@ -4051,16 +4051,6 @@ class c implements FileVisitor<Path> {
                              ^
   first type:  WY
   second type: Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05335/aA.java:17: error: cannot find symbol
-      if (aw.beq() != null) {
-            ^
-  symbol:   method beq()
-  location: class aw
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05335/aA.java:18: error: cannot find symbol
-         FloatControl var3 = (FloatControl)aw.beq().getControl(Type.MASTER_GAIN);
-                                             ^
-  symbol:   method beq()
-  location: class aw
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05335/aA.java:19: error: method b in class aw cannot be applied to given types;
          aw.b(var2, var3);
            ^
@@ -4081,29 +4071,6 @@ class c implements FileVisitor<Path> {
                                                         ^
   symbol:   class crosshair
   location: package net.badlion.clientcommon.mods.render
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05384/ax.java:15: error: cannot find symbol
-            aw.access$000().info("Damage Tint failed to load inputstream");
-              ^
-  symbol:   method access$000()
-  location: class aw
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05384/ax.java:20: error: incompatible types: Clip cannot be converted to aw
-            aw.a(AudioSystem.getClip());
-                                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05384/ax.java:21: error: cannot find symbol
-            aw.beq().open(var3);
-              ^
-  symbol:   method beq()
-  location: class aw
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05384/ax.java:22: error: cannot find symbol
-            aw.beq().addLineListener(new ay(this));
-              ^
-  symbol:   method beq()
-  location: class aw
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05384/ax.java:25: error: cannot find symbol
-         aw.access$000().info("Damage Tint failed to load heartbeat", var34);
-           ^
-  symbol:   method access$000()
-  location: class aw
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05385/ay.java:18: error: cannot find symbol
          aw.ber();
            ^
@@ -4476,31 +4443,6 @@ final class bX implements Xg<bV> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05779/s.java:15: error: incompatible types: Object[] cannot be converted to Integer[]
       return var2.toArray(new Integer[0]);
                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05781/u.java:41: error: cannot find symbol
-                String string = t.mi((String)this.Lg);
-                                 ^
-  symbol:   method mi(String)
-  location: class t
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05781/u.java:44: error: cannot find symbol
-                    t.eR().debug("[AssetUtil] Fetched after " + n + " attempts on: " + this.Lg);
-                     ^
-  symbol:   method eR()
-  location: class t
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05781/u.java:47: error: cannot find symbol
-                t.eR().debug("[AssetUtil] Failed to execute web fetch on: " + this.Lg + ", attempt: " + n);
-                 ^
-  symbol:   method eR()
-  location: class t
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05781/u.java:50: error: cannot find symbol
-                t.eR().error("[AssetUtil] Failed to execute web fetch on: " + this.Lg + ", attempt: " + n, (Throwable)exception);
-                 ^
-  symbol:   method eR()
-  location: class t
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05781/u.java:56: error: cannot find symbol
-                Thread.sleep((long)t.cfr_renamed_0((int)n) * 1000L);
-                                    ^
-  symbol:   method cfr_renamed_0(int)
-  location: class t
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05785/y.java:12: error: y is not abstract and does not override abstract method run() in aY
 final class y extends aY<CloseableHttpClient> {
       ^
@@ -5204,65 +5146,6 @@ final class y extends aY<CloseableHttpClient> {
       (argument mismatch; bdb cannot be converted to Collection<pk>)
     method adm.c(int) is not applicable
       (argument mismatch; bdb cannot be converted to int)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06000/bdc$1.java:17: error: no suitable method found for a(bdc,jy)
-            bdc.a(this.this$0, var2);
-               ^
-    method bdc.a() is not applicable
-      (actual and formal argument lists differ in length)
-    method bdc.a(a) is not applicable
-      (actual and formal argument lists differ in length)
-    method bdc.a(int) is not applicable
-      (actual and formal argument lists differ in length)
-    method bdc.a(eu) is not applicable
-      (actual and formal argument lists differ in length)
-    method bdc.a(long) is not applicable
-      (actual and formal argument lists differ in length)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06000/bdc$1.java:18: error: no suitable method found for a(bdc,String)
-            bdc.a(this.this$0, var3.getMetadata("model"));
-               ^
-    method bdc.a() is not applicable
-      (actual and formal argument lists differ in length)
-    method bdc.a(a) is not applicable
-      (actual and formal argument lists differ in length)
-    method bdc.a(int) is not applicable
-      (actual and formal argument lists differ in length)
-    method bdc.a(eu) is not applicable
-      (actual and formal argument lists differ in length)
-    method bdc.a(long) is not applicable
-      (actual and formal argument lists differ in length)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06000/bdc$1.java:19: error: no suitable method found for a(bdc)
-            if (bdc.a(this.this$0) == null) {
-                   ^
-    method bdc.a(a) is not applicable
-      (argument mismatch; bdc cannot be converted to a)
-    method bdc.a(int) is not applicable
-      (argument mismatch; bdc cannot be converted to int)
-    method bdc.a(eu) is not applicable
-      (argument mismatch; bdc cannot be converted to eu)
-    method bdc.a(long) is not applicable
-      (argument mismatch; bdc cannot be converted to long)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06000/bdc$1.java:20: error: no suitable method found for a(bdc,String)
-               bdc.a(this.this$0, "default");
-                  ^
-    method bdc.a() is not applicable
-      (actual and formal argument lists differ in length)
-    method bdc.a(a) is not applicable
-      (actual and formal argument lists differ in length)
-    method bdc.a(int) is not applicable
-      (actual and formal argument lists differ in length)
-    method bdc.a(eu) is not applicable
-      (actual and formal argument lists differ in length)
-    method bdc.a(long) is not applicable
-      (actual and formal argument lists differ in length)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06000/bdc$1.java:24: error: no suitable method found for b(bdc,jy)
-            bdc.b(this.this$0, var2);
-               ^
-    method bdc.b() is not applicable
-      (actual and formal argument lists differ in length)
-    method bdc.b(int) is not applicable
-      (actual and formal argument lists differ in length)
-    method bdc.b(long) is not applicable
-      (actual and formal argument lists differ in length)
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06006/bdg$1.java:77: error: reference to a is ambiguous
             this.val$server.a(null);
                            ^
@@ -5843,5 +5726,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-1144 errors
+1127 errors
 14 warnings
