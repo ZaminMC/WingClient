@@ -535,41 +535,6 @@ import sun.misc.Unsafe;
          var6.stream().filter(var1x -> var5.add(var1x.id)).map(pW::new).forEach(var1x -> var1.a(var1x, true));
                                                                ^
     incompatible types: Object cannot be converted to a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01903/aJf.java:34: error: constructor a in class a cannot be applied to given types;
-         aJf.a var7 = this.cBH.computeIfAbsent(var1.bzF(), var0 -> new aJf.a(null));
-                                                                   ^
-  required: no arguments
-  found:    <null>
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01903/aJf.java:50: error: constructor a in class a cannot be applied to given types;
-      aJf.a var5 = this.cBH.computeIfAbsent(var1.bzF(), var0 -> new aJf.a(null));
-                                                                ^
-  required: no arguments
-  found:    <null>
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01903/aJf.java:83: error: cannot find symbol
-                  var1x.c(var1);
-                       ^
-  symbol:   method c(aJd)
-  location: variable var1x of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01903/aJf.java:92: error: constructor aR in class aR<I#2> cannot be applied to given types;
-         this.mS.put(var1, new aJf.a.aR(var3, var2, null));
-                           ^
-  required: ac,Class
-  found:    ac<I#1>,Class<I#1>,<null>
-  reason: actual and formal argument lists differ in length
-  where I#1,I#2 are type-variables:
-    I#1 extends Object declared in method <I#1>a(UUID,Class<I#1>,ac<I#1>)
-    I#2 extends Object declared in class aR
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01903/aJf.java:96: error: constructor aR in class aR<I#2> cannot be applied to given types;
-         this.handlers.computeIfAbsent(var1, var0 -> new CopyOnWriteArrayList<>()).add(new aJf.a.aR(var3, var2, null));
-                                                                                       ^
-  required: ac,Class
-  found:    ac<I#1>,Class<I#1>,<null>
-  reason: actual and formal argument lists differ in length
-  where I#1,I#2 are type-variables:
-    I#1 extends Object declared in method <I#1>a(String,Class<I#1>,ac<I#1>)
-    I#2 extends Object declared in class aR
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05623/X.java:116: error: a is not abstract and does not override abstract method compareTo(a) in Comparable
    public static class a implements Comparable<X.a> {
                  ^
@@ -2964,29 +2929,6 @@ class aPj implements bnp.a {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04178/jy.java:5: error: jy is not abstract and does not override abstract method update(String) in cx
 class jy implements net.badlion.clientcommon.util.cx<String> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02226/aPk.java:70: error: incompatible types: mc.jy cannot be converted to net.badlion.a.jy
-      jy var3 = ((aQl)var1).getResourceLocation();
-                                               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02226/aPk.java:71: error: incompatible types: net.badlion.a.jy cannot be converted to mc.jy
-      Object var4 = this.cVa.b(var3);
-                               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02226/aPk.java:73: error: incompatible types: net.badlion.a.jy cannot be converted to mc.jy
-         var4 = new bme(var3);
-                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02226/aPk.java:74: error: no suitable method found for a(net.badlion.a.jy,bmk)
-         this.cVa.a(var3, (bmk)var4);
-                 ^
-    method bmj.a(mc.jy,bmn) is not applicable
-      (argument mismatch; net.badlion.a.jy cannot be converted to mc.jy)
-    method bmj.a(mc.jy,bmk) is not applicable
-      (argument mismatch; net.badlion.a.jy cannot be converted to mc.jy)
-    method bmj.a(String,blz) is not applicable
-      (argument mismatch; net.badlion.a.jy cannot be converted to String)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02226/aPk.java:77: error: cannot find symbol
-      return var4 == null ? -1 : var4.b();
-                                     ^
-  symbol:   method b()
-  location: variable var4 of type Object
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02234/aPs.java:229: error: cannot find symbol
             var6.a(bdeANames.valueOf(var4.name()));
                    ^
@@ -8868,5 +8810,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-2101 errors
+2091 errors
 14 warnings

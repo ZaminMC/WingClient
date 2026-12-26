@@ -31,7 +31,7 @@ public class aJf {
          db.minecraft.lT().getPlayerUUID(), var1.bzG(), db.iR.toJsonTree(new aJd(var2, db.iR.toJsonTree(var3).getAsJsonObject())).getAsJsonObject()
       );
       if (var5 != null) {
-         aJf.a var7 = this.cBH.computeIfAbsent(var1.bzF(), var0 -> new aJf.a(null));
+         aJf.a var7 = this.cBH.computeIfAbsent(var1.bzF(), var0 -> new aJf.a());
          var7.a(var6.bzE(), var4, var5);
       }
 
@@ -47,7 +47,7 @@ public class aJf {
    }
 
    public <I> void a(aJh var1, String var2, Class<I> var3, net.badlion.clientcommon.util.ac<I> var4) {
-      aJf.a var5 = this.cBH.computeIfAbsent(var1.bzF(), var0 -> new aJf.a(null));
+      aJf.a var5 = this.cBH.computeIfAbsent(var1.bzF(), var0 -> new aJf.a());
       var5.a(var2, var3, var4);
    }
 
@@ -76,7 +76,7 @@ public class aJf {
       }
 
       public void b(aJd var1) {
-         List var2 = this.handlers.get(var1.getType());
+         List<aR> var2 = (List<aR>)(List)this.handlers.get(var1.getType());
          if (var2 != null) {
             var2.forEach(var1x -> {
                try {
@@ -89,11 +89,11 @@ public class aJf {
       }
 
       public <I> void a(UUID var1, Class<I> var2, net.badlion.clientcommon.util.ac<I> var3) {
-         this.mS.put(var1, new aJf.a.aR(var3, var2, null));
+         this.mS.put(var1, new aJf.a.aR(var3, var2));
       }
 
       public <I> void a(String var1, Class<I> var2, net.badlion.clientcommon.util.ac<I> var3) {
-         this.handlers.computeIfAbsent(var1, var0 -> new CopyOnWriteArrayList<>()).add(new aJf.a.aR(var3, var2, null));
+         this.handlers.computeIfAbsent(var1, var0 -> new CopyOnWriteArrayList<>()).add(new aJf.a.aR(var3, var2));
       }
 
       private static class aR<I> {

@@ -1,5 +1,6 @@
 package net.badlion.a;
 import mc.*;
+import mc.jy;
 
 
 import com.google.common.util.concurrent.ThreadFactoryBuilder;
@@ -68,10 +69,10 @@ public class aPk implements VB {
    @Override
    public int b(WJ var1, boolean var2) {
       jy var3 = ((aQl)var1).getResourceLocation();
-      Object var4 = this.cVa.b(var3);
+      bmk var4 = this.cVa.b(var3);
       if (var4 == null && var2) {
          var4 = new bme(var3);
-         this.cVa.a(var3, (bmk)var4);
+         this.cVa.a(var3, var4);
       }
 
       return var4 == null ? -1 : var4.b();
