@@ -977,15 +977,6 @@ import sun.misc.Unsafe;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00414/HZ.java:13: error: ajX has private access in HV
       HT.d(this.akc.akb.aka.ajY.ajX).xW();
                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00419/He.java:12: error: He is not abstract and does not override abstract method b(a) in Iu
-public class He extends Hp<He> {
-       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00431/Hq.java:8: error: Hq is not abstract and does not override abstract method b(a) in Iu
-public class Hq extends Hp<Hq> {
-       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00432/Hr.java:8: error: Hr is not abstract and does not override abstract method b(a) in Iu
-public class Hr extends Hp<Hr> {
-       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00443/IB.java:24: error: incompatible types: IC cannot be converted to Function<V,String>
       this((V)var1, (V[])var2, var3, new IC());
                                      ^
@@ -1039,18 +1030,6 @@ public class Hr extends Hp<Hr> {
                             ^
   required: array or java.lang.Iterable
   found:    Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00485/Ir.java:11: error: Ir is not abstract and does not override abstract method b(a) in Iu
-public class Ir extends Iq<Ir> {
-       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00487/It.java:8: error: It is not abstract and does not override abstract method b(a) in Iu
-public class It extends Ir implements Iv<It, Ir> {
-       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00490/Iw.java:7: error: Iw is not abstract and does not override abstract method b(a) in Iu
-public class Iw extends Iq<Iw> {
-       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00493/Iz.java:7: error: Iz is not abstract and does not override abstract method b(a) in Iu
-public class Iz extends Iw implements Iv<Iz, Iw> {
-       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00494/J.java:8: error: J is not abstract and does not override abstract method a(cq) in boq
 public final class J implements boq {
              ^
@@ -5118,5 +5097,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-1001 errors
+994 errors
 14 warnings

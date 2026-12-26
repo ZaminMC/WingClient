@@ -70,6 +70,33 @@ public abstract class Iq<T extends Iq<?>> extends zu<T> implements Iu<T> {
       return (T)this;
    }
 
+   // Interface realizations for Iu (present in jar as javac bridges delegating to
+   // a/D/aM/aN; written here as source so the names match Iu's abstract methods).
+   @Override
+   public T b(float var1, float var2, boolean var3) {
+      return this.a(var1, var2, var3);
+   }
+
+   @Override
+   public T E(float var1, float var2) {
+      return this.D(var1, var2);
+   }
+
+   @Override
+   public T aO(float var1) {
+      return this.aN(var1);
+   }
+
+   @Override
+   public T aP(float var1) {
+      return this.aM(var1);
+   }
+
+   @Override
+   public T b(Iq.a var1) {
+      return this.a(var1);
+   }
+
    @Override
    public Iq.a Go() {
       return this.akV;
