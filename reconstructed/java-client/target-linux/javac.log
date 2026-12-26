@@ -2975,29 +2975,6 @@ class aHa extends TypeAdapter<T> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03709/bF.java:779: error: method does not override or implement a method from a supertype
    @Override
    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03787/ce.java:137: error: k() in ce cannot override k() in adm
-   protected amv k() {
-                 ^
-  return type net.badlion.a.amv is not compatible with mc.amv
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03787/ce.java:83: error: method does not override or implement a method from a supertype
-   @Override
-   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03787/ce.java:88: error: method does not override or implement a method from a supertype
-   @Override
-   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03787/ce.java:136: error: method does not override or implement a method from a supertype
-   @Override
-   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03787/ce.java:139: error: incompatible types: mc.amv cannot be converted to net.badlion.a.amv
-      return this.v;
-                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03787/ce.java:143: error: a(int) in ce cannot override a(int) in bdb
-   public pk a(int var1) {
-             ^
-  return type net.badlion.a.pk is not compatible with mc.pk
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03787/ce.java:142: error: method does not override or implement a method from a supertype
-   @Override
-   ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03713/bJ.java:25: error: incompatible types: mc.adm cannot be converted to net.badlion.a.adm
                this.gx[var7] = var1.b(this.b, this.a, var8, var3++);
                                           ^
@@ -4787,24 +4764,6 @@ class ay implements net.badlion.clientcommon.util.ac<Qe> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03634/ayk.java:39: error: incompatible types: Object cannot be converted to axS
             axS var13 = var4.computeIfAbsent(var12, var0 -> {
                                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03648/ayy.java:24: error: cannot find symbol
-      this.Fu = (axS)(var9.stream().filter(var1x -> var1x != null && var1x.getName().equals(var8.lastSelectedGroupName)).findFirst().orElse(null));
-                                                                          ^
-  symbol:   method getName()
-  location: variable var1x of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03648/ayy.java:63: error: no suitable method found for z(var7::setName)
-                        ((EI)new EI().bT("popup-menu-input-field")).f("lite-popup-menu-input-field-inner").z(var7::setName).ck(var7.getName())
-                                                                                                          ^
-    method zu.z(zu) is not applicable
-      (argument mismatch; zu is not a functional interface)
-    method EI.z(cx) is not applicable
-      (argument mismatch; invalid method reference
-          incompatible types: Object cannot be converted to String)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03648/ayy.java:106: error: cannot find symbol
-                  }, var0 -> var0 == null ? LC.b("+ New Group") : var0.getName()).bT("popup-menu-input-field").K(0.4F), var11, var10}),
-                                                                      ^
-  symbol:   method getName()
-  location: variable var0 of type Object
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03677/aza.java:390: error: cannot find symbol
          bnx().bod().getInputDevices().stream().map(var0 -> new ayY(var0.getDeviceName())).forEach(var1::add);
                                                                         ^
@@ -8055,39 +8014,6 @@ class ayf$c$1 implements Comparator<mu> {
                                 ^
   symbol:   variable h
   location: variable a of type jy
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05953/ayy.java:197: error: cannot find symbol
-               var11.add(a.p.toString() + a.u.toString() + bnq.a("container.enchant.clue", new Object[]{var12}));
-                          ^
-  symbol:   variable p
-  location: variable a of type jy
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05953/ayy.java:197: error: cannot find symbol
-               var11.add(a.p.toString() + a.u.toString() + bnq.a("container.enchant.clue", new Object[]{var12}));
-                                           ^
-  symbol:   variable u
-  location: variable a of type jy
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05953/ayy.java:206: error: cannot find symbol
-                  var11.add(a.m.toString() + "Level Requirement: " + this.H.g[var7]);
-                             ^
-  symbol:   variable m
-  location: variable a of type jy
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05953/ayy.java:216: error: cannot find symbol
-                     var11.add(a.h.toString() + "" + var13);
-                                ^
-  symbol:   variable h
-  location: variable a of type jy
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05953/ayy.java:218: error: cannot find symbol
-                     var11.add(a.m.toString() + "" + var13);
-                                ^
-  symbol:   variable m
-  location: variable a of type jy
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05953/ayy.java:227: error: cannot find symbol
-                  var11.add(a.h.toString() + "" + var13);
-                             ^
-  symbol:   variable h
-  location: variable a of type jy
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05953/ayy.java:239: error: method does not override or implement a method from a supertype
-   @Override
-   ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05963/azk.java:59: error: cannot find symbol
       String var23 = var11 ? a.e + this.g.g : this.g.c;
                               ^
@@ -9636,5 +9562,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-2266 errors
+2249 errors
 14 warnings

@@ -19,7 +19,7 @@ public class ayy extends qH {
       var7.a(new axP());
       var7.bmo();
       axJ var8 = db.getInstance().getActiveModProfile().getWaypoints();
-      ArrayList var9 = new ArrayList<>(var8.blH());
+      ArrayList<axS> var9 = new ArrayList<>(var8.blH());
       var9.add(null);
       this.Fu = (axS)(var9.stream().filter(var1x -> var1x != null && var1x.getName().equals(var8.lastSelectedGroupName)).findFirst().orElse(null));
       if (this.Fu == null) {
@@ -60,7 +60,7 @@ public class ayy extends qH {
                   .d(
                      new zu[]{
                         new Ah(LC.b("Name")).bT("lite-popup-menu-label"),
-                        ((EI)new EI().bT("popup-menu-input-field")).f("lite-popup-menu-input-field-inner").z(var7::setName).ck(var7.getName())
+                        new EI<>().bT("popup-menu-input-field").f("lite-popup-menu-input-field-inner").z((String var0x) -> var7.setName(var0x)).ck(var7.getName())
                      }
                   ),
                new zt()

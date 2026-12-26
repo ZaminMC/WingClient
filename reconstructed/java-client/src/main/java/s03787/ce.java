@@ -1,5 +1,7 @@
 package net.badlion.a;
 import mc.*;
+import mc.amv;
+import mc.pk;
 import mc.adp;
 import mc.adr;
 import mc.ady;
@@ -80,12 +82,10 @@ public class ce extends bdb implements awP {
       this.gO.J(var2);
    }
 
-   @Override
    public int getLightFromNeighborsFor(ads var1, int var2, int var3, int var4) {
       return 15;
    }
 
-   @Override
    public int a(ads var1, cj var2) {
       return 15;
    }

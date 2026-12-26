@@ -194,7 +194,7 @@ public class ayy extends ayl {
             ArrayList var11 = Lists.newArrayList();
             if (var9 >= 0 && aci.c(var9 & 0xFF) != null) {
                String var12 = aci.c(var9 & 0xFF).d((var9 & 0xFF00) >> 8);
-               var11.add(a.p.toString() + a.u.toString() + bnq.a("container.enchant.clue", new Object[]{var12}));
+               var11.add(FmtNames.P + FmtNames.U + bnq.a("container.enchant.clue", new Object[]{var12}));
             }
 
             if (!var5) {
@@ -203,7 +203,7 @@ public class ayy extends ayl {
                }
 
                if (this.j.h.bB < var8) {
-                  var11.add(a.m.toString() + "Level Requirement: " + this.H.g[var7]);
+                  var11.add(FmtNames.M + "Level Requirement: " + this.H.g[var7]);
                } else {
                   String var13 = "";
                   if (var10 == 1) {
@@ -213,9 +213,9 @@ public class ayy extends ayl {
                   }
 
                   if (var6 >= var10) {
-                     var11.add(a.h.toString() + "" + var13);
+                     var11.add(FmtNames.H + "" + var13);
                   } else {
-                     var11.add(a.m.toString() + "" + var13);
+                     var11.add(FmtNames.M + "" + var13);
                   }
 
                   if (var10 == 1) {
@@ -224,7 +224,7 @@ public class ayy extends ayl {
                      var13 = bnq.a("container.enchant.level.many", new Object[]{var10});
                   }
 
-                  var11.add(a.h.toString() + "" + var13);
+                  var11.add(FmtNames.H + "" + var13);
                }
             }
 
@@ -236,7 +236,6 @@ public class ayy extends ayl {
       aaW.eG(var4);
    }
 
-   @Override
    public void a() {
       zx var1 = this.h.a(0).d();
       if (!zx.b(var1, this.B)) {
