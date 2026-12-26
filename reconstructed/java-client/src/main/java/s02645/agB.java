@@ -224,7 +224,7 @@ public class agB implements agA, agy, agz {
          afR var1 = db.getInstance().fC();
          if (var1.ayt().isPaused()) {
             if (db.minecraft.US() != null && db.minecraft.US().afJ() == Wk.REPLAY_LOADING) {
-               db.minecraft.k(null);
+               db.minecraft.k((Wr)null);
                return;
             }
 

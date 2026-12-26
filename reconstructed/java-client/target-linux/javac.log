@@ -930,21 +930,6 @@ import sun.misc.Unsafe;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00285/FC.java:95: error: incompatible types: Pair<zt,Ab> cannot be converted to Pair<zt,? extends Ab<?>>
                this.agn = Pair.of(var11, var6);
                                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00293/FK.java:20: error: 'void' type not allowed here
-         FH.a(this.agG).ca(this.agG.a(var1));
-                                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00293/FK.java:20: error: reference to a is ambiguous
-         FH.a(this.agG).ca(this.agG.a(var1));
-                                   ^
-  both method a(gM<?>) in gH and method a(Iu<?>) in FH match
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00313/Fe.java:269: error: reference to q is ambiguous
-      db.getInstance().fI().q(null);
-                           ^
-  both method q(Class<? extends yM>) in yQ and method q(zu<?>) in yQ match
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00316/Fh.java:78: error: reference to q is ambiguous
-      db.getInstance().fI().q(null);
-                           ^
-  both method q(Class<? extends yM>) in yQ and method q(zu<?>) in yQ match
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00335/G.java:89: error: float cannot be dereferenced
                      if (var2 == bgr.b.c) {
                                       ^
@@ -963,10 +948,6 @@ import sun.misc.Unsafe;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00351/GP.java:13: error: aiw has private access in GO
       db.getInstance().fl().Rx().a(this.aiz.aiw, false);
                                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00417/Hc.java:50: error: reference to b is ambiguous
-               db.getInstance().getWrapper().getModProfileManager().b(this.Mi, null);
-                                                                   ^
-  both method b(YB,Yl) in YC and method b(YB,String) in YC match
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00364/Gc.java:231: error: constructor a in class a cannot be applied to given types;
       Gc.a var2 = new Gc.a(null);
                   ^
@@ -1049,10 +1030,6 @@ public class He extends Hp<He> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00419/He.java:413: error: int cannot be dereferenced
                var25.a(1, Wf.a.POSITION_COLOR);
                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02645/agB.java:227: error: reference to k is ambiguous
-               db.minecraft.k(null);
-                           ^
-  both method k(File) in Us and method k(WJ) in Us match
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00431/Hq.java:8: error: Hq is not abstract and does not override abstract method b(a) in Iu
 public class Hq extends Hp<Hq> {
        ^
@@ -1523,10 +1500,6 @@ public class Px extends Pk<FloatBuffer> {
                        ^
   symbol:   method Uc()
   location: class RC
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01025/TA.java:15: error: reference to k is ambiguous
-      db.minecraft.k(null);
-                  ^
-  both method k(File) in Us and method k(WJ) in Us match
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01068/Tr.java:133: error: no suitable method found for b(Qa,a,V#1[],Um<V#1>,TC)
       Qd var10 = (Qd)this.aJI.b(this.a(var7), var7, var1, var3, var9).a(false, PP.h("of.options.shaders." + var5, var6)).Tp();
                              ^
@@ -5374,5 +5347,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-1056 errors
+1049 errors
 14 warnings

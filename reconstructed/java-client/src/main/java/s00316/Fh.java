@@ -75,7 +75,7 @@ public class Fh extends Ab<Fh> {
    private void cancel() {
       yQ.bc(false);
       this.afD = false;
-      db.getInstance().fI().q(null);
+      db.getInstance().fI().q((zu)null);
    }
 
    private void i(int var1, boolean var2) {

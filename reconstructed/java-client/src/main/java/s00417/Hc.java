@@ -47,7 +47,7 @@ public class Hc<T extends Hc<?>> extends AM<T> {
                var1.b(this.Hv);
             })).b(Ae.a.BOTH).d(new zu[]{new II(LC.b("Edit")).a(IJ.a.UP)}),
             ((AC)new AC("profile-menu-profile", gP.wF).f(() -> {
-               db.getInstance().getWrapper().getModProfileManager().b(this.Mi, null);
+               db.getInstance().getWrapper().getModProfileManager().b(this.Mi, (Yl)null);
                yM var1 = db.getInstance().fI().j(qW.rb());
                var1.b(this.Hv.zH());
             })).b(Ae.a.BOTH).d(new zu[]{new II(LC.b("Clone")).a(IJ.a.UP)}),
