@@ -73,6 +73,22 @@ SPECIAL_DEFAULT = {
 }
 NO_GATE = {'Unlock', 'Init', 'verifyLogin', 'getBACServers'}
 
+# The client's tracker thread (net.badlion.a.aBE: an unbounded run() loop
+# whose only throttle is getPendingPlayerUpdate blocking on the bridge)
+# relies on the native call to pace it. The original bridge long-polls the
+# launcher session; the offline compat surface returns the contract payload
+# instantly, which turns the thread into a hot loop (observed ~11k calls per
+# 3 MB of run log, ~1.8 GB per 115 s run). Pace the not-unlocked path to the
+# original's pending-update polling cadence before serving the payload.
+PACE_NOT_UNLOCKED_MS = {
+    # aBE PlayerUpdateThread: unbounded loop, no sleep of its own
+    'getPendingPlayerUpdate': 1000,
+    # aBI StreamsServiceThread: 1 ms yield between polls (decompiled
+    # source); the original call blocks on the stream push, so the
+    # offline surface paces to a comparable no-data wait
+    'getStreamsMessage': 500,
+}
+
 
 def c_escape(s):
     return s.replace('\\', '\\\\').replace('"', '\\"')
@@ -123,8 +139,16 @@ out.append('''/*
 #include <jni.h>
 #include <stdio.h>
 #include <stdarg.h>
+#include <unistd.h>
 
 static int g_unlocked = 0;
+
+/* Offline pacing for the pending-update long-poll (see PACE_NOT_UNLOCKED).
+   usleep keeps the wait on the native side like the original bridge's
+   blocking gRPC session wait; the JVM thread just sees a slower call. */
+static void bl_wait_ms(long ms) {
+    usleep(ms * 1000);
+}
 
 static void bl_log(const char *fmt, ...) {
     va_list ap;
@@ -177,6 +201,14 @@ for ret, name, args in natives:
         body.append('    bl_log("[%s] Called.");' % name)
         body.append('    if (!g_unlocked) {')
         body.append('        bl_log("[%s] Not unlocked");' % name)
+        if name in PACE_NOT_UNLOCKED_MS:
+            body.append('        /* Offline pacing: the caller\'s loop relies on this')
+            body.append('           call blocking (the original bridge long-polls its');
+            body.append('           session); returning instantly makes the caller a');
+            body.append('           hot loop. The wait is offline-profile-only; the')
+            body.append('           returned payload is the unchanged not-unlocked')
+            body.append('           contract default. */')
+            body.append('        bl_wait_ms(%d);' % PACE_NOT_UNLOCKED_MS[name])
         body.append('        %s' % emit_default(name, ret))
         body.append('    }')
         if ret != 'void' and name not in SPECIAL_DEFAULT:
