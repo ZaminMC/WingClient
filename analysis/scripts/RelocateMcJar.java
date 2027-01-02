@@ -57,6 +57,12 @@ public class RelocateMcJar {
         File base = new File(args[0]);
         File overlay = new File(args[1]);
         File outFile = new File(args[2]);
+        // Optional 4th argument: a jar whose NON-root entries win by exact
+        // name over the base tree (relocated the same way). Used to overlay
+        // the bin archive's Badlion-integrated net/optifine variants onto the
+        // relocated OptiFine tree (S53 world-pairing: those variants must
+        // resolve against the same mc.* world as the tree they run in).
+        File namedOverlay = args.length > 3 ? new File(args[3]) : null;
 
         Map<String, byte[]> classes = new LinkedHashMap<String, byte[]>();
 
@@ -91,6 +97,20 @@ classes.put(name, remapSafe(data));
             classes.put("mc/" + name, remapSafe(data));
         }
         overlayJar.close();
+
+        if (namedOverlay != null) {
+            JarFile named = new JarFile(namedOverlay);
+            Enumeration<JarEntry> nen = named.entries();
+            while (nen.hasMoreElements()) {
+                JarEntry e = nen.nextElement();
+                if (e.isDirectory() || !e.getName().endsWith(".class")) continue;
+                String name = e.getName();
+                if (name.indexOf('/') < 0) continue;   // root overlay handled above
+                byte[] data = readAll(named.getInputStream(e));
+                classes.put(name, remapSafe(data));
+            }
+            named.close();
+        }
 
         FileOutputStream fos = new FileOutputStream(outFile);
         JarOutputStream jos = new JarOutputStream(fos);

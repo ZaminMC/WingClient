@@ -66,10 +66,13 @@ DAT = os.path.join(ROOT, 'analysis', 'out', 'client', 'BLClient-1.8.9.decrypted.
 BIN = os.path.join(ROOT, 'analysis', 'out', 'client', 'BLClient-1.8.9-bin.decrypted.zip')
 REL = os.path.join(ROOT, 'analysis', 'work', 'mc-relocated-dat',
                    'mc-1.8.9-dat-relocated.jar')
+OFREL = os.path.join(ROOT, 'analysis', 'work', 'mc-relocated-dat',
+                     'optifine-mc-relocated.jar')
 STUB = os.path.join(ROOT, 'analysis', 'work', 'javac-trial', 'stub-classes')
 MERGED = os.path.join(ROOT, 'analysis', 'work', 'launch', 'BLClient-merged.jar')
 RES = os.path.join(HERE, 'src', 'main', 'resources')
-LIBS = '/home/z/my-project/work/libs'
+import os as _os
+LIBS = _os.environ.get('LIBS_DIR', '/home/z/my-project/work/libs')
 JAR_OUT = os.path.join(TARGET, 'wing-client-java-4.5.12.jar')
 REPORT = os.path.join(TARGET, 'build-report-package.json')
 FIXED_DT = (2027, 1, 1, 0, 0, 0)
@@ -214,7 +217,8 @@ def _class_refs(data):
 
 def main():
     for p, label in ((CLASSES, 'compiled classes dir'),
-                     (DAT, 'dat zip'), (BIN, 'bin zip'), (REL, 'relocated jar')):
+                     (DAT, 'dat zip'), (BIN, 'bin zip'), (REL, 'relocated jar'),
+                     (OFREL, 'optifine-mc-relocated jar')):
         if not os.path.exists(p):
             print('FATAL missing', label, p)
             sys.exit(1)
@@ -231,6 +235,19 @@ def main():
     orig = dat_cls | bin_cls
     rel_cls = zclasses(REL)
     rel_root = {n[3:] for n in rel_cls if n.startswith('mc/')}
+    # The net/optifine tree is runtime-provided by the relocated OptiFine jar
+    # (bin-overlay variants for the 12 Badlion-integrated names, S53). The
+    # compiled net/optifine classes are NOT shipped in the client jar: their
+    # sources were typed against the compile-time stubs, whose Object-typed
+    # ResUtils signature diverges from the runtime world (NoSuchMethodError
+    # ResUtils.collectFiles reproduced at the first CustomItems.update tick).
+    ofrel_cls = zclasses(OFREL)
+    of_names = {c for c in orig if c.startswith('net/optifine')}
+    of_missing = of_names - ofrel_cls
+    if of_missing:
+        print('FATAL: net/optifine originals missing from the relocated jar:',
+              sorted(of_missing))
+        sys.exit(1)
     stub_cls = set()
     for dp, dn, fn in os.walk(STUB):
         for f in fn:
@@ -246,7 +263,7 @@ def main():
                     pass
 
     comp_set = set(compiled)
-    covered_direct = orig & comp_set
+    covered_direct = (orig & comp_set) - of_names
     root_orig = {c for c in orig if '/' not in c}
     root_via_mc = {c for c in root_orig if ('mc/' + c) in comp_set}
     root_direct = root_orig & comp_set
@@ -277,6 +294,7 @@ def main():
     census = {
         'original_classes': len(orig),
         'covered_compiled_same_name': len(covered_direct - root_orig),
+        'covered_optifine_relocated': len(of_names),
         'covered_compiled_root_native': len(root_native),
         'covered_compiled_relocated': len(root_reloc_only),
         'covered_relocated_jar_only': len(root_rel_only),
@@ -339,6 +357,9 @@ def main():
 
     entries = {}          # arcname -> (kind, payload)
     for arc, full in compiled.items():
+        if arc.startswith('net/optifine'):
+            # runtime provider is the relocated OptiFine jar (see of_names)
+            continue
         if arc in bin_mc_names:
             # OptiFine-integrated variant wins: relocated bin-derived bytes
             # (the relocated jar stores the bin root class at mc/<Name>)
@@ -406,7 +427,8 @@ def main():
     def bare(names):
         return {n[:-6] for n in names if n.endswith('.class')}
 
-    expected = bare(set(entries)) | bare(rel_cls) | bare(libs_cls) | bare(stub_cls)
+    expected = (bare(set(entries)) | bare(rel_cls) | bare(ofrel_cls)
+                | bare(libs_cls) | bare(stub_cls))
     unresolved = {}
     forge_lazy = 0
     audited = 0
@@ -451,7 +473,8 @@ def main():
         jar_names = set(z.namelist())
         jar_cls = {n for n in jar_names if n.endswith('.class')}
     missing_orig = sorted(c for c in orig
-                          if c not in jar_cls and ('mc/' + c) not in rel_cls)
+                          if c not in jar_cls and ('mc/' + c) not in rel_cls
+                          and c not in ofrel_cls)
     case_pairs = 0
     seen_l = {}
     for c in jar_cls:
@@ -494,6 +517,10 @@ def main():
             'expected_external_forge_refs': forge_lazy,
         },
         'pkcs7_trim': trim_stats,
+        'optifine_relocated': {
+            'names': len(of_names),
+            'provider': os.path.basename(OFREL),
+        },
         'bin_optifine_variant_swap': {
             'swapped_count': len(swap_stats['bin_variant_swapped']),
             'swapped': swap_stats['bin_variant_swapped'],
