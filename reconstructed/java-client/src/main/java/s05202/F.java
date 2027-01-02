@@ -68,7 +68,7 @@ public class F extends ait {
    public void aTM() {
       ais var1 = db.getInstance().getActiveModProfile().getSkyblockAddons();
       if (this.isEnabled()) {
-         byte var2 = 0;
+         int var2 = 0;
          int var3 = 0;
 
          for (asl var7 : asl.values()) {

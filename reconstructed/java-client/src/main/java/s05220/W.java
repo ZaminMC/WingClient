@@ -50,7 +50,7 @@ public class W extends ait {
 
          this.aDY();
          db.iW.color(1.0F, 1.0F, 1.0F, 1.0F);
-         byte var4 = 0;
+         int var4 = 0;
 
          for (amR var6 : var3) {
             String var7 = (var6.aOy() > 0 ? WY.GREEN + "+" : WY.RED + "-") + " " + Math.abs(var6.aOy()) + "x " + WY.RESET + var6.getDisplayName();

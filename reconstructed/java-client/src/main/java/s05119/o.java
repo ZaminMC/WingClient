@@ -263,7 +263,7 @@ public class o {
    }
 
    private static void readAlphaImageARGB(IntBuffer var0, byte[] var1, int var2) {
-      byte var3 = 0;
+      int var3 = 0;
       int var4 = 0;
       int var5 = 0;
 
@@ -277,7 +277,7 @@ public class o {
    }
 
    private static void readNonAlphaImage(IntBuffer var0, byte[] var1, int var2) {
-      byte var3 = 0;
+      int var3 = 0;
       int var4 = 0;
       int var5 = 0;
 
@@ -302,7 +302,7 @@ public class o {
    }
 
    private static void readAlphaImageARGB(int[] var0, byte[] var1, int var2) {
-      byte var3 = 0;
+      int var3 = 0;
       int var4 = 0;
       int var5 = 0;
 
@@ -316,7 +316,7 @@ public class o {
    }
 
    private static void readNonAlphaImage(int[] var0, byte[] var1, int var2) {
-      byte var3 = 0;
+      int var3 = 0;
       int var4 = 0;
       int var5 = 0;
 

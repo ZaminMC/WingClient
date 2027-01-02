@@ -53,8 +53,8 @@ public class asW extends net.badlion.clientcommon.mods.render.bF {
             }
 
             Vi var12 = db.minecraft.UP().YF();
-            byte var13 = 0;
-            byte var14 = 0;
+            int var13 = 0;
+            int var14 = 0;
 
             for (int var15 = 9; var15 < var12.getContents().size(); var15++) {
                if (var15 != 9 && var15 % 9 == 0) {

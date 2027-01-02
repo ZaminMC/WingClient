@@ -112,7 +112,7 @@ public class aeb {
       aej var11 = aej.read(var0);
       int var6 = var3.width * var3.width;
       var3.aYd.a(var11, var6);
-      byte var7 = 0;
+      int var7 = 0;
 
       while (var7 < var6) {
          int var8 = var11.readFromUnsigned(var0);

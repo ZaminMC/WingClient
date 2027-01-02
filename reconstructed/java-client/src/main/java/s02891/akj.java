@@ -40,7 +40,7 @@ public enum akj {
       if (var1 != null && var1.length >= 9) {
          boolean var2 = true;
          boolean var3 = true;
-         byte var4 = 0;
+         int var4 = 0;
          HashMap var5 = new HashMap();
 
          for (int var6 = 0; var6 < this.pattern.length; var6++) {

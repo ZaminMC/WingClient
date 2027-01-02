@@ -23,7 +23,7 @@ public class Mh {
                HashMap var6 = new HashMap();
                Function var7 = var1x -> var3.aut.Nu();
                int[] var8 = var1.data();
-               byte var9 = 0;
+               int var9 = 0;
                int var10 = var1.size();
 
                while (var9 < var10) {
@@ -55,7 +55,7 @@ public class Mh {
       Mo var5 = var2.aut.Nu();
       Map var6 = var2.auw[LZ.TRANSLUCENT.ordinal()];
       int[] var7 = var1.data();
-      byte var8 = 0;
+      int var8 = 0;
       int var9 = var1.size();
 
       while (var8 < var9) {
@@ -90,7 +90,7 @@ public class Mh {
          Me.a var7 = var6.Nt();
          boolean var8 = false;
          int[] var9 = var3.data();
-         byte var10 = 0;
+         int var10 = 0;
          int var11 = var3.size();
 
          while (var10 < var11) {
@@ -119,7 +119,7 @@ public class Mh {
          Me.a var5 = var1.Nt();
          boolean var6 = false;
          int[] var7 = var3.data();
-         byte var8 = 0;
+         int var8 = 0;
          int var9 = var3.size();
 
          while (var8 < var9) {

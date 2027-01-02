@@ -228,7 +228,7 @@ public class Ml implements Runnable {
       FloatBuffer var74 = null;
       if (!var4.isEmpty()) {
          var74 = this.createFloatBuffer(var4.size() * 4);
-         byte var76 = 0;
+         int var76 = 0;
 
          for (Vector4f var85 : (Iterable<Vector4f>)(var4)) {
             var85.get(var76, var74);
@@ -239,7 +239,7 @@ public class Ml implements Runnable {
       IntBuffer var77 = null;
       if (!var5.isEmpty()) {
          var77 = this.createIntBuffer(var5.size() * 4);
-         byte var81 = 0;
+         int var81 = 0;
 
          for (Vector4i var89 : (Iterable<Vector4i>)(var5)) {
             var89.get(var81, var77);

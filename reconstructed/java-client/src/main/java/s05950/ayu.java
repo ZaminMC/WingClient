@@ -562,7 +562,7 @@ public class ayu extends ayw {
       boolean var3 = var1.m();
       int var4 = var1.l();
       int var5 = var4 * 28;
-      byte var6 = 0;
+      int var6 = 0;
       int var7 = this.i + 28 * var4;
       int var8 = this.r;
       byte var9 = 32;

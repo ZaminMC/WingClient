@@ -64,7 +64,7 @@ public class br {
       if (var11.isEnabled()) {
          var12.a(6, Wf.a.POSITION_COLOR);
 
-         for (byte var13 = 0; var13 <= 360; var13 += 10) {
+         for (int var13 = 0; var13 <= 360; var13 += 10) {
             float var14 = (float)XG.dU(var13);
             float var15 = (float)XG.dV(var13);
             var12.A(var14 * 5.7, var15 * 5.7, 0.0).B(var11.bqZ(), var11.bra(), var11.brb(), var11.getAlpha()).endVertex();
@@ -137,7 +137,7 @@ public class br {
          }
 
          net.badlion.a.db.iW.y(0.5, 0.5, 0.5);
-         byte var16 = 0;
+         int var16 = 0;
          String var8 = this.bfd();
          if (this.ccl && !var8.isEmpty()) {
             int var9;

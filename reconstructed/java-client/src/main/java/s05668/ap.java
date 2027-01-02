@@ -111,7 +111,7 @@ public class ap {
       db.iW.color(var2.getRed() / 255.0F, var2.getGreen() / 255.0F, var2.getBlue() / 255.0F, var2.getAlpha() / 255.0F);
       db.ja.a(var5 ? 3 : 1, Wf.a.POSITION);
 
-      for (byte var6 = 0; var6 < var0.length; var6 += 2) {
+      for (int var6 = 0; var6 < var0.length; var6 += 2) {
          db.ja.A(var0[var6], var0[var6 + 1], 0.0).endVertex();
       }
 
@@ -132,7 +132,7 @@ public class ap {
       var3.Ay().toHSB(var4);
       db.ja.a(1, Wf.a.POSITION_COLOR);
 
-      for (byte var5 = 0; var5 < var0.length; var5 += 2) {
+      for (int var5 = 0; var5 < var0.length; var5 += 2) {
          db.ja.A(var0[var5], var0[var5 + 1], 0.0).B(var3.bqZ(), var3.bra(), var3.brb(), var3.getAlpha()).endVertex();
          var3.Ay().fromHSB(var4[0] + var5 / 50.0F, 1.0F, 1.0F);
       }
@@ -153,7 +153,7 @@ public class ap {
       var3.Ay().toHSB(var4);
       db.ja.a(3, Wf.a.POSITION_COLOR);
 
-      for (byte var5 = 0; var5 < var0.length; var5 += 2) {
+      for (int var5 = 0; var5 < var0.length; var5 += 2) {
          db.ja.A(var0[var5], var0[var5 + 1], 0.0).B(var3.bqZ(), var3.bra(), var3.brb(), var3.getAlpha()).endVertex();
          var3.Ay().fromHSB(var4[0] + var5 / 50.0F, 1.0F, 1.0F);
       }
@@ -168,7 +168,7 @@ public class ap {
 
          db.ja.a(0, Wf.a.POSITION_COLOR);
 
-         for (byte var6 = 0; var6 < var0.length; var6 += 2) {
+         for (int var6 = 0; var6 < var0.length; var6 += 2) {
             db.ja.A(var0[var6], var0[var6 + 1], 0.0).B(var3.bqZ(), var3.bra(), var3.brb(), var3.getAlpha()).endVertex();
             var3.Ay().fromHSB(var4[0] + var6 / 50.0F, 1.0F, 1.0F);
          }
@@ -205,7 +205,7 @@ public class ap {
 
       db.iW.color(var2.getRed() / 255.0F, var2.getGreen() / 255.0F, var2.getBlue() / 255.0F, var2.getAlpha() / 255.0F);
 
-      for (byte var5 = 0; var5 < var0.length; var5 += 2) {
+      for (int var5 = 0; var5 < var0.length; var5 += 2) {
          db.ja.a(0, Wf.a.POSITION);
          db.ja.A(var0[var5], var0[var5 + 1], 0.0).endVertex();
          db.ja.RH();

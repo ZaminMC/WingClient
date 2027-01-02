@@ -654,7 +654,7 @@ public class F extends aiP {
                   db.iW.adX();
                   db.iW.aek();
                   db.iW.L(1.0F, 3.0F);
-                  byte var44 = 0;
+                  int var44 = 0;
                   if (!var76) {
                      var44 += 4;
                   }

@@ -286,7 +286,7 @@ public class awh extends avp {
                   }
                }
 
-               byte var70 = 0;
+               int var70 = 0;
                if (var50) {
                   var70 += 9;
                }

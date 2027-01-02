@@ -458,7 +458,7 @@ public class ayo extends axu {
             boolean var4 = var2 >= this.h && var3 >= this.i && var2 < this.h + this.f && var3 < this.i + this.g;
             bfl.c(1.0F, 1.0F, 1.0F, 1.0F);
             var1.P().a(ayo.fBookTexture);
-            byte var5 = 0;
+            int var5 = 0;
             short var6 = 192;
             if (var4) {
                var5 += 23;

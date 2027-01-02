@@ -193,7 +193,7 @@ public class V extends ait {
          int var11 = var2.size() * 22 + 2;
          this.bn(var4, var11);
          this.bFM.c(0.0F, 0.0F, var4, var11, this.graphicModeSettings.jg());
-         byte var12 = 0;
+         int var12 = 0;
 
          for (V.b var14 : var2) {
             String var15 = WY.GREEN + "READY!";

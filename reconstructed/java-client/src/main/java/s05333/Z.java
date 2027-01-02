@@ -361,7 +361,7 @@ public class Z extends bF {
          float var2 = 3.0F;
          float var3 = 1.0F;
          float var4 = 1.0F;
-         byte var5 = 0;
+         int var5 = 0;
          if (this.modOrientation == net.badlion.a.aui.VERTICAL) {
             var5 = 22;
             if (this.biomeEnabled.isTrue()) {
@@ -483,7 +483,7 @@ public class Z extends bF {
          if (this.modOrientation.equals(net.badlion.a.aui.VERTICAL)) {
             var16 = Math.max(var18, Math.max(var19, Math.max(var20, Math.max(var21, var22))));
          } else {
-            byte var51 = 2;
+            int var51 = 2;
             if (this.biomeEnabled.isTrue()) {
                var16 += var21;
                var51 += 3;
@@ -612,7 +612,7 @@ public class Z extends bF {
                   if (this.directionEnabled.isTrue()) {
                      cz.a var115 = cz.a.values()[XG.w(net.badlion.a.db.minecraft.UP().WG() * 4.0F / 180.0F + 0.5) & 7];
                      this.a(this.caY[var57++], var16 - 10.0F, var4, var115.name(), this.directionColor);
-                     byte var43 = 24;
+                     int var43 = 24;
                      if (!var115.first.isEmpty()) {
                         this.a(this.caY[var57++], var16 - var43, var4 - 4.0F, var115.first, this.directionColor);
                      }
@@ -931,7 +931,7 @@ public class Z extends bF {
          }
       }
 
-      byte var2;
+      int var2;
       if (this.modOrientation.equals(net.badlion.a.aui.VERTICAL)) {
          var2 = 76;
          if (this.biomeEnabled.isTrue()) {
@@ -946,8 +946,8 @@ public class Z extends bF {
       }
 
       this.defaultBox.setSize(var1, var2);
-      byte var3 = 2;
-      byte var4 = 5;
+      int var3 = 2;
+      int var4 = 5;
       int var5 = this.modOrientation == net.badlion.a.aui.VERTICAL ? this.caX.size() : 1;
       int var6 = net.badlion.a.db.minecraft.UO().abU() * var3 * var5 + var4 * var5;
       this.ccV.setSize(var1, var6);

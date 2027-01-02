@@ -66,7 +66,7 @@ public class e extends ait {
          db.iW.adX();
          db.iW.adZ();
          ais var5 = db.getInstance().getWrapper().getActiveModProfile().getSkyblockAddons();
-         byte var6 = 0;
+         int var6 = 0;
 
          for (Entry<net.badlion.clientcommon.mods.misc.skyblockaddons.manager.e.a, Integer> var8 : var3.entrySet()) {
             if ((Integer)var8.getValue() != 0) {

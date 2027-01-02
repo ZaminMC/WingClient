@@ -368,7 +368,7 @@ public class KN {
             MW var15 = MW.azS;
             MP.a var16 = var7.bJ(var34);
             boolean var17 = false;
-            byte var18 = 0;
+            int var18 = 0;
             if (db.minecraft.UO().acf()) {
                var3 = db.minecraft.UO().dZ(var3);
             }
@@ -693,7 +693,7 @@ public class KN {
 
             float var14 = var5 * MN.ayR;
             int var7 = 0;
-            byte var8 = 0;
+            int var8 = 0;
             int var9 = 0;
             int var10 = var1.codePointCount(0, var1.length());
 
@@ -988,7 +988,7 @@ public class KN {
                db.iW.adT();
                db.iW.adZ();
                db.iW.aW(770, 771);
-               byte var19 = 0;
+               int var19 = 0;
                boolean var20 = false;
                boolean var21 = false;
                boolean var22 = false;
@@ -1047,10 +1047,10 @@ public class KN {
                      if (var41 == -1) {
                         char[] var42 = new char[2];
                         int var43 = Character.toChars(var40, var42, 0);
-                        byte var44 = 0;
+                        int var44 = 0;
 
                         for (int var45 = 0; var45 < var43; var45++) {
-                           byte var46 = db.minecraft.UO().abX()[var42[var45]];
+                           int var46 = db.minecraft.UO().abX()[var42[var45]];
                            var44 += var46;
                         }
 
@@ -1202,7 +1202,7 @@ public class KN {
                            if (var10) {
                               int var68 = var31;
                               int var75 = var32;
-                              byte var81 = 30;
+                              int var81 = 30;
                               if (var9.bqU() == aCN.a.CHROMA) {
                                  var68 = 30;
                                  var75 = 30;
@@ -1606,7 +1606,7 @@ public class KN {
 
             for (Xl.a var7 : var3) {
                MP.a var8 = var4.bJ(var2);
-               byte var9 = 0;
+               int var9 = 0;
                if (var7.aNY != null) {
                   if (var7.aNY.isBold()) {
                      var9 |= 1;
