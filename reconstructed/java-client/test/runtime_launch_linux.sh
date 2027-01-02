@@ -12,6 +12,9 @@
 #                libjinput-linux64.so, and libXtst.so.6 (debian libxtst6).
 #   LIBS_DIR     the runtime library set including the vanilla client jar
 #                (default: /home/z/my-project/work/libs).
+#   BLC_ASSETS   the launcher-provisioned compatibility asset tree
+#                (blc-assets-provisioned/) placed on the classpath; overridable
+#                for environments that relocate the workspace.
 set -u
 SECS=${1:-90}
 LOG=${2:-/tmp/wing-runtime-launch.log}
@@ -20,6 +23,7 @@ GAME=${GAME_DIR:-/tmp/wing-phase4-game}
 BLC=${BLC_DIR:-/tmp/wing-phase4-blc}
 JAVA_BIN=${JAVA_BIN:-java}
 LIBS_DIR=${LIBS_DIR:-/home/z/my-project/work/libs}
+BLC_ASSETS=${BLC_ASSETS:-$REPO/reconstructed/java-client/blc-assets-provisioned}
 JAR=$REPO/reconstructed/java-client/target-linux/wing-client-java-4.5.12.jar
 REL=$REPO/analysis/work/mc-relocated-dat/mc-1.8.9-dat-relocated.jar
 OFREL=$REPO/analysis/work/mc-relocated-dat/optifine-mc-relocated.jar
@@ -57,6 +61,7 @@ mkdir -p "$GAME/assets" "$GAME/logs" "$GAME/chat" "$BLC"
 
 CP=$(cat <<EOF
 $JAR
+$BLC_ASSETS
 $REL
 $OFREL
 $LIBS_DIR/minecraft-client-1.8.9.jar
@@ -127,10 +132,15 @@ fi
 # LinuxDisplay.getAvailableDisplayModes (first hit at Display.<clinit> from
 # mc.Config.getDisplayModes in the avh$a clinit). The sandbox has no root, so
 # x11-xserver-utils is extracted user-space at work/xutils/extracted.
-export PATH="/home/z/my-project/work/xutils/extracted/usr/bin:$PATH"
+export PATH="${XUTILS_BIN:-/home/z/my-project/work/xutils/extracted/usr/bin}:$PATH"
 Xvfb :99 -screen 0 1280x720x24 -nolisten tcp >/dev/null 2>&1 &
 XVFB_PID=$!
 sleep 2
+# Vanilla Main (s06221/Main.java:90) defaults the Session's playerID to the
+# username string when --uuid is absent ("PlayerNNN" -> UUID.fromString
+# IllegalArgumentException in aHh.bxZ via Session.getPlayerUUID). The original
+# launcher always passes the Mojang auth result through --username/--uuid, so
+# the runner supplies the same identity the Badlion args carry.
 DISPLAY=${DISPLAY:-:99} "$JAVA_BIN" \
   -Xmx1024M \
   ${NATIVES_DIR:+-Djava.library.path=$NATIVES_DIR} \
@@ -145,6 +155,8 @@ DISPLAY=${DISPLAY:-:99} "$JAVA_BIN" \
   --badlionPort 0 \
   --width 1280 --height 720 \
   --version 1.8 \
+  --username Dev \
+  --uuid 069a79f4-44e9-4726-a5be-fca90e57a4d5 \
   --accessToken 0 \
   --userProperties '{}' \
   > "$LOG" 2>&1 &
