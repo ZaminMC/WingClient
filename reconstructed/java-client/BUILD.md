@@ -155,7 +155,22 @@ The Phase 4 launcher assembles the original launch order
    alias (the relocated dat mc/Config renamed to this_class Config via
    `RenameClassRoot`) so `Launch.checkOptifineLoaded` /
    `recordOptifineVersion` resolve the dat-derived M5 Config and verify it
-   against the mc world (`OF RELEASE` read: `M5`);
+   against the mc world (`OF RELEASE` read: `M5`). Since S53 (OFREL v2) the
+   bin archive's 12 Badlion-integrated `net/optifine` classes are the winning
+   overlay in this tree — the mc world and the bin classes call
+   `net/optifine` with mc-typed descriptors (`ResUtils.collectFiles(mc.bnk,
+   ...)`), and the stub-compiled `net/optifine` classes no longer ship in the
+   client jar;
+3a. `blc-assets-provisioned/` — the launcher-provisioned compatibility asset
+   tree, on the classpath right after the client jar (a classpath root
+   serves both the resource manager's `assets/minecraft/...` reads and the
+   `util.x.getResourceAsStream` root reads): the font atlas PNGs +
+   advance-width JSONs (generated from the `util.h` layout contract), the
+   gui-font faces (official distribution channels, sha256-pinned in
+   `FONT_SHA256.tsv`; the two Kurinto Sans SemBd faces do not exist in the
+   upstream folio — the loader's WARN-and-continue covers them), and the
+   ISRG Root X2 trust certificate. Provenance:
+   `blc-assets-provisioned/PROVENANCE.md`;
 4. `minecraft-client-1.8.9.jar` — the vanilla 1.8.9 client jar, restoring the
    root-name world the original launcher places on the classpath. Provenance:
    downloaded from the recorded `BLClient.json` URL (sha1
@@ -184,7 +199,12 @@ decompilation (`native_spec.json`), the not-unlocked paths reproduced
 literally, the offline development profile (`-Dwing.offline=true`) bypassing
 the launcher unlock handshake. `native-linux/build_native_linux.sh` compiles
 both against the JDK JNI headers (gcc, byte-identical reruns verified) into
-the runtime `NATIVES_DIR` next to the extracted LWJGL/jinput natives.
+the runtime `NATIVES_DIR` next to the extracted LWJGL/jinput natives. Since
+S54 the generated surface paces two offline poll paths on the not-unlocked
+branch (`getPendingPlayerUpdate` 1 s, `getStreamsMessage` 500 ms — the
+caller threads rely on the call blocking; instant returns turn them into
+hot loops that flooded the run log at ~15 MB/s). The unlocked-path contract
+is untouched.
 
 ### Environment prerequisites beyond the repo
 
@@ -197,11 +217,12 @@ the runtime `NATIVES_DIR` next to the extracted LWJGL/jinput natives.
 - Xvfb lock hygiene: the runner's SIGKILL shutdown leaves `/tmp/.X99-lock`
   and the X99 socket behind; a later Xvfb refuses to start and LWJGL sees
   zero modes (the runner cleans them when no Xvfb runs on the display);
-- the launcher-provisioned Badlion assets are still missing (see
-  `verification/COMPARISON.md`): the font renderer init reads
-  `blc/font/badlion-font-data-{0,1,2}.json` through the resource manager;
-  these came from the launcher's asset provisioning on the recorded machine
-  and are not part of the installer or the recorded download inventory.
+- the launcher-provisioned Badlion assets on the current runtime path are
+  provided by `blc-assets-provisioned/` since S53 (font atlas/data, gui
+  fonts, TLS trust — see `verification/COMPARISON.md` boundary 6); residual
+  launcher content (loading-screen background textures, backend catalogs)
+  is absent offline and degrades through vanilla's own fallbacks, as the
+  captured frames show.
 
 ## Relationship to reconstruction
 

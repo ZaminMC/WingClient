@@ -24,7 +24,13 @@ after the OptiFine boundary fix is recorded in
 `verification/runtime-launch-linux-jdk11-ofix.log`; the S52 runs — the first
 with the Linux compatibility natives on the loader path — are recorded in
 `work/phase4/run6-natives.log` through `run11.log` (sandbox-side; the final
-log is the committed `verification/runtime-launch-linux-jdk11-s52.log`).
+log is the committed `verification/runtime-launch-linux-jdk11-s52.log`). The
+S53/S54 runs — the provisioning tree on the classpath and the final
+repackaged artifact — are recorded in
+`verification/runtime-launch-linux-jdk11-s53.log` (the pre-final marker run)
+and `verification/runtime-launch-linux-jdk11-s54.log` (the final-artifact
+paced confirmation, 115 s stable); `verification/frames-s54/` holds the
+first captured frames of the reconstruction's live GL output.
 
 ### Marker comparison against the original `client-run.log`
 
@@ -53,7 +59,10 @@ log is the committed `verification/runtime-launch-linux-jdk11-s52.log`).
 | `LWJGL Version: 2.9.4` | yes | **yes (S52)** — `Display.<clinit>`/`LinuxDisplay.init` succeed once the xrandr CLI is on `PATH` |
 | OpenGL context + `GL Caps` | yes | **yes (S52)** — llvmpipe GL 4.5 Compatibility, multitexturing/FBO/shaders/VBOs all reported |
 | `Reloading ResourceManager` / SoundSystem startup | yes | **yes (S52)** — `Default, Badlion SoundPack` reload + SoundSystem start (ALSA has no device in the sandbox; the warnings are non-fatal) |
-| HUD font renderer init (`h.<init>`, font-data resources) | yes (resources provisioned by the launcher) | **blocked (S52)** — `blc/font/badlion-font-data-{0,1,2}.json` are launcher-provisioned assets absent from the installer and the recorded download inventory |
+| HUD font renderer init (`h.<init>`, font-data resources) | yes (resources provisioned by the launcher) | **Passed (S53)** — the compatibility provisioning tree supplies the atlas PNGs + advance-width JSONs; the init passes (`db.b:237` -> `db.b:259` and beyond) |
+| Gui-font loading (22 TTF/OTF faces) | yes (launcher-provisioned) | **Passed (S53)** — 20 of 22 faces load from the official-distribution provisioning; the two `KurintoSans-SemBd*` faces do not exist in the upstream folio (4 faces: Rg/Bd/It/BdIt) and the loader's WARN-and-continue runs as the truth structures it |
+| Menu construction (`Opening menu` markers) | yes | **Passed (S53/S54)** — menus construct and open offline; the faithful Kp clone fallback logs its caught exceptions during component construction (boundary 4) |
+| Rendered-frame capture (Xvfb/x11grab) | yes (real display) | **Passed (S54)** — first captured frames: the wrapper-init panel (t≈20 s) and the vanilla loading screen rendering the missing-texture checkerboard through the live GL pipeline (the loading background texture is un-provisioned launcher content; vanilla's own fallback renders per contract) |
 
 The bootstrap and wrapper-initialization marker sequence is identical up to
 the native-library load stage. The reconstructed client identifies itself as
@@ -187,25 +196,45 @@ window dimensions pass-through.
    modes). With both, `Display.<clinit>`/`LinuxDisplay.init` succeed and the
    GL context comes up (llvmpipe GL 4.5 Compatibility).
 
-6. **Launcher-provisioned Badlion assets** (Blocked — external dependency).
-   The furthest S52 point is the HUD font renderer init
+6. **Launcher-provisioned Badlion assets** (resolved, S53 — compatibility
+   provisioning). The furthest S52 point was the HUD font renderer init
    (`net.badlion.clientcommon.util.h.<init>`, reached through
    `Wrapper.init`), which reads `blc/font/badlion-font-data-{0,1,2}.json`
    through the resource manager. These resources are not in the installer,
    the dat/bin archives, or the recorded download inventory — the launcher
-   provisions them into the client's asset set at install/update time. The
-   recorded original log corroborates the shape: it logs
-   `Failed to find stream for font` for TTF streams (non-fatal) but never
-   for the font-data JSONs, i.e. its resource set carried them. Resolving
-   this needs the launcher-domain asset provisioning (the Electron side,
-   outside the java-client scope).
+   provisions them into the client's asset set at install/update time. S53
+   ships `blc-assets-provisioned/` on the runtime classpath (category-3
+   compatibility provisioning): the atlas PNGs + advance-width JSONs
+   generated from the layout contract decoded out of `util.h`, the gui-font
+   faces from their official distribution channels (sha256-pinned), and the
+   ISRG Root X2 trust certificate. One requested face does not exist
+   upstream (Kurinto Sans SemBd/SemBdIt — the folio ships Rg/Bd/It/BdIt
+   only); the loader's non-fatal WARN covers it. The recorded original log
+   corroborates the shape: it logs `Failed to find stream for font` for
+   TTF streams (non-fatal) but never for the font-data JSONs. Residual
+   launcher-provisioned content (loading-screen background textures,
+   backend catalogs) is absent offline; vanilla's own missing-texture
+   fallback and non-fatal loaders cover it, as the captured frames show.
+
+7. **Offline bridge poll pacing** (resolved, S54 — compatibility-native,
+   offline profile only). The tracker threads rely on the bridge call
+   blocking (`aBE` `PlayerUpdateThread` runs an unbounded loop with no sleep
+   of its own; `aBI` `StreamsServiceThread` yields 1 ms between polls of
+   `getStreamsMessage` — a yield, not a backoff). The offline compat surface
+   returned its contract payload instantly, so both threads spun at full
+   speed: ~11,281 `getPendingPlayerUpdate` calls per 3 MB of log, 1.78 GB
+   per 115 s run. The generated compat native now paces the not-unlocked
+   path (`getPendingPlayerUpdate` 1 s, `getStreamsMessage` 500 ms — the
+   native-side wait mirrors the original bridge's native-side long-poll
+   shape) before serving the unchanged payload; the S54 confirmation run
+   logs 6.0 MB over the same 115 s with identical client-visible behavior.
 
 ### Status summary (AGENTS.md section 12)
 
 | Check | Status |
 |---|---|
-| Compile census (6,381/6,381, javac exit 0) | Passed (S46–S50; re-verified S52 on the restored environment) |
-| Packaging census (7,247/7,247) + link audit (0 unresolved) | Passed (S49/S50; re-verified S52 with the bin-variant swap) |
+| Compile census (6,381/6,381, javac exit 0) | Passed (S46–S50; re-verified S52 and S53 after the byte-counter fixes) |
+| Packaging census (7,247/7,247) + link audit (0 unresolved) | Passed (S49/S50; re-verified S52/S53 — 7,591-entry jar with the OFREL v2 bin-overlay refinements) |
 | Whole-jar JVM load on the runtime classpath | Passed (7,570/7,570 with the Java 8-era sun.awt access; S49, re-verified S52) |
 | Startup bootstrap marker sequence (module opens, OF load, Main delegation) | Passed (identical to the recorded original) |
 | Client identity banner (version/MC version/geometry) | Passed (`v4.5.12-PRODUCTION`, 1.8, 1280x720) |
@@ -214,7 +243,10 @@ window dimensions pass-through.
 | `Loading BLC END` / watch service / `WRAPPER_POST_INIT` | **Passed (S52)** — watch-service dir absent offline, registration failure caught non-fatally |
 | LWJGL Display init + GL context | **Passed (S52)** — llvmpipe GL 4.5 Compatibility; GL Caps enumerated |
 | ResourceManager reload + SoundSystem startup | **Passed (S52)** — ALSA device absence is non-fatal (warnings only) |
-| HUD font renderer init / window into the client UI | **Blocked** — launcher-provisioned `blc/font/badlion-font-data-{0,1,2}.json` absent from every recovered artifact set |
+| HUD font renderer init / window into the client UI | **Passed (S53)** — the compatibility provisioning tree supplies the font atlas/data; the init passes |
+| Gui-font loading | **Passed (S53)** — 20/22 faces; the two Kurinto SemBd faces do not exist upstream (folio: Rg/Bd/It/BdIt) and the WARN-and-continue is faithful |
+| Menu construction offline | **Passed (S53/S54)** — `Opening menu` markers; faithful Kp clone fallback noise documented (boundary 4) |
+| Rendered-frame capture | **Passed (S54)** — wrapper panel + missing-texture loading screen rendered through the live GL pipeline (`verification/frames-s54/`) |
 | Launcher (Electron) flows | **Not run** — launcher-domain, outside this session (see PROGRESS.md) |
 | Update endpoint (AGENTS.md section 8) | **Not run** — the Java client has no updater; the launcher updater endpoint is documented and pinned in `reconnaissance/NETWORK.md`; the offline development profile (`-Dwing.offline=true`) skips the launcher unlock handshake, so the reference installation cannot be replaced during testing |
 
@@ -228,7 +260,11 @@ builds the Linux compatibility natives (`native-linux/build_native_linux.sh`,
 outputs into `NATIVES_DIR`), starts Xvfb (cleaning stale lock files from the
 SIGKILL shutdown first), puts the user-space xrandr extraction on `PATH`, and
 launches `net.badlion.clientcommon.main.Launch` with the recorded argument
-shape. The launch defines `-DlogLocation=$GAME/logs` (the packaged log4j2.xml
+shape (`--username`/`--uuid` included — vanilla `Main` defaults the session
+playerID to the username string otherwise). The launcher-provisioned asset
+tree (`blc-assets-provisioned/`) sits on the classpath right after the
+client jar, and the generated compatibility native paces the two offline
+bridge poll paths (COMPARISON boundary 7). The launch defines `-DlogLocation=$GAME/logs` (the packaged log4j2.xml
 appenders write under it) and puts `NATIVES_DIR` on `LD_LIBRARY_PATH`
 (`libawt_xawt.so` resolves its `libXtst.so.6` dependency through the system
 loader, not `-Djava.library.path`). Prerequisites outside the repo: a
