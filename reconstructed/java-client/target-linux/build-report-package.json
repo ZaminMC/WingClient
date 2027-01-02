@@ -1,9 +1,9 @@
 {
   "jar": "wing-client-java-4.5.12.jar",
-  "jar_entries": 7612,
-  "jar_classes": 7570,
+  "jar_entries": 7591,
+  "jar_classes": 7549,
   "jar_resources": 42,
-  "jar_bytes": 21588880,
+  "jar_bytes": 21478256,
   "compiled_classes": 7550,
   "bytecode_fallback_classes": 20,
   "bytecode_fallback_list": [
@@ -30,7 +30,8 @@
   ],
   "original_census": {
     "original_classes": 7247,
-    "covered_compiled_same_name": 6684,
+    "covered_compiled_same_name": 6672,
+    "covered_optifine_relocated": 12,
     "covered_compiled_root_native": 2,
     "covered_compiled_relocated": 535,
     "covered_relocated_jar_only": 6,
@@ -61,7 +62,7 @@
     "net/badlion/clientcommon/mods/render/mousestrokes": 1
   },
   "link_audit": {
-    "classes_audited": 7570,
+    "classes_audited": 7549,
     "parse_failed_pools": [],
     "unresolved_classes": 0,
     "unresolved": {},
@@ -72,6 +73,10 @@
     "pad_bytes": 202,
     "runtime_equal": 20,
     "absent_from_runtime_jar": []
+  },
+  "optifine_relocated": {
+    "names": 12,
+    "provider": "optifine-mc-relocated.jar"
   },
   "bin_optifine_variant_swap": {
     "swapped_count": 148,
